@@ -1,0 +1,1572 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>شکزی | علم، تفکر نقادانه و نقد خرافات</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    :root {
+      --bg-page: #F4F6FA;
+      --bg-surface: #FFFFFF;
+      --bg-header: rgba(255, 255, 255, 0.88);
+      --bg-subtle: #EEF2F8;
+      --bg-accent-soft: #EEF2FF;
+      --bg-amber-soft: #F3E8FF;
+      --bg-steelman: #F1F5F9;
+      --text-primary: #0B1120;
+      --text-secondary: #334155;
+      --text-muted: #64748B;
+      --border-color: #E2E8F0;
+      --accent-teal: #2563EB;
+      --accent-teal-hover: #1D4ED8;
+      --accent-amber: #475569;
+      --accent-indigo: #4F46E5;
+      --accent-rose: #E11D48;
+      --accent-ring: rgba(37, 99, 235, 0.18);
+      --accent-badge-border: rgba(37, 99, 235, 0.22);
+      --accent-hl: rgba(37, 99, 235, 0.18);
+      --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.04), 0 4px 14px rgba(15, 23, 42, 0.03);
+      --shadow-card-hover: 0 10px 28px rgba(37, 99, 235, 0.12);
+    }
+
+    [data-theme="dark"] {
+      --bg-page: #090D16;
+      --bg-surface: #111827;
+      --bg-header: rgba(17, 24, 39, 0.88);
+      --bg-subtle: #1A2336;
+      --bg-accent-soft: #172554;
+      --bg-amber-soft: #2E1065;
+      --bg-steelman: #1E293B;
+      --text-primary: #F8FAFC;
+      --text-secondary: #CBD5E1;
+      --text-muted: #94A3B8;
+      --border-color: #1F2B42;
+      --accent-teal: #60A5FA;
+      --accent-teal-hover: #93C5FD;
+      --accent-amber: #94A3B8;
+      --accent-indigo: #818CF8;
+      --accent-rose: #FB7185;
+      --accent-ring: rgba(96, 165, 250, 0.24);
+      --accent-badge-border: rgba(96, 165, 250, 0.28);
+      --accent-hl: rgba(96, 165, 250, 0.25);
+      --shadow-card: 0 2px 14px rgba(0, 0, 0, 0.35);
+      --shadow-card-hover: 0 12px 30px rgba(59, 130, 246, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'IRANSansX', 'Tahoma', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      font-size: 15.5px;
+      line-height: 1.85;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .site-header {
+      background-color: var(--bg-header);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 3px solid var(--accent-teal);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    @font-face {
+      font-family: 'IRANSansX';
+      src: url('assets/fonts/IRANSansX-Regular.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'IRANSansX';
+      src: url('assets/fonts/IRANSansX-Medium.woff2') format('woff2');
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'IRANSansX';
+      src: url('assets/fonts/IRANSansX-DemiBold.woff2') format('woff2');
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'IRANSansX';
+      src: url('assets/fonts/IRANSansX-Bold.woff2') format('woff2');
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'IRANSansX';
+      src: url('assets/fonts/IRANSansX-ExtraBold.woff2') format('woff2');
+      font-weight: 800;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Falsafeh';
+      src: url('assets/fonts/Falsafeh-Bold.woff') format('woff');
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    .brand-logo-mask {
+      display: inline-block;
+      width: 38px;
+      height: 30px;
+      background-color: var(--text-primary);
+      -webkit-mask-image: url('assets/shakzi_logo.png');
+      mask-image: url('assets/shakzi_logo.png');
+      -webkit-mask-size: contain;
+      mask-size: contain;
+      -webkit-mask-repeat: no-repeat;
+      mask-repeat: no-repeat;
+      -webkit-mask-position: center;
+      mask-position: center;
+      flex-shrink: 0;
+      transition: background-color 0.2s ease;
+    }
+
+    .brand-wordmark {
+      font-family: 'Falsafeh', 'IRANSansX', sans-serif;
+      font-weight: 700;
+      font-size: 1.6rem;
+      line-height: 1;
+      color: var(--text-primary);
+      display: inline-flex;
+      align-items: center;
+      transform: translateY(3px);
+      transition: color 0.2s ease;
+    }
+
+    @media (min-width: 640px) {
+      .brand-logo-mask {
+        width: 42px;
+        height: 33px;
+      }
+      .brand-wordmark {
+        font-size: 1.8rem;
+        transform: translateY(4px);
+      }
+    }
+
+    .surface-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-card);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .entry-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-card-hover);
+      border-color: var(--accent-teal);
+    }
+
+    .subtle-box {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+    }
+
+    .steelman-box {
+      background-color: var(--bg-steelman);
+      border: 1px solid var(--border-color);
+      border-right: 4px solid var(--accent-amber);
+    }
+
+    .rebuttal-box {
+      background-color: var(--bg-accent-soft);
+      border: 1px solid var(--border-color);
+      border-right: 4px solid var(--accent-teal);
+    }
+
+    .form-input {
+      background-color: var(--bg-surface);
+      color: var(--text-primary);
+      border: 1px solid var(--border-color);
+      font-size: 16px;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .form-input:focus {
+      outline: none;
+      border-color: var(--accent-teal);
+      box-shadow: 0 0 0 3px var(--accent-ring);
+    }
+
+    .pill-btn {
+      background-color: var(--bg-surface);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-color);
+      transition: all 0.15s ease;
+    }
+
+    .pill-btn:hover {
+      border-color: var(--accent-teal);
+      color: var(--text-primary);
+    }
+
+    .pill-btn.active {
+      background-color: var(--accent-teal);
+      color: #FFFFFF;
+      border-color: var(--accent-teal);
+      box-shadow: 0 2px 10px var(--accent-ring);
+    }
+
+    [data-theme="dark"] .pill-btn.active {
+      color: #090D16;
+      font-weight: 700;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-teal);
+      color: #FFFFFF;
+      transition: background-color 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-teal-hover);
+      box-shadow: 0 4px 12px var(--accent-ring);
+    }
+
+    [data-theme="dark"] .btn-primary {
+      color: #090D16;
+      font-weight: 700;
+    }
+
+    .brand-logo-img {
+      transition: filter 0.2s ease;
+    }
+
+    [data-theme="dark"] .brand-logo-img {
+      filter: invert(1) brightness(1.12);
+    }
+
+    .badge-strength {
+      background-color: var(--bg-accent-soft);
+      color: var(--accent-teal);
+      border: 1px solid var(--accent-badge-border);
+    }
+
+    .modal-backdrop {
+      background-color: rgba(9, 13, 22, 0.65);
+      backdrop-filter: blur(4px);
+    }
+
+    .toast-enter {
+      animation: toastSlide 0.22s ease-out forwards;
+    }
+
+    @keyframes toastSlide {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    #readingProgressWrap {
+      position: sticky;
+      top: 112px;
+      z-index: 29;
+      height: 3px;
+      width: 100%;
+      background: transparent;
+    }
+
+    #readingProgressFill {
+      height: 100%;
+      width: 0%;
+      background-color: var(--accent-teal);
+      transition: width 0.08s linear;
+    }
+
+    .reader-prose {
+      font-size: var(--reader-font-size, 16px);
+      line-height: 1.9;
+    }
+
+    mark.search-hl {
+      background-color: var(--accent-hl);
+      color: inherit;
+      padding: 0 3px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Sticky Two-Row Top Header -->
+  <header class="site-header sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <!-- Top Bar: Brand + Theme Toggle -->
+      <div class="h-14 flex items-center justify-between gap-3">
+        <button id="brandHomeBtn" type="button" class="flex items-center gap-3 text-right focus:outline-none">
+          <span class="inline-flex items-center gap-2.5">
+            <span class="brand-logo-mask" role="img" aria-label="لوگوی شکزی"></span>
+            <span class="brand-wordmark">شکزی</span>
+          </span>
+          <span class="hidden sm:inline-block h-5 w-px" style="background-color: var(--border-color);" aria-hidden="true"></span>
+          <span class="text-xs font-medium hidden sm:inline" style="color: var(--text-muted);">علم، تفکر نقادانه و نقد خرافات</span>
+        </button>
+
+        <div class="flex items-center gap-2">
+        <button id="themeToggleBtn" type="button" class="pill-btn p-2 rounded-xl" aria-label="تغییر تم روشن و تاریک" title="تغییر تم">
+          <svg id="iconSun" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg id="iconMoon" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        </div>
+      </div>
+
+      <!-- Second Row: 3 Main Tabs (RTL: دانشنامه -> مقالات -> کتابخانه) -->
+      <nav class="flex items-center gap-1.5 sm:gap-2 pb-2.5 pt-1.5 border-t overflow-x-auto" style="border-color: var(--border-color);" aria-label="صفحات اصلی">
+        <button id="navTopicsBtn" type="button" class="pill-btn active px-3 sm:px-4 py-1.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-1.5 shrink-0">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="8" y1="6" x2="21" y2="6"></line>
+            <line x1="8" y1="12" x2="21" y2="12"></line>
+            <line x1="8" y1="18" x2="21" y2="18"></line>
+            <line x1="3" y1="6" x2="3.01" y2="6"></line>
+            <line x1="3" y1="12" x2="3.01" y2="12"></line>
+            <line x1="3" y1="18" x2="3.01" y2="18"></line>
+          </svg>
+          <span>دانشنامه</span>
+        </button>
+        <button id="navArchiveBtn" type="button" class="pill-btn px-3 sm:px-4 py-1.5 rounded-xl text-xs sm:text-sm font-semibold shrink-0">مقالات</button>
+        <button id="navLibraryBtn" type="button" class="pill-btn px-3 sm:px-4 py-1.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-1.5 shrink-0">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>
+          <span>کتابخانه</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Reading Progress Bar (Reader View Only) -->
+  <div id="readingProgressWrap" class="hidden" aria-hidden="true">
+    <div id="readingProgressFill"></div>
+  </div>
+
+  <!-- Main Container -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+
+    <!-- CATALOG VIEW -->
+    <section id="catalogView" class="hidden">
+      <!-- 4 Pillars Navigation -->
+      <div id="pillarTabs" class="flex flex-wrap gap-2 mb-4" role="tablist" aria-label="لایه‌های موضوعی">
+        <!-- Rendered by JS -->
+      </div>
+
+      <!-- Search & Filter Bar -->
+      <div class="surface-card rounded-2xl p-4 mb-6 flex flex-col md:flex-row gap-3 items-stretch md:items-center">
+        <div class="relative flex-1">
+          <svg class="w-5 h-5 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input id="searchInput" type="search" placeholder="جستجو در عنوان مقالات، کلیدواژه یا منبع..." class="form-input w-full rounded-xl pr-11 pl-4 py-2.5">
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <select id="disciplineFilter" class="form-input rounded-xl px-3 py-2.5 text-sm font-medium" aria-label="فیلتر حوزه موضوعی">
+            <option value="all">همه‌ی حوزه‌ها</option>
+            <option value="علم و روش علمی">علم و روش علمی</option>
+            <option value="تفکر نقادانه">تفکر نقادانه</option>
+            <option value="نقد خرافات و شبه‌علم">نقد خرافات و شبه‌علم</option>
+            <option value="فلسفه و منطق">فلسفه و منطق</option>
+          </select>
+
+          <button id="bookmarkFilterBtn" type="button" class="pill-btn px-3.5 py-2.5 rounded-xl text-sm font-medium flex items-center gap-1.5">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <span>نشان‌شده‌ها</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Result Count & Reset -->
+      <div class="flex items-center justify-between mb-4 px-1">
+        <p id="resultsSummary" class="text-sm font-medium" style="color: var(--text-secondary);"></p>
+        <button id="resetFiltersBtn" type="button" class="text-sm font-semibold hidden hover:underline" style="color: var(--accent-teal);">پاک کردن فیلترها</button>
+      </div>
+
+      <!-- Entries Grid -->
+      <div id="entriesGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+        <!-- Rendered by JS -->
+      </div>
+
+      <!-- Empty State -->
+      <div id="emptyState" class="hidden surface-card rounded-2xl p-10 text-center">
+        <svg class="w-12 h-12 mx-auto mb-3" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <h3 id="emptyStateTitle" class="text-lg font-bold mb-1">هنوز مقاله‌ای منتشر نشده است</h3>
+        <p id="emptyStateDesc" class="text-sm mb-4" style="color: var(--text-secondary);">مقالات حوزه‌ی علم، تفکر نقادانه و نقد خرافات به‌زودی در این بخش قرار می‌گیرند.</p>
+        <button id="emptyResetBtn" type="button" class="btn-primary px-4 py-2 rounded-xl text-sm font-semibold hidden">نمایش همه‌ی مقالات</button>
+      </div>
+    </section>
+
+    <!-- ARTICLE READER VIEW -->
+    <article id="readerView" class="hidden max-w-4xl mx-auto">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+        <button id="backToCatalogBtn" type="button" class="pill-btn px-4 py-2 rounded-xl text-sm font-semibold flex items-center gap-2">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+          <span>بازگشت به فهرست</span>
+        </button>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="pill-btn rounded-xl px-1.5 py-1 flex items-center gap-1" aria-label="تغییر اندازه قلم">
+            <button id="fontDecBtn" type="button" class="px-2 py-1 rounded-lg text-xs font-bold hover:opacity-80" title="کوچک‌تر کردن قلم">آ-</button>
+            <span id="fontSizeLabel" class="text-xs font-semibold px-1" style="color: var(--text-muted);">۱۶</span>
+            <button id="fontIncBtn" type="button" class="px-2 py-1 rounded-lg text-sm font-bold hover:opacity-80" title="بزرگ‌تر کردن قلم">آ+</button>
+          </div>
+          <button id="readerBookmarkBtn" type="button" class="pill-btn px-3.5 py-2 rounded-xl text-sm font-medium flex items-center gap-1.5">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <span id="readerBookmarkLabel">نشان کردن</span>
+          </button>
+          <button id="readerDownloadMdBtn" type="button" class="btn-primary px-3.5 py-2 rounded-xl text-sm font-semibold flex items-center gap-1.5">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>دانلود فایل MD</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="readerContent" class="surface-card reader-prose rounded-2xl p-5 sm:p-8 space-y-6">
+        <!-- Rendered dynamically -->
+      </div>
+    </article>
+
+    <!-- LIBRARY VIEW -->
+    <section id="libraryView" class="hidden max-w-5xl mx-auto space-y-4">
+      <div class="surface-card rounded-2xl p-4 sm:p-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
+          <h1 class="text-lg sm:text-xl font-extrabold" style="color: var(--text-primary);">کتابخانه</h1>
+          <span id="libraryCountLabel" class="text-xs font-semibold" style="color: var(--text-muted);"></span>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-2.5">
+          <div class="relative flex-1">
+            <svg class="w-5 h-5 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input id="librarySearchInput" type="search" placeholder="جستجو در نام کتاب، نویسنده یا موضوع..." class="form-input w-full rounded-xl pr-11 pl-4 py-2">
+          </div>
+
+          <select id="libraryCatFilter" class="form-input rounded-xl px-3.5 py-2 text-sm font-medium" aria-label="فیلتر دسته‌بندی کتابخانه">
+            <option value="all">همه‌ی موضوعات</option>
+            <option value="علم و روش علمی">علم و روش علمی</option>
+            <option value="تفکر نقادانه">تفکر نقادانه</option>
+            <option value="نقد خرافات و شبه‌علم">نقد خرافات و شبه‌علم</option>
+            <option value="فلسفه و منطق">فلسفه و منطق</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="libraryGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+
+    <!-- TOPICS (ENCYCLOPEDIA) VIEW -->
+    <section id="topicsView" class="max-w-4xl mx-auto space-y-4">
+      <!-- List Mode -->
+      <div id="topicsListWrap" class="space-y-4">
+        <div class="surface-card rounded-2xl p-4 sm:p-5 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <!-- Sub-tabs -->
+            <div id="topicSubTabs" class="flex flex-wrap gap-2" role="tablist" aria-label="بخش‌های دانشنامه"></div>
+            <span id="topicsCountLabel" class="text-xs font-semibold" style="color: var(--text-muted);"></span>
+          </div>
+
+          <!-- Search & Optional Chapter Filter -->
+          <div class="flex flex-col sm:flex-row gap-2.5">
+            <div class="relative flex-1">
+              <svg class="w-5 h-5 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input id="topicsSearchInput" type="search" placeholder="جستجو در عنوان یا متن مغالطات و تکامل..." class="form-input w-full rounded-xl pr-11 pl-4 py-2">
+            </div>
+            <select id="evoChapterFilter" class="hidden form-input rounded-xl px-3 py-2 text-sm font-medium" aria-label="فیلتر فصل‌های تکامل">
+              <option value="all">همه‌ی ۱۰ فصل (۱۰۰ قسمت)</option>
+              <option value="1">فصل ۱: پیش از داروین و تولد یک انقلاب</option>
+              <option value="2">فصل ۲: الفبای ژنتیک برای غیرزیست‌شناسان</option>
+              <option value="3">فصل ۳: موتورهای تکامل</option>
+              <option value="4">فصل ۴: نوشته بر سنگ‌ها و زمان عمیق</option>
+              <option value="5">فصل ۵: ردپای تاریخ در بدن، رویان و نقشه‌ی زمین</option>
+              <option value="6">فصل ۶: گونه‌زایی و درختِ حیات</option>
+              <option value="7">فصل ۷: مسابقه تسلیحاتی، همکاری و ایثار</option>
+              <option value="8">فصل ۸: داستانِ ما: از نخستی‌ها تا انسان خردمند</option>
+              <option value="9">فصل ۹: تکامل در قرن بیست‌ویکم (تا همین امروز)</option>
+              <option value="10">فصل ۱۰: دادگاهِ چالش‌ها، ایرادات و مرزهای علم</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Clean Row-by-Row List -->
+        <div id="topicsRowsList" class="surface-card rounded-2xl divide-y overflow-hidden" style="border-color: var(--border-color);"></div>
+      </div>
+
+      <!-- Full Topic Reader Mode -->
+      <div id="topicReaderWrap" class="hidden space-y-4">
+        <div class="flex items-center justify-between gap-2">
+          <button id="backToTopicsBtn" type="button" class="pill-btn px-4 py-2 rounded-xl text-sm font-semibold flex items-center gap-2">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+            <span>بازگشت به فهرست</span>
+          </button>
+
+          <button id="topicDownloadMdBtn" type="button" class="btn-primary px-3.5 py-2 rounded-xl text-sm font-semibold flex items-center gap-1.5">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>دانلود فایل MD</span>
+          </button>
+        </div>
+
+        <div id="topicReaderContent" class="surface-card reader-prose rounded-2xl p-5 sm:p-8 space-y-5"></div>
+        <div id="topicNavFooter" class="flex items-center justify-between gap-2 pt-1">
+          <button id="prevTopicBtn" type="button" class="pill-btn px-3.5 py-2 rounded-xl text-sm font-semibold flex items-center gap-1.5">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            <span id="prevTopicLabel">مطلب قبلی</span>
+          </button>
+          <button id="nextTopicBtn" type="button" class="pill-btn px-3.5 py-2 rounded-xl text-sm font-semibold flex items-center gap-1.5">
+            <span id="nextTopicLabel">مطلب بعدی</span>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toastBox" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl text-sm font-semibold shadow-lg toast-enter" style="background-color: var(--text-primary); color: var(--bg-surface);">
+  </div>
+
+  <!-- Footer -->
+  <footer class="border-t mt-10 py-5 text-center text-xs sm:text-sm" style="border-color: var(--border-color); color: var(--text-muted);">
+    <div class="max-w-6xl mx-auto px-4">
+      شکزی – آرشیو پژوهشی
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      let TOPIC_TABS = [
+        { id: 'fallacies', label: 'مغالطات منطقی', file: 'data/fallacies.json', count: 228, prevLabel: 'مغالطه‌ی قبلی', nextLabel: 'مغالطه‌ی بعدی', chapters: [] },
+        { id: 'evolution', label: 'تکامل', file: 'data/evolution.json', count: 100, prevLabel: 'قسمت قبلی', nextLabel: 'قسمت بعدی', chapters: [] },
+        { id: 'toolkit', label: 'جعبه‌ابزار فیلسوف', file: 'data/toolkit.json', count: 114, prevLabel: 'بخش قبلی', nextLabel: 'بخش بعدی', chapters: [] }
+      ];
+
+      let TOPIC_TAB_MAP = {
+        fallacies: 'مغالطات منطقی',
+        evolution: 'تکامل',
+        toolkit: 'جعبه‌ابزار فیلسوف'
+      };
+
+      let CHAPTER_OPTIONS = {};
+      const topicDataCache = {};
+      const topicLoadingTabs = {};
+      let INITIAL_TOPICS = [];
+      let INITIAL_BOOKS = [];
+      let INITIAL_ENTRIES = [];
+      let dataLoadError = '';
+
+      async function fetchJsonData(url) {
+        const res = await fetch(url, { cache: 'no-cache' });
+        if (!res.ok) throw new Error('HTTP ' + res.status + ' (' + url + ')');
+        return res.json();
+      }
+
+      async function loadCoreData() {
+        try {
+          const [manifestRes, articlesRes, booksRes] = await Promise.all([
+            fetchJsonData('data/topics_manifest.json'),
+            fetchJsonData('data/articles.json'),
+            fetchJsonData('data/books.json')
+          ]);
+          if (manifestRes && Array.isArray(manifestRes.tabs) && manifestRes.tabs.length > 0) {
+            TOPIC_TABS = manifestRes.tabs;
+            TOPIC_TAB_MAP = {};
+            CHAPTER_OPTIONS = {};
+            TOPIC_TABS.forEach(function (t) {
+              TOPIC_TAB_MAP[t.id] = t.label;
+              if (Array.isArray(t.chapters) && t.chapters.length > 0) {
+                CHAPTER_OPTIONS[t.id] = t.chapters;
+              }
+            });
+          }
+          INITIAL_ENTRIES = Array.isArray(articlesRes) ? articlesRes : [];
+          INITIAL_BOOKS = Array.isArray(booksRes) ? booksRes : [];
+          state.entries = INITIAL_ENTRIES.slice();
+          dataLoadError = '';
+        } catch (err) {
+          dataLoadError = window.location.protocol === 'file:'
+            ? 'برای بارگذاری فایل‌های ماژولار JSON، سایت را از طریق لینک وب (مثل Cloudflare Pages) یا یک سرور محلی باز کن.'
+            : 'خطا در بارگذاری داده‌های آرشیو. لطفاً صفحه را یک بار دیگر بارگذاری کن.';
+          showToast(dataLoadError);
+        }
+        if (state.view === 'catalog') renderCatalog();
+        if (state.view === 'library') renderLibrary();
+        if (state.view === 'topics') renderTopics();
+      }
+
+      async function ensureTopicTabLoaded(tabId) {
+        if (topicDataCache[tabId]) return topicDataCache[tabId];
+        if (topicLoadingTabs[tabId]) return null;
+        const tabMeta = TOPIC_TABS.find(function (t) { return t.id === tabId; });
+        if (!tabMeta || !tabMeta.file) return [];
+        topicLoadingTabs[tabId] = true;
+        renderTopics();
+        try {
+          const items = await fetchJsonData(tabMeta.file);
+          topicDataCache[tabId] = Array.isArray(items) ? items : [];
+          INITIAL_TOPICS = INITIAL_TOPICS.filter(function (x) { return x.tab !== tabId; }).concat(topicDataCache[tabId]);
+          tabMeta.count = topicDataCache[tabId].length;
+        } catch (err) {
+          topicDataCache[tabId] = null;
+          showToast('خطا در دریافت داده‌های این بخش. اتصال اینترنت یا مسیر فایل را بررسی کن.');
+        } finally {
+          topicLoadingTabs[tabId] = false;
+        }
+        if (state.view === 'topics') renderTopics();
+        return topicDataCache[tabId];
+      }
+
+      
+      const PILLARS = [
+        { id: 'all', label: 'همه' }
+      ];
+
+      const PILLAR_MAP = {};
+
+      
+      const STORAGE_BOOKMARKS = 'shakzi_v1_bookmarks';
+      const STORAGE_THEME = 'shakzi_v1_theme';
+      const STORAGE_FONT_SIZE = 'shakzi_v1_font_size';
+
+      const state = {
+        entries: [],
+        bookmarks: [],
+        pillar: 'all',
+        discipline: 'all',
+        onlyBookmarked: false,
+        search: '',
+        activeEntryId: null,
+        view: 'topics',
+        theme: 'light',
+        fontSize: 16,
+        library: {
+          search: '',
+          category: 'all',
+          expandedIds: []
+        },
+        topics: {
+          tab: 'fallacies',
+          chapter: 'all',
+          search: '',
+          activeTopicId: null
+        }
+      };
+
+      function safeReadStorage(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+
+      function safeWriteStorage(key, value) {
+        try {
+          localStorage.setItem(key, JSON.stringify(value));
+        } catch (e) {
+          // Ignore storage errors in restricted environments
+        }
+      }
+
+      function toFaDigits(val) {
+        return String(val).replace(/[0-9]/g, function (d) { return '۰۱۲۳۴۵۶۷۸۹'[Number(d)]; });
+      }
+
+      function formatRichText(text) {
+        if (!text) return '';
+        const blocks = String(text).split(/\n\n+/);
+        return blocks.map(function (block) {
+          const trimmed = block.trim();
+          if (!trimmed) return '';
+          if (trimmed.indexOf('### ') === 0) {
+            return '<h3 class="text-base sm:text-lg font-extrabold mt-4 mb-1.5" style="color: var(--text-primary);">' + escapeHtml(trimmed.slice(4)) + '</h3>';
+          }
+          const lines = trimmed.split('\n');
+          if (lines.every(function (l) { return l.trim().indexOf('- ') === 0 || l.trim().indexOf('* ') === 0; })) {
+            return '<ul class="list-disc pr-5 space-y-1.5 my-2">' + lines.map(function (l) {
+              return '<li>' + escapeHtml(l.trim().slice(2)) + '</li>';
+            }).join('') + '</ul>';
+          }
+          if (trimmed.indexOf('> ') === 0) {
+            const quoteText = lines.map(function (l) { return l.replace(/^>\s?/, ''); }).join('<br>');
+            return '<blockquote class="border-r-4 pr-3.5 py-1 my-2 italic opacity-90" style="border-color: var(--accent-teal);">' + escapeHtml(quoteText).replace(/&lt;br&gt;/g, '<br>') + '</blockquote>';
+          }
+          return '<p class="leading-relaxed mb-3 last:mb-0">' + escapeHtml(trimmed).replace(/\n/g, '<br>') + '</p>';
+        }).join('');
+      }
+
+      function escapeHtml(str) {
+        if (!str) return '';
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function showToast(msg) {
+        const box = document.getElementById('toastBox');
+        box.textContent = msg;
+        box.classList.remove('hidden');
+        clearTimeout(showToast._timer);
+        showToast._timer = setTimeout(function () {
+          box.classList.add('hidden');
+        }, 2600);
+      }
+
+      function copyToClipboard(text, successMsg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            showToast(successMsg);
+          }).catch(function () {
+            fallbackCopy(text, successMsg);
+          });
+        } else {
+          fallbackCopy(text, successMsg);
+        }
+      }
+
+      function fallbackCopy(text, successMsg) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(successMsg);
+        } catch (e) {
+          showToast('کپی انجام نشد؛ متن را دستی انتخاب کن.');
+        }
+        document.body.removeChild(ta);
+      }
+
+      function applyTheme(theme) {
+        state.theme = theme;
+        document.documentElement.setAttribute('data-theme', theme);
+        const sun = document.getElementById('iconSun');
+        const moon = document.getElementById('iconMoon');
+        if (theme === 'dark') {
+          sun.classList.remove('hidden');
+          moon.classList.add('hidden');
+        } else {
+          sun.classList.add('hidden');
+          moon.classList.remove('hidden');
+        }
+        safeWriteStorage(STORAGE_THEME, theme);
+      }
+
+      function loadInitialState() {
+        state.entries = INITIAL_ENTRIES.slice();
+        const savedBookmarks = safeReadStorage(STORAGE_BOOKMARKS, []);
+        state.bookmarks = Array.isArray(savedBookmarks) ? savedBookmarks : [];
+        const savedTheme = safeReadStorage(STORAGE_THEME, 'light');
+        applyTheme(savedTheme === 'dark' ? 'dark' : 'light');
+        const savedFont = Number(safeReadStorage(STORAGE_FONT_SIZE, 16));
+        applyFontSize(isNaN(savedFont) ? 16 : savedFont);
+      }
+
+      function buildEntryMarkdown(entry) {
+        const hasDefense = Boolean(entry.steelman && entry.steelman.trim());
+        const lines = [];
+        lines.push('# ' + entry.title);
+        lines.push('');
+        lines.push('- **لایه موضوعی:** ' + (PILLAR_MAP[entry.pillar] || entry.pillar));
+        lines.push('- **حوزه علمی:** ' + entry.discipline);
+        if (entry.verseRef) {
+          lines.push('- **مرجع متنی:** ' + entry.verseRef);
+        }
+        lines.push('');
+        lines.push('## ۱. خلاصه');
+        lines.push(entry.summary);
+        lines.push('');
+        lines.push('## ۲. تحلیل');
+        if (entry.verseArabic) {
+          lines.push('> ' + entry.verseArabic);
+          if (entry.versePersian) {
+            lines.push('>');
+            lines.push('> ' + entry.versePersian);
+          }
+          lines.push('');
+        }
+        lines.push(entry.evidence);
+        lines.push('');
+        if (hasDefense) {
+          lines.push('## ۳. پاسخ مدافعان');
+          lines.push(entry.steelman);
+          lines.push('');
+          if (entry.rebuttal && entry.rebuttal.trim()) {
+            lines.push('## ۴. نقد پاسخ مدافعان');
+            lines.push(entry.rebuttal);
+            lines.push('');
+          }
+        }
+        if (entry.sources && entry.sources.length) {
+          const srcNum = hasDefense ? (entry.rebuttal && entry.rebuttal.trim() ? '۵' : '۴') : '۳';
+          lines.push('## ' + srcNum + '. منابع:');
+          entry.sources.forEach(function (src) {
+            if (src.url) {
+              lines.push('- [' + src.title + '](' + src.url + ')');
+            } else {
+              lines.push('- ' + src.title);
+            }
+          });
+          lines.push('');
+        }
+        lines.push('---');
+        lines.push('منبع: شکزی');
+        return lines.join('\n');
+      }
+
+      function getFilteredEntries() {
+        const q = state.search.trim().toLowerCase();
+        return state.entries.filter(function (item) {
+          if (state.pillar !== 'all' && item.pillar !== state.pillar) return false;
+          if (state.discipline !== 'all' && item.discipline !== state.discipline) return false;
+          if (state.onlyBookmarked && state.bookmarks.indexOf(item.id) === -1) return false;
+          if (q) {
+            const haystack = [
+              item.title,
+              item.summary,
+              item.evidence,
+              item.steelman,
+              item.rebuttal,
+              item.verseRef || '',
+              item.verseArabic || '',
+              item.discipline,
+              PILLAR_MAP[item.pillar] || ''
+            ].join(' ').toLowerCase();
+            if (haystack.indexOf(q) === -1) return false;
+          }
+          return true;
+        });
+      }
+
+      function renderPillarTabs() {
+        const container = document.getElementById('pillarTabs');
+        if (PILLARS.length <= 1) {
+          container.innerHTML = '';
+          container.classList.add('hidden');
+          return;
+        }
+        container.classList.remove('hidden');
+        container.innerHTML = PILLARS.map(function (p) {
+          const count = p.id === 'all'
+            ? state.entries.length
+            : state.entries.filter(function (e) { return e.pillar === p.id; }).length;
+          const activeClass = state.pillar === p.id ? 'active' : '';
+          return '<button type="button" data-pillar="' + p.id + '" class="pill-btn ' + activeClass + ' px-3.5 py-2 rounded-xl text-sm font-semibold flex items-center gap-2">' +
+            '<span>' + toFaDigits(escapeHtml(p.label)) + '</span>' +
+            '<span class="text-xs px-1.5 py-0.5 rounded-md opacity-80" style="background: rgba(128,128,128,0.16);">' + toFaDigits(count) + '</span>' +
+          '</button>';
+        }).join('');
+      }
+
+      function renderCatalog() {
+        renderPillarTabs();
+
+        const bmBtn = document.getElementById('bookmarkFilterBtn');
+        bmBtn.classList.toggle('active', state.onlyBookmarked);
+
+        const filtered = getFilteredEntries();
+        const hasFilters = state.pillar !== 'all' || state.discipline !== 'all' || state.onlyBookmarked || state.search.trim() !== '';
+        document.getElementById('resetFiltersBtn').classList.toggle('hidden', !hasFilters);
+        document.getElementById('resultsSummary').textContent = state.entries.length === 0
+          ? '۰ مقاله'
+          : ('نمایش ' + toFaDigits(filtered.length) + ' مقاله از ' + toFaDigits(state.entries.length) + ' مقاله');
+
+        const grid = document.getElementById('entriesGrid');
+        const empty = document.getElementById('emptyState');
+        const emptyTitle = document.getElementById('emptyStateTitle');
+        const emptyDesc = document.getElementById('emptyStateDesc');
+        const emptyResetBtn = document.getElementById('emptyResetBtn');
+
+        if (filtered.length === 0) {
+          grid.innerHTML = '';
+          if (state.entries.length === 0) {
+            emptyTitle.textContent = 'هنوز مقاله‌ای منتشر نشده است';
+            emptyDesc.textContent = 'مقالات حوزه‌ی علم، تفکر نقادانه و نقد خرافات به‌زودی در این بخش قرار می‌گیرند.';
+            emptyResetBtn.classList.add('hidden');
+          } else {
+            emptyTitle.textContent = 'مقاله‌ای با این فیلترها پیدا نشد';
+            emptyDesc.textContent = 'عبارت جستجو را تغییر بده یا فیلترها را بازنشانی کن.';
+            emptyResetBtn.classList.remove('hidden');
+          }
+          empty.classList.remove('hidden');
+          return;
+        }
+
+        empty.classList.add('hidden');
+        grid.innerHTML = filtered.map(function (item) {
+          const isBm = state.bookmarks.indexOf(item.id) !== -1;
+          return '<div class="surface-card entry-card rounded-2xl p-5 flex flex-col justify-between gap-4 cursor-pointer" data-open-id="' + escapeHtml(item.id) + '">' +
+            '<div>' +
+              '<div class="flex items-start justify-between gap-2 mb-3">' +
+                '<div class="flex flex-wrap items-center gap-1.5">' +
+                  '<span class="text-xs font-semibold px-2.5 py-1 rounded-lg subtle-box" style="color: var(--text-secondary);">' + escapeHtml(PILLAR_MAP[item.pillar] || '') + '</span>' +
+                  '<span class="text-xs font-semibold px-2.5 py-1 rounded-lg badge-strength">' + escapeHtml(item.discipline) + '</span>' +
+                '</div>' +
+                '<button type="button" data-bm-id="' + escapeHtml(item.id) + '" class="p-1.5 rounded-lg hover:opacity-80 shrink-0" aria-label="نشان کردن" style="color: ' + (isBm ? 'var(--accent-indigo)' : 'var(--text-muted)') + ';">' +
+                  '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="' + (isBm ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="2">' +
+                    '<path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>' +
+                  '</svg>' +
+                '</button>' +
+              '</div>' +
+              '<h2 class="text-lg font-extrabold leading-snug mb-2" style="color: var(--text-primary);">' + escapeHtml(item.title) + '</h2>' +
+              (item.verseRef ? '<div class="text-xs font-semibold mb-2" style="color: var(--accent-teal);">مرجع متنی: ' + escapeHtml(item.verseRef) + '</div>' : '') +
+              '<p class="text-sm leading-relaxed" style="color: var(--text-secondary);">' + escapeHtml(item.summary) + '</p>' +
+            '</div>' +
+            '<div class="flex items-center justify-end pt-3 border-t text-xs font-semibold" style="border-color: var(--border-color);">' +
+              '<span class="inline-flex items-center gap-1" style="color: var(--accent-teal);">' +
+                '<span>مطالعه کامل</span>' +
+                '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"></polyline></svg>' +
+              '</span>' +
+            '</div>' +
+          '</div>';
+        }).join('');
+      }
+
+      function openEntry(id) {
+        const entry = state.entries.find(function (e) { return e.id === id; });
+        if (!entry) return;
+        state.activeEntryId = id;
+
+        state.view = 'reader';
+        document.getElementById('catalogView').classList.add('hidden');
+        document.getElementById('libraryView').classList.add('hidden');
+        document.getElementById('topicsView').classList.add('hidden');
+        document.getElementById('readerView').classList.remove('hidden');
+        syncTopNav();
+
+        updateReaderBookmarkBtn();
+
+        const relatedItems = (entry.relatedIds || [])
+          .map(function (rid) { return state.entries.find(function (e) { return e.id === rid; }); })
+          .filter(Boolean);
+
+        const sourcesHtml = (entry.sources && entry.sources.length)
+          ? '<ul class="space-y-2">' + entry.sources.map(function (s) {
+              if (s.url) {
+                return '<li><a href="' + escapeHtml(s.url) + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-medium hover:underline" style="color: var(--accent-teal);">' +
+                  '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>' +
+                  '<span>' + escapeHtml(s.title) + '</span></a></li>';
+              }
+              return '<li class="text-sm" style="color: var(--text-secondary);">' + escapeHtml(s.title) + '</li>';
+            }).join('') + '</ul>'
+          : '<p class="text-sm" style="color: var(--text-muted);">منبع ثبت‌شده‌ای وجود ندارد.</p>';
+
+        const relatedHtml = relatedItems.length
+          ? '<div class="pt-5 border-t" style="border-color: var(--border-color);">' +
+              '<h3 class="text-base font-extrabold mb-3">مدخل‌های مرتبط در آرشیو</h3>' +
+              '<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">' +
+                relatedItems.map(function (r) {
+                  return '<button type="button" data-open-id="' + escapeHtml(r.id) + '" class="subtle-box rounded-xl p-3.5 text-right hover:border-orange-700 transition">' +
+                    '<div class="text-xs font-semibold mb-1" style="color: var(--accent-teal);">' + escapeHtml(PILLAR_MAP[r.pillar] || '') + '</div>' +
+                    '<div class="text-sm font-bold" style="color: var(--text-primary);">' + escapeHtml(r.title) + '</div>' +
+                  '</button>';
+                }).join('') +
+              '</div>' +
+            '</div>'
+          : '';
+
+        const verseHtml = entry.verseArabic
+          ? '<div class="subtle-box rounded-xl p-4 sm:p-5 my-3">' +
+              '<div class="text-xs font-bold mb-2" style="color: var(--accent-teal);">' + escapeHtml(entry.verseRef || 'متن مرجع') + '</div>' +
+              '<div class="arabic-verse font-bold mb-2" style="color: var(--text-primary);">' + escapeHtml(entry.verseArabic) + '</div>' +
+              (entry.versePersian ? '<div class="text-sm pt-2 border-t" style="border-color: var(--border-color); color: var(--text-secondary);">' + escapeHtml(entry.versePersian) + '</div>' : '') +
+            '</div>'
+          : '';
+
+        document.getElementById('readerContent').innerHTML =
+          '<header class="pb-5 border-b" style="border-color: var(--border-color);">' +
+            '<div class="flex flex-wrap items-center gap-2 mb-3">' +
+              '<span class="text-xs font-semibold px-3 py-1 rounded-lg subtle-box" style="color: var(--text-secondary);">' + escapeHtml(PILLAR_MAP[entry.pillar] || '') + '</span>' +
+              '<span class="text-xs font-semibold px-3 py-1 rounded-lg badge-strength">' + escapeHtml(entry.discipline) + '</span>' +
+            '</div>' +
+            '<h1 class="text-2xl sm:text-3xl font-extrabold leading-snug" style="color: var(--text-primary);">' + escapeHtml(entry.title) + '</h1>' +
+          '</header>' +
+
+          '<section class="subtle-box rounded-xl p-4 sm:p-5">' +
+            '<h2 class="text-base font-extrabold mb-2" style="color: var(--accent-teal);">۱. خلاصه</h2>' +
+            '<div class="font-medium" style="color: var(--text-primary);">' + formatRichText(entry.summary) + '</div>' +
+          '</section>' +
+
+          '<section>' +
+            '<h2 class="text-lg font-extrabold mb-2.5">۲. تحلیل</h2>' +
+            verseHtml +
+            '<div style="color: var(--text-secondary);">' + formatRichText(entry.evidence) + '</div>' +
+          '</section>' +
+
+          (entry.steelman && entry.steelman.trim()
+            ? '<section class="steelman-box rounded-xl p-4 sm:p-5">' +
+                '<h2 class="text-base font-extrabold mb-2" style="color: var(--accent-amber);">۳. پاسخ مدافعان</h2>' +
+                '<div style="color: var(--text-primary);">' + formatRichText(entry.steelman) + '</div>' +
+              '</section>' +
+              (entry.rebuttal && entry.rebuttal.trim()
+                ? '<section class="rebuttal-box rounded-xl p-4 sm:p-5">' +
+                    '<h2 class="text-base font-extrabold mb-2" style="color: var(--accent-teal);">۴. نقد پاسخ مدافعان</h2>' +
+                    '<div style="color: var(--text-primary);">' + formatRichText(entry.rebuttal) + '</div>' +
+                  '</section>'
+                : '')
+            : '') +
+
+          '<section class="pt-2">' +
+            '<h2 class="text-base font-extrabold mb-2.5">' + ((entry.steelman && entry.steelman.trim()) ? ((entry.rebuttal && entry.rebuttal.trim()) ? '۵' : '۴') : '۳') + '. منابع:</h2>' +
+            sourcesHtml +
+          '</section>' +
+          relatedHtml;
+
+        updateReadingProgress();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function applyFontSize(size) {
+        const clamped = Math.max(14, Math.min(22, Number(size) || 16));
+        state.fontSize = clamped;
+        document.documentElement.style.setProperty('--reader-font-size', clamped + 'px');
+        const lbl = document.getElementById('fontSizeLabel');
+        if (lbl) lbl.textContent = toFaDigits(clamped);
+        safeWriteStorage(STORAGE_FONT_SIZE, clamped);
+      }
+
+      function updateReadingProgress() {
+        const wrap = document.getElementById('readingProgressWrap');
+        const fill = document.getElementById('readingProgressFill');
+        if (state.view !== 'reader') {
+          wrap.classList.add('hidden');
+          fill.style.width = '0%';
+          return;
+        }
+        wrap.classList.remove('hidden');
+        const doc = document.documentElement;
+        const scrollTop = window.scrollY || doc.scrollTop || 0;
+        const maxScroll = Math.max(1, doc.scrollHeight - window.innerHeight);
+        const pct = Math.max(0, Math.min(100, (scrollTop / maxScroll) * 100));
+        fill.style.width = pct.toFixed(1) + '%';
+      }
+
+      function syncTopNav() {
+        const isArchive = state.view === 'catalog' || state.view === 'reader';
+        document.getElementById('navArchiveBtn').classList.toggle('active', isArchive);
+        document.getElementById('navLibraryBtn').classList.toggle('active', state.view === 'library');
+        document.getElementById('navTopicsBtn').classList.toggle('active', state.view === 'topics');
+      }
+
+      function closeReader() {
+        state.activeEntryId = null;
+        state.view = 'catalog';
+        document.getElementById('readerView').classList.add('hidden');
+        document.getElementById('libraryView').classList.add('hidden');
+        document.getElementById('topicsView').classList.add('hidden');
+        document.getElementById('catalogView').classList.remove('hidden');
+        syncTopNav();
+        updateReadingProgress();
+        renderCatalog();
+      }
+
+      function openLibraryView() {
+        state.view = 'library';
+        document.getElementById('catalogView').classList.add('hidden');
+        document.getElementById('readerView').classList.add('hidden');
+        document.getElementById('topicsView').classList.add('hidden');
+        document.getElementById('libraryView').classList.remove('hidden');
+        syncTopNav();
+        updateReadingProgress();
+        renderLibrary();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+
+      function openTopicsView() {
+        state.view = 'topics';
+        state.topics.activeTopicId = null;
+        document.getElementById('catalogView').classList.add('hidden');
+        document.getElementById('readerView').classList.add('hidden');
+        document.getElementById('libraryView').classList.add('hidden');
+        document.getElementById('topicsView').classList.remove('hidden');
+        document.getElementById('topicsListWrap').classList.remove('hidden');
+        document.getElementById('topicReaderWrap').classList.add('hidden');
+        syncTopNav();
+        updateReadingProgress();
+        renderTopics();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function formatTopicBodyHtml(item) {
+        if (item.bodyHtml) {
+          const blocks = String(item.bodyHtml).split(/\n\n+/);
+          return blocks.map(function (b) {
+            const t = b.trim();
+            if (!t) return '';
+            if (t.indexOf('<blockquote>') === 0) {
+              const inner = t.replace(/^<blockquote>/, '').replace(/<\/blockquote>$/, '');
+              return '<blockquote class="subtle-box border-r-4 rounded-xl p-4 my-3" style="border-right-color: var(--accent-teal);">' + inner.replace(/\n/g, '<br>') + '</blockquote>';
+            }
+            return '<p class="leading-relaxed mb-3 last:mb-0">' + t.replace(/\n/g, '<br>') + '</p>';
+          }).join('');
+        }
+        return formatRichText(item.body || '');
+      }
+
+      function stripHtmlTags(str) {
+        const div = document.createElement('div');
+        div.innerHTML = str || '';
+        return div.textContent || div.innerText || '';
+      }
+
+      function renderTopics() {
+        const tabsEl = document.getElementById('topicSubTabs');
+        tabsEl.innerHTML = TOPIC_TABS.map(function (t) {
+          const cached = topicDataCache[t.id];
+          const count = cached ? cached.length : (typeof t.count === 'number' ? t.count : 0);
+          const activeClass = state.topics.tab === t.id ? 'active' : '';
+          return '<button type="button" data-topic-tab="' + t.id + '" class="pill-btn ' + activeClass + ' px-3 py-1.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-1.5">' +
+            '<span>' + escapeHtml(t.label) + '</span>' +
+            '<span class="text-xs px-1.5 py-0.5 rounded-md opacity-80" style="background: rgba(128,128,128,0.16);">' + toFaDigits(count) + '</span>' +
+          '</button>';
+        }).join('');
+
+        if (!topicDataCache[state.topics.tab]) {
+          const rowsElLoading = document.getElementById('topicsRowsList');
+          if (dataLoadError) {
+            rowsElLoading.innerHTML = '<div class="p-8 text-center text-sm" style="color: var(--text-muted);">' + escapeHtml(dataLoadError) + '</div>';
+            return;
+          }
+          if (!topicLoadingTabs[state.topics.tab]) {
+            ensureTopicTabLoaded(state.topics.tab);
+            return;
+          }
+          document.getElementById('topicsCountLabel').textContent = 'در حال بارگذاری…';
+          rowsElLoading.innerHTML = '<div class="p-8 text-center text-sm" style="color: var(--text-muted);">در حال دریافت مطالب این بخش…</div>';
+          return;
+        }
+
+        const chFilter = document.getElementById('evoChapterFilter');
+        const hasChapters = Boolean(CHAPTER_OPTIONS[state.topics.tab]);
+        chFilter.classList.toggle('hidden', !hasChapters);
+        if (hasChapters) {
+          if (chFilter.getAttribute('data-for-tab') !== state.topics.tab) {
+            chFilter.innerHTML = CHAPTER_OPTIONS[state.topics.tab].map(function (opt) {
+              return '<option value="' + escapeHtml(opt.value) + '">' + escapeHtml(opt.label) + '</option>';
+            }).join('');
+            chFilter.setAttribute('data-for-tab', state.topics.tab);
+          }
+          chFilter.value = state.topics.chapter;
+        }
+
+        const q = state.topics.search.trim().toLowerCase();
+        const filtered = INITIAL_TOPICS.filter(function (item) {
+          if (item.tab !== state.topics.tab) return false;
+          if (hasChapters && state.topics.chapter !== 'all' && String(item.chapter) !== state.topics.chapter) {
+            return false;
+          }
+          if (q) {
+            const bodyTxt = item.bodyHtml ? item.bodyHtml : (item.body || '');
+            const hay = (item.title + ' ' + (item.enTitle || '') + ' ' + item.shortDesc + ' ' + bodyTxt + ' ' + (item.chapterTitle || '') + ' ' + (TOPIC_TAB_MAP[item.tab] || '')).toLowerCase();
+            if (hay.indexOf(q) === -1) return false;
+          }
+          return true;
+        });
+
+        document.getElementById('topicsCountLabel').textContent = toFaDigits(filtered.length) + ' عنوان';
+        const rowsEl = document.getElementById('topicsRowsList');
+
+        if (filtered.length === 0) {
+          rowsEl.innerHTML = '<div class="p-8 text-center text-sm" style="color: var(--text-muted);">موضوعی با این جستجو پیدا نشد.</div>';
+          return;
+        }
+
+        rowsEl.innerHTML = filtered.map(function (item, idx) {
+          const rowNumLabel = item.secCode ? item.secCode : toFaDigits(item.num ? item.num : (idx + 1));
+          const badgeLabel = item.chapter ? ('فصل ' + toFaDigits(item.chapter)) : (TOPIC_TAB_MAP[item.tab] || '');
+          return '<button type="button" data-open-topic="' + escapeHtml(item.id) + '" class="w-full text-right px-4 sm:px-5 py-3.5 hover:opacity-90 transition flex items-center justify-between gap-3" style="border-color: var(--border-color);">' +
+            '<div class="flex items-start sm:items-center gap-3 min-w-0">' +
+              '<span class="text-xs font-extrabold min-w-[34px] h-7 px-1.5 rounded-lg subtle-box flex items-center justify-center shrink-0 mt-0.5 sm:mt-0" style="color: var(--accent-teal);">' + escapeHtml(rowNumLabel) + '</span>' +
+              '<div class="min-w-0">' +
+                '<div class="font-bold text-sm sm:text-base truncate" style="color: var(--text-primary);">' + escapeHtml(item.title) + '</div>' +
+                '<div class="text-xs sm:text-sm truncate mt-0.5" style="color: var(--text-muted);">' + escapeHtml(item.shortDesc) + '</div>' +
+              '</div>' +
+            '</div>' +
+            '<div class="flex items-center gap-2 shrink-0">' +
+              '<span class="hidden sm:inline text-xs font-semibold px-2.5 py-1 rounded-lg badge-strength">' + escapeHtml(badgeLabel) + '</span>' +
+              '<svg class="w-4 h-4" style="color: var(--accent-teal);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"></polyline></svg>' +
+            '</div>' +
+          '</button>';
+        }).join('');
+      }
+
+      function openTopicDetail(id) {
+        const item = INITIAL_TOPICS.find(function (t) { return t.id === id; });
+        if (!item) return;
+        state.topics.activeTopicId = id;
+        document.getElementById('topicsListWrap').classList.add('hidden');
+        document.getElementById('topicReaderWrap').classList.remove('hidden');
+
+        const badgeText = item.chapterTitle ? item.chapterTitle : (TOPIC_TAB_MAP[item.tab] || '');
+        document.getElementById('topicReaderContent').innerHTML =
+          '<header class="pb-4 border-b" style="border-color: var(--border-color);">' +
+            '<span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg badge-strength mb-2.5">' + escapeHtml(badgeText) + '</span>' +
+            '<h1 class="text-xl sm:text-2xl font-extrabold leading-snug" style="color: var(--text-primary);">' + (item.secCode ? escapeHtml(item.secCode) + '. ' : (item.num ? toFaDigits(item.num) + '. ' : '')) + escapeHtml(item.title) + '</h1>' +
+            (item.enTitle ? '<div class="text-xs sm:text-sm font-medium mt-1.5" dir="ltr" style="color: var(--text-muted); text-align: right;">' + escapeHtml(item.enTitle) + '</div>' : '') +
+          '</header>' +
+          '<div style="color: var(--text-secondary);">' + formatTopicBodyHtml(item) + '</div>';
+
+        const tabList = INITIAL_TOPICS.filter(function (t) { return t.tab === item.tab; });
+        const curIdx = tabList.findIndex(function (t) { return t.id === item.id; });
+        const prevItem = curIdx > 0 ? tabList[curIdx - 1] : null;
+        const nextItem = (curIdx !== -1 && curIdx < tabList.length - 1) ? tabList[curIdx + 1] : null;
+
+        const prevBtn = document.getElementById('prevTopicBtn');
+        const nextBtn = document.getElementById('nextTopicBtn');
+        prevBtn.disabled = !prevItem;
+        prevBtn.classList.toggle('opacity-40', !prevItem);
+        prevBtn.setAttribute('data-nav-topic', prevItem ? prevItem.id : '');
+        const tabMetaNav = TOPIC_TABS.find(function (t) { return t.id === item.tab; }) || {};
+        document.getElementById('prevTopicLabel').textContent = tabMetaNav.prevLabel || 'مطلب قبلی';
+
+        nextBtn.disabled = !nextItem;
+        nextBtn.classList.toggle('opacity-40', !nextItem);
+        nextBtn.setAttribute('data-nav-topic', nextItem ? nextItem.id : '');
+        document.getElementById('nextTopicLabel').textContent = tabMetaNav.nextLabel || 'مطلب بعدی';
+
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function closeTopicDetail() {
+        state.topics.activeTopicId = null;
+        document.getElementById('topicReaderWrap').classList.add('hidden');
+        document.getElementById('topicsListWrap').classList.remove('hidden');
+      }
+
+      function renderLibrary() {
+        const q = state.library.search.trim().toLowerCase();
+        const cat = state.library.category;
+        const filtered = INITIAL_BOOKS.filter(function (b) {
+          if (cat !== 'all' && b.category !== cat) return false;
+          if (q) {
+            const hay = (b.title + ' ' + b.author + ' ' + b.category + ' ' + b.description).toLowerCase();
+            if (hay.indexOf(q) === -1) return false;
+          }
+          return true;
+        });
+
+        document.getElementById('libraryCountLabel').textContent = toFaDigits(filtered.length) + ' کتاب';
+        const grid = document.getElementById('libraryGrid');
+
+        if (filtered.length === 0) {
+          const msg = INITIAL_BOOKS.length === 0
+            ? 'هنوز کتابی به کتابخانه اضافه نشده است.'
+            : 'کتابی با این مشخصات پیدا نشد.';
+          grid.innerHTML = '<div class="md:col-span-2 surface-card rounded-2xl p-10 text-center text-sm" style="color: var(--text-muted);">' + msg + '</div>';
+          return;
+        }
+
+        grid.innerHTML = filtered.map(function (b) {
+          const isExpanded = state.library.expandedIds.indexOf(b.id) !== -1;
+          const desc = b.description || '';
+          const isLong = desc.length > 95;
+          const shownDesc = (isLong && !isExpanded) ? (desc.slice(0, 95).trim() + '…') : desc;
+
+          const expanderBtn = isLong
+            ? '<button type="button" data-toggle-book="' + escapeHtml(b.id) + '" class="mt-2 text-xs font-bold inline-flex items-center gap-1 hover:underline" style="color: var(--accent-teal);">' +
+                '<span>' + (isExpanded ? 'بستن توضیحات' : 'ادامه توضیحات') + '</span>' +
+                '<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="' + (isExpanded ? '18 15 12 9 6 15' : '6 9 12 15 18 9') + '"></polyline></svg>' +
+              '</button>'
+            : '';
+
+          const actionBtn = b.fileUrl
+            ? '<a href="' + escapeHtml(b.fileUrl) + '" download class="btn-primary px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5">' +
+                '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>' +
+                '<span>دانلود کتاب</span>' +
+              '</a>'
+            : '<span class="pill-btn px-3 py-1.5 rounded-xl text-xs font-semibold opacity-75">فایل به‌زودی بارگذاری می‌شود</span>';
+
+          return '<div class="surface-card rounded-2xl p-5 flex flex-col justify-between gap-3.5">' +
+            '<div>' +
+              '<div class="flex flex-wrap items-center gap-1.5 mb-2.5">' +
+                '<span class="text-xs font-semibold px-2.5 py-1 rounded-lg badge-strength">' + escapeHtml(b.category) + '</span>' +
+                '<span class="text-xs font-semibold px-2.5 py-1 rounded-lg subtle-box" style="color: var(--text-secondary);">' + escapeHtml(b.format) + '</span>' +
+              '</div>' +
+              '<h2 class="text-lg font-extrabold leading-snug mb-1" style="color: var(--text-primary);">' + escapeHtml(b.title) + '</h2>' +
+              '<div class="text-xs font-bold mb-2" style="color: var(--accent-teal);">نویسنده: ' + escapeHtml(b.author) + '</div>' +
+              '<p class="text-sm leading-relaxed" style="color: var(--text-secondary);">' + escapeHtml(shownDesc) + '</p>' +
+              expanderBtn +
+            '</div>' +
+            '<div class="flex items-center justify-end gap-2 pt-3 border-t" style="border-color: var(--border-color);">' +
+              actionBtn +
+            '</div>' +
+          '</div>';
+        }).join('');
+      }
+
+      function toggleBookmark(id) {
+        const idx = state.bookmarks.indexOf(id);
+        if (idx === -1) {
+          state.bookmarks.push(id);
+          showToast('مدخل به نشان‌شده‌ها اضافه شد.');
+        } else {
+          state.bookmarks.splice(idx, 1);
+          showToast('مدخل از نشان‌شده‌ها حذف شد.');
+        }
+        safeWriteStorage(STORAGE_BOOKMARKS, state.bookmarks);
+        if (state.activeEntryId) {
+          updateReaderBookmarkBtn();
+        } else {
+          renderCatalog();
+        }
+      }
+
+      function updateReaderBookmarkBtn() {
+        const isBm = state.bookmarks.indexOf(state.activeEntryId) !== -1;
+        const btn = document.getElementById('readerBookmarkBtn');
+        const lbl = document.getElementById('readerBookmarkLabel');
+        btn.classList.toggle('active', isBm);
+        lbl.textContent = isBm ? 'نشان‌شده' : 'نشان کردن';
+      }
+
+      function resetFilters() {
+        state.pillar = 'all';
+        state.discipline = 'all';
+        state.onlyBookmarked = false;
+        state.search = '';
+        document.getElementById('searchInput').value = '';
+        document.getElementById('disciplineFilter').value = 'all';
+        renderCatalog();
+      }
+
+      function initEvents() {
+        document.getElementById('brandHomeBtn').addEventListener('click', openTopicsView);
+        document.getElementById('backToCatalogBtn').addEventListener('click', closeReader);
+
+        document.getElementById('themeToggleBtn').addEventListener('click', function () {
+          applyTheme(state.theme === 'dark' ? 'light' : 'dark');
+        });
+
+        document.getElementById('pillarTabs').addEventListener('click', function (e) {
+          const btn = e.target.closest('button[data-pillar]');
+          if (!btn) return;
+          state.pillar = btn.getAttribute('data-pillar');
+          renderCatalog();
+        });
+
+        document.getElementById('searchInput').addEventListener('input', function (e) {
+          state.search = e.target.value;
+          renderCatalog();
+        });
+
+        document.getElementById('disciplineFilter').addEventListener('change', function (e) {
+          state.discipline = e.target.value;
+          renderCatalog();
+        });
+
+        document.getElementById('bookmarkFilterBtn').addEventListener('click', function () {
+          state.onlyBookmarked = !state.onlyBookmarked;
+          renderCatalog();
+        });
+
+        document.getElementById('resetFiltersBtn').addEventListener('click', resetFilters);
+        document.getElementById('emptyResetBtn').addEventListener('click', resetFilters);
+
+        document.getElementById('entriesGrid').addEventListener('click', function (e) {
+          const bmBtn = e.target.closest('button[data-bm-id]');
+          if (bmBtn) {
+            e.stopPropagation();
+            toggleBookmark(bmBtn.getAttribute('data-bm-id'));
+            return;
+          }
+          const card = e.target.closest('[data-open-id]');
+          if (card) {
+            openEntry(card.getAttribute('data-open-id'));
+          }
+        });
+
+        document.getElementById('readerContent').addEventListener('click', function (e) {
+          const relBtn = e.target.closest('button[data-open-id]');
+          if (relBtn) {
+            openEntry(relBtn.getAttribute('data-open-id'));
+          }
+        });
+
+        document.getElementById('readerBookmarkBtn').addEventListener('click', function () {
+          if (state.activeEntryId) toggleBookmark(state.activeEntryId);
+        });
+
+        document.getElementById('readerDownloadMdBtn').addEventListener('click', function () {
+          const entry = state.entries.find(function (e) { return e.id === state.activeEntryId; });
+          if (!entry) return;
+          const mdText = buildEntryMarkdown(entry);
+          const blob = new Blob([mdText], { type: 'text/markdown;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = entry.id + '.md';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          showToast('فایل Markdown مقاله دانلود شد.');
+        });
+
+        window.addEventListener('scroll', updateReadingProgress, { passive: true });
+        document.getElementById('fontDecBtn').addEventListener('click', function () { applyFontSize(state.fontSize - 1); });
+        document.getElementById('fontIncBtn').addEventListener('click', function () { applyFontSize(state.fontSize + 1); });
+
+        document.getElementById('navArchiveBtn').addEventListener('click', closeReader);
+        document.getElementById('navLibraryBtn').addEventListener('click', openLibraryView);
+        document.getElementById('navTopicsBtn').addEventListener('click', openTopicsView);
+
+        document.getElementById('topicSubTabs').addEventListener('click', function (e) {
+          const btn = e.target.closest('button[data-topic-tab]');
+          if (!btn) return;
+          state.topics.tab = btn.getAttribute('data-topic-tab');
+          state.topics.chapter = 'all';
+          renderTopics();
+        });
+
+        document.getElementById('topicsSearchInput').addEventListener('input', function (e) {
+          state.topics.search = e.target.value;
+          renderTopics();
+        });
+
+        document.getElementById('evoChapterFilter').addEventListener('change', function (e) {
+          state.topics.chapter = e.target.value;
+          renderTopics();
+        });
+
+        document.getElementById('topicsRowsList').addEventListener('click', function (e) {
+          const row = e.target.closest('button[data-open-topic]');
+          if (!row) return;
+          openTopicDetail(row.getAttribute('data-open-topic'));
+        });
+
+        document.getElementById('backToTopicsBtn').addEventListener('click', closeTopicDetail);
+        document.getElementById('prevTopicBtn').addEventListener('click', function () {
+          const targetId = this.getAttribute('data-nav-topic');
+          if (targetId) openTopicDetail(targetId);
+        });
+        document.getElementById('nextTopicBtn').addEventListener('click', function () {
+          const targetId = this.getAttribute('data-nav-topic');
+          if (targetId) openTopicDetail(targetId);
+        });
+
+        document.getElementById('topicDownloadMdBtn').addEventListener('click', function () {
+          const item = INITIAL_TOPICS.find(function (t) { return t.id === state.topics.activeTopicId; });
+          if (!item) return;
+          const plainBody = item.bodyHtml ? stripHtmlTags(item.bodyHtml.replace(/<\/blockquote>/g, '\n').replace(/<blockquote>/g, '> ')) : (item.body || '');
+          const md = [
+            '# ' + item.title,
+            '',
+            '- **بخش:** ' + (item.chapterTitle ? item.chapterTitle : (TOPIC_TAB_MAP[item.tab] || '')),
+            '',
+            plainBody,
+            '',
+            '---',
+            'منبع: شکزی – آرشیو پژوهشی'
+          ].join('\n');
+          const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = item.id + '.md';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          showToast('فایل Markdown موضوع دانلود شد.');
+        });
+
+        document.getElementById('librarySearchInput').addEventListener('input', function (e) {
+          state.library.search = e.target.value;
+          renderLibrary();
+        });
+
+        document.getElementById('libraryCatFilter').addEventListener('change', function (e) {
+          state.library.category = e.target.value;
+          renderLibrary();
+        });
+
+        document.getElementById('libraryGrid').addEventListener('click', function (e) {
+          const btn = e.target.closest('button[data-toggle-book]');
+          if (!btn) return;
+          const id = btn.getAttribute('data-toggle-book');
+          const idx = state.library.expandedIds.indexOf(id);
+          if (idx === -1) {
+            state.library.expandedIds.push(id);
+          } else {
+            state.library.expandedIds.splice(idx, 1);
+          }
+          renderLibrary();
+        });
+
+      }
+
+      loadInitialState();
+      initEvents();
+      openTopicsView();
+      loadCoreData();
+    })();
+  </script>
+</body>
+</html>
