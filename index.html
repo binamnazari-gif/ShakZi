@@ -4,6 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>شکزی | علم، تفکر نقادانه و نقد خرافات</title>
+  <meta name="theme-color" content="#2563EB" id="metaThemeColor">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="شکزی">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <style>
     :root {
@@ -321,6 +329,14 @@
         </button>
 
         <div class="flex items-center gap-2">
+        <button id="installAppBtn" type="button" class="pill-btn hidden px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-semibold items-center gap-1.5" title="نصب شکزی روی صفحه‌ی اصلی">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>نصب اپ</span>
+        </button>
         <button id="themeToggleBtn" type="button" class="pill-btn p-2 rounded-xl" aria-label="تغییر تم روشن و تاریک" title="تغییر تم">
           <svg id="iconSun" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="5"></circle>
@@ -644,7 +660,7 @@
           dataLoadError = '';
         } catch (err) {
           dataLoadError = window.location.protocol === 'file:'
-            ? 'برای بارگذاری فایل‌های ماژولار JSON، سایت را از طریق لینک وب (مثل Cloudflare Pages) یا یک سرور محلی باز کن.'
+            ? 'برای بارگذاری فایل‌های ماژولار JSON، سایت را از طریق لینک وب (مثل GitHub Pages) یا یک سرور محلی باز کن.'
             : 'خطا در بارگذاری داده‌های آرشیو. لطفاً صفحه را یک بار دیگر بارگذاری کن.';
           showToast(dataLoadError);
         }
@@ -806,6 +822,8 @@
       function applyTheme(theme) {
         state.theme = theme;
         document.documentElement.setAttribute('data-theme', theme);
+        const metaTheme = document.getElementById('metaThemeColor');
+        if (metaTheme) metaTheme.setAttribute('content', state.theme === 'dark' ? '#090D16' : '#2563EB');
         const sun = document.getElementById('iconSun');
         const moon = document.getElementById('iconMoon');
         if (theme === 'dark') {
@@ -1562,8 +1580,44 @@
 
       }
 
+      let deferredInstallPrompt = null;
+      function initPWA() {
+        if ('serviceWorker' in navigator && (window.location.protocol === 'https:' || window.location.hostname === 'localhost')) {
+          navigator.serviceWorker.register('./sw.js').catch(function () {});
+        }
+        const installBtn = document.getElementById('installAppBtn');
+        window.addEventListener('beforeinstallprompt', function (e) {
+          e.preventDefault();
+          deferredInstallPrompt = e;
+          if (installBtn) {
+            installBtn.classList.remove('hidden');
+            installBtn.classList.add('inline-flex');
+          }
+        });
+        if (installBtn) {
+          installBtn.addEventListener('click', function () {
+            if (!deferredInstallPrompt) return;
+            deferredInstallPrompt.prompt();
+            deferredInstallPrompt.userChoice.then(function () {
+              deferredInstallPrompt = null;
+              installBtn.classList.add('hidden');
+              installBtn.classList.remove('inline-flex');
+            });
+          });
+        }
+        window.addEventListener('appinstalled', function () {
+          deferredInstallPrompt = null;
+          if (installBtn) {
+            installBtn.classList.add('hidden');
+            installBtn.classList.remove('inline-flex');
+          }
+          showToast('شکزی روی صفحه‌ی اصلی نصب شد.');
+        });
+      }
+
       loadInitialState();
       initEvents();
+      initPWA();
       openTopicsView();
       loadCoreData();
     })();
