@@ -2081,6 +2081,41 @@
         }
       }
 
+      function toggleBookmark(id) {
+        const idx = state.bookmarks.indexOf(id);
+        if (idx === -1) {
+          state.bookmarks.push(id);
+          showToast('مدخل به نشان‌شده‌ها اضافه شد.');
+        } else {
+          state.bookmarks.splice(idx, 1);
+          showToast('مدخل از نشان‌شده‌ها حذف شد.');
+        }
+        safeWriteStorage(STORAGE_BOOKMARKS, state.bookmarks);
+        if (state.activeEntryId) {
+          updateReaderBookmarkBtn();
+        } else {
+          renderCatalog();
+        }
+      }
+
+      function updateReaderBookmarkBtn() {
+        const isBm = state.bookmarks.indexOf(state.activeEntryId) !== -1;
+        const btn = document.getElementById('readerBookmarkBtn');
+        const lbl = document.getElementById('readerBookmarkLabel');
+        btn.classList.toggle('active', isBm);
+        lbl.textContent = isBm ? 'نشان‌شده' : 'نشان کردن';
+      }
+
+      function resetFilters() {
+        state.pillar = 'all';
+        state.discipline = 'all';
+        state.onlyBookmarked = false;
+        state.search = '';
+        document.getElementById('searchInput').value = '';
+        document.getElementById('disciplineFilter').value = 'all';
+        renderCatalog();
+      }
+
       function initEvents() {
         document.getElementById('brandHomeBtn').addEventListener('click', openTopicsView);
         document.getElementById('backToCatalogBtn').addEventListener('click', closeReader);
