@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "id": "book-philosophy-of-science",
+    "title": "فلسفه‌ی علم",
+    "author": "سمیر عکاشه",
+    "originalTitle": "Philosophy of Science: A Very Short Introduction",
+    "category": "علم و روش علمی",
+    "format": "مطالعه‌ی فصل‌به‌فصل",
+    "chaptersCount": 7,
+    "totalReadTime": "۲۴۹ دقیقه مطالعه",
+    "dataFile": "data/book_philosophy_of_science.json",
+    "description": "مقدمه‌ای روشن و موجز بر پرسش‌های بنیادی فلسفه‌ی علم: علم چیست، استدلال علمی و استقرا چگونه کار می‌کنند، تبیین علمی و علیت چه رابطه‌ای دارند، رئالیسم در برابر ضدرئالیسم، انقلاب‌های علمی تاماس کون، مسائل فلسفی فیزیک و زیست‌شناسی و روانشناسی، و نسبت علم با دین و ارزش‌ها."
+  }
+]
