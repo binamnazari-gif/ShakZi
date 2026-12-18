@@ -428,12 +428,27 @@
 
     .reader-prose {
       font-size: var(--reader-font-size, 16px);
-      line-height: 1.85;
+      line-height: 1.9;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .reader-prose p {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .reader-prose h1,
+    .reader-prose h2,
+    .reader-prose h3,
+    .reader-prose strong {
+      font-weight: 700;
+      color: var(--text-primary);
     }
 
     .book-prose h3 {
       font-size: 1.15em;
-      font-weight: 600;
+      font-weight: 700;
       color: var(--text-primary);
       margin-top: 1.75em;
       margin-bottom: 0.65em;
@@ -441,8 +456,9 @@
     }
 
     .book-prose p {
-      margin-bottom: 1.1em;
-      color: var(--text-secondary);
+      margin-bottom: 1.15em;
+      color: var(--text-primary);
+      font-weight: 500;
       text-align: justify;
     }
 
@@ -813,41 +829,64 @@
 
     <!-- TOPICS (ENCYCLOPEDIA) VIEW -->
     <section id="topicsView" class="max-w-4xl mx-auto space-y-4">
-      <!-- List Mode -->
-      <div id="topicsListWrap" class="space-y-4">
-        <div class="surface-card rounded-xl p-4 sm:p-5 space-y-4">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <!-- Sub-tabs -->
-            <div id="topicSubTabs" class="flex flex-wrap gap-2" role="tablist" aria-label="بخش‌های دانشنامه"></div>
-            <span id="topicsCountLabel" class="text-xs font-semibold" style="color: var(--text-muted);"></span>
+      <!-- Encyclopedia Home (Collection Cards + Global Search) -->
+      <div id="topicsHomeWrap" class="space-y-4">
+        <div class="surface-card rounded-xl p-4 sm:p-5 space-y-3">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <h1 class="text-lg sm:text-xl font-bold" style="color: var(--text-primary);">دانشنامه</h1>
+            <span id="topicsHomeCountLabel" class="text-[13px] font-medium tabular-nums" style="color: var(--text-muted);"></span>
           </div>
 
-          <!-- Search & Optional Chapter Filter -->
-          <div class="flex flex-col sm:flex-row gap-3">
-            <div class="relative flex-1">
-              <svg class="w-4 h-4 absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <circle cx="11" cy="11" r="8"></circle>
-                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              </svg>
-              <input id="topicsSearchInput" type="search" placeholder="جستجو در دانشنامه" class="form-input w-full rounded-lg ps-10 pe-4 py-2">
-            </div>
-            <select id="evoChapterFilter" class="hidden form-input rounded-lg px-3 py-2 text-sm font-normal" aria-label="فیلتر فصل‌های تکامل">
-              <option value="all">همه‌ی ۱۰ فصل (۱۰۰ قسمت)</option>
-              <option value="1">فصل ۱: پیش از داروین و تولد یک انقلاب</option>
-              <option value="2">فصل ۲: الفبای ژنتیک برای غیرزیست‌شناسان</option>
-              <option value="3">فصل ۳: موتورهای تکامل</option>
-              <option value="4">فصل ۴: نوشته بر سنگ‌ها و زمان عمیق</option>
-              <option value="5">فصل ۵: ردپای تاریخ در بدن، رویان و نقشه‌ی زمین</option>
-              <option value="6">فصل ۶: گونه‌زایی و درختِ حیات</option>
-              <option value="7">فصل ۷: مسابقه تسلیحاتی، همکاری و ایثار</option>
-              <option value="8">فصل ۸: داستانِ ما: از نخستی‌ها تا انسان خردمند</option>
-              <option value="9">فصل ۹: تکامل در قرن بیست‌ویکم (تا همین امروز)</option>
-              <option value="10">فصل ۱۰: دادگاهِ چالش‌ها، ایرادات و مرزهای علم</option>
-            </select>
+          <div class="relative">
+            <svg class="w-4 h-4 absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input id="topicsGlobalSearchInput" type="search" placeholder="جستجو در مجموعه‌ها یا متن همه‌ی مدخل‌های دانشنامه..." class="form-input w-full rounded-lg ps-10 pe-4 py-2">
           </div>
         </div>
 
-        <!-- Clean Row-by-Row List -->
+        <div id="topicsCardsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Collection Cards rendered by JS -->
+        </div>
+
+        <div id="topicsGlobalResultsWrap" class="hidden surface-card rounded-xl overflow-hidden">
+          <div class="px-4 sm:px-5 py-3 border-b flex items-center justify-between" style="border-color: var(--border-color);">
+            <h2 class="text-sm font-semibold" style="color: var(--text-primary);">نتایج جستجو در دانشنامه</h2>
+            <span id="topicsGlobalResultsCount" class="text-[13px] tabular-nums" style="color: var(--text-muted);"></span>
+          </div>
+          <div id="topicsGlobalResultsList" class="divide-y" style="border-color: var(--border-color);"></div>
+        </div>
+      </div>
+
+      <!-- Collection Detail Mode (Chapters / Entries List) -->
+      <div id="topicsListWrap" class="hidden space-y-4">
+        <div class="flex items-center justify-between gap-3">
+          <button id="backToTopicsHomeBtn" type="button" class="pill-btn h-9 px-3 rounded-lg text-sm font-medium flex items-center gap-2">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+            <span>بازگشت به دانشنامه</span>
+          </button>
+          <span id="topicsCountLabel" class="text-[13px] font-medium tabular-nums" style="color: var(--text-muted);"></span>
+        </div>
+
+        <div class="surface-card rounded-xl p-4 sm:p-5 space-y-3">
+          <div id="topicsCollectionHeader" class="space-y-1.5"></div>
+
+          <!-- Search inside active collection -->
+          <div class="relative pt-1">
+            <svg class="w-4 h-4 absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input id="topicsSearchInput" type="search" placeholder="جستجو در این مجموعه..." class="form-input w-full rounded-lg ps-10 pe-4 py-2">
+          </div>
+          <select id="evoChapterFilter" class="hidden form-input rounded-lg px-3 py-2 text-sm font-normal" aria-label="فیلتر فصل‌ها"></select>
+        </div>
+
+        <!-- Clean Row-by-Row / Accordion List -->
         <div id="topicsRowsList" class="surface-card rounded-xl divide-y overflow-hidden" style="border-color: var(--border-color);"></div>
       </div>
 
@@ -911,9 +950,9 @@
       'use strict';
 
       let TOPIC_TABS = [
-        { id: 'fallacies', label: 'مغالطات منطقی', file: 'data/fallacies.json', count: 228, prevLabel: 'مغالطه‌ی قبلی', nextLabel: 'مغالطه‌ی بعدی', chapters: [] },
-        { id: 'evolution', label: 'تکامل', file: 'data/evolution.json', count: 100, prevLabel: 'قسمت قبلی', nextLabel: 'قسمت بعدی', chapters: [] },
-        { id: 'toolkit', label: 'جعبه‌ابزار فیلسوف', file: 'data/toolkit.json', count: 114, prevLabel: 'بخش قبلی', nextLabel: 'بخش بعدی', chapters: [] }
+        { id: 'fallacies', label: 'مغالطات منطقی', author: 'بو بنت', enTitle: 'Logically Fallacious', category: 'منطق و تفکر نقادانه', chaptersLabel: '۲۲۸ مغالطه', description: 'مرجع کامل خطاهای استدلالی و مغالطات رایج در گفت‌وگو، رسانه و تفکر روزمره همراه با تعریف، ساختار منطقی و مثال.', ctaLabel: 'مشاهده‌ی فهرست', file: 'data/fallacies.json', count: 228, prevLabel: 'مغالطه‌ی قبلی', nextLabel: 'مغالطه‌ی بعدی', chapters: [] },
+        { id: 'evolution', label: 'پسرعموی شامپانزه (تکامل)', author: 'مجموعه‌ی آموزشی شکزی', enTitle: 'Evolutionary Biology', category: 'زیست‌شناسی تکاملی', chaptersLabel: '۱۰ فصل · ۱۰۰ قسمت', description: 'سفری گام‌به‌گام از تولد نظریه‌ی داروین و الفبای ژنتیک تا فسیل‌ها، گونه‌زایی، تکامل انسان و پاسخ به چالش‌های رایج.', ctaLabel: 'مشاهده‌ی فصل‌ها', file: 'data/evolution.json', count: 100, prevLabel: 'قسمت قبلی', nextLabel: 'قسمت بعدی', chapters: [] },
+        { id: 'toolkit', label: 'جعبه‌ابزار فیلسوف', author: 'جولیان باجینی و پیتر اس. فاسل', enTitle: "The Philosopher's Toolkit", category: 'فلسفه و استدلال', chaptersLabel: '۷ فصل · ۱۱۴ بخش', description: 'مجموعه‌ای کاربردی از ابزارهای پایه‌ی استدلال، تمایزهای مفهومی، آزمایش‌های ذهنی و معیارهای ارزیابی در تفکر نقادانه.', ctaLabel: 'مشاهده‌ی فصل‌ها', file: 'data/toolkit.json', count: 114, prevLabel: 'بخش قبلی', nextLabel: 'بخش بعدی', chapters: [] }
       ];
 
       let TOPIC_TAB_MAP = {
@@ -996,7 +1035,10 @@
         if (state.view === 'catalog') renderCatalog();
         if (state.view === 'library') renderLibrary();
         if (state.view === 'topics') {
-          await ensureTopicTabLoaded(state.topics.tab);
+          renderTopics();
+          if (state.topics.activeCollectionId) {
+            await ensureTopicTabLoaded(state.topics.tab);
+          }
         }
         prefetchOtherTabs();
       }
@@ -1056,6 +1098,8 @@
         },
         topics: {
           tab: 'fallacies',
+          activeCollectionId: null,
+          globalSearch: '',
           chapter: 'all',
           search: '',
           activeTopicId: null,
@@ -1522,16 +1566,42 @@
 
       function openTopicsView() {
         state.view = 'topics';
+        state.topics.activeCollectionId = null;
         state.topics.activeTopicId = null;
         document.getElementById('catalogView').classList.add('hidden');
         document.getElementById('readerView').classList.add('hidden');
         document.getElementById('libraryView').classList.add('hidden');
         document.getElementById('topicsView').classList.remove('hidden');
+        document.getElementById('topicsHomeWrap').classList.remove('hidden');
+        document.getElementById('topicsListWrap').classList.add('hidden');
+        document.getElementById('topicReaderWrap').classList.add('hidden');
+        syncTopNav();
+        updateReadingProgress();
+        renderTopics();
+        renderContinueReading();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function openTopicCollection(collectionId) {
+        state.view = 'topics';
+        state.topics.tab = collectionId;
+        state.topics.activeCollectionId = collectionId;
+        state.topics.activeTopicId = null;
+        state.topics.chapter = 'all';
+        state.topics.search = '';
+        const sInput = document.getElementById('topicsSearchInput');
+        if (sInput) sInput.value = '';
+        document.getElementById('catalogView').classList.add('hidden');
+        document.getElementById('readerView').classList.add('hidden');
+        document.getElementById('libraryView').classList.add('hidden');
+        document.getElementById('topicsView').classList.remove('hidden');
+        document.getElementById('topicsHomeWrap').classList.add('hidden');
         document.getElementById('topicsListWrap').classList.remove('hidden');
         document.getElementById('topicReaderWrap').classList.add('hidden');
         syncTopNav();
         updateReadingProgress();
         renderTopics();
+        renderContinueReading();
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
 
@@ -1557,17 +1627,113 @@
         return div.textContent || div.innerText || '';
       }
 
-      function renderTopics() {
-        const tabsEl = document.getElementById('topicSubTabs');
-        tabsEl.innerHTML = TOPIC_TABS.map(function (t) {
-          const cached = topicDataCache[t.id];
-          const count = cached ? cached.length : (typeof t.count === 'number' ? t.count : 0);
-          const activeClass = state.topics.tab === t.id ? 'active' : '';
-          return '<button type="button" data-topic-tab="' + t.id + '" class="pill-btn ' + activeClass + ' px-3 py-2 rounded-lg text-[13px] sm:text-sm font-medium flex items-center gap-2">' +
-            '<span>' + escapeHtml(t.label) + '</span>' +
-            '<span class="text-[13px] tabular-nums opacity-70">' + toFaDigits(count) + '</span>' +
+      function renderTopicsHome() {
+        const totalCount = TOPIC_TABS.reduce(function (acc, t) {
+          const cached = (typeof topicDataCache !== 'undefined' && topicDataCache[t.id]) ? topicDataCache[t.id].length : null;
+          const cnt = cached !== null ? cached : (typeof t.count === 'number' ? t.count : INITIAL_TOPICS.filter(function (x) { return x.tab === t.id; }).length);
+          return acc + cnt;
+        }, 0);
+        const homeCountEl = document.getElementById('topicsHomeCountLabel');
+        if (homeCountEl) {
+          homeCountEl.textContent = toFaDigits(TOPIC_TABS.length) + ' مجموعه · ' + toFaDigits(totalCount) + ' مدخل';
+        }
+
+        const q = (state.topics.globalSearch || '').trim().toLowerCase();
+        const cardsGrid = document.getElementById('topicsCardsGrid');
+        const resultsWrap = document.getElementById('topicsGlobalResultsWrap');
+        const resultsList = document.getElementById('topicsGlobalResultsList');
+        const resultsCount = document.getElementById('topicsGlobalResultsCount');
+
+        const matchingTabs = TOPIC_TABS.filter(function (t) {
+          if (!q) return true;
+          const hay = ((t.label || '') + ' ' + (t.author || '') + ' ' + (t.enTitle || '') + ' ' + (t.category || '') + ' ' + (t.description || '')).toLowerCase();
+          return hay.indexOf(q) !== -1;
+        });
+
+        cardsGrid.innerHTML = matchingTabs.map(function (t) {
+          const cached = (typeof topicDataCache !== 'undefined' && topicDataCache[t.id]) ? topicDataCache[t.id].length : null;
+          const cnt = cached !== null ? cached : (typeof t.count === 'number' ? t.count : INITIAL_TOPICS.filter(function (x) { return x.tab === t.id; }).length);
+          const countBadge = t.chaptersLabel || (toFaDigits(cnt) + ' مدخل');
+          return '<article class="surface-card rounded-xl p-5 flex flex-col justify-between gap-4">' +
+            '<div>' +
+              '<div class="flex flex-wrap items-center gap-2 mb-3">' +
+                (t.category ? '<span class="text-[13px] font-medium px-2 py-0.5 rounded-md badge-strength">' + escapeHtml(t.category) + '</span>' : '') +
+                '<span class="text-[13px] font-medium px-2 py-0.5 rounded-md subtle-box tabular-nums" style="color: var(--text-secondary);">' + escapeHtml(countBadge) + '</span>' +
+              '</div>' +
+              '<h2 class="text-lg font-bold leading-snug mb-1" style="color: var(--text-primary);">' + escapeHtml(t.label) + '</h2>' +
+              (t.author ? '<div class="text-sm mb-2" style="color: var(--text-muted);">' + escapeHtml(t.author) + '</div>' : '') +
+              (t.enTitle ? '<div class="mb-2.5"><bdi dir="ltr" class="font-en text-xs" style="color: var(--text-muted);">' + escapeHtml(t.enTitle) + '</bdi></div>' : '') +
+              (t.description ? '<p class="text-sm leading-relaxed" style="color: var(--text-secondary);">' + escapeHtml(t.description) + '</p>' : '') +
+            '</div>' +
+            '<div class="pt-3 border-t flex items-center justify-between gap-2" style="border-color: var(--border-color);">' +
+              '<span class="text-xs tabular-nums" style="color: var(--text-muted);">' + toFaDigits(cnt) + ' عنوان</span>' +
+              '<button type="button" data-open-collection="' + escapeHtml(t.id) + '" class="btn-primary h-9 px-4 rounded-lg text-sm font-medium inline-flex items-center gap-2">' +
+                '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>' +
+                '<span>' + escapeHtml(t.ctaLabel || 'مشاهده‌ی مطالب') + '</span>' +
+              '</button>' +
+            '</div>' +
+          '</article>';
+        }).join('');
+
+        cardsGrid.classList.toggle('hidden', matchingTabs.length === 0 && Boolean(q));
+
+        if (!q) {
+          resultsWrap.classList.add('hidden');
+          return;
+        }
+
+        const matchedEntries = INITIAL_TOPICS.filter(function (item) {
+          const hay = ((item.title || '') + ' ' + (item.enTitle || '') + ' ' + (item.body || '') + ' ' + (item.chapterTitle || '')).toLowerCase();
+          return hay.indexOf(q) !== -1;
+        }).slice(0, 40);
+
+        resultsWrap.classList.remove('hidden');
+        resultsCount.textContent = toFaDigits(matchedEntries.length) + ' نتیجه';
+        if (matchedEntries.length === 0) {
+          resultsList.innerHTML = '<div class="p-6 text-center text-sm" style="color: var(--text-muted);">مدخلی با این عبارت پیدا نشد.</div>';
+          return;
+        }
+
+        resultsList.innerHTML = matchedEntries.map(function (item) {
+          const colLabel = TOPIC_TAB_MAP[item.tab] || '';
+          const preview = stripHtmlTags(item.bodyHtml || item.body || '').slice(0, 110);
+          return '<button type="button" data-open-topic="' + escapeHtml(item.id) + '" data-topic-tab-ref="' + escapeHtml(item.tab) + '" class="topic-row w-full text-start px-4 sm:px-5 py-3 flex items-center justify-between gap-3 transition-colors hover:bg-[var(--bg-subtle)]">' +
+            '<div class="min-w-0 flex-1">' +
+              '<div class="flex flex-wrap items-center gap-2 mb-1">' +
+                '<span class="text-[11px] font-medium px-2 py-0.5 rounded-md badge-strength">' + escapeHtml(colLabel) + '</span>' +
+                (item.chapter ? '<span class="text-[11px] tabular-nums" style="color: var(--text-muted);">فصل ' + toFaDigits(item.chapter) + '</span>' : '') +
+              '</div>' +
+              '<div class="text-sm font-semibold leading-snug" style="color: var(--text-primary);">' + escapeHtml(item.title) + '</div>' +
+              (preview ? '<div class="text-xs mt-0.5 line-clamp-1" style="color: var(--text-muted);">' + escapeHtml(preview) + '…</div>' : '') +
+            '</div>' +
+            '<svg class="w-4 h-4 shrink-0" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="15 18 9 12 15 6"></polyline></svg>' +
           '</button>';
         }).join('');
+      }
+
+      function renderTopics() {
+        if (!state.topics.activeCollectionId) {
+          renderTopicsHome();
+          return;
+        }
+
+        const activeTabMeta = TOPIC_TABS.find(function (t) { return t.id === state.topics.tab; }) || { label: TOPIC_TAB_MAP[state.topics.tab] || '' };
+        const colHeaderEl = document.getElementById('topicsCollectionHeader');
+        if (colHeaderEl) {
+          colHeaderEl.innerHTML =
+            '<div class="flex flex-wrap items-center gap-2">' +
+              (activeTabMeta.category ? '<span class="text-[13px] font-medium px-2 py-0.5 rounded-md badge-strength">' + escapeHtml(activeTabMeta.category) + '</span>' : '') +
+              (activeTabMeta.chaptersLabel ? '<span class="text-[13px] tabular-nums" style="color: var(--text-muted);">' + escapeHtml(activeTabMeta.chaptersLabel) + '</span>' : '') +
+            '</div>' +
+            '<h1 class="text-lg sm:text-xl font-bold leading-snug" style="color: var(--text-primary);">' + escapeHtml(activeTabMeta.label) + '</h1>' +
+            ((activeTabMeta.author || activeTabMeta.enTitle)
+              ? '<div class="text-xs sm:text-sm" style="color: var(--text-muted);">' +
+                  (activeTabMeta.author ? escapeHtml(activeTabMeta.author) : '') +
+                  (activeTabMeta.author && activeTabMeta.enTitle ? ' · ' : '') +
+                  (activeTabMeta.enTitle ? '<bdi dir="ltr" class="font-en text-xs">' + escapeHtml(activeTabMeta.enTitle) + '</bdi>' : '') +
+                '</div>'
+              : '');
+        }
 
         if (!topicDataCache[state.topics.tab]) {
           const rowsElLoading = document.getElementById('topicsRowsList');
@@ -1586,8 +1752,7 @@
 
         const chFilter = document.getElementById('evoChapterFilter');
         const hasChapters = Boolean(CHAPTER_OPTIONS[state.topics.tab]);
-        // Keep legacy dropdown hidden since chapters are now rendered as interactive accordion cards below
-        chFilter.classList.add('hidden');
+        if (chFilter) chFilter.classList.add('hidden');
 
         const q = state.topics.search.trim().toLowerCase();
         const tabItems = INITIAL_TOPICS.filter(function (item) {
@@ -1758,12 +1923,17 @@
         if (last.type === 'topic') {
           if (last.tab) {
             state.topics.tab = last.tab;
+            state.topics.activeCollectionId = last.tab;
             if (last.chapter) {
               if (!state.topics.openChapters) state.topics.openChapters = {};
               state.topics.openChapters[last.tab + ':' + String(last.chapter)] = true;
             }
           }
           openTopicsView();
+          if (last.tab) {
+            state.topics.tab = last.tab;
+            state.topics.activeCollectionId = last.tab;
+          }
           if (typeof ensureTopicTabLoaded === 'function' && last.tab) {
             await ensureTopicTabLoaded(last.tab);
           }
@@ -1784,7 +1954,10 @@
       function openTopicDetail(id, restoreScrollY) {
         const item = INITIAL_TOPICS.find(function (t) { return t.id === id; });
         if (!item) return;
+        state.topics.tab = item.tab;
+        state.topics.activeCollectionId = item.tab;
         state.topics.activeTopicId = id;
+        document.getElementById('topicsHomeWrap').classList.add('hidden');
         document.getElementById('topicsListWrap').classList.add('hidden');
         document.getElementById('topicReaderWrap').classList.remove('hidden');
 
@@ -1795,7 +1968,7 @@
             '<h1 class="text-xl sm:text-2xl font-semibold leading-snug" style="color: var(--text-primary);">' + (item.secCode ? '<span class="tabular-nums" style="color: var(--text-muted);">' + escapeHtml(item.secCode) + '</span> ' : (item.num ? '<span class="tabular-nums" style="color: var(--text-muted);">' + toFaDigits(item.num) + '.</span> ' : '')) + escapeHtml(item.title) + '</h1>' +
             (item.enTitle ? '<div class="mt-2"><bdi dir="ltr" class="font-en text-sm font-medium" style="color: var(--text-muted);">' + escapeHtml(item.enTitle) + '</bdi></div>' : '') +
           '</header>' +
-          '<div style="color: var(--text-secondary);">' + formatTopicBodyHtml(item) + '</div>';
+          '<div style="color: var(--text-primary);">' + formatTopicBodyHtml(item) + '</div>';
 
         const tabList = INITIAL_TOPICS.filter(function (t) { return t.tab === item.tab; });
         const curIdx = tabList.findIndex(function (t) { return t.id === item.id; });
@@ -1840,7 +2013,14 @@
       function closeTopicDetail() {
         state.topics.activeTopicId = null;
         document.getElementById('topicReaderWrap').classList.add('hidden');
-        document.getElementById('topicsListWrap').classList.remove('hidden');
+        if (state.topics.activeCollectionId) {
+          document.getElementById('topicsHomeWrap').classList.add('hidden');
+          document.getElementById('topicsListWrap').classList.remove('hidden');
+        } else {
+          document.getElementById('topicsListWrap').classList.add('hidden');
+          document.getElementById('topicsHomeWrap').classList.remove('hidden');
+        }
+        renderTopics();
         renderContinueReading();
       }
 
@@ -2202,12 +2382,25 @@
         document.getElementById('navLibraryBtn').addEventListener('click', openLibraryView);
         document.getElementById('navTopicsBtn').addEventListener('click', openTopicsView);
 
-        document.getElementById('topicSubTabs').addEventListener('click', function (e) {
-          const btn = e.target.closest('button[data-topic-tab]');
+        document.getElementById('topicsCardsGrid').addEventListener('click', function (e) {
+          const btn = e.target.closest('button[data-open-collection]');
           if (!btn) return;
-          state.topics.tab = btn.getAttribute('data-topic-tab');
-          state.topics.chapter = 'all';
-          renderTopics();
+          openTopicCollection(btn.getAttribute('data-open-collection'));
+        });
+
+        document.getElementById('topicsGlobalSearchInput').addEventListener('input', function (e) {
+          state.topics.globalSearch = e.target.value;
+          renderTopicsHome();
+        });
+
+        document.getElementById('topicsGlobalResultsList').addEventListener('click', function (e) {
+          const row = e.target.closest('button[data-open-topic]');
+          if (!row) return;
+          openTopicDetail(row.getAttribute('data-open-topic'));
+        });
+
+        document.getElementById('backToTopicsHomeBtn').addEventListener('click', function () {
+          openTopicsView();
         });
 
         document.getElementById('topicsSearchInput').addEventListener('input', function (e) {
