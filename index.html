@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>شکزی | علم، تفکر نقادانه و نقد خرافات</title>
-  <meta name="theme-color" content="#FFFFFF" id="metaThemeColor">
+  <meta name="theme-color" content="#F9F7F3" id="metaThemeColor">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -22,18 +22,18 @@
       --font-en: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
       --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 
-      /* Ink Light Ramp */
-      --bg-page: #F5F7FA;
-      --bg-surface: #FFFFFF;
-      --bg-subtle: #ECEFF4;
-      --bg-accent-soft: #EFF4FF;
-      --bg-amber-soft: #F3F4F6;
-      --bg-steelman: #F1F5F9;
-      --text-primary: #111827;
-      --text-secondary: #4B5565;
-      --text-muted: #6B7487;
-      --border-color: rgba(17, 24, 39, 0.08);
-      --border-strong: rgba(17, 24, 39, 0.14);
+      /* Soft Archival Paper Light Ramp (eye-friendly, low glare) */
+      --bg-page: #EFECE6;
+      --bg-surface: #F9F7F3;
+      --bg-subtle: #E6E2DA;
+      --bg-accent-soft: #E8EEF9;
+      --bg-amber-soft: #EAE6DF;
+      --bg-steelman: #ECE8E1;
+      --text-primary: #1C1917;
+      --text-secondary: #4A4640;
+      --text-muted: #726D65;
+      --border-color: rgba(28, 25, 23, 0.08);
+      --border-strong: rgba(28, 25, 23, 0.14);
       --accent-teal: #1D4ED8;
       --accent-teal-hover: #1E40AF;
       --accent-amber: #4B5565;
@@ -722,23 +722,31 @@
 
       <!-- Full Topic Reader Mode -->
       <div id="topicReaderWrap" class="hidden space-y-4">
-        <div class="flex items-center justify-between gap-2">
-          <button id="backToTopicsBtn" type="button" class="pill-btn px-4 py-2 rounded-xl text-sm font-semibold flex items-center gap-2">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <button id="backToTopicsBtn" type="button" class="pill-btn h-9 px-3 rounded-lg text-sm font-medium flex items-center gap-2">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
               <line x1="5" y1="12" x2="19" y2="12"></line>
               <polyline points="12 5 19 12 12 19"></polyline>
             </svg>
             <span>بازگشت به فهرست</span>
           </button>
 
-          <button id="topicDownloadMdBtn" type="button" class="btn-primary px-3.5 py-2 rounded-xl text-sm font-semibold flex items-center gap-1.5">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-              <polyline points="7 10 12 15 17 10"></polyline>
-              <line x1="12" y1="15" x2="12" y2="3"></line>
-            </svg>
-            <span>دانلود فایل MD</span>
-          </button>
+          <div class="flex items-center gap-2">
+            <div class="pill-btn h-9 rounded-lg px-1 flex items-center gap-1" aria-label="تغییر اندازه قلم">
+              <button id="topicFontDecBtn" type="button" class="px-2 py-1 rounded-md text-[13px] font-medium hover:opacity-80" title="کوچک‌تر کردن قلم">آ-</button>
+              <span id="topicFontSizeLabel" class="text-[13px] font-medium tabular-nums px-1" style="color: var(--text-muted);">۱۶</span>
+              <button id="topicFontIncBtn" type="button" class="px-2 py-1 rounded-md text-sm font-medium hover:opacity-80" title="بزرگ‌تر کردن قلم">آ+</button>
+            </div>
+
+            <button id="topicDownloadMdBtn" type="button" class="btn-primary h-9 px-3 rounded-lg text-sm font-medium flex items-center gap-2">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>دانلود MD</span>
+            </button>
+          </div>
         </div>
 
         <div id="topicReaderContent" class="surface-card reader-prose rounded-xl p-5 sm:p-8 space-y-5"></div>
@@ -986,7 +994,7 @@
         state.theme = theme;
         document.documentElement.setAttribute('data-theme', theme);
         const metaTheme = document.getElementById('metaThemeColor');
-        if (metaTheme) metaTheme.setAttribute('content', state.theme === 'dark' ? '#11141C' : '#FFFFFF');
+        if (metaTheme) metaTheme.setAttribute('content', state.theme === 'dark' ? '#11141C' : '#F9F7F3');
         const sun = document.getElementById('iconSun');
         const moon = document.getElementById('iconMoon');
         if (theme === 'dark') {
@@ -1284,6 +1292,8 @@
         document.documentElement.style.setProperty('--reader-font-size', clamped + 'px');
         const lbl = document.getElementById('fontSizeLabel');
         if (lbl) lbl.textContent = toFaDigits(clamped);
+        const topicLbl = document.getElementById('topicFontSizeLabel');
+        if (topicLbl) topicLbl.textContent = toFaDigits(clamped);
         safeWriteStorage(STORAGE_FONT_SIZE, clamped);
       }
 
@@ -1828,6 +1838,8 @@
         document.getElementById('dismissContinueBtn').addEventListener('click', clearLastRead);
         document.getElementById('fontDecBtn').addEventListener('click', function () { applyFontSize(state.fontSize - 1); });
         document.getElementById('fontIncBtn').addEventListener('click', function () { applyFontSize(state.fontSize + 1); });
+        document.getElementById('topicFontDecBtn').addEventListener('click', function () { applyFontSize(state.fontSize - 1); });
+        document.getElementById('topicFontIncBtn').addEventListener('click', function () { applyFontSize(state.fontSize + 1); });
 
         document.getElementById('navArchiveBtn').addEventListener('click', closeReader);
         document.getElementById('navLibraryBtn').addEventListener('click', openLibraryView);
