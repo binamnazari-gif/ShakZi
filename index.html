@@ -431,6 +431,70 @@
       line-height: 1.85;
     }
 
+    .book-prose h3 {
+      font-size: 1.15em;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-top: 1.75em;
+      margin-bottom: 0.65em;
+      line-height: 1.45;
+    }
+
+    .book-prose p {
+      margin-bottom: 1.1em;
+      color: var(--text-secondary);
+      text-align: justify;
+    }
+
+    .book-argument-box {
+      background-color: var(--bg-subtle);
+      border-inline-start: 3px solid var(--accent-teal);
+      border-radius: 0.5rem;
+      padding: 0.9rem 1.1rem;
+      margin: 1.25rem 0;
+      color: var(--text-primary);
+      font-size: 0.94em;
+      line-height: 1.9;
+    }
+
+    .book-footnote {
+      font-size: 0.88em;
+      color: var(--text-muted) !important;
+      background-color: var(--bg-subtle);
+      border-radius: 0.5rem;
+      padding: 0.75rem 1rem;
+      margin: 1rem 0;
+    }
+
+    .book-figure {
+      margin: 1.5rem 0;
+      padding: 0.85rem;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: 0.75rem;
+      text-align: center;
+    }
+
+    .book-figure img {
+      display: block;
+      margin: 0 auto;
+      max-width: 100%;
+      max-height: 440px;
+      width: auto;
+      height: auto;
+      border-radius: 0.5rem;
+      background-color: #ffffff;
+    }
+
+    .book-figure figcaption {
+      margin-top: 0.7rem;
+      font-size: 0.84em;
+      line-height: 1.7;
+      color: var(--text-muted);
+      text-align: start;
+    }
+
+
     mark.search-hl {
       background-color: var(--accent-hl);
       color: inherit;
@@ -648,34 +712,101 @@
     </article>
 
     <!-- LIBRARY VIEW -->
-    <section id="libraryView" class="hidden max-w-5xl mx-auto space-y-4">
-      <div class="surface-card rounded-xl p-4 sm:p-5">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
-          <h1 class="text-lg sm:text-xl font-extrabold" style="color: var(--text-primary);">کتابخانه</h1>
-          <span id="libraryCountLabel" class="text-xs font-semibold" style="color: var(--text-muted);"></span>
-        </div>
-
-        <div class="flex flex-col sm:flex-row gap-3">
-          <div class="relative flex-1">
-            <svg class="w-4 h-4 absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-            <input id="librarySearchInput" type="search" placeholder="جستجو در کتابخانه" class="form-input w-full rounded-lg ps-10 pe-4 py-2">
+    <section id="libraryView" class="hidden max-w-4xl mx-auto space-y-4">
+      <!-- Library List Mode -->
+      <div id="libraryListWrap" class="space-y-4">
+        <div class="surface-card rounded-xl p-4 sm:p-5">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
+            <h1 class="text-lg sm:text-xl font-semibold" style="color: var(--text-primary);">کتابخانه</h1>
+            <span id="libraryCountLabel" class="text-[13px] font-medium tabular-nums" style="color: var(--text-muted);"></span>
           </div>
 
-          <select id="libraryCatFilter" class="form-input rounded-lg px-3 py-2 text-sm font-normal" aria-label="فیلتر دسته‌بندی کتابخانه">
-            <option value="all">همه‌ی موضوعات</option>
-            <option value="علم و روش علمی">علم و روش علمی</option>
-            <option value="تفکر نقادانه">تفکر نقادانه</option>
-            <option value="نقد خرافات و شبه‌علم">نقد خرافات و شبه‌علم</option>
-            <option value="فلسفه و منطق">فلسفه و منطق</option>
-          </select>
+          <div class="flex flex-col sm:flex-row gap-3">
+            <div class="relative flex-1">
+              <svg class="w-4 h-4 absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input id="librarySearchInput" type="search" placeholder="جستجو در کتابخانه" class="form-input w-full rounded-lg ps-10 pe-4 py-2">
+            </div>
+
+            <select id="libraryCatFilter" class="form-input rounded-lg px-3 py-2 text-sm font-normal" aria-label="فیلتر دسته‌بندی کتابخانه">
+              <option value="all">همه‌ی موضوعات</option>
+              <option value="علم و روش علمی">علم و روش علمی</option>
+              <option value="تفکر نقادانه">تفکر نقادانه</option>
+              <option value="نقد خرافات و شبه‌علم">نقد خرافات و شبه‌علم</option>
+              <option value="فلسفه و منطق">فلسفه و منطق</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="libraryGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Rendered by JS -->
         </div>
       </div>
 
-      <div id="libraryGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <!-- Rendered by JS -->
+      <!-- Book Table of Contents Mode -->
+      <div id="bookTocWrap" class="hidden space-y-4">
+        <div class="flex items-center justify-between gap-3">
+          <button id="backToLibraryBtn" type="button" class="pill-btn h-9 px-3 rounded-lg text-sm font-medium flex items-center gap-2">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+            <span>بازگشت به کتابخانه</span>
+          </button>
+        </div>
+
+        <div id="bookTocHeader" class="surface-card rounded-xl p-5 sm:p-6 space-y-3"></div>
+
+        <div class="surface-card rounded-xl overflow-hidden">
+          <div class="px-4 sm:px-5 py-3 border-b flex items-center justify-between" style="border-color: var(--border-color);">
+            <h2 class="text-sm font-semibold" style="color: var(--text-primary);">فهرست فصل‌ها</h2>
+            <span id="bookTocChapterCount" class="text-[13px] tabular-nums" style="color: var(--text-muted);"></span>
+          </div>
+          <div id="bookTocList" class="divide-y" style="border-color: var(--border-color);"></div>
+        </div>
+      </div>
+
+      <!-- Book Chapter Reader Mode -->
+      <div id="bookReaderWrap" class="hidden space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <button id="backToBookTocBtn" type="button" class="pill-btn h-9 px-3 rounded-lg text-sm font-medium flex items-center gap-2">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+            <span>فهرست فصل‌ها</span>
+          </button>
+
+          <div class="flex items-center gap-2">
+            <div class="pill-btn h-9 rounded-lg px-2 flex items-center gap-1" aria-label="تغییر اندازه قلم">
+              <button id="bookFontDecBtn" type="button" class="px-2 py-1 rounded-md text-[13px] font-medium hover:opacity-80" title="کوچک‌تر کردن قلم">آ-</button>
+              <span id="bookFontSizeLabel" class="text-[13px] font-medium tabular-nums px-1" style="color: var(--text-muted);">۱۶</span>
+              <button id="bookFontIncBtn" type="button" class="px-2 py-1 rounded-md text-sm font-medium hover:opacity-80" title="بزرگ‌تر کردن قلم">آ+</button>
+            </div>
+          </div>
+        </div>
+
+        <article class="surface-card rounded-xl p-5 sm:p-8 reader-prose book-prose">
+          <div id="bookReaderContent"></div>
+        </article>
+
+        <div class="flex items-center justify-between gap-3 pt-1">
+          <button id="prevBookChapterBtn" type="button" class="pill-btn h-10 px-4 rounded-lg text-sm font-medium flex items-center gap-2">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+            <span id="prevBookChapterLabel">فصل قبلی</span>
+          </button>
+
+          <button id="nextBookChapterBtn" type="button" class="pill-btn h-10 px-4 rounded-lg text-sm font-medium flex items-center gap-2">
+            <span id="nextBookChapterLabel">فصل بعدی</span>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+        </div>
       </div>
     </section>
 
@@ -794,15 +925,44 @@
       let CHAPTER_OPTIONS = {};
       const topicDataCache = {};
       const topicLoadingTabs = {};
+      const INLINE_BOOK_CONTENTS = {};
       let INITIAL_TOPICS = [];
       let INITIAL_BOOKS = [];
       let INITIAL_ENTRIES = [];
       let dataLoadError = '';
 
       async function fetchJsonData(url) {
-        const res = await fetch(url, { cache: 'no-cache' });
+        const res = await fetch(url);
         if (!res.ok) throw new Error('HTTP ' + res.status + ' (' + url + ')');
         return res.json();
+      }
+
+      function prefetchOtherTabs() {
+        const run = function () {
+          TOPIC_TABS.forEach(function (t) {
+            if (!t.file || topicDataCache[t.id] || topicLoadingTabs[t.id]) return;
+            topicLoadingTabs[t.id] = true;
+            fetchJsonData(t.file).then(function (items) {
+              topicDataCache[t.id] = Array.isArray(items) ? items : [];
+              INITIAL_TOPICS = INITIAL_TOPICS.filter(function (x) { return x.tab !== t.id; }).concat(topicDataCache[t.id]);
+              t.count = topicDataCache[t.id].length;
+            }).catch(function () {}).finally(function () {
+              topicLoadingTabs[t.id] = false;
+            });
+          });
+          INITIAL_BOOKS.forEach(function (b) {
+            if (b.dataFile && typeof bookDataCache !== 'undefined' && !bookDataCache[b.id]) {
+              fetchJsonData(b.dataFile).then(function (data) {
+                if (data) bookDataCache[b.id] = data;
+              }).catch(function () {});
+            }
+          });
+        };
+        if (typeof window.requestIdleCallback === 'function') {
+          window.requestIdleCallback(run, { timeout: 1200 });
+        } else {
+          setTimeout(run, 350);
+        }
       }
 
       async function loadCoreData() {
@@ -835,7 +995,10 @@
         }
         if (state.view === 'catalog') renderCatalog();
         if (state.view === 'library') renderLibrary();
-        if (state.view === 'topics') renderTopics();
+        if (state.view === 'topics') {
+          await ensureTopicTabLoaded(state.topics.tab);
+        }
+        prefetchOtherTabs();
       }
 
       async function ensureTopicTabLoaded(tabId) {
@@ -887,7 +1050,9 @@
         library: {
           search: '',
           category: 'all',
-          expandedIds: []
+          expandedIds: [],
+          activeBookId: null,
+          activeChapterNum: null
         },
         topics: {
           tab: 'fallacies',
@@ -1294,13 +1459,16 @@
         if (lbl) lbl.textContent = toFaDigits(clamped);
         const topicLbl = document.getElementById('topicFontSizeLabel');
         if (topicLbl) topicLbl.textContent = toFaDigits(clamped);
+        const bookLbl = document.getElementById('bookFontSizeLabel');
+        if (bookLbl) bookLbl.textContent = toFaDigits(clamped);
         safeWriteStorage(STORAGE_FONT_SIZE, clamped);
       }
 
       function updateReadingProgress() {
         const wrap = document.getElementById('readingProgressWrap');
         const fill = document.getElementById('readingProgressFill');
-        if (state.view !== 'reader') {
+        const inBookChapter = state.view === 'library' && Boolean(state.library.activeBookId) && Boolean(state.library.activeChapterNum);
+        if (state.view !== 'reader' && !inBookChapter) {
           wrap.classList.add('hidden');
           fill.style.width = '0%';
           return;
@@ -1335,13 +1503,19 @@
 
       function openLibraryView() {
         state.view = 'library';
+        state.library.activeBookId = null;
+        state.library.activeChapterNum = null;
         document.getElementById('catalogView').classList.add('hidden');
         document.getElementById('readerView').classList.add('hidden');
         document.getElementById('topicsView').classList.add('hidden');
         document.getElementById('libraryView').classList.remove('hidden');
+        document.getElementById('libraryListWrap').classList.remove('hidden');
+        document.getElementById('bookTocWrap').classList.add('hidden');
+        document.getElementById('bookReaderWrap').classList.add('hidden');
         syncTopNav();
         updateReadingProgress();
         renderLibrary();
+        renderContinueReading();
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
 
@@ -1536,7 +1710,9 @@
       }
 
       function isCurrentlyReading() {
-        return state.view === 'reader' || (state.view === 'topics' && Boolean(state.topics.activeTopicId));
+        return state.view === 'reader'
+          || (state.view === 'topics' && Boolean(state.topics.activeTopicId))
+          || (state.view === 'library' && Boolean(state.library.activeBookId) && Boolean(state.library.activeChapterNum));
       }
 
       function renderContinueReading() {
@@ -1597,6 +1773,11 @@
             return;
           }
           openTopicDetail(last.id, last.scrollY || 0);
+          return;
+        }
+        if (last.type === 'book') {
+          openLibraryView();
+          await openBookChapter(last.id, last.chapter || 1, last.scrollY || 0);
         }
       }
 
@@ -1663,13 +1844,35 @@
         renderContinueReading();
       }
 
+      const bookDataCache = {};
+
+      async function loadBookContent(bookId) {
+        if (bookDataCache[bookId]) return bookDataCache[bookId];
+        if (typeof INLINE_BOOK_CONTENTS !== 'undefined' && INLINE_BOOK_CONTENTS[bookId]) {
+          bookDataCache[bookId] = INLINE_BOOK_CONTENTS[bookId];
+          return bookDataCache[bookId];
+        }
+        const meta = INITIAL_BOOKS.find(function (b) { return b.id === bookId; });
+        if (!meta || !meta.dataFile) return null;
+        if (typeof fetchJsonData === 'function') {
+          const data = await fetchJsonData(meta.dataFile);
+          bookDataCache[bookId] = data;
+          return data;
+        }
+        const res = await fetch(meta.dataFile);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        bookDataCache[bookId] = data;
+        return data;
+      }
+
       function renderLibrary() {
         const q = state.library.search.trim().toLowerCase();
         const cat = state.library.category;
-        const filtered = INITIAL_BOOKS.filter(function (b) {
+        const filtered = INITIAL_BOOKS.slice().reverse().filter(function (b) {
           if (cat !== 'all' && b.category !== cat) return false;
           if (q) {
-            const hay = (b.title + ' ' + b.author + ' ' + b.category + ' ' + b.description).toLowerCase();
+            const hay = (b.title + ' ' + b.author + ' ' + b.category + ' ' + (b.description || '') + ' ' + (b.originalTitle || '')).toLowerCase();
             if (hay.indexOf(q) === -1) return false;
           }
           return true;
@@ -1682,81 +1885,200 @@
           const msg = INITIAL_BOOKS.length === 0
             ? 'هنوز کتابی به کتابخانه اضافه نشده است'
             : 'کتابی با این مشخصات پیدا نشد';
-          grid.innerHTML = '<div class="md:col-span-2 surface-card rounded-2xl p-10 text-center text-sm" style="color: var(--text-muted);">' + msg + '</div>';
+          grid.innerHTML = '<div class="md:col-span-2 surface-card rounded-xl p-10 text-center text-sm" style="color: var(--text-muted);">' + msg + '</div>';
           return;
         }
 
         grid.innerHTML = filtered.map(function (b) {
           const isExpanded = state.library.expandedIds.indexOf(b.id) !== -1;
           const desc = b.description || '';
-          const isLong = desc.length > 95;
-          const shownDesc = (isLong && !isExpanded) ? (desc.slice(0, 95).trim() + '…') : desc;
+          const isLong = desc.length > 130;
+          const shownDesc = (isLong && !isExpanded) ? (desc.slice(0, 130).trim() + '…') : desc;
 
           const expanderBtn = isLong
-            ? '<button type="button" data-toggle-book="' + escapeHtml(b.id) + '" class="mt-2 text-xs font-bold inline-flex items-center gap-1 hover:underline" style="color: var(--accent-teal);">' +
-                '<span>' + (isExpanded ? 'بستن توضیحات' : 'ادامه توضیحات') + '</span>' +
-                '<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="' + (isExpanded ? '18 15 12 9 6 15' : '6 9 12 15 18 9') + '"></polyline></svg>' +
+            ? '<button type="button" data-toggle-book="' + escapeHtml(b.id) + '" class="mt-2 text-xs font-medium inline-flex items-center gap-1 hover:underline" style="color: var(--accent-teal);">' +
+                '<span>' + (isExpanded ? 'بستن معرفی' : 'ادامه‌ی معرفی') + '</span>' +
               '</button>'
             : '';
 
-          const actionBtn = b.fileUrl
-            ? '<a href="' + escapeHtml(b.fileUrl) + '" download class="btn-primary px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5">' +
-                '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>' +
-                '<span>دانلود کتاب</span>' +
-              '</a>'
-            : '<span class="pill-btn px-3 py-1.5 rounded-xl text-xs font-semibold opacity-75">فایل به‌زودی بارگذاری می‌شود</span>';
+          const isReadable = Boolean(b.dataFile || (typeof INLINE_BOOK_CONTENTS !== 'undefined' && INLINE_BOOK_CONTENTS[b.id]));
+          const actionBtn = isReadable
+            ? '<button type="button" data-open-book="' + escapeHtml(b.id) + '" class="btn-primary h-9 px-4 rounded-lg text-sm font-medium inline-flex items-center gap-2">' +
+                '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>' +
+                '<span>مطالعه‌ی کتاب</span>' +
+              '</button>'
+            : (b.fileUrl
+              ? '<a href="' + escapeHtml(b.fileUrl) + '" download class="btn-primary h-9 px-4 rounded-lg text-sm font-medium inline-flex items-center gap-2">' +
+                  '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>' +
+                  '<span>دانلود کتاب</span>' +
+                '</a>'
+              : '<span class="pill-btn px-3 py-1.5 rounded-lg text-xs font-medium opacity-75">به‌زودی</span>');
 
-          return '<div class="surface-card rounded-2xl p-5 flex flex-col justify-between gap-3.5">' +
+          const chBadge = b.chaptersCount
+            ? '<span class="text-[13px] font-medium px-2 py-0.5 rounded-md subtle-box tabular-nums" style="color: var(--text-secondary);">' + toFaDigits(b.chaptersCount) + ' فصل</span>'
+            : (b.format ? '<span class="text-[13px] font-medium px-2 py-0.5 rounded-md subtle-box" style="color: var(--text-secondary);">' + escapeHtml(b.format) + '</span>' : '');
+
+          return '<article class="surface-card rounded-xl p-5 flex flex-col justify-between gap-4">' +
             '<div>' +
-              '<div class="flex flex-wrap items-center gap-1.5 mb-2.5">' +
-                '<span class="text-xs font-semibold px-2.5 py-1 rounded-lg badge-strength">' + escapeHtml(b.category) + '</span>' +
-                '<span class="text-xs font-semibold px-2.5 py-1 rounded-lg subtle-box" style="color: var(--text-secondary);">' + escapeHtml(b.format) + '</span>' +
+              '<div class="flex flex-wrap items-center gap-2 mb-3">' +
+                '<span class="text-[13px] font-medium px-2 py-0.5 rounded-md badge-strength">' + escapeHtml(b.category) + '</span>' +
+                chBadge +
               '</div>' +
-              '<h2 class="text-lg font-extrabold leading-snug mb-1" style="color: var(--text-primary);">' + escapeHtml(b.title) + '</h2>' +
-              '<div class="text-xs font-bold mb-2" style="color: var(--accent-teal);">نویسنده: ' + escapeHtml(b.author) + '</div>' +
+              '<h2 class="text-lg font-semibold leading-snug mb-1" style="color: var(--text-primary);">' + escapeHtml(b.title) + '</h2>' +
+              '<div class="text-sm mb-2" style="color: var(--text-muted);">' + escapeHtml(b.author) + '</div>' +
+              (b.originalTitle ? '<div class="mb-2.5"><bdi dir="ltr" class="font-en text-xs" style="color: var(--text-muted);">' + escapeHtml(b.originalTitle) + '</bdi></div>' : '') +
               '<p class="text-sm leading-relaxed" style="color: var(--text-secondary);">' + escapeHtml(shownDesc) + '</p>' +
               expanderBtn +
             '</div>' +
-            '<div class="flex items-center justify-end gap-2 pt-3 border-t" style="border-color: var(--border-color);">' +
+            '<div class="pt-3 border-t flex items-center justify-between gap-2" style="border-color: var(--border-color);">' +
+              (b.totalReadTime ? '<span class="text-xs tabular-nums" style="color: var(--text-muted);">' + escapeHtml(b.totalReadTime) + '</span>' : '<span></span>') +
               actionBtn +
             '</div>' +
-          '</div>';
+          '</article>';
         }).join('');
       }
 
-      function toggleBookmark(id) {
-        const idx = state.bookmarks.indexOf(id);
-        if (idx === -1) {
-          state.bookmarks.push(id);
-          showToast('مدخل به نشان‌شده‌ها اضافه شد.');
-        } else {
-          state.bookmarks.splice(idx, 1);
-          showToast('مدخل از نشان‌شده‌ها حذف شد.');
+      async function openBookToc(bookId) {
+        const meta = INITIAL_BOOKS.find(function (b) { return b.id === bookId; });
+        if (!meta) return;
+        state.view = 'library';
+        state.library.activeBookId = bookId;
+        state.library.activeChapterNum = null;
+
+        document.getElementById('libraryListWrap').classList.add('hidden');
+        document.getElementById('bookReaderWrap').classList.add('hidden');
+        document.getElementById('bookTocWrap').classList.remove('hidden');
+
+        const headerEl = document.getElementById('bookTocHeader');
+        const listEl = document.getElementById('bookTocList');
+        const countEl = document.getElementById('bookTocChapterCount');
+
+        headerEl.innerHTML =
+          '<div class="flex flex-wrap items-center gap-2">' +
+            '<span class="text-[13px] font-medium px-2 py-0.5 rounded-md badge-strength">' + escapeHtml(meta.category) + '</span>' +
+            (meta.totalReadTime ? '<span class="text-[13px] tabular-nums" style="color: var(--text-muted);">' + escapeHtml(meta.totalReadTime) + '</span>' : '') +
+          '</div>' +
+          '<h1 class="text-xl sm:text-2xl font-semibold leading-snug" style="color: var(--text-primary);">' + escapeHtml(meta.title) + '</h1>' +
+          '<div class="text-sm" style="color: var(--text-muted);">نویسنده: ' + escapeHtml(meta.author) + (meta.originalTitle ? ' · <bdi dir="ltr" class="font-en text-xs">' + escapeHtml(meta.originalTitle) + '</bdi>' : '') + '</div>' +
+          '<p class="text-sm leading-relaxed" style="color: var(--text-secondary);">' + escapeHtml(meta.description || '') + '</p>';
+
+        listEl.innerHTML = '<div class="p-6 text-center text-sm" style="color: var(--text-muted);">در حال آماده‌سازی فصل‌ها…</div>';
+        countEl.textContent = '';
+
+        try {
+          const book = await loadBookContent(bookId);
+          if (!book || !Array.isArray(book.chapters)) throw new Error('Invalid book data');
+          countEl.textContent = toFaDigits(book.chapters.length) + ' فصل';
+
+          const last = getLastRead();
+          const hasSavedChapter = last && last.type === 'book' && last.id === bookId && last.chapter;
+          const startChapterNum = hasSavedChapter ? last.chapter : 1;
+          const startBtnLabel = hasSavedChapter
+            ? ('ادامه از فصل ' + toFaDigits(startChapterNum))
+            : 'شروع مطالعه از فصل ۱';
+
+          headerEl.innerHTML +=
+            '<div class="pt-2">' +
+              '<button type="button" data-open-chapter="' + startChapterNum + '" class="btn-primary h-10 px-4 rounded-lg text-sm font-medium inline-flex items-center gap-2">' +
+                '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>' +
+                '<span>' + escapeHtml(startBtnLabel) + '</span>' +
+              '</button>' +
+            '</div>';
+
+          listEl.innerHTML = book.chapters.map(function (ch) {
+            const subPreview = (ch.subheadings && ch.subheadings.length)
+              ? ch.subheadings.join(' · ')
+              : '';
+            return '<button type="button" data-open-chapter="' + ch.num + '" class="w-full text-start px-4 sm:px-5 py-4 flex items-center justify-between gap-3 transition-colors hover:bg-[var(--bg-subtle)]">' +
+              '<div class="flex items-start gap-3 min-w-0">' +
+                '<span class="w-7 h-7 rounded-lg subtle-box text-[13px] font-semibold tabular-nums flex items-center justify-center shrink-0 mt-0.5" style="color: var(--accent-teal);">' + toFaDigits(ch.num) + '</span>' +
+                '<div class="min-w-0">' +
+                  '<div class="text-sm sm:text-base font-semibold leading-snug" style="color: var(--text-primary);">' + escapeHtml(ch.label + ': ' + ch.title) + '</div>' +
+                  (subPreview ? '<div class="text-xs mt-1 line-clamp-1" style="color: var(--text-muted);">' + escapeHtml(subPreview) + '</div>' : '') +
+                  (ch.readTime ? '<div class="text-xs mt-1 tabular-nums" style="color: var(--text-muted);">' + escapeHtml(ch.readTime) + '</div>' : '') +
+                '</div>' +
+              '</div>' +
+              '<svg class="w-4 h-4 shrink-0" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>' +
+            '</button>';
+          }).join('');
+        } catch (err) {
+          listEl.innerHTML = '<div class="p-6 text-center text-sm" style="color: var(--text-muted);">خطا در بارگذاری فصل‌های کتاب. لطفاً دوباره تلاش کن.</div>';
         }
-        safeWriteStorage(STORAGE_BOOKMARKS, state.bookmarks);
-        if (state.activeEntryId) {
-          updateReaderBookmarkBtn();
-        } else {
-          renderCatalog();
-        }
+
+        updateReadingProgress();
+        renderContinueReading();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       }
 
-      function updateReaderBookmarkBtn() {
-        const isBm = state.bookmarks.indexOf(state.activeEntryId) !== -1;
-        const btn = document.getElementById('readerBookmarkBtn');
-        const lbl = document.getElementById('readerBookmarkLabel');
-        btn.classList.toggle('active', isBm);
-        lbl.textContent = isBm ? 'نشان‌شده' : 'نشان کردن';
-      }
+      async function openBookChapter(bookId, chapterNum, restoreScrollY) {
+        try {
+          const book = await loadBookContent(bookId);
+          if (!book || !Array.isArray(book.chapters)) {
+            showToast('فایل کتاب پیدا نشد');
+            return;
+          }
+          const idx = book.chapters.findIndex(function (c) { return Number(c.num) === Number(chapterNum); });
+          const ch = idx !== -1 ? book.chapters[idx] : book.chapters[0];
+          const chIdx = idx !== -1 ? idx : 0;
 
-      function resetFilters() {
-        state.pillar = 'all';
-        state.discipline = 'all';
-        state.onlyBookmarked = false;
-        state.search = '';
-        document.getElementById('searchInput').value = '';
-        document.getElementById('disciplineFilter').value = 'all';
-        renderCatalog();
+          state.view = 'library';
+          state.library.activeBookId = bookId;
+          state.library.activeChapterNum = ch.num;
+
+          document.getElementById('libraryListWrap').classList.add('hidden');
+          document.getElementById('bookTocWrap').classList.add('hidden');
+          document.getElementById('bookReaderWrap').classList.remove('hidden');
+
+          const contentEl = document.getElementById('bookReaderContent');
+          contentEl.innerHTML =
+            '<header class="pb-4 mb-5 border-b" style="border-color: var(--border-color);">' +
+              '<div class="flex flex-wrap items-center gap-2 mb-2.5">' +
+                '<span class="text-[13px] font-medium px-2 py-0.5 rounded-md badge-strength">' + escapeHtml(book.title) + '</span>' +
+                '<span class="text-[13px] font-medium tabular-nums" style="color: var(--text-muted);">' + escapeHtml(ch.label) + ' از ' + toFaDigits(book.chapters.length) + '</span>' +
+                (ch.readTime ? '<span class="text-[13px] tabular-nums" style="color: var(--text-muted);">· ' + escapeHtml(ch.readTime) + '</span>' : '') +
+              '</div>' +
+              '<h1 class="text-xl sm:text-2xl font-semibold leading-snug" style="color: var(--text-primary);">' + escapeHtml(ch.title) + '</h1>' +
+            '</header>' +
+            '<div>' + ch.html + '</div>';
+
+          const prevCh = chIdx > 0 ? book.chapters[chIdx - 1] : null;
+          const nextCh = chIdx < book.chapters.length - 1 ? book.chapters[chIdx + 1] : null;
+
+          const prevBtn = document.getElementById('prevBookChapterBtn');
+          const nextBtn = document.getElementById('nextBookChapterBtn');
+          prevBtn.disabled = !prevCh;
+          prevBtn.classList.toggle('opacity-40', !prevCh);
+          prevBtn.setAttribute('data-nav-chapter', prevCh ? String(prevCh.num) : '');
+          document.getElementById('prevBookChapterLabel').textContent = prevCh ? ('فصل قبلی (' + prevCh.label + ')') : 'فصل قبلی';
+
+          nextBtn.disabled = !nextCh;
+          nextBtn.classList.toggle('opacity-40', !nextCh);
+          nextBtn.setAttribute('data-nav-chapter', nextCh ? String(nextCh.num) : '');
+          document.getElementById('nextBookChapterLabel').textContent = nextCh ? ('فصل بعدی (' + nextCh.label + ')') : 'پایان کتاب';
+
+          saveLastRead({
+            type: 'book',
+            id: bookId,
+            chapter: ch.num,
+            title: book.title + ' — ' + ch.label + ': ' + ch.title,
+            sectionLabel: 'کتابخانه',
+            scrollY: typeof restoreScrollY === 'number' ? restoreScrollY : 0
+          });
+
+          applyFontSize(state.fontSize);
+          updateReadingProgress();
+
+          if (typeof restoreScrollY === 'number' && restoreScrollY > 0) {
+            requestAnimationFrame(function () {
+              window.scrollTo({ top: restoreScrollY, behavior: 'auto' });
+              updateReadingProgress();
+            });
+          } else {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }
+        } catch (err) {
+          showToast('خطا در باز کردن این فصل');
+        }
       }
 
       function initEvents() {
@@ -1925,6 +2247,11 @@
         });
 
         document.getElementById('libraryGrid').addEventListener('click', function (e) {
+          const openBtn = e.target.closest('button[data-open-book]');
+          if (openBtn) {
+            openBookToc(openBtn.getAttribute('data-open-book'));
+            return;
+          }
           const btn = e.target.closest('button[data-toggle-book]');
           if (!btn) return;
           const id = btn.getAttribute('data-toggle-book');
@@ -1935,6 +2262,43 @@
             state.library.expandedIds.splice(idx, 1);
           }
           renderLibrary();
+        });
+
+        document.getElementById('backToLibraryBtn').addEventListener('click', function () {
+          openLibraryView();
+        });
+
+        document.getElementById('bookTocWrap').addEventListener('click', function (e) {
+          const chBtn = e.target.closest('button[data-open-chapter]');
+          if (!chBtn || !state.library.activeBookId) return;
+          const chNum = Number(chBtn.getAttribute('data-open-chapter')) || 1;
+          openBookChapter(state.library.activeBookId, chNum, 0);
+        });
+
+        document.getElementById('backToBookTocBtn').addEventListener('click', function () {
+          if (state.library.activeBookId) {
+            openBookToc(state.library.activeBookId);
+          } else {
+            openLibraryView();
+          }
+        });
+
+        document.getElementById('bookFontDecBtn').addEventListener('click', function () {
+          applyFontSize(state.fontSize - 1);
+        });
+
+        document.getElementById('bookFontIncBtn').addEventListener('click', function () {
+          applyFontSize(state.fontSize + 1);
+        });
+
+        document.getElementById('prevBookChapterBtn').addEventListener('click', function () {
+          const n = Number(this.getAttribute('data-nav-chapter'));
+          if (n && state.library.activeBookId) openBookChapter(state.library.activeBookId, n, 0);
+        });
+
+        document.getElementById('nextBookChapterBtn').addEventListener('click', function () {
+          const n = Number(this.getAttribute('data-nav-chapter'));
+          if (n && state.library.activeBookId) openBookChapter(state.library.activeBookId, n, 0);
         });
 
       }

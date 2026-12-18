@@ -1,4 +1,4 @@
-const CACHE_NAME = 'shakzi-pwa-v7';
+const CACHE_NAME = 'shakzi-pwa-v8';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -43,8 +43,28 @@ self.addEventListener('fetch', function (event) {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first for JSON data and HTML so updates appear right away, with offline cache fallback
-  if (url.pathname.endsWith('.json') || req.mode === 'navigate' || url.pathname.endsWith('.html')) {
+  // Stale-While-Revalidate for JSON data: instant 0ms return from cache + silent background refresh
+  if (url.pathname.endsWith('.json')) {
+    event.respondWith(
+      caches.open(CACHE_NAME).then(function (cache) {
+        return cache.match(req).then(function (cached) {
+          const networkFetch = fetch(req).then(function (res) {
+            if (res && res.ok) {
+              cache.put(req, res.clone());
+            }
+            return res;
+          }).catch(function () {
+            return cached;
+          });
+          return cached || networkFetch;
+        });
+      })
+    );
+    return;
+  }
+
+  // Network-first for HTML navigation so app shell updates appear right away, with offline cache fallback
+  if (req.mode === 'navigate' || url.pathname.endsWith('.html')) {
     event.respondWith(
       fetch(req).then(function (res) {
         if (res && res.ok) {
@@ -61,7 +81,7 @@ self.addEventListener('fetch', function (event) {
     return;
   }
 
-  // Cache-first for fonts and icons
+  // Cache-first for fonts, icons, and book illustrations (.webp)
   event.respondWith(
     caches.match(req).then(function (cached) {
       if (cached) return cached;
