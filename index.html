@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>شکزی | علم، تفکر نقادانه و نقد خرافات</title>
-  <meta name="theme-color" content="#2563EB" id="metaThemeColor">
+  <meta name="theme-color" content="#B91C1C" id="metaThemeColor">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -12,54 +12,63 @@
   <link rel="manifest" href="manifest.json">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
   <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <style>
     :root {
-      --bg-page: #F4F6FA;
+      --font-fa: 'IRANSansX', 'Plus Jakarta Sans', Tahoma, system-ui, -apple-system, sans-serif;
+      --font-en: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+      /* Ink Light Ramp */
+      --bg-page: #F5F7FA;
       --bg-surface: #FFFFFF;
-      --bg-header: rgba(255, 255, 255, 0.88);
-      --bg-subtle: #EEF2F8;
-      --bg-accent-soft: #EEF2FF;
-      --bg-amber-soft: #F3E8FF;
+      --bg-subtle: #ECEFF4;
+      --bg-accent-soft: #EFF4FF;
+      --bg-amber-soft: #F3F4F6;
       --bg-steelman: #F1F5F9;
-      --text-primary: #0B1120;
-      --text-secondary: #334155;
-      --text-muted: #64748B;
-      --border-color: #E2E8F0;
-      --accent-teal: #2563EB;
-      --accent-teal-hover: #1D4ED8;
-      --accent-amber: #475569;
-      --accent-indigo: #4F46E5;
-      --accent-rose: #E11D48;
-      --accent-ring: rgba(37, 99, 235, 0.18);
-      --accent-badge-border: rgba(37, 99, 235, 0.22);
-      --accent-hl: rgba(37, 99, 235, 0.18);
-      --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.04), 0 4px 14px rgba(15, 23, 42, 0.03);
-      --shadow-card-hover: 0 10px 28px rgba(37, 99, 235, 0.12);
+      --text-primary: #111827;
+      --text-secondary: #4B5565;
+      --text-muted: #6B7487;
+      --border-color: rgba(17, 24, 39, 0.08);
+      --border-strong: rgba(17, 24, 39, 0.14);
+      --accent-teal: #1D4ED8;
+      --accent-teal-hover: #1E40AF;
+      --accent-amber: #4B5565;
+      --accent-indigo: #1D4ED8;
+      --accent-rose: #DC2626;
+      --accent-ring: rgba(29, 78, 216, 0.22);
+      --accent-badge-border: rgba(29, 78, 216, 0.18);
+      --accent-hl: rgba(29, 78, 216, 0.14);
+      --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.04);
+      --shadow-card-hover: 0 4px 12px rgba(0, 0, 0, 0.06);
     }
 
     [data-theme="dark"] {
-      --bg-page: #090D16;
-      --bg-surface: #111827;
-      --bg-header: rgba(17, 24, 39, 0.88);
-      --bg-subtle: #1A2336;
-      --bg-accent-soft: #172554;
-      --bg-amber-soft: #2E1065;
-      --bg-steelman: #1E293B;
-      --text-primary: #F8FAFC;
-      --text-secondary: #CBD5E1;
-      --text-muted: #94A3B8;
-      --border-color: #1F2B42;
+      /* Ink Dark Ramp */
+      --bg-page: #0B0D14;
+      --bg-surface: #11141C;
+      --bg-subtle: #1A1E28;
+      --bg-accent-soft: rgba(96, 165, 250, 0.12);
+      --bg-amber-soft: #1A1E28;
+      --bg-steelman: #161A24;
+      --text-primary: #EEF0F5;
+      --text-secondary: #A3A9B8;
+      --text-muted: #7A8296;
+      --border-color: rgba(238, 240, 245, 0.08);
+      --border-strong: rgba(238, 240, 245, 0.15);
       --accent-teal: #60A5FA;
       --accent-teal-hover: #93C5FD;
-      --accent-amber: #94A3B8;
-      --accent-indigo: #818CF8;
-      --accent-rose: #FB7185;
-      --accent-ring: rgba(96, 165, 250, 0.24);
-      --accent-badge-border: rgba(96, 165, 250, 0.28);
-      --accent-hl: rgba(96, 165, 250, 0.25);
-      --shadow-card: 0 2px 14px rgba(0, 0, 0, 0.35);
-      --shadow-card-hover: 0 12px 30px rgba(59, 130, 246, 0.18);
+      --accent-amber: #A3A9B8;
+      --accent-indigo: #60A5FA;
+      --accent-rose: #E5484D;
+      --accent-ring: rgba(96, 165, 250, 0.28);
+      --accent-badge-border: rgba(96, 165, 250, 0.22);
+      --accent-hl: rgba(96, 165, 250, 0.22);
+      --shadow-card: none;
+      --shadow-card-hover: none;
     }
 
     * {
@@ -67,23 +76,25 @@
     }
 
     body {
-      font-family: 'IRANSansX', 'Tahoma', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-fa);
       background-color: var(--bg-page);
       color: var(--text-primary);
       font-size: 15.5px;
-      line-height: 1.85;
+      line-height: 1.8;
+      letter-spacing: 0;
       margin: 0;
       padding: 0;
       overflow-x: hidden;
-      transition: background-color 0.2s ease, color 0.2s ease;
+      transition: background-color 160ms var(--ease-out), color 160ms var(--ease-out);
     }
 
-    .site-header {
-      background-color: var(--bg-header);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-top: 3px solid var(--accent-teal);
-      border-bottom: 1px solid var(--border-color);
+    [dir="ltr"], .font-en {
+      font-family: var(--font-en);
+      unicode-bidi: isolate;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
     }
 
     @font-face {
@@ -92,6 +103,7 @@
       font-weight: 400;
       font-style: normal;
       font-display: swap;
+      unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200D;
     }
     @font-face {
       font-family: 'IRANSansX';
@@ -99,6 +111,7 @@
       font-weight: 500;
       font-style: normal;
       font-display: swap;
+      unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200D;
     }
     @font-face {
       font-family: 'IRANSansX';
@@ -106,6 +119,7 @@
       font-weight: 600;
       font-style: normal;
       font-display: swap;
+      unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200D;
     }
     @font-face {
       font-family: 'IRANSansX';
@@ -113,6 +127,7 @@
       font-weight: 700;
       font-style: normal;
       font-display: swap;
+      unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200D;
     }
     @font-face {
       font-family: 'IRANSansX';
@@ -120,6 +135,7 @@
       font-weight: 800;
       font-style: normal;
       font-display: swap;
+      unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200D;
     }
 
     @font-face {
@@ -130,10 +146,15 @@
       font-display: swap;
     }
 
+    .site-header {
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border-color);
+    }
+
     .brand-logo-mask {
       display: inline-block;
-      width: 38px;
-      height: 30px;
+      width: 36px;
+      height: 28px;
       background-color: var(--text-primary);
       -webkit-mask-image: url('assets/shakzi_logo.png');
       mask-image: url('assets/shakzi_logo.png');
@@ -144,7 +165,7 @@
       -webkit-mask-position: center;
       mask-position: center;
       flex-shrink: 0;
-      transition: background-color 0.2s ease;
+      transition: background-color 160ms var(--ease-out);
     }
 
     .brand-wordmark {
@@ -152,17 +173,18 @@
       font-weight: 700;
       font-size: 1.6rem;
       line-height: 1;
+      letter-spacing: 0;
       color: var(--text-primary);
       display: inline-flex;
       align-items: center;
       transform: translateY(3px);
-      transition: color 0.2s ease;
+      transition: color 160ms var(--ease-out);
     }
 
     @media (min-width: 640px) {
       .brand-logo-mask {
-        width: 42px;
-        height: 33px;
+        width: 40px;
+        height: 32px;
       }
       .brand-wordmark {
         font-size: 1.8rem;
@@ -170,17 +192,45 @@
       }
     }
 
+    /* Quiet Editorial Top Navigation Tabs */
+    .nav-tab {
+      position: relative;
+      color: var(--text-muted);
+      font-weight: 500;
+      padding: 8px 12px;
+      border-bottom: 2px solid transparent;
+      margin-bottom: -1px;
+      transition: color 150ms var(--ease-out), border-color 150ms var(--ease-out);
+    }
+
+    .nav-tab:hover {
+      color: var(--text-primary);
+    }
+
+    .nav-tab.active {
+      color: var(--text-primary);
+      font-weight: 600;
+      border-bottom-color: var(--accent-teal);
+    }
+
+    .nav-tab:focus-visible,
+    .pill-btn:focus-visible,
+    .btn-primary:focus-visible,
+    .topic-row:focus-visible {
+      outline: 2px solid var(--accent-teal);
+      outline-offset: -2px;
+    }
+
     .surface-card {
       background-color: var(--bg-surface);
       border: 1px solid var(--border-color);
       box-shadow: var(--shadow-card);
-      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+      transition: border-color 160ms var(--ease-out), box-shadow 160ms var(--ease-out);
     }
 
     .entry-card:hover {
-      transform: translateY(-2px);
+      border-color: var(--border-strong);
       box-shadow: var(--shadow-card-hover);
-      border-color: var(--accent-teal);
     }
 
     .subtle-box {
@@ -191,25 +241,26 @@
     .steelman-box {
       background-color: var(--bg-steelman);
       border: 1px solid var(--border-color);
-      border-right: 4px solid var(--accent-amber);
+      border-inline-start: 3px solid var(--accent-amber);
     }
 
     .rebuttal-box {
       background-color: var(--bg-accent-soft);
       border: 1px solid var(--border-color);
-      border-right: 4px solid var(--accent-teal);
+      border-inline-start: 3px solid var(--accent-teal);
     }
 
     .form-input {
-      background-color: var(--bg-surface);
+      background-color: var(--bg-page);
       color: var(--text-primary);
       border: 1px solid var(--border-color);
       font-size: 16px;
-      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+      transition: border-color 150ms var(--ease-out), background-color 150ms var(--ease-out), box-shadow 150ms var(--ease-out);
     }
 
     .form-input:focus {
       outline: none;
+      background-color: var(--bg-surface);
       border-color: var(--accent-teal);
       box-shadow: 0 0 0 3px var(--accent-ring);
     }
@@ -218,75 +269,152 @@
       background-color: var(--bg-surface);
       color: var(--text-secondary);
       border: 1px solid var(--border-color);
-      transition: all 0.15s ease;
+      transition: background-color 150ms var(--ease-out), border-color 150ms var(--ease-out), color 150ms var(--ease-out), transform 120ms var(--ease-out);
     }
 
     .pill-btn:hover {
-      border-color: var(--accent-teal);
+      background-color: var(--bg-subtle);
+      border-color: var(--border-strong);
       color: var(--text-primary);
+    }
+
+    .pill-btn:active {
+      transform: scale(0.98);
     }
 
     .pill-btn.active {
       background-color: var(--accent-teal);
       color: #FFFFFF;
       border-color: var(--accent-teal);
-      box-shadow: 0 2px 10px var(--accent-ring);
     }
 
     [data-theme="dark"] .pill-btn.active {
-      color: #090D16;
-      font-weight: 700;
+      color: #0B0D14;
+      font-weight: 600;
     }
 
     .btn-primary {
       background-color: var(--accent-teal);
       color: #FFFFFF;
-      transition: background-color 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
+      transition: background-color 150ms var(--ease-out), transform 120ms var(--ease-out);
     }
 
     .btn-primary:hover {
       background-color: var(--accent-teal-hover);
-      box-shadow: 0 4px 12px var(--accent-ring);
+    }
+
+    .btn-primary:active {
+      transform: scale(0.98);
     }
 
     [data-theme="dark"] .btn-primary {
-      color: #090D16;
-      font-weight: 700;
+      color: #0B0D14;
+      font-weight: 600;
     }
 
-    .brand-logo-img {
-      transition: filter 0.2s ease;
+    .topic-row {
+      transition: background-color 140ms var(--ease-out);
     }
 
-    [data-theme="dark"] .brand-logo-img {
-      filter: invert(1) brightness(1.12);
+    .topic-row:hover {
+      background-color: var(--bg-subtle);
+    }
+
+    .topic-row:hover .topic-row-index {
+      color: var(--accent-teal);
+    }
+
+    .chapter-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-inline-start: 3px solid transparent;
+      box-shadow: var(--shadow-card);
+      transition: border-color 160ms var(--ease-out), box-shadow 160ms var(--ease-out);
+    }
+
+    .chapter-card.is-open {
+      border-inline-start-color: var(--accent-teal);
+      border-color: var(--border-strong);
+    }
+
+    .chapter-header-btn {
+      transition: background-color 140ms var(--ease-out);
+    }
+
+    .chapter-header-btn:hover {
+      background-color: var(--bg-subtle);
+    }
+
+    .chapter-header-btn:focus-visible {
+      outline: 2px solid var(--accent-teal);
+      outline-offset: -2px;
+    }
+
+    .chapter-badge {
+      background-color: var(--bg-subtle);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-color);
+      transition: background-color 160ms var(--ease-out), color 160ms var(--ease-out), border-color 160ms var(--ease-out);
+    }
+
+    .chapter-card.is-open .chapter-badge {
+      background-color: var(--bg-accent-soft);
+      color: var(--accent-teal);
+      border-color: var(--accent-badge-border);
+    }
+
+    .chapter-chevron {
+      transition: transform 180ms var(--ease-out), color 160ms var(--ease-out);
+    }
+
+    .chapter-card.is-open .chapter-chevron {
+      transform: rotate(180deg);
+      color: var(--accent-teal);
+    }
+
+    .chapter-items-wrap {
+      background-color: var(--bg-page);
+      border-top: 1px solid var(--border-color);
+    }
+
+    .continue-bar {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-inline-start: 3px solid var(--accent-teal);
+      box-shadow: var(--shadow-card);
+      transition: border-color 150ms var(--ease-out), background-color 150ms var(--ease-out);
+    }
+
+    .continue-bar:hover {
+      border-color: var(--border-strong);
+      border-inline-start-color: var(--accent-teal);
     }
 
     .badge-strength {
-      background-color: var(--bg-accent-soft);
-      color: var(--accent-teal);
-      border: 1px solid var(--accent-badge-border);
+      background-color: var(--bg-subtle);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-color);
     }
 
     .modal-backdrop {
-      background-color: rgba(9, 13, 22, 0.65);
+      background-color: rgba(11, 13, 20, 0.6);
       backdrop-filter: blur(4px);
     }
 
     .toast-enter {
-      animation: toastSlide 0.22s ease-out forwards;
+      animation: toastSlide 180ms var(--ease-out) forwards;
     }
 
     @keyframes toastSlide {
-      from { opacity: 0; transform: translateY(12px); }
+      from { opacity: 0; transform: translateY(8px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
     #readingProgressWrap {
       position: sticky;
-      top: 112px;
+      top: 97px;
       z-index: 29;
-      height: 3px;
+      height: 2px;
       width: 100%;
       background: transparent;
     }
@@ -295,12 +423,12 @@
       height: 100%;
       width: 0%;
       background-color: var(--accent-teal);
-      transition: width 0.08s linear;
+      transition: width 80ms linear;
     }
 
     .reader-prose {
       font-size: var(--reader-font-size, 16px);
-      line-height: 1.9;
+      line-height: 1.85;
     }
 
     mark.search-hl {
@@ -308,7 +436,7 @@
       color: inherit;
       padding: 0 3px;
       border-radius: 4px;
-      font-weight: 700;
+      font-weight: 600;
     }
   </style>
 </head>
@@ -318,27 +446,27 @@
   <header class="site-header sticky top-0 z-30">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <!-- Top Bar: Brand + Theme Toggle -->
-      <div class="h-14 flex items-center justify-between gap-3">
-        <button id="brandHomeBtn" type="button" class="flex items-center gap-3 text-right focus:outline-none">
-          <span class="inline-flex items-center gap-2.5">
+      <div class="h-14 flex items-center justify-between gap-4">
+        <button id="brandHomeBtn" type="button" class="flex items-center gap-3 text-start focus:outline-none">
+          <span class="inline-flex items-center gap-2">
             <span class="brand-logo-mask" role="img" aria-label="لوگوی شکزی"></span>
             <span class="brand-wordmark">شکزی</span>
           </span>
-          <span class="hidden sm:inline-block h-5 w-px" style="background-color: var(--border-color);" aria-hidden="true"></span>
-          <span class="text-xs font-medium hidden sm:inline" style="color: var(--text-muted);">علم، تفکر نقادانه و نقد خرافات</span>
+          <span class="hidden sm:inline-block h-4 w-px" style="background-color: var(--border-color);" aria-hidden="true"></span>
+          <span class="text-[13px] font-normal hidden sm:inline" style="color: var(--text-muted);">علم، تفکر نقادانه و نقد خرافات</span>
         </button>
 
         <div class="flex items-center gap-2">
-        <button id="installAppBtn" type="button" class="pill-btn hidden px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-semibold items-center gap-1.5" title="نصب شکزی روی صفحه‌ی اصلی">
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <button id="installAppBtn" type="button" class="pill-btn hidden px-3 py-2 rounded-lg text-[13px] font-medium items-center gap-2" title="نصب شکزی روی صفحه‌ی اصلی">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
             <polyline points="7 10 12 15 17 10"></polyline>
             <line x1="12" y1="15" x2="12" y2="3"></line>
           </svg>
           <span>نصب اپ</span>
         </button>
-        <button id="themeToggleBtn" type="button" class="pill-btn p-2 rounded-xl" aria-label="تغییر تم روشن و تاریک" title="تغییر تم">
-          <svg id="iconSun" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <button id="themeToggleBtn" type="button" class="pill-btn w-9 h-9 rounded-lg flex items-center justify-center" aria-label="تغییر تم روشن و تاریک" title="تغییر تم">
+          <svg id="iconSun" class="w-4 h-4 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="5"></circle>
             <line x1="12" y1="1" x2="12" y2="3"></line>
             <line x1="12" y1="21" x2="12" y2="23"></line>
@@ -349,17 +477,17 @@
             <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
             <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
           </svg>
-          <svg id="iconMoon" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg id="iconMoon" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
           </svg>
         </button>
         </div>
       </div>
 
-      <!-- Second Row: 3 Main Tabs (RTL: دانشنامه -> مقالات -> کتابخانه) -->
-      <nav class="flex items-center gap-1.5 sm:gap-2 pb-2.5 pt-1.5 border-t overflow-x-auto" style="border-color: var(--border-color);" aria-label="صفحات اصلی">
-        <button id="navTopicsBtn" type="button" class="pill-btn active px-3 sm:px-4 py-1.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-1.5 shrink-0">
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <!-- Quiet Editorial Navigation -->
+      <nav class="flex items-center gap-2 border-t overflow-x-auto" style="border-color: var(--border-color);" aria-label="صفحات اصلی">
+        <button id="navTopicsBtn" type="button" class="nav-tab active text-sm flex items-center gap-2 shrink-0">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
             <line x1="8" y1="6" x2="21" y2="6"></line>
             <line x1="8" y1="12" x2="21" y2="12"></line>
             <line x1="8" y1="18" x2="21" y2="18"></line>
@@ -369,9 +497,17 @@
           </svg>
           <span>دانشنامه</span>
         </button>
-        <button id="navArchiveBtn" type="button" class="pill-btn px-3 sm:px-4 py-1.5 rounded-xl text-xs sm:text-sm font-semibold shrink-0">مقالات</button>
-        <button id="navLibraryBtn" type="button" class="pill-btn px-3 sm:px-4 py-1.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-1.5 shrink-0">
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <button id="navArchiveBtn" type="button" class="nav-tab text-sm flex items-center gap-2 shrink-0">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+          </svg>
+          <span>مقالات</span>
+        </button>
+        <button id="navLibraryBtn" type="button" class="nav-tab text-sm flex items-center gap-2 shrink-0">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
             <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
             <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
           </svg>
@@ -389,6 +525,31 @@
   <!-- Main Container -->
   <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
 
+    <!-- CONTINUE READING BAR -->
+    <div id="continueReadingBar" class="hidden max-w-4xl mx-auto mb-4">
+      <div class="continue-bar rounded-xl px-4 py-3 flex items-center justify-between gap-3">
+        <button id="continueReadingBtn" type="button" class="flex-1 flex items-center gap-3 text-start min-w-0 focus:outline-none">
+          <svg class="w-4 h-4 shrink-0" style="color: var(--accent-teal);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <div class="min-w-0 flex-1">
+            <div id="continueReadingMeta" class="text-[13px] truncate" style="color: var(--text-muted);">ادامه‌ی مطالعه</div>
+            <div id="continueReadingTitle" class="text-sm sm:text-[15px] font-medium truncate mt-0.5" style="color: var(--text-primary);"></div>
+          </div>
+          <span class="hidden sm:inline text-[13px] font-medium shrink-0" style="color: var(--accent-teal);">ادامه</span>
+          <svg class="w-4 h-4 shrink-0" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <button id="dismissContinueBtn" type="button" class="p-1.5 rounded-lg shrink-0 hover:opacity-80" style="color: var(--text-muted);" aria-label="بستن یادآور مطالعه‌ی اخیر" title="بستن">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
     <!-- CATALOG VIEW -->
     <section id="catalogView" class="hidden">
       <!-- 4 Pillars Navigation -->
@@ -397,17 +558,17 @@
       </div>
 
       <!-- Search & Filter Bar -->
-      <div class="surface-card rounded-2xl p-4 mb-6 flex flex-col md:flex-row gap-3 items-stretch md:items-center">
+      <div class="surface-card rounded-xl p-4 mb-6 flex flex-col md:flex-row gap-3 items-stretch md:items-center">
         <div class="relative flex-1">
-          <svg class="w-5 h-5 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <svg class="w-4 h-4 absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
             <circle cx="11" cy="11" r="8"></circle>
             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
           </svg>
-          <input id="searchInput" type="search" placeholder="جستجو در عنوان مقالات، کلیدواژه یا منبع..." class="form-input w-full rounded-xl pr-11 pl-4 py-2.5">
+          <input id="searchInput" type="search" placeholder="جستجو در مقالات" class="form-input w-full rounded-lg ps-10 pe-4 py-2">
         </div>
 
         <div class="flex flex-wrap items-center gap-2">
-          <select id="disciplineFilter" class="form-input rounded-xl px-3 py-2.5 text-sm font-medium" aria-label="فیلتر حوزه موضوعی">
+          <select id="disciplineFilter" class="form-input rounded-lg px-3 py-2 text-sm font-normal" aria-label="فیلتر حوزه موضوعی">
             <option value="all">همه‌ی حوزه‌ها</option>
             <option value="علم و روش علمی">علم و روش علمی</option>
             <option value="تفکر نقادانه">تفکر نقادانه</option>
@@ -416,7 +577,7 @@
           </select>
 
           <button id="bookmarkFilterBtn" type="button" class="pill-btn px-3.5 py-2.5 rounded-xl text-sm font-medium flex items-center gap-1.5">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
               <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
             </svg>
             <span>نشان‌شده‌ها</span>
@@ -436,13 +597,13 @@
       </div>
 
       <!-- Empty State -->
-      <div id="emptyState" class="hidden surface-card rounded-2xl p-10 text-center">
-        <svg class="w-12 h-12 mx-auto mb-3" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+      <div id="emptyState" class="hidden surface-card rounded-xl p-10 text-center">
+        <svg class="w-12 h-12 mx-auto mb-3" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
           <circle cx="11" cy="11" r="8"></circle>
           <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
         <h3 id="emptyStateTitle" class="text-lg font-bold mb-1">هنوز مقاله‌ای منتشر نشده است</h3>
-        <p id="emptyStateDesc" class="text-sm mb-4" style="color: var(--text-secondary);">مقالات حوزه‌ی علم، تفکر نقادانه و نقد خرافات به‌زودی در این بخش قرار می‌گیرند.</p>
+        <p id="emptyStateDesc" class="text-sm mb-4" style="color: var(--text-secondary);">مقالات حوزه‌ی علم، تفکر نقادانه و نقد خرافات به‌زودی در این بخش قرار می‌گیرند</p>
         <button id="emptyResetBtn" type="button" class="btn-primary px-4 py-2 rounded-xl text-sm font-semibold hidden">نمایش همه‌ی مقالات</button>
       </div>
     </section>
@@ -451,7 +612,7 @@
     <article id="readerView" class="hidden max-w-4xl mx-auto">
       <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
         <button id="backToCatalogBtn" type="button" class="pill-btn px-4 py-2 rounded-xl text-sm font-semibold flex items-center gap-2">
-          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
             <line x1="5" y1="12" x2="19" y2="12"></line>
             <polyline points="12 5 19 12 12 19"></polyline>
           </svg>
@@ -465,13 +626,13 @@
             <button id="fontIncBtn" type="button" class="px-2 py-1 rounded-lg text-sm font-bold hover:opacity-80" title="بزرگ‌تر کردن قلم">آ+</button>
           </div>
           <button id="readerBookmarkBtn" type="button" class="pill-btn px-3.5 py-2 rounded-xl text-sm font-medium flex items-center gap-1.5">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
               <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
             </svg>
             <span id="readerBookmarkLabel">نشان کردن</span>
           </button>
           <button id="readerDownloadMdBtn" type="button" class="btn-primary px-3.5 py-2 rounded-xl text-sm font-semibold flex items-center gap-1.5">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
               <polyline points="7 10 12 15 17 10"></polyline>
               <line x1="12" y1="15" x2="12" y2="3"></line>
@@ -481,29 +642,29 @@
         </div>
       </div>
 
-      <div id="readerContent" class="surface-card reader-prose rounded-2xl p-5 sm:p-8 space-y-6">
+      <div id="readerContent" class="surface-card reader-prose rounded-xl p-5 sm:p-8 space-y-6">
         <!-- Rendered dynamically -->
       </div>
     </article>
 
     <!-- LIBRARY VIEW -->
     <section id="libraryView" class="hidden max-w-5xl mx-auto space-y-4">
-      <div class="surface-card rounded-2xl p-4 sm:p-5">
+      <div class="surface-card rounded-xl p-4 sm:p-5">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
           <h1 class="text-lg sm:text-xl font-extrabold" style="color: var(--text-primary);">کتابخانه</h1>
           <span id="libraryCountLabel" class="text-xs font-semibold" style="color: var(--text-muted);"></span>
         </div>
 
-        <div class="flex flex-col sm:flex-row gap-2.5">
+        <div class="flex flex-col sm:flex-row gap-3">
           <div class="relative flex-1">
-            <svg class="w-5 h-5 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <svg class="w-4 h-4 absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
               <circle cx="11" cy="11" r="8"></circle>
               <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
             </svg>
-            <input id="librarySearchInput" type="search" placeholder="جستجو در نام کتاب، نویسنده یا موضوع..." class="form-input w-full rounded-xl pr-11 pl-4 py-2">
+            <input id="librarySearchInput" type="search" placeholder="جستجو در کتابخانه" class="form-input w-full rounded-lg ps-10 pe-4 py-2">
           </div>
 
-          <select id="libraryCatFilter" class="form-input rounded-xl px-3.5 py-2 text-sm font-medium" aria-label="فیلتر دسته‌بندی کتابخانه">
+          <select id="libraryCatFilter" class="form-input rounded-lg px-3 py-2 text-sm font-normal" aria-label="فیلتر دسته‌بندی کتابخانه">
             <option value="all">همه‌ی موضوعات</option>
             <option value="علم و روش علمی">علم و روش علمی</option>
             <option value="تفکر نقادانه">تفکر نقادانه</option>
@@ -523,7 +684,7 @@
     <section id="topicsView" class="max-w-4xl mx-auto space-y-4">
       <!-- List Mode -->
       <div id="topicsListWrap" class="space-y-4">
-        <div class="surface-card rounded-2xl p-4 sm:p-5 space-y-3">
+        <div class="surface-card rounded-xl p-4 sm:p-5 space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <!-- Sub-tabs -->
             <div id="topicSubTabs" class="flex flex-wrap gap-2" role="tablist" aria-label="بخش‌های دانشنامه"></div>
@@ -531,15 +692,15 @@
           </div>
 
           <!-- Search & Optional Chapter Filter -->
-          <div class="flex flex-col sm:flex-row gap-2.5">
+          <div class="flex flex-col sm:flex-row gap-3">
             <div class="relative flex-1">
-              <svg class="w-5 h-5 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <svg class="w-4 h-4 absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
                 <circle cx="11" cy="11" r="8"></circle>
                 <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
               </svg>
-              <input id="topicsSearchInput" type="search" placeholder="جستجو در عنوان یا متن مغالطات و تکامل..." class="form-input w-full rounded-xl pr-11 pl-4 py-2">
+              <input id="topicsSearchInput" type="search" placeholder="جستجو در دانشنامه" class="form-input w-full rounded-lg ps-10 pe-4 py-2">
             </div>
-            <select id="evoChapterFilter" class="hidden form-input rounded-xl px-3 py-2 text-sm font-medium" aria-label="فیلتر فصل‌های تکامل">
+            <select id="evoChapterFilter" class="hidden form-input rounded-lg px-3 py-2 text-sm font-normal" aria-label="فیلتر فصل‌های تکامل">
               <option value="all">همه‌ی ۱۰ فصل (۱۰۰ قسمت)</option>
               <option value="1">فصل ۱: پیش از داروین و تولد یک انقلاب</option>
               <option value="2">فصل ۲: الفبای ژنتیک برای غیرزیست‌شناسان</option>
@@ -556,14 +717,14 @@
         </div>
 
         <!-- Clean Row-by-Row List -->
-        <div id="topicsRowsList" class="surface-card rounded-2xl divide-y overflow-hidden" style="border-color: var(--border-color);"></div>
+        <div id="topicsRowsList" class="surface-card rounded-xl divide-y overflow-hidden" style="border-color: var(--border-color);"></div>
       </div>
 
       <!-- Full Topic Reader Mode -->
       <div id="topicReaderWrap" class="hidden space-y-4">
         <div class="flex items-center justify-between gap-2">
           <button id="backToTopicsBtn" type="button" class="pill-btn px-4 py-2 rounded-xl text-sm font-semibold flex items-center gap-2">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
               <line x1="5" y1="12" x2="19" y2="12"></line>
               <polyline points="12 5 19 12 12 19"></polyline>
             </svg>
@@ -571,7 +732,7 @@
           </button>
 
           <button id="topicDownloadMdBtn" type="button" class="btn-primary px-3.5 py-2 rounded-xl text-sm font-semibold flex items-center gap-1.5">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
               <polyline points="7 10 12 15 17 10"></polyline>
               <line x1="12" y1="15" x2="12" y2="3"></line>
@@ -580,15 +741,15 @@
           </button>
         </div>
 
-        <div id="topicReaderContent" class="surface-card reader-prose rounded-2xl p-5 sm:p-8 space-y-5"></div>
+        <div id="topicReaderContent" class="surface-card reader-prose rounded-xl p-5 sm:p-8 space-y-5"></div>
         <div id="topicNavFooter" class="flex items-center justify-between gap-2 pt-1">
           <button id="prevTopicBtn" type="button" class="pill-btn px-3.5 py-2 rounded-xl text-sm font-semibold flex items-center gap-1.5">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
             <span id="prevTopicLabel">مطلب قبلی</span>
           </button>
           <button id="nextTopicBtn" type="button" class="pill-btn px-3.5 py-2 rounded-xl text-sm font-semibold flex items-center gap-1.5">
             <span id="nextTopicLabel">مطلب بعدی</span>
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
           </button>
         </div>
       </div>
@@ -700,6 +861,7 @@
 
       
       const STORAGE_BOOKMARKS = 'shakzi_v1_bookmarks';
+      const STORAGE_LAST_READ = 'shakzi_last_read_v1';
       const STORAGE_THEME = 'shakzi_v1_theme';
       const STORAGE_FONT_SIZE = 'shakzi_v1_font_size';
 
@@ -723,7 +885,8 @@
           tab: 'fallacies',
           chapter: 'all',
           search: '',
-          activeTopicId: null
+          activeTopicId: null,
+          openChapters: {}
         }
       };
 
@@ -823,7 +986,7 @@
         state.theme = theme;
         document.documentElement.setAttribute('data-theme', theme);
         const metaTheme = document.getElementById('metaThemeColor');
-        if (metaTheme) metaTheme.setAttribute('content', state.theme === 'dark' ? '#090D16' : '#2563EB');
+        if (metaTheme) metaTheme.setAttribute('content', state.theme === 'dark' ? '#0B0D14' : '#B91C1C');
         const sun = document.getElementById('iconSun');
         const moon = document.getElementById('iconMoon');
         if (theme === 'dark') {
@@ -965,11 +1128,11 @@
           grid.innerHTML = '';
           if (state.entries.length === 0) {
             emptyTitle.textContent = 'هنوز مقاله‌ای منتشر نشده است';
-            emptyDesc.textContent = 'مقالات حوزه‌ی علم، تفکر نقادانه و نقد خرافات به‌زودی در این بخش قرار می‌گیرند.';
+            emptyDesc.textContent = 'مقالات حوزه‌ی علم، تفکر نقادانه و نقد خرافات به‌زودی در این بخش قرار می‌گیرند';
             emptyResetBtn.classList.add('hidden');
           } else {
             emptyTitle.textContent = 'مقاله‌ای با این فیلترها پیدا نشد';
-            emptyDesc.textContent = 'عبارت جستجو را تغییر بده یا فیلترها را بازنشانی کن.';
+            emptyDesc.textContent = 'عبارت جستجو را تغییر بده یا فیلترها را بازنشانی کن';
             emptyResetBtn.classList.remove('hidden');
           }
           empty.classList.remove('hidden');
@@ -987,7 +1150,7 @@
                   '<span class="text-xs font-semibold px-2.5 py-1 rounded-lg badge-strength">' + escapeHtml(item.discipline) + '</span>' +
                 '</div>' +
                 '<button type="button" data-bm-id="' + escapeHtml(item.id) + '" class="p-1.5 rounded-lg hover:opacity-80 shrink-0" aria-label="نشان کردن" style="color: ' + (isBm ? 'var(--accent-indigo)' : 'var(--text-muted)') + ';">' +
-                  '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="' + (isBm ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="2">' +
+                  '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="' + (isBm ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="1.5">' +
                     '<path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>' +
                   '</svg>' +
                 '</button>' +
@@ -999,14 +1162,14 @@
             '<div class="flex items-center justify-end pt-3 border-t text-xs font-semibold" style="border-color: var(--border-color);">' +
               '<span class="inline-flex items-center gap-1" style="color: var(--accent-teal);">' +
                 '<span>مطالعه کامل</span>' +
-                '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"></polyline></svg>' +
+                '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="15 18 9 12 15 6"></polyline></svg>' +
               '</span>' +
             '</div>' +
           '</div>';
         }).join('');
       }
 
-      function openEntry(id) {
+      function openEntry(id, restoreScrollY) {
         const entry = state.entries.find(function (e) { return e.id === id; });
         if (!entry) return;
         state.activeEntryId = id;
@@ -1028,7 +1191,7 @@
           ? '<ul class="space-y-2">' + entry.sources.map(function (s) {
               if (s.url) {
                 return '<li><a href="' + escapeHtml(s.url) + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-medium hover:underline" style="color: var(--accent-teal);">' +
-                  '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>' +
+                  '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>' +
                   '<span>' + escapeHtml(s.title) + '</span></a></li>';
               }
               return '<li class="text-sm" style="color: var(--text-secondary);">' + escapeHtml(s.title) + '</li>';
@@ -1097,7 +1260,22 @@
           relatedHtml;
 
         updateReadingProgress();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        saveLastRead({
+          type: 'article',
+          id: entry.id,
+          tab: '',
+          chapter: '',
+          sectionLabel: entry.discipline ? ('مقالات · ' + entry.discipline) : 'مقالات',
+          title: entry.title,
+          scrollY: typeof restoreScrollY === 'number' ? restoreScrollY : 0
+        });
+        if (typeof restoreScrollY === 'number' && restoreScrollY > 0) {
+          requestAnimationFrame(function () {
+            window.scrollTo({ top: restoreScrollY, behavior: 'smooth' });
+          });
+        } else {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
       }
 
       function applyFontSize(size) {
@@ -1130,6 +1308,7 @@
         document.getElementById('navArchiveBtn').classList.toggle('active', isArchive);
         document.getElementById('navLibraryBtn').classList.toggle('active', state.view === 'library');
         document.getElementById('navTopicsBtn').classList.toggle('active', state.view === 'topics');
+        renderContinueReading();
       }
 
       function closeReader() {
@@ -1200,9 +1379,9 @@
           const cached = topicDataCache[t.id];
           const count = cached ? cached.length : (typeof t.count === 'number' ? t.count : 0);
           const activeClass = state.topics.tab === t.id ? 'active' : '';
-          return '<button type="button" data-topic-tab="' + t.id + '" class="pill-btn ' + activeClass + ' px-3 py-1.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-1.5">' +
+          return '<button type="button" data-topic-tab="' + t.id + '" class="pill-btn ' + activeClass + ' px-3 py-2 rounded-lg text-[13px] sm:text-sm font-medium flex items-center gap-2">' +
             '<span>' + escapeHtml(t.label) + '</span>' +
-            '<span class="text-xs px-1.5 py-0.5 rounded-md opacity-80" style="background: rgba(128,128,128,0.16);">' + toFaDigits(count) + '</span>' +
+            '<span class="text-[13px] tabular-nums opacity-70">' + toFaDigits(count) + '</span>' +
           '</button>';
         }).join('');
 
@@ -1223,23 +1402,88 @@
 
         const chFilter = document.getElementById('evoChapterFilter');
         const hasChapters = Boolean(CHAPTER_OPTIONS[state.topics.tab]);
-        chFilter.classList.toggle('hidden', !hasChapters);
-        if (hasChapters) {
-          if (chFilter.getAttribute('data-for-tab') !== state.topics.tab) {
-            chFilter.innerHTML = CHAPTER_OPTIONS[state.topics.tab].map(function (opt) {
-              return '<option value="' + escapeHtml(opt.value) + '">' + escapeHtml(opt.label) + '</option>';
-            }).join('');
-            chFilter.setAttribute('data-for-tab', state.topics.tab);
-          }
-          chFilter.value = state.topics.chapter;
-        }
+        // Keep legacy dropdown hidden since chapters are now rendered as interactive accordion cards below
+        chFilter.classList.add('hidden');
 
         const q = state.topics.search.trim().toLowerCase();
-        const filtered = INITIAL_TOPICS.filter(function (item) {
-          if (item.tab !== state.topics.tab) return false;
-          if (hasChapters && state.topics.chapter !== 'all' && String(item.chapter) !== state.topics.chapter) {
-            return false;
-          }
+        const tabItems = INITIAL_TOPICS.filter(function (item) {
+          return item.tab === state.topics.tab;
+        });
+
+        const rowsEl = document.getElementById('topicsRowsList');
+
+        function buildEntryRowHtml(item, idx, showChapterBadge, compactIndent) {
+          const rowNumLabel = item.secCode ? item.secCode : toFaDigits(item.num ? item.num : (idx + 1));
+          const badgeLabel = item.chapter ? ('فصل ' + toFaDigits(item.chapter)) : (TOPIC_TAB_MAP[item.tab] || '');
+          const padClass = compactIndent ? 'ps-5 pe-4 sm:ps-6 sm:pe-5 py-3' : 'px-4 sm:px-5 py-3';
+          return '<button type="button" data-open-topic="' + escapeHtml(item.id) + '" class="topic-row w-full text-start ' + padClass + ' flex items-center justify-between gap-3" style="border-color: var(--border-color);">' +
+            '<div class="flex items-start sm:items-center gap-3 min-w-0">' +
+              '<span class="topic-row-index text-[13px] font-medium tabular-nums w-8 text-center shrink-0 mt-0.5 sm:mt-0" style="color: var(--text-muted);">' + escapeHtml(rowNumLabel) + '</span>' +
+              '<div class="min-w-0">' +
+                '<div class="font-medium text-sm sm:text-[15px] leading-snug truncate" style="color: var(--text-primary);">' + escapeHtml(item.title) + '</div>' +
+                '<div class="text-[13px] leading-relaxed truncate mt-1" style="color: var(--text-muted);">' + escapeHtml(item.shortDesc) + '</div>' +
+              '</div>' +
+            '</div>' +
+            '<div class="flex items-center gap-2 shrink-0">' +
+              (showChapterBadge ? '<span class="hidden sm:inline text-[13px] font-normal px-2 py-1 rounded-md badge-strength">' + escapeHtml(badgeLabel) + '</span>' : '') +
+              '<svg class="w-4 h-4 shrink-0" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>' +
+            '</div>' +
+          '</button>';
+        }
+
+        // Chapter Accordion Cards view for multi-chapter tabs (Evolution & Philosopher's Toolkit) when not searching
+        if (hasChapters && !q) {
+          const groups = [];
+          const groupMap = {};
+          tabItems.forEach(function (item) {
+            const chKey = String(item.chapter || '0');
+            if (!groupMap[chKey]) {
+              const rawTitle = item.chapterTitle || ('فصل ' + toFaDigits(chKey));
+              const cleanTitle = rawTitle.replace(/^فصل\s+[۰-۹0-9]+\s*[:：\-–]\s*/, '');
+              groupMap[chKey] = {
+                chapter: chKey,
+                title: cleanTitle,
+                items: []
+              };
+              groups.push(groupMap[chKey]);
+            }
+            groupMap[chKey].items.push(item);
+          });
+
+          const unitLabel = state.topics.tab === 'evolution' ? 'قسمت' : 'بخش';
+          document.getElementById('topicsCountLabel').textContent =
+            toFaDigits(groups.length) + ' فصل · ' + toFaDigits(tabItems.length) + ' ' + unitLabel;
+
+          rowsEl.className = 'space-y-3';
+          rowsEl.style.borderColor = '';
+
+          rowsEl.innerHTML = groups.map(function (g) {
+            const stateKey = state.topics.tab + ':' + g.chapter;
+            const isOpen = Boolean(state.topics.openChapters && state.topics.openChapters[stateKey]);
+            const nestedHtml = isOpen
+              ? '<div class="chapter-items-wrap divide-y" style="border-color: var(--border-color);">' +
+                  g.items.map(function (it, i) { return buildEntryRowHtml(it, i, false, true); }).join('') +
+                '</div>'
+              : '';
+            return '<div class="chapter-card rounded-xl overflow-hidden' + (isOpen ? ' is-open' : '') + '">' +
+              '<button type="button" data-toggle-chapter="' + escapeHtml(g.chapter) + '" aria-expanded="' + (isOpen ? 'true' : 'false') + '" class="chapter-header-btn w-full text-start px-4 sm:px-5 py-4 flex items-center justify-between gap-3">' +
+                '<div class="flex items-start sm:items-center gap-3 min-w-0">' +
+                  '<span class="chapter-badge text-[13px] font-medium tabular-nums px-2.5 py-1 rounded-md shrink-0 mt-0.5 sm:mt-0">فصل ' + toFaDigits(g.chapter) + '</span>' +
+                  '<div class="min-w-0">' +
+                    '<div class="font-semibold text-[15px] sm:text-base leading-snug" style="color: var(--text-primary);">' + escapeHtml(g.title) + '</div>' +
+                    '<div class="text-[13px] tabular-nums mt-0.5" style="color: var(--text-muted);">' + toFaDigits(g.items.length) + ' ' + unitLabel + '</div>' +
+                  '</div>' +
+                '</div>' +
+                '<svg class="chapter-chevron w-4 h-4 shrink-0" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>' +
+              '</button>' +
+              nestedHtml +
+            '</div>';
+          }).join('');
+          return;
+        }
+
+        // Flat list view (Logical Fallacies, or active search results across all chapters)
+        const filtered = tabItems.filter(function (item) {
           if (q) {
             const bodyTxt = item.bodyHtml ? item.bodyHtml : (item.body || '');
             const hay = (item.title + ' ' + (item.enTitle || '') + ' ' + item.shortDesc + ' ' + bodyTxt + ' ' + (item.chapterTitle || '') + ' ' + (TOPIC_TAB_MAP[item.tab] || '')).toLowerCase();
@@ -1249,33 +1493,104 @@
         });
 
         document.getElementById('topicsCountLabel').textContent = toFaDigits(filtered.length) + ' عنوان';
-        const rowsEl = document.getElementById('topicsRowsList');
+        rowsEl.className = 'surface-card rounded-xl divide-y overflow-hidden';
+        rowsEl.style.borderColor = 'var(--border-color)';
 
         if (filtered.length === 0) {
-          rowsEl.innerHTML = '<div class="p-8 text-center text-sm" style="color: var(--text-muted);">موضوعی با این جستجو پیدا نشد.</div>';
+          rowsEl.innerHTML = '<div class="p-8 text-center text-sm" style="color: var(--text-muted);">موضوعی با این جستجو پیدا نشد</div>';
           return;
         }
 
         rowsEl.innerHTML = filtered.map(function (item, idx) {
-          const rowNumLabel = item.secCode ? item.secCode : toFaDigits(item.num ? item.num : (idx + 1));
-          const badgeLabel = item.chapter ? ('فصل ' + toFaDigits(item.chapter)) : (TOPIC_TAB_MAP[item.tab] || '');
-          return '<button type="button" data-open-topic="' + escapeHtml(item.id) + '" class="w-full text-right px-4 sm:px-5 py-3.5 hover:opacity-90 transition flex items-center justify-between gap-3" style="border-color: var(--border-color);">' +
-            '<div class="flex items-start sm:items-center gap-3 min-w-0">' +
-              '<span class="text-xs font-extrabold min-w-[34px] h-7 px-1.5 rounded-lg subtle-box flex items-center justify-center shrink-0 mt-0.5 sm:mt-0" style="color: var(--accent-teal);">' + escapeHtml(rowNumLabel) + '</span>' +
-              '<div class="min-w-0">' +
-                '<div class="font-bold text-sm sm:text-base truncate" style="color: var(--text-primary);">' + escapeHtml(item.title) + '</div>' +
-                '<div class="text-xs sm:text-sm truncate mt-0.5" style="color: var(--text-muted);">' + escapeHtml(item.shortDesc) + '</div>' +
-              '</div>' +
-            '</div>' +
-            '<div class="flex items-center gap-2 shrink-0">' +
-              '<span class="hidden sm:inline text-xs font-semibold px-2.5 py-1 rounded-lg badge-strength">' + escapeHtml(badgeLabel) + '</span>' +
-              '<svg class="w-4 h-4" style="color: var(--accent-teal);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"></polyline></svg>' +
-            '</div>' +
-          '</button>';
+          return buildEntryRowHtml(item, idx, true, false);
         }).join('');
       }
 
-      function openTopicDetail(id) {
+            let lastReadScrollTimer = null;
+
+      function getLastRead() {
+        const data = safeReadStorage(STORAGE_LAST_READ, null);
+        if (!data || !data.id || !data.type) return null;
+        return data;
+      }
+
+      function saveLastRead(payload) {
+        if (!payload || !payload.id) return;
+        safeWriteStorage(STORAGE_LAST_READ, Object.assign({ scrollY: 0, updatedAt: Date.now() }, payload));
+        renderContinueReading();
+      }
+
+      function clearLastRead() {
+        try { localStorage.removeItem(STORAGE_LAST_READ); } catch (e) {}
+        renderContinueReading();
+      }
+
+      function isCurrentlyReading() {
+        return state.view === 'reader' || (state.view === 'topics' && Boolean(state.topics.activeTopicId));
+      }
+
+      function renderContinueReading() {
+        const wrap = document.getElementById('continueReadingBar');
+        if (!wrap) return;
+        const last = getLastRead();
+        if (!last || isCurrentlyReading()) {
+          wrap.classList.add('hidden');
+          return;
+        }
+        const metaEl = document.getElementById('continueReadingMeta');
+        const titleEl = document.getElementById('continueReadingTitle');
+        metaEl.textContent = last.sectionLabel ? ('ادامه‌ی مطالعه · ' + last.sectionLabel) : 'ادامه‌ی مطالعه';
+        titleEl.textContent = last.title || '';
+        wrap.classList.remove('hidden');
+      }
+
+      function trackReadingScroll() {
+        if (!isCurrentlyReading()) return;
+        if (lastReadScrollTimer) return;
+        lastReadScrollTimer = setTimeout(function () {
+          lastReadScrollTimer = null;
+          const last = getLastRead();
+          if (!last) return;
+          last.scrollY = Math.max(0, Math.round(window.scrollY || window.pageYOffset || 0));
+          last.updatedAt = Date.now();
+          safeWriteStorage(STORAGE_LAST_READ, last);
+        }, 350);
+      }
+
+      async function resumeLastRead() {
+        const last = getLastRead();
+        if (!last) return;
+        if (last.type === 'article') {
+          const exists = state.entries.some(function (e) { return e.id === last.id; });
+          if (!exists) {
+            showToast('این مقاله در دسترس نیست');
+            return;
+          }
+          openEntry(last.id, last.scrollY || 0);
+          return;
+        }
+        if (last.type === 'topic') {
+          if (last.tab) {
+            state.topics.tab = last.tab;
+            if (last.chapter) {
+              if (!state.topics.openChapters) state.topics.openChapters = {};
+              state.topics.openChapters[last.tab + ':' + String(last.chapter)] = true;
+            }
+          }
+          openTopicsView();
+          if (typeof ensureTopicTabLoaded === 'function' && last.tab) {
+            await ensureTopicTabLoaded(last.tab);
+          }
+          const exists = INITIAL_TOPICS.some(function (t) { return t.id === last.id; });
+          if (!exists) {
+            showToast('این مطلب پیدا نشد');
+            return;
+          }
+          openTopicDetail(last.id, last.scrollY || 0);
+        }
+      }
+
+      function openTopicDetail(id, restoreScrollY) {
         const item = INITIAL_TOPICS.find(function (t) { return t.id === id; });
         if (!item) return;
         state.topics.activeTopicId = id;
@@ -1285,9 +1600,9 @@
         const badgeText = item.chapterTitle ? item.chapterTitle : (TOPIC_TAB_MAP[item.tab] || '');
         document.getElementById('topicReaderContent').innerHTML =
           '<header class="pb-4 border-b" style="border-color: var(--border-color);">' +
-            '<span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg badge-strength mb-2.5">' + escapeHtml(badgeText) + '</span>' +
-            '<h1 class="text-xl sm:text-2xl font-extrabold leading-snug" style="color: var(--text-primary);">' + (item.secCode ? escapeHtml(item.secCode) + '. ' : (item.num ? toFaDigits(item.num) + '. ' : '')) + escapeHtml(item.title) + '</h1>' +
-            (item.enTitle ? '<div class="text-xs sm:text-sm font-medium mt-1.5" dir="ltr" style="color: var(--text-muted); text-align: right;">' + escapeHtml(item.enTitle) + '</div>' : '') +
+            '<span class="inline-block text-[13px] font-medium px-2 py-1 rounded-md badge-strength mb-3">' + escapeHtml(badgeText) + '</span>' +
+            '<h1 class="text-xl sm:text-2xl font-semibold leading-snug" style="color: var(--text-primary);">' + (item.secCode ? '<span class="tabular-nums" style="color: var(--text-muted);">' + escapeHtml(item.secCode) + '</span> ' : (item.num ? '<span class="tabular-nums" style="color: var(--text-muted);">' + toFaDigits(item.num) + '.</span> ' : '')) + escapeHtml(item.title) + '</h1>' +
+            (item.enTitle ? '<div class="mt-2"><bdi dir="ltr" class="font-en text-sm font-medium" style="color: var(--text-muted);">' + escapeHtml(item.enTitle) + '</bdi></div>' : '') +
           '</header>' +
           '<div style="color: var(--text-secondary);">' + formatTopicBodyHtml(item) + '</div>';
 
@@ -1309,13 +1624,33 @@
         nextBtn.setAttribute('data-nav-topic', nextItem ? nextItem.id : '');
         document.getElementById('nextTopicLabel').textContent = tabMetaNav.nextLabel || 'مطلب بعدی';
 
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        const secParts = [TOPIC_TAB_MAP[item.tab] || 'دانشنامه'];
+        if (item.chapter) secParts.push('فصل ' + toFaDigits(item.chapter));
+        const displayTitle = (item.secCode ? item.secCode + '. ' : (item.num ? toFaDigits(item.num) + '. ' : '')) + item.title;
+        saveLastRead({
+          type: 'topic',
+          id: item.id,
+          tab: item.tab || '',
+          chapter: item.chapter ? String(item.chapter) : '',
+          sectionLabel: secParts.join(' · '),
+          title: displayTitle,
+          scrollY: typeof restoreScrollY === 'number' ? restoreScrollY : 0
+        });
+
+        if (typeof restoreScrollY === 'number' && restoreScrollY > 0) {
+          requestAnimationFrame(function () {
+            window.scrollTo({ top: restoreScrollY, behavior: 'smooth' });
+          });
+        } else {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
       }
 
       function closeTopicDetail() {
         state.topics.activeTopicId = null;
         document.getElementById('topicReaderWrap').classList.add('hidden');
         document.getElementById('topicsListWrap').classList.remove('hidden');
+        renderContinueReading();
       }
 
       function renderLibrary() {
@@ -1335,8 +1670,8 @@
 
         if (filtered.length === 0) {
           const msg = INITIAL_BOOKS.length === 0
-            ? 'هنوز کتابی به کتابخانه اضافه نشده است.'
-            : 'کتابی با این مشخصات پیدا نشد.';
+            ? 'هنوز کتابی به کتابخانه اضافه نشده است'
+            : 'کتابی با این مشخصات پیدا نشد';
           grid.innerHTML = '<div class="md:col-span-2 surface-card rounded-2xl p-10 text-center text-sm" style="color: var(--text-muted);">' + msg + '</div>';
           return;
         }
@@ -1350,13 +1685,13 @@
           const expanderBtn = isLong
             ? '<button type="button" data-toggle-book="' + escapeHtml(b.id) + '" class="mt-2 text-xs font-bold inline-flex items-center gap-1 hover:underline" style="color: var(--accent-teal);">' +
                 '<span>' + (isExpanded ? 'بستن توضیحات' : 'ادامه توضیحات') + '</span>' +
-                '<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="' + (isExpanded ? '18 15 12 9 6 15' : '6 9 12 15 18 9') + '"></polyline></svg>' +
+                '<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="' + (isExpanded ? '18 15 12 9 6 15' : '6 9 12 15 18 9') + '"></polyline></svg>' +
               '</button>'
             : '';
 
           const actionBtn = b.fileUrl
             ? '<a href="' + escapeHtml(b.fileUrl) + '" download class="btn-primary px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5">' +
-                '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>' +
+                '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>' +
                 '<span>دانلود کتاب</span>' +
               '</a>'
             : '<span class="pill-btn px-3 py-1.5 rounded-xl text-xs font-semibold opacity-75">فایل به‌زودی بارگذاری می‌شود</span>';
@@ -1488,6 +1823,9 @@
         });
 
         window.addEventListener('scroll', updateReadingProgress, { passive: true });
+        window.addEventListener('scroll', trackReadingScroll, { passive: true });
+        document.getElementById('continueReadingBtn').addEventListener('click', resumeLastRead);
+        document.getElementById('dismissContinueBtn').addEventListener('click', clearLastRead);
         document.getElementById('fontDecBtn').addEventListener('click', function () { applyFontSize(state.fontSize - 1); });
         document.getElementById('fontIncBtn').addEventListener('click', function () { applyFontSize(state.fontSize + 1); });
 
@@ -1514,6 +1852,15 @@
         });
 
         document.getElementById('topicsRowsList').addEventListener('click', function (e) {
+          const chBtn = e.target.closest('button[data-toggle-chapter]');
+          if (chBtn) {
+            const chId = chBtn.getAttribute('data-toggle-chapter');
+            const key = state.topics.tab + ':' + chId;
+            if (!state.topics.openChapters) state.topics.openChapters = {};
+            state.topics.openChapters[key] = !state.topics.openChapters[key];
+            renderTopics();
+            return;
+          }
           const row = e.target.closest('button[data-open-topic]');
           if (!row) return;
           openTopicDetail(row.getAttribute('data-open-topic'));
