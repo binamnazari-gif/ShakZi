@@ -637,31 +637,49 @@
         <!-- Rendered by JS -->
       </div>
 
-      <!-- Search & Filter Bar -->
-      <div class="surface-card rounded-xl px-3 py-2.5 mb-2.5 flex flex-col md:flex-row gap-2 items-stretch md:items-center">
-        <div class="relative flex-1">
-          <svg class="w-4 h-4 absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-            <circle cx="11" cy="11" r="8"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          </svg>
-          <input id="searchInput" type="search" placeholder="جستجو در مقالات" class="form-input w-full rounded-lg ps-10 pe-4 py-2">
+      <!-- Search & Filter Bar (Collapsible Expander) -->
+      <div class="surface-card rounded-xl px-3.5 py-2 sm:px-4 sm:py-2.5 mb-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <h1 class="text-base sm:text-lg font-bold" style="color: var(--text-primary);">مقالات</h1>
+          <button id="catalogSearchToggle" type="button" aria-expanded="false" aria-controls="catalogSearchPanel"
+            class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-colors"
+            style="background: var(--bg-page); color: var(--text-secondary); border: 1px solid var(--border-subtle);">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <span>جستجو</span>
+            <svg id="catalogSearchChevron" class="w-3.5 h-3.5 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
         </div>
 
-        <div class="flex flex-wrap items-center gap-2">
-          <select id="disciplineFilter" class="form-input rounded-lg px-3 py-2 text-sm font-normal" aria-label="فیلتر حوزه موضوعی">
-            <option value="all">همه‌ی حوزه‌ها</option>
-            <option value="علم و روش علمی">علم و روش علمی</option>
-            <option value="تفکر نقادانه">تفکر نقادانه</option>
-            <option value="نقد خرافات و شبه‌علم">نقد خرافات و شبه‌علم</option>
-            <option value="فلسفه و منطق">فلسفه و منطق</option>
-          </select>
-
-          <button id="bookmarkFilterBtn" type="button" class="pill-btn px-3.5 py-2.5 rounded-xl text-sm font-medium flex items-center gap-1.5">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+        <div id="catalogSearchPanel" class="hidden pt-2.5 mt-2 border-t flex flex-col md:flex-row gap-2 items-stretch md:items-center" style="border-color: var(--border-subtle);">
+          <div class="relative flex-1">
+            <svg class="w-4 h-4 absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
             </svg>
-            <span>نشان‌شده‌ها</span>
-          </button>
+            <input id="searchInput" type="search" placeholder="جستجو در مقالات" class="form-input w-full rounded-lg ps-10 pe-4 py-2 text-sm">
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <select id="disciplineFilter" class="form-input rounded-lg px-3 py-2 text-sm font-normal" aria-label="فیلتر حوزه موضوعی">
+              <option value="all">همه‌ی حوزه‌ها</option>
+              <option value="علم و روش علمی">علم و روش علمی</option>
+              <option value="تفکر نقادانه">تفکر نقادانه</option>
+              <option value="نقد خرافات و شبه‌علم">نقد خرافات و شبه‌علم</option>
+              <option value="فلسفه و منطق">فلسفه و منطق</option>
+            </select>
+
+            <button id="bookmarkFilterBtn" type="button" class="pill-btn px-3.5 py-2 rounded-lg text-sm font-medium flex items-center gap-1.5">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+              </svg>
+              <span>نشان‌شده‌ها</span>
+            </button>
+          </div>
         </div>
       </div>
 
@@ -841,18 +859,34 @@
     <section id="topicsView" class="max-w-4xl mx-auto space-y-2.5">
       <!-- Encyclopedia Home (Collection Cards + Global Search) -->
       <div id="topicsHomeWrap" class="space-y-2.5">
-        <div class="surface-card rounded-xl px-3.5 py-2.5 sm:px-4 sm:py-3 space-y-2">
+        <div class="surface-card rounded-xl px-3.5 py-2 sm:px-4 sm:py-2.5">
           <div class="flex items-center justify-between gap-2">
-            <h1 class="text-base sm:text-lg font-bold" style="color: var(--text-primary);">دانشنامه</h1>
-            <span id="topicsHomeCountLabel" class="text-xs font-medium tabular-nums" style="color: var(--text-muted);"></span>
+            <div class="flex items-center gap-2 min-w-0">
+              <h1 class="text-base sm:text-lg font-bold" style="color: var(--text-primary);">دانشنامه</h1>
+              <span id="topicsHomeCountLabel" class="text-xs font-medium tabular-nums" style="color: var(--text-muted);"></span>
+            </div>
+            <button id="topicsSearchToggle" type="button" aria-expanded="false" aria-controls="topicsSearchPanel"
+              class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-colors"
+              style="background: var(--bg-page); color: var(--text-secondary); border: 1px solid var(--border-subtle);">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <span>جستجو</span>
+              <svg id="topicsSearchChevron" class="w-3.5 h-3.5 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
           </div>
 
-          <div class="relative">
-            <svg class="w-4 h-4 absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-            <input id="topicsGlobalSearchInput" type="search" placeholder="جستجو در مجموعه‌ها یا متن همه‌ی مدخل‌های دانشنامه..." class="form-input w-full rounded-lg ps-10 pe-4 py-2">
+          <div id="topicsSearchPanel" class="hidden pt-2.5 mt-2 border-t" style="border-color: var(--border-subtle);">
+            <div class="relative">
+              <svg class="w-4 h-4 absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input id="topicsGlobalSearchInput" type="search" placeholder="جستجو در مجموعه‌ها یا متن همه‌ی مدخل‌های دانشنامه..." class="form-input w-full rounded-lg ps-10 pe-4 py-2 text-sm">
+            </div>
           </div>
         </div>
 
@@ -2599,6 +2633,27 @@
             if (inp) setTimeout(function () { inp.focus(); }, 60);
           }
         });
+      })();
+
+      (function initMoreSearchExpanders() {
+        function bindExpander(btnId, panelId, chevId, inputId) {
+          var btn = document.getElementById(btnId);
+          var panel = document.getElementById(panelId);
+          var chev = document.getElementById(chevId);
+          if (!btn || !panel) return;
+          btn.addEventListener('click', function () {
+            var isHidden = panel.classList.contains('hidden');
+            panel.classList.toggle('hidden', !isHidden);
+            btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+            if (chev) chev.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+            if (isHidden) {
+              var inp = document.getElementById(inputId);
+              if (inp) setTimeout(function () { inp.focus(); }, 60);
+            }
+          });
+        }
+        bindExpander('topicsSearchToggle', 'topicsSearchPanel', 'topicsSearchChevron', 'topicsGlobalSearchInput');
+        bindExpander('catalogSearchToggle', 'catalogSearchPanel', 'catalogSearchChevron', 'searchInput');
       })();
 </script>
 </body>
