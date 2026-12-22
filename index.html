@@ -603,10 +603,10 @@
   </div>
 
   <!-- Main Container -->
-  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+  <main class="flex-1 max-w-6xl w-full mx-auto px-3 sm:px-6 pt-2 pb-6 sm:pt-3 sm:pb-8">
 
     <!-- CONTINUE READING BAR -->
-    <div id="continueReadingBar" class="hidden max-w-4xl mx-auto mb-4">
+    <div id="continueReadingBar" class="hidden max-w-4xl mx-auto mb-2.5">
       <div class="continue-bar rounded-xl px-4 py-3 flex items-center justify-between gap-3">
         <button id="continueReadingBtn" type="button" class="flex-1 flex items-center gap-3 text-start min-w-0 focus:outline-none">
           <svg class="w-4 h-4 shrink-0" style="color: var(--accent-teal);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -633,12 +633,12 @@
     <!-- CATALOG VIEW -->
     <section id="catalogView" class="hidden">
       <!-- 4 Pillars Navigation -->
-      <div id="pillarTabs" class="flex flex-wrap gap-2 mb-4" role="tablist" aria-label="لایه‌های موضوعی">
+      <div id="pillarTabs" class="flex flex-wrap gap-1.5 mb-2" role="tablist" aria-label="لایه‌های موضوعی">
         <!-- Rendered by JS -->
       </div>
 
       <!-- Search & Filter Bar -->
-      <div class="surface-card rounded-xl p-4 mb-6 flex flex-col md:flex-row gap-3 items-stretch md:items-center">
+      <div class="surface-card rounded-xl px-3 py-2.5 mb-2.5 flex flex-col md:flex-row gap-2 items-stretch md:items-center">
         <div class="relative flex-1">
           <svg class="w-4 h-4 absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
             <circle cx="11" cy="11" r="8"></circle>
@@ -728,30 +728,40 @@
     </article>
 
     <!-- LIBRARY VIEW -->
-    <section id="libraryView" class="hidden max-w-4xl mx-auto space-y-4">
+    <section id="libraryView" class="hidden max-w-4xl mx-auto space-y-2.5">
       <!-- Library List Mode -->
-      <div id="libraryListWrap" class="space-y-4">
-        <div class="surface-card rounded-xl p-4 sm:p-5">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
-            <h1 class="text-lg sm:text-xl font-semibold" style="color: var(--text-primary);">کتابخانه</h1>
-            <span id="libraryCountLabel" class="text-[13px] font-medium tabular-nums" style="color: var(--text-muted);"></span>
+      <div id="libraryListWrap" class="space-y-2.5">
+        <div class="surface-card rounded-xl px-3.5 py-2 sm:px-4 sm:py-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 min-w-0">
+              <h1 class="text-base sm:text-lg font-bold" style="color: var(--text-primary);">کتابخانه</h1>
+              <span id="libraryCountLabel" class="text-xs font-medium tabular-nums" style="color: var(--text-muted);"></span>
+            </div>
+            <button id="librarySearchToggle" type="button" aria-expanded="false" aria-controls="librarySearchPanel"
+              class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-colors"
+              style="background: var(--bg-page); color: var(--text-secondary); border: 1px solid var(--border-subtle);">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <span>جستجو</span>
+              <svg id="librarySearchChevron" class="w-3.5 h-3.5 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
           </div>
 
-          <div class="flex flex-col sm:flex-row gap-3">
+          <div id="librarySearchPanel" class="hidden pt-2.5 mt-2 border-t flex flex-col sm:flex-row gap-2" style="border-color: var(--border-subtle);">
             <div class="relative flex-1">
               <svg class="w-4 h-4 absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
                 <circle cx="11" cy="11" r="8"></circle>
                 <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
               </svg>
-              <input id="librarySearchInput" type="search" placeholder="جستجو در کتابخانه" class="form-input w-full rounded-lg ps-10 pe-4 py-2">
+              <input id="librarySearchInput" type="search" placeholder="جستجو در کتابخانه" class="form-input w-full rounded-lg ps-10 pe-4 py-2 text-sm">
             </div>
 
             <select id="libraryCatFilter" class="form-input rounded-lg px-3 py-2 text-sm font-normal" aria-label="فیلتر دسته‌بندی کتابخانه">
               <option value="all">همه‌ی موضوعات</option>
-              <option value="علم و روش علمی">علم و روش علمی</option>
-              <option value="تفکر نقادانه">تفکر نقادانه</option>
-              <option value="نقد خرافات و شبه‌علم">نقد خرافات و شبه‌علم</option>
-              <option value="فلسفه و منطق">فلسفه و منطق</option>
             </select>
           </div>
         </div>
@@ -828,13 +838,13 @@
 
 
     <!-- TOPICS (ENCYCLOPEDIA) VIEW -->
-    <section id="topicsView" class="max-w-4xl mx-auto space-y-4">
+    <section id="topicsView" class="max-w-4xl mx-auto space-y-2.5">
       <!-- Encyclopedia Home (Collection Cards + Global Search) -->
-      <div id="topicsHomeWrap" class="space-y-4">
-        <div class="surface-card rounded-xl p-4 sm:p-5 space-y-3">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-            <h1 class="text-lg sm:text-xl font-bold" style="color: var(--text-primary);">دانشنامه</h1>
-            <span id="topicsHomeCountLabel" class="text-[13px] font-medium tabular-nums" style="color: var(--text-muted);"></span>
+      <div id="topicsHomeWrap" class="space-y-2.5">
+        <div class="surface-card rounded-xl px-3.5 py-2.5 sm:px-4 sm:py-3 space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <h1 class="text-base sm:text-lg font-bold" style="color: var(--text-primary);">دانشنامه</h1>
+            <span id="topicsHomeCountLabel" class="text-xs font-medium tabular-nums" style="color: var(--text-muted);"></span>
           </div>
 
           <div class="relative">
@@ -2572,6 +2582,24 @@
       openTopicsView();
       loadCoreData();
     })();
-  </script>
+  
+      // Library Search Expander toggle
+      (function initLibrarySearchExpander() {
+        var btn = document.getElementById('librarySearchToggle');
+        var panel = document.getElementById('librarySearchPanel');
+        var chev = document.getElementById('librarySearchChevron');
+        if (!btn || !panel) return;
+        btn.addEventListener('click', function () {
+          var isHidden = panel.classList.contains('hidden');
+          panel.classList.toggle('hidden', !isHidden);
+          btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+          if (chev) chev.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+          if (isHidden) {
+            var inp = document.getElementById('librarySearchInput');
+            if (inp) setTimeout(function () { inp.focus(); }, 60);
+          }
+        });
+      })();
+</script>
 </body>
 </html>
