@@ -996,7 +996,7 @@
       let TOPIC_TABS = [
         { id: 'fallacies', label: 'مغالطات منطقی', author: 'بو بنت', enTitle: 'Logically Fallacious', category: 'منطق و تفکر نقادانه', chaptersLabel: '۲۲۸ مغالطه', description: 'مرجع کامل خطاهای استدلالی و مغالطات رایج در گفت‌وگو، رسانه و تفکر روزمره همراه با تعریف، ساختار منطقی و مثال.', ctaLabel: 'مشاهده‌ی فهرست', file: 'data/fallacies.json', count: 228, prevLabel: 'مغالطه‌ی قبلی', nextLabel: 'مغالطه‌ی بعدی', chapters: [] },
         { id: 'evolution', label: 'پسرعموی شامپانزه (تکامل)', author: 'مجموعه‌ی آموزشی شکزی', enTitle: 'Evolutionary Biology', category: 'زیست‌شناسی تکاملی', chaptersLabel: '۱۰ فصل · ۱۰۰ قسمت', description: 'سفری گام‌به‌گام از تولد نظریه‌ی داروین و الفبای ژنتیک تا فسیل‌ها، گونه‌زایی، تکامل انسان و پاسخ به چالش‌های رایج.', ctaLabel: 'مشاهده‌ی فصل‌ها', file: 'data/evolution.json', count: 100, prevLabel: 'قسمت قبلی', nextLabel: 'قسمت بعدی', chapters: [] },
-        { id: 'toolkit', label: 'جعبه‌ابزار فیلسوف', author: 'جولیان باجینی و پیتر اس. فاسل', enTitle: "The Philosopher's Toolkit", category: 'فلسفه و استدلال', chaptersLabel: '۷ فصل · ۱۱۴ بخش', description: 'مجموعه‌ای کاربردی از ابزارهای پایه‌ی استدلال، تمایزهای مفهومی، آزمایش‌های ذهنی و معیارهای ارزیابی در تفکر نقادانه.', ctaLabel: 'مشاهده‌ی فصل‌ها', file: 'data/toolkit.json', count: 114, prevLabel: 'بخش قبلی', nextLabel: 'بخش بعدی', chapters: [] }
+        { id: 'toolkit', label: 'جعبه‌ابزار فیلسوف', author: 'مجموعه‌ی آموزشی شکزی', enTitle: "The Philosopher's Toolkit", category: 'فلسفه و استدلال', chaptersLabel: '۸ فصل · ۱۳۰ بخش', description: 'مجموعه‌ای جامع، بومی‌سازی‌شده و کاربردی از ابزارهای استدلال، تمایزهای مفهومی، نقد فلسفی و ابزارهای مدرن تفکر نقادانه و علم؛ همراه با مثال‌های ملموس و دام‌های رایج.', ctaLabel: 'مشاهده‌ی فصل‌ها', file: 'data/toolkit.json', count: 130, prevLabel: 'بخش قبلی', nextLabel: 'بخش بعدی', chapters: [] }
       ];
 
       let TOPIC_TAB_MAP = {
@@ -1655,6 +1655,10 @@
           return blocks.map(function (b) {
             const t = b.trim();
             if (!t) return '';
+            if (t.indexOf('<h3>') === 0) {
+              const innerH3 = t.replace(/^<h3>/, '').replace(/<\/h3>$/, '');
+              return '<h3 class="text-base sm:text-lg font-bold mt-6 mb-2.5" style="color: var(--text-primary);">' + innerH3 + '</h3>';
+            }
             if (t.indexOf('<blockquote>') === 0) {
               const inner = t.replace(/^<blockquote>/, '').replace(/<\/blockquote>$/, '');
               return '<blockquote class="subtle-box border-r-4 rounded-xl p-4 my-3" style="border-right-color: var(--accent-teal);">' + inner.replace(/\n/g, '<br>') + '</blockquote>';
