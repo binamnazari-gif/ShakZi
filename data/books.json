@@ -22,5 +22,17 @@
     "dataFile": "data/book_little_history_of_science.json",
     "format": "کتاب دیجیتال · ۴۰ فصل کامل",
     "description": "سفری خواندنی و مرحله‌به‌مرحله در تاریخ علم؛ از سنگ‌نوشته‌های کهن، نجوم باستان و پزشکی بقراط تا فیزیک نیوتن، تکامل داروین، ژنتیک، مه‌بانگ و علم در عصر دیجیتال."
+  },
+  {
+    "id": "book-your-deceptive-mind",
+    "title": "ذهن فریبکار شما",
+    "author": "استیون نوولا",
+    "originalTitle": "Your Deceptive Mind: A Scientific Guide to Critical Thinking Skills",
+    "category": "تفکر نقادانه",
+    "format": "کتاب دیجیتال · ۲۴ گفتار کامل",
+    "chaptersCount": 25,
+    "totalReadTime": "حدود ۴ ساعت مطالعه",
+    "dataFile": "data/book_your_deceptive_mind.json",
+    "description": "راهنمای علمی و کاربردی استیون نوولا برای شناخت سوگیری‌های شناختی، خطاهای حافظه و ادراک، مغالطه‌های منطقی، تئوری‌های توطئه و شبه‌علم؛ در ۲۴ گفتار کامل همراه با واژه‌نامه‌ی اصطلاحات مهم هر گفتار."
   }
 ]
