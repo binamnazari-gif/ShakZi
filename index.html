@@ -511,6 +511,148 @@
     }
 
 
+
+    /* === Shakzi Reusable Book & Article Editorial Design System === */
+    .book-prose h2,
+    .reader-prose h2 {
+      font-size: 1.28em;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-top: 2em;
+      margin-bottom: 0.75em;
+      padding-bottom: 0.35em;
+      border-bottom: 1px solid var(--border-color);
+      line-height: 1.45;
+    }
+
+    .book-prose h4,
+    .reader-prose h4 {
+      font-size: 1.02em;
+      font-weight: 700;
+      color: var(--text-secondary);
+      margin-top: 1.35em;
+      margin-bottom: 0.45em;
+      line-height: 1.5;
+    }
+
+    .book-epigraph {
+      margin: 0 0 1.55rem 0;
+      padding: 1rem 1.2rem 0.95rem 1.1rem;
+      border-inline-start: 3px solid var(--accent-teal);
+      background-color: var(--bg-subtle);
+      border-radius: 0.65rem 0.15rem 0.15rem 0.65rem;
+    }
+
+    .book-epigraph p {
+      margin: 0 0 0.5rem 0 !important;
+      font-size: 0.95em;
+      line-height: 1.95;
+      color: var(--text-primary);
+      text-align: right;
+    }
+
+    .book-epigraph footer,
+    .book-epigraph .epigraph-cite {
+      margin: 0;
+      font-size: 0.83em;
+      line-height: 1.7;
+      color: var(--text-muted);
+      text-align: left;
+    }
+
+    .book-epigraph .epigraph-item + .epigraph-item {
+      margin-top: 0.85rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--border-strong);
+    }
+
+    .book-prose blockquote:not(.book-epigraph),
+    .book-quote {
+      margin: 1.25rem 0;
+      padding: 0.85rem 1.1rem;
+      border-inline-start: 2.5px solid var(--border-strong);
+      background-color: var(--bg-subtle);
+      border-radius: 0.5rem 0.15rem 0.15rem 0.5rem;
+      color: var(--text-secondary);
+      font-size: 0.94em;
+      line-height: 1.9;
+    }
+
+    .book-prose blockquote:not(.book-epigraph) p:last-child,
+    .book-quote p:last-child {
+      margin-bottom: 0;
+    }
+
+    .book-callout,
+    .book-note {
+      margin: 1.25rem 0;
+      padding: 0.9rem 1.1rem;
+      border-inline-start: 3px solid var(--accent-amber);
+      background-color: var(--bg-amber-soft);
+      border-radius: 0.55rem;
+      font-size: 0.92em;
+      line-height: 1.85;
+      color: var(--text-primary);
+    }
+
+    .book-math {
+      direction: ltr;
+      margin: 1.25rem auto;
+      padding: 1rem 1.25rem;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 0.75rem;
+      text-align: center;
+      font-family: 'Times New Roman', Georgia, serif;
+      font-size: 1.15em;
+      line-height: 2;
+      max-width: 360px;
+      color: var(--text-primary);
+    }
+
+    .book-math-inline {
+      direction: ltr;
+      display: inline-block;
+      font-family: 'Times New Roman', Georgia, serif;
+      font-style: italic;
+      font-weight: 600;
+      padding: 0 2px;
+    }
+
+    .book-prose ul,
+    .book-prose ol {
+      margin: 0.9rem 0 1.25rem 0;
+      padding-inline-start: 1.4rem;
+    }
+
+    .book-prose li {
+      margin-bottom: 0.55rem;
+      line-height: 1.88;
+      color: var(--text-primary);
+    }
+
+    .book-prose ul li::marker {
+      color: var(--accent-teal);
+    }
+
+    .book-ref {
+      font-size: 0.74em;
+      font-weight: 700;
+      color: var(--accent-teal);
+      margin-inline-start: 1px;
+      vertical-align: super;
+      line-height: 0;
+    }
+
+    .book-footnotes {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border-strong);
+      font-size: 0.86em;
+      line-height: 1.75;
+      color: var(--text-secondary);
+    }
+
     mark.search-hl {
       background-color: var(--accent-hl);
       color: inherit;
