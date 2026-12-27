@@ -1094,6 +1094,259 @@
     .en-quiz-opt.wrong { background: rgba(185, 28, 28, 0.12); border-color: #b91c1c; color: #b91c1c; }
     [data-theme="dark"] .en-quiz-opt.wrong { color: #f87171; }
 
+    /* === UNSLOP EDITORIAL PASS FOR SHAKZI ENGLISH (v33) === */
+    #englishView {
+      letter-spacing: 0;
+      font-variant-numeric: tabular-nums;
+    }
+    #englishView h1, #englishView h2, #englishView h3, #englishView h4 {
+      letter-spacing: 0;
+      font-weight: 600 !important;
+      line-height: 1.4;
+    }
+    #englishView .font-extrabold, #englishView .font-bold {
+      font-weight: 600;
+    }
+    .en-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      box-shadow: 0 1px 2px rgba(28, 25, 23, 0.04);
+    }
+    [data-theme="dark"] .en-card {
+      box-shadow: none;
+      border-color: var(--border-strong);
+    }
+    .en-subtab-bar {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      overflow-x: auto;
+      padding: 4px 0;
+      scrollbar-width: none;
+    }
+    .en-subtab-btn {
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      background: transparent;
+      border: 1px solid transparent;
+      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+    .en-subtab-btn:hover {
+      color: var(--text-primary);
+      background: var(--bg-subtle);
+      border-color: transparent;
+    }
+    .en-subtab-btn.active {
+      color: var(--accent-teal) !important;
+      background: var(--bg-accent-soft) !important;
+      border-color: var(--accent-badge-border) !important;
+      font-weight: 600;
+      box-shadow: none !important;
+    }
+    .en-pill-btn {
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+    .en-pill-btn:hover { color: var(--text-primary); background: var(--bg-subtle); }
+    .en-pill-btn.active {
+      color: #FFFFFF !important;
+      background: var(--accent-teal) !important;
+      border-color: var(--accent-teal) !important;
+    }
+    [data-theme="dark"] .en-pill-btn.active {
+      color: #0B0D14 !important;
+      background: #EEF0F5 !important;
+      border-color: #EEF0F5 !important;
+    }
+    .en-resume-banner {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-inline-start: 3px solid var(--accent-teal);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 1px 2px rgba(28, 25, 23, 0.04);
+    }
+    [data-theme="dark"] .en-resume-banner { box-shadow: none; border-color: var(--border-strong); border-inline-start-color: var(--accent-teal); }
+    .en-khan-path { display: flex; flex-direction: column; gap: 12px; }
+    .en-khan-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 16px 20px;
+      box-shadow: 0 1px 2px rgba(28, 25, 23, 0.04);
+      transition: background-color 0.16s ease, border-color 0.16s ease;
+      cursor: pointer;
+      text-align: start;
+      width: 100%;
+    }
+    [data-theme="dark"] .en-khan-card { box-shadow: none; border-color: var(--border-strong); }
+    .en-khan-card:hover { border-color: var(--border-strong); background: var(--bg-surface); transform: none; }
+    .en-khan-card.current {
+      border-color: var(--border-strong);
+      border-inline-start: 3px solid var(--accent-teal);
+      box-shadow: none;
+    }
+    .en-khan-card.completed {
+      border-color: var(--border-color);
+      border-inline-start: 3px solid #15803d;
+    }
+    .en-khan-badge {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-color);
+    }
+    .en-khan-card.current .en-khan-badge {
+      background: var(--bg-accent-soft);
+      color: var(--accent-teal);
+      border-color: var(--accent-badge-border);
+    }
+    .en-khan-card.completed .en-khan-badge {
+      background: rgba(21, 128, 61, 0.12);
+      color: #15803d;
+      border-color: rgba(21, 128, 61, 0.28);
+    }
+    /* Vertical 5-Station Navigator at Bottom of Khan Detail */
+    .en-khan-vertical-nav {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    [data-theme="dark"] .en-khan-vertical-nav { border-color: var(--border-strong); }
+    .en-khan-vtab-btn {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-align: start;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      background: transparent;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+    .en-khan-vtab-btn:hover {
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+    }
+    .en-khan-vtab-btn.active {
+      background: var(--bg-accent-soft);
+      color: var(--accent-teal);
+      border-color: var(--accent-badge-border);
+      border-inline-start: 3px solid var(--accent-teal);
+      font-weight: 600;
+    }
+    .en-khan-vtab-status {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+    .en-khan-vtab-btn.active .en-khan-vtab-status {
+      color: var(--accent-teal);
+    }
+    .en-lesson-row {
+      padding: 12px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-surface);
+      transition: background-color 0.16s ease, border-color 0.16s ease;
+    }
+    [data-theme="dark"] .en-lesson-row { border-color: var(--border-strong); }
+    .en-lesson-row:hover { background: var(--bg-subtle); border-color: var(--border-strong); }
+    .en-lesson-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      border: 1px solid var(--border-color);
+    }
+    .en-text-expander {
+      border-radius: 10px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-subtle);
+    }
+    .en-text-expander > summary {
+      padding: 12px 16px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .en-story-item {
+      border-radius: 14px;
+      padding: 16px 20px;
+      border: 1px solid var(--border-color);
+      box-shadow: 0 1px 2px rgba(28, 25, 23, 0.04);
+    }
+    [data-theme="dark"] .en-story-item { box-shadow: none; border-color: var(--border-strong); }
+    .en-story-item.featured { border-inline-start: 3px solid var(--accent-teal); }
+    .en-studio-player, .en-story-card {
+      border-radius: 10px;
+      padding: 16px;
+      border: 1px solid var(--border-color);
+      border-inline-start: 3px solid var(--accent-teal);
+    }
+    .en-speak-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+    .en-quiz-opt {
+      border-radius: 8px;
+      padding: 10px 14px;
+      transition: background-color 0.16s ease, border-color 0.16s ease;
+    }
+    .en-speed-group {
+      border-radius: 8px;
+      padding: 2px;
+      border: 1px solid var(--border-color);
+    }
+    .en-speed-opt {
+      border-radius: 6px;
+      padding: 4px 8px;
+      font-weight: 500;
+    }
+    .en-yt-thumb-wrap img { transition: opacity 0.16s ease; }
+    .en-yt-thumb-wrap:hover img { transform: none; opacity: 0.92; }
+    .en-yt-play-circle { width: 48px; height: 48px; box-shadow: 0 2px 8px rgba(0,0,0,0.28); }
+    .en-streak-chip {
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+    .en-level-pill {
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0;
+    }
+
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
@@ -1113,7 +1366,7 @@
         </button>
 
         <div class="flex items-center gap-2">
-        <div id="enTopHeaderBadges" class="hidden items-center gap-1.5"><span id="enUserLevelBadge" class="en-level-pill">هفت خان · A0 → C1</span><span id="enStreakBadge" class="en-streak-chip">۰ روز پیاپی</span></div>
+        <div id="enTopHeaderBadges" class="hidden items-center gap-1.5"><span id="enUserLevelBadge" class="en-level-pill">تعیین سطح نشده</span><span id="enStreakBadge" class="en-streak-chip">۰ روز پیاپی</span></div>
         <button id="installAppBtn" type="button" class="pill-btn hidden px-3 py-2 rounded-lg text-[13px] font-medium items-center gap-2" title="نصب شکزی روی صفحه‌ی اصلی">
           <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
@@ -1599,26 +1852,9 @@
           <span id="enKhanDetailProgress" class="en-level-pill"></span>
         </div>
 
-        <div class="en-card rounded-2xl p-4 sm:p-5">
-          <div class="flex flex-wrap items-center gap-2 mb-1.5">
-            <span id="enKhanDetailLevel" class="en-level-pill"></span>
-            <span id="enKhanDetailDuration" class="en-meta-chip"></span>
-          </div>
-          <h2 id="enKhanDetailTitle" class="text-lg sm:text-xl font-extrabold mb-1" style="color: var(--text-primary);"></h2>
-          <p id="enKhanDetailMission" class="text-xs sm:text-sm leading-7" style="color: var(--text-secondary);"></p>
-
-          <details class="mt-3 rounded-xl p-3" style="background: var(--bg-subtle); border: 1px solid var(--border-color);">
-            <summary class="text-xs font-extrabold cursor-pointer select-none" style="color: var(--accent-teal);">شرایط آب‌بندی و عبور از این خان</summary>
-            <ul id="enKhanCriteriaList" class="mt-2 space-y-1.5 text-xs leading-6 list-disc pr-4" style="color: var(--text-primary);"></ul>
-          </details>
-
-          <div class="en-subtab-bar mt-3 pt-3" style="border-top: 1px solid var(--border-color);">
-            <button type="button" class="en-subtab-btn active" data-khan-tab="lessons">۱. درس‌ها</button>
-            <button type="button" class="en-subtab-btn" data-khan-tab="audio">۲. صوت، داستان و شدویینگ</button>
-            <button type="button" class="en-subtab-btn" data-khan-tab="videos">۳. ویدیوهای آموزشی</button>
-            <button type="button" class="en-subtab-btn" data-khan-tab="practice">۴. واژگان و آزمون</button>
-            <button type="button" class="en-subtab-btn" data-khan-tab="challenge">۵. چالش عملی</button>
-          </div>
+        <div class="en-card p-4 sm:p-5">
+          <h2 id="enKhanDetailTitle" class="text-lg sm:text-xl font-semibold mb-2" style="color: var(--text-primary);"></h2>
+          <p id="enKhanDetailMission" class="text-sm leading-7" style="color: var(--text-secondary);"></p>
         </div>
 
         <div id="enKhanTabLessons" class="space-y-2.5"></div>
@@ -1630,12 +1866,11 @@
               <span class="text-xs font-extrabold" style="color: var(--text-secondary);">تنظیم سرعت همه‌ی فایل‌های صوتی و گوینده:</span>
               <div class="en-audio-toolbar">
               <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
-                <span class="en-speed-label">سرعت:</span>
+                <span class="en-speed-label">سرعت پخش</span>
                 <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
                 <button type="button" class="en-speed-opt" data-en-rate="0.75">۰.۷۵×</button>
                 <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
               </div>
-              <select class="en-voice-select" aria-label="انتخاب گوینده‌ی تلفظ کلمات" title="انتخاب گوینده‌ی تلفظ کلمات"></select>
             </div>
             </div>
             <div id="enKhanAudioStudioWrap"></div>
@@ -1668,12 +1903,11 @@
                 <button id="enAddKhanVocabToSrsBtn" type="button" class="en-pill-btn active text-xs">+ افزودن کل بسته به مرور لایتنر</button>
                 <div class="en-audio-toolbar">
               <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
-                <span class="en-speed-label">سرعت:</span>
+                <span class="en-speed-label">سرعت پخش</span>
                 <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
                 <button type="button" class="en-speed-opt" data-en-rate="0.75">۰.۷۵×</button>
                 <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
               </div>
-              <select class="en-voice-select" aria-label="انتخاب گوینده‌ی تلفظ کلمات" title="انتخاب گوینده‌ی تلفظ کلمات"></select>
             </div>
               </div>
             </div>
@@ -1682,7 +1916,7 @@
           <div class="en-card rounded-2xl p-4 sm:p-5">
             <div class="flex items-center justify-between gap-2 mb-3">
               <div>
-                <h3 class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);">آزمون آب‌بندی این خان</h3>
+                <h3 class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);">آزمون این خان</h3>
                 <p class="text-xs mt-0.5" style="color: var(--text-secondary);">با پاسخ به این ۴ سؤال کلیدی، مطمئن شو تله‌های این خان را کامل رد کرده‌ای.</p>
               </div>
               <span id="enKhanQuizScore" class="en-level-pill">۰ / ۴</span>
@@ -1705,7 +1939,31 @@
           <div id="enKhanExtraTools" class="space-y-4"></div>
         </div>
 
-        <div class="flex items-center justify-between gap-3 pt-2">
+        <nav id="enKhanBottomNav" class="en-khan-vertical-nav" aria-label="بخش‌های آموزشی این خان">
+          <div class="text-xs font-medium px-2 pb-1" style="color: var(--text-muted);">بخش‌های آموزشی این خان</div>
+          <button type="button" class="en-khan-vtab-btn active" data-khan-tab="lessons">
+            <span>۱. درس‌ها</span>
+            <span class="en-khan-vtab-status">در حال نمایش</span>
+          </button>
+          <button type="button" class="en-khan-vtab-btn" data-khan-tab="audio">
+            <span>۲. صوت، داستان و سایه‌گویی</span>
+            <span class="en-khan-vtab-status">مشاهده</span>
+          </button>
+          <button type="button" class="en-khan-vtab-btn" data-khan-tab="videos">
+            <span>۳. ویدیوهای آموزشی</span>
+            <span class="en-khan-vtab-status">مشاهده</span>
+          </button>
+          <button type="button" class="en-khan-vtab-btn" data-khan-tab="practice">
+            <span>۴. واژگان و آزمون</span>
+            <span class="en-khan-vtab-status">مشاهده</span>
+          </button>
+          <button type="button" class="en-khan-vtab-btn" data-khan-tab="challenge">
+            <span>۵. چالش عملی</span>
+            <span class="en-khan-vtab-status">مشاهده</span>
+          </button>
+        </nav>
+
+        <div class="flex items-center justify-between gap-3 pt-1">
           <button id="enPrevKhanBtn" type="button" class="en-pill-btn">خان قبلی</button>
           <button id="enNextKhanBtn" type="button" class="en-pill-btn active">رفتن به خان بعدی</button>
         </div>
@@ -1723,17 +1981,15 @@
         <article class="en-card rounded-2xl p-5 sm:p-7">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-3 pb-3" style="border-bottom: 1px solid var(--border-color);">
             <div class="flex flex-wrap items-center gap-2">
-              <span id="enReaderModuleBadge" class="text-xs font-bold px-2.5 py-1 rounded-lg" style="background: var(--bg-subtle); color: var(--text-secondary);"></span>
-              <span id="enReaderLevelBadge" class="en-level-pill"></span>
+              <span id="enReaderModuleBadge" class="text-xs font-medium" style="color: var(--text-secondary);"></span>
             </div>
             <div class="en-audio-toolbar">
               <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
-                <span class="en-speed-label">سرعت:</span>
+                <span class="en-speed-label">سرعت پخش</span>
                 <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
                 <button type="button" class="en-speed-opt" data-en-rate="0.75">۰.۷۵×</button>
                 <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
               </div>
-              <select class="en-voice-select" aria-label="انتخاب گوینده‌ی تلفظ کلمات" title="انتخاب گوینده‌ی تلفظ کلمات"></select>
             </div>
           </div>
           <h2 id="enReaderTitle" class="text-xl sm:text-2xl font-extrabold mb-1" style="color: var(--text-primary);"></h2>
@@ -1761,12 +2017,11 @@
           <button id="enSrsBackBtn" type="button" class="en-pill-btn">→ بازگشت به نقشه‌ی هفت خان</button>
           <div class="en-audio-toolbar">
               <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
-                <span class="en-speed-label">سرعت:</span>
+                <span class="en-speed-label">سرعت پخش</span>
                 <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
                 <button type="button" class="en-speed-opt" data-en-rate="0.75">۰.۷۵×</button>
                 <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
               </div>
-              <select class="en-voice-select" aria-label="انتخاب گوینده‌ی تلفظ کلمات" title="انتخاب گوینده‌ی تلفظ کلمات"></select>
             </div>
         </div>
         <div class="en-card rounded-2xl p-4 sm:p-6 space-y-4">
@@ -1791,7 +2046,7 @@
         <div class="en-card rounded-2xl p-4 sm:p-6 space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div>
-              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text-primary);">آزمون تعیین سطح هوشمند (A0 تا C1)</h2>
+              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text-primary);">آزمون تعیین سطح هوشمند</h2>
               <p class="text-xs mt-1 leading-6" style="color: var(--text-secondary);">هر بار ریست کنی ۱۰ سؤال تازه از بانک ۵۰ سؤالی انتخاب می‌شود. پس از پاسخ به هر ۱۰ سؤال، نتیجه‌ی دقیق در انتهای صفحه نمایش داده می‌شود.</p>
             </div>
             <span id="enPlacementAttemptBadge" class="en-level-pill shrink-0">آزمون ۱</span>
@@ -1826,12 +2081,11 @@
             </div>
             <div class="en-audio-toolbar">
               <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
-                <span class="en-speed-label">سرعت:</span>
+                <span class="en-speed-label">سرعت پخش</span>
                 <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
                 <button type="button" class="en-speed-opt" data-en-rate="0.75">۰.۷۵×</button>
                 <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
               </div>
-              <select class="en-voice-select" aria-label="انتخاب گوینده‌ی تلفظ کلمات" title="انتخاب گوینده‌ی تلفظ کلمات"></select>
             </div>
           </div>
           <input id="enRefSearch" type="search" placeholder="جستجوی فعل، اصطلاح یا معنی فارسی…" class="w-full px-3.5 py-2.5 rounded-xl text-sm focus:outline-none mb-3" style="background: var(--bg-subtle); border: 1px solid var(--border-strong); color: var(--text-primary);">
@@ -1845,18 +2099,17 @@
           <button id="enStoriesBackBtn" type="button" class="en-pill-btn">→ بازگشت به نقشه‌ی هفت خان</button>
           <div class="en-audio-toolbar">
               <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
-                <span class="en-speed-label">سرعت:</span>
+                <span class="en-speed-label">سرعت پخش</span>
                 <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
                 <button type="button" class="en-speed-opt" data-en-rate="0.75">۰.۷۵×</button>
                 <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
               </div>
-              <select class="en-voice-select" aria-label="انتخاب گوینده‌ی تلفظ کلمات" title="انتخاب گوینده‌ی تلفظ کلمات"></select>
             </div>
         </div>
         <div class="en-card rounded-2xl p-4 sm:p-5 space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div>
-              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text-primary);">داستان‌های صوتی استودیویی (کوتاه و بلند · A0 تا C1)</h2>
+              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text-primary);">داستان‌های صوتی استودیویی (کوتاه و بلند)</h2>
               <p class="text-xs mt-0.5 leading-6" style="color: var(--text-secondary);">همه‌ی داستان‌ها دارای فایل صوتی استودیویی طبیعی آمریکایی هستند. ابتدا <strong>بدون باز کردن متن</strong> گوش بده؛ بعد در صورت نیاز متن، ترجمه، واژگان و پرسش‌ها را باز کن.</p>
             </div>
             <span id="enStoriesCountBadge" class="en-level-pill">۱۴ داستان</span>
@@ -3625,36 +3878,33 @@
         return false;
       }
 
-      function getRankedUsVoices() {
-        if (!('speechSynthesis' in window)) return [];
-        const all = window.speechSynthesis.getVoices() || [];
-        const us = all.filter(function (v) { return v.lang && (v.lang.toLowerCase() === 'en-us' || v.lang.toLowerCase() === 'en_us'); });
-        const pool = us.length ? us : all.filter(function (v) { return v.lang && v.lang.toLowerCase().startsWith('en'); });
-        const score = function (v) {
-          const n = (v.name || '').toLowerCase();
-          let s = 0;
-          if (n.includes('natural') || n.includes('neural') || n.includes('online')) s += 50;
-          if (n.includes('enhanced') || n.includes('premium')) s += 40;
-          if (n.includes('andrew') || n.includes('guy') || n.includes('brian') || n.includes('christopher') || n.includes('davis') || n.includes('alex') || n.includes('aaron') || n.includes('evan') || n.includes('matthew') || n.includes('eric')) s += 35;
-          if (n.includes('google us english')) s += 15;
-          if (n.includes('espeak') || n.includes('compact') || n.includes('zira') || n.includes('samantha')) s -= 20;
-          return s;
-        };
-        return pool.slice().sort(function (a, b) { return score(b) - score(a); });
+      let enSpriteAudio = null;
+      let enSpriteEndAt = 0;
+      let enSpriteOnEnd = null;
+      let enSpriteActiveUrl = '';
+
+      function normalizeSpeakKey(text) {
+        return String(text || '')
+          .replace(/^(Alex|Maya|Daniel|Sarah|Ryan|Emma|Liam|Chloe):\s*/i, '')
+          .replace(/\(.*?\)|\[.*?\]/g, '')
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, ' ')
+          .trim();
+      }
+
+      function stopEnSpeech() {
+        if (enSpriteAudio) {
+          try { enSpriteAudio.pause(); } catch (e) {}
+        }
+        enSpriteEndAt = 0;
+        enSpriteOnEnd = null;
+        if ('speechSynthesis' in window) {
+          try { window.speechSynthesis.cancel(); } catch (e) {}
+        }
       }
 
       function populateEnVoiceSelects() {
-        const voices = getRankedUsVoices();
-        if (!voices.length) return;
-        if (!enState.voiceName || !voices.some(function (v) { return v.name === enState.voiceName; })) {
-          enState.voiceName = voices[0].name;
-        }
-        document.querySelectorAll('.en-voice-select').forEach(function (sel) {
-          sel.innerHTML = voices.slice(0, 12).map(function (v) {
-            const label = v.name.replace(/Microsoft |Google |Online \(Natural\) - |English \(United States\)/gi, '').trim() || v.name;
-            return '<option value="' + escapeHtml(v.name) + '"' + (v.name === enState.voiceName ? ' selected' : '') + '>' + escapeHtml(label) + '</option>';
-          }).join('');
-        });
+        // Studio audio sprites replace browser TTS voices
       }
 
       function syncEnSpeedControls() {
@@ -3665,23 +3915,74 @@
         document.querySelectorAll('#englishView audio').forEach(function (au) {
           try { au.playbackRate = enState.rate; } catch (e) {}
         });
+        if (enSpriteAudio) {
+          try { enSpriteAudio.playbackRate = enState.rate; } catch (e) {}
+        }
       }
 
       function enSpeak(text, customRate, onEnd) {
         if (!text) return;
-        if (!('speechSynthesis' in window)) {
-          showToast('مرورگر شما از پخش صوتی متن پشتیبانی نمی‌کند.');
+        stopEnSpeech();
+        const rate = customRate || enState.rate || 1;
+        const sprites = INLINE_ENGLISH_COURSE && INLINE_ENGLISH_COURSE.audioSprites;
+        const key = normalizeSpeakKey(text);
+        let hit = sprites && sprites.map ? sprites.map[key] : null;
+        if (!hit && sprites && sprites.map && text.indexOf('/') !== -1) {
+          hit = sprites.map[normalizeSpeakKey(text.split('/')[0])];
+        }
+        if (hit && sprites.files && sprites.files[hit[0]]) {
+          const url = sprites.files[hit[0]];
+          const startSec = hit[1];
+          const endSec = hit[2];
+          if (!enSpriteAudio) {
+            enSpriteAudio = new Audio();
+            enSpriteAudio.preload = 'auto';
+            enSpriteAudio.addEventListener('timeupdate', function () {
+              if (enSpriteEndAt > 0 && enSpriteAudio.currentTime >= enSpriteEndAt) {
+                enSpriteAudio.pause();
+                enSpriteEndAt = 0;
+                const cb = enSpriteOnEnd;
+                enSpriteOnEnd = null;
+                if (typeof cb === 'function') cb();
+              }
+            });
+          }
+          enSpriteOnEnd = typeof onEnd === 'function' ? onEnd : null;
+          enSpriteEndAt = endSec;
+          const startPlay = function () {
+            try {
+              enSpriteAudio.playbackRate = rate;
+              enSpriteAudio.currentTime = startSec;
+              const pr = enSpriteAudio.play();
+              if (pr && typeof pr.catch === 'function') pr.catch(function () {});
+            } catch (e) {}
+          };
+          if (enSpriteActiveUrl !== url) {
+            enSpriteActiveUrl = url;
+            enSpriteAudio.src = url;
+            enSpriteAudio.addEventListener('loadedmetadata', startPlay, { once: true });
+            enSpriteAudio.load();
+          } else if (enSpriteAudio.readyState >= 1) {
+            startPlay();
+          } else {
+            enSpriteAudio.addEventListener('loadedmetadata', startPlay, { once: true });
+          }
           return;
         }
-        window.speechSynthesis.cancel();
-        const utt = new SpeechSynthesisUtterance(text);
-        utt.lang = 'en-US';
-        utt.rate = customRate || enState.rate;
-        const voices = getRankedUsVoices();
-        const chosen = voices.find(function (v) { return v.name === enState.voiceName; }) || voices[0];
-        if (chosen) utt.voice = chosen;
-        if (typeof onEnd === 'function') utt.onend = onEnd;
-        window.speechSynthesis.speak(utt);
+        // Fallback only for rare ad-hoc inline lesson phrases not in the studio sprite map
+        if ('speechSynthesis' in window) {
+          const utt = new SpeechSynthesisUtterance(text);
+          utt.lang = 'en-US';
+          utt.rate = rate;
+          const all = window.speechSynthesis.getVoices() || [];
+          const pref = all.find(function (v) {
+            const n = (v.name || '').toLowerCase();
+            return (v.lang || '').toLowerCase().startsWith('en-us') && (n.includes('andrew') || n.includes('guy') || n.includes('brian') || n.includes('christopher') || n.includes('alex') || n.includes('male'));
+          });
+          if (pref) utt.voice = pref;
+          if (typeof onEnd === 'function') utt.onend = onEnd;
+          window.speechSynthesis.speak(utt);
+        }
       }
 
       function toFaNum(n) {
@@ -3710,7 +4011,7 @@
 
         const lvlEl = document.getElementById('enUserLevelBadge');
         if (lvlEl) {
-          lvlEl.textContent = enState.placementResult ? ('سطح تو: ' + enState.placementResult.level) : 'هفت خان · A0 → C1';
+          lvlEl.textContent = enState.placementResult ? ('سطح تو: ' + enState.placementResult.level) : 'تعیین سطح نشده';
         }
       }
 
@@ -3838,20 +4139,10 @@
               '<span class="en-khan-badge">' + (isCompleted ? '✓' : escapeHtml(k.num)) + '</span>' +
               '<div class="min-w-0 flex-1">' +
                 '<div class="flex flex-wrap items-center justify-between gap-2">' +
-                  '<div class="flex flex-wrap items-center gap-2">' +
-                    '<h2 class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);">' + escapeHtml(k.title) + '</h2>' +
-                    '<span class="en-level-pill">' + escapeHtml(k.level) + '</span>' +
-                  '</div>' +
-                  '<span class="text-xs font-extrabold px-2.5 py-1 rounded-lg ' + (isCurrent ? 'text-white' : '') + '" style="' + (isCurrent ? 'background: #1D4ED8;' : 'background: var(--bg-subtle); color: var(--text-primary); border: 1px solid var(--border-color);') + '">' + ctaTxt + ' ‹</span>' +
+                  '<h2 class="text-sm sm:text-base font-semibold" style="color: var(--text-primary);">' + escapeHtml(k.title) + '</h2>' +
+                  '<span class="text-xs font-medium shrink-0" style="color: ' + (isCurrent ? 'var(--accent-teal)' : 'var(--text-muted)') + ';">' + ctaTxt + '</span>' +
                 '</div>' +
-                '<p class="text-xs mt-1.5 leading-6" style="color: var(--text-secondary);">' + escapeHtml(k.subtitle) + '</p>' +
-                '<div class="flex flex-wrap items-center gap-1.5 mt-2.5">' +
-                  '<span class="en-meta-chip">' + toFaNum(total) + ' درس</span>' +
-                  '<span class="en-meta-chip">' + toFaNum(k.lessonIds.reduce(function (acc, id) { const l = lessons.find(function (x) { return x.id === id; }); return acc + ((l && l.videos) ? l.videos.length : 0); }, 0)) + ' ویدیو درسی</span>' +
-                  '<span class="en-meta-chip">داستانک سطح‌بندی‌شده</span>' +
-                  '<span class="en-meta-chip">آزمون و چالش</span>' +
-                  '<span class="en-meta-chip">' + escapeHtml(k.duration) + '</span>' +
-                '</div>' +
+                '<p class="text-xs sm:text-sm mt-1.5 leading-6" style="color: var(--text-secondary);">' + escapeHtml(k.subtitle) + '</p>' +
                 '<div class="flex items-center gap-2 mt-3">' +
                   '<div class="flex-1 h-1.5 rounded-full overflow-hidden" style="background: var(--bg-subtle);">' +
                     '<div class="h-full rounded-full transition-all" style="width: ' + pct + '%; background: ' + (isCompleted ? '#15803d' : 'var(--accent-teal)') + ';"></div>' +
@@ -3876,17 +4167,15 @@
         const kLessons = khan.lessonIds.map(function (id) { return lessonsMap[id]; }).filter(Boolean);
         const doneCnt = kLessons.filter(function (l) { return enState.doneLessons.includes(l.id); }).length;
 
-        document.getElementById('enKhanDetailLevel').textContent = khan.level;
-        document.getElementById('enKhanDetailDuration').textContent = khan.duration;
         document.getElementById('enKhanDetailTitle').textContent = khan.title;
         document.getElementById('enKhanDetailMission').textContent = khan.mission;
         document.getElementById('enKhanDetailProgress').textContent = 'تکمیل‌شده: ' + toFaNum(doneCnt) + ' از ' + toFaNum(kLessons.length);
-        document.getElementById('enKhanCriteriaList').innerHTML = (khan.passCriteria || []).map(function (c) {
-          return '<li>' + escapeHtml(c) + '</li>';
-        }).join('');
 
         document.querySelectorAll('[data-khan-tab]').forEach(function (btn) {
-          btn.classList.toggle('active', btn.getAttribute('data-khan-tab') === enState.khanTab);
+          const isAct = btn.getAttribute('data-khan-tab') === enState.khanTab;
+          btn.classList.toggle('active', isAct);
+          const stEl = btn.querySelector('.en-khan-vtab-status');
+          if (stEl) stEl.textContent = isAct ? 'در حال نمایش' : 'مشاهده';
         });
         document.getElementById('enKhanTabLessons').classList.toggle('hidden', enState.khanTab !== 'lessons');
         document.getElementById('enKhanTabAudio').classList.toggle('hidden', enState.khanTab !== 'audio');
@@ -3912,19 +4201,14 @@
               '<div class="flex items-center gap-3 min-w-0 flex-1">' +
                 '<span class="en-lesson-num ' + (isDone ? 'done' : '') + '">' + badgeTxt + '</span>' +
                 '<div class="min-w-0 flex-1">' +
-                  '<div class="flex items-center gap-1.5 flex-wrap">' +
-                    '<span class="text-xs font-extrabold" style="color: var(--accent-teal);">' + escapeHtml(l.code) + '</span>' +
-                    '<span class="text-sm font-bold" style="color: var(--text-primary);">' + escapeHtml(l.title) + '</span>' +
-                    (l.audioUrl ? '<span class="en-meta-chip">صوت دوگوینده</span>' : '') +
-                    ((l.videos && l.videos.length) ? '<span class="en-meta-chip">' + toFaNum(l.videos.length) + ' ویدیو</span>' : '') +
+                  '<div class="flex items-center gap-2 flex-wrap">' +
+                    '<span class="text-xs font-medium" style="color: var(--accent-teal);">' + escapeHtml(l.code) + '</span>' +
+                    '<span class="text-sm font-semibold" style="color: var(--text-primary);">' + escapeHtml(l.title) + '</span>' +
                   '</div>' +
                   '<p class="text-xs truncate mt-0.5" style="color: var(--text-secondary);">' + escapeHtml(l.shortDesc) + '</p>' +
                 '</div>' +
               '</div>' +
-              '<div class="flex items-center gap-1.5 shrink-0">' +
-                '<span class="en-level-pill">' + escapeHtml(l.level) + '</span>' +
-                '<svg class="w-4 h-4 shrink-0" style="color: var(--text-secondary);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>' +
-              '</div>' +
+              '<svg class="w-4 h-4 shrink-0" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>' +
             '</button>';
           }).join('');
         } else if (enState.khanTab === 'audio') {
@@ -3993,7 +4277,7 @@
           stWrap.innerHTML = '<div class="en-story-card">' +
             '<div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">' +
               '<h3 class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);">' + escapeHtml(st.title) + '</h3>' +
-              '<span class="en-level-pill">' + escapeHtml(st.level) + '</span>' +
+              
             '</div>' +
             '<p class="text-xs leading-6 mb-3" style="color: var(--text-secondary);">بار اول <strong>بدون دیدن متن</strong> فقط به داستان گوش بده و به ۳ سؤال زیر جواب بده؛ بعد متن انگلیسی و ترجمه را باز کن و دوباره بشنو.</p>' +
             '<audio controls preload="metadata" class="w-full rounded-xl mb-3" src="' + escapeHtml(st.audioUrl) + '"></audio>' +
@@ -4196,8 +4480,7 @@
 
         document.getElementById('enBackToKhanText').textContent = khan ? 'بازگشت به ' + khan.title.split('·')[0].trim() : 'بازگشت به خان';
         document.getElementById('enReaderModuleBadge').textContent = khan ? khan.title : '';
-        document.getElementById('enReaderLevelBadge').textContent = lesson.level || '';
-        document.getElementById('enReaderTitle').textContent = lesson.code + ': ' + lesson.title;
+                document.getElementById('enReaderTitle').textContent = lesson.code + ': ' + lesson.title;
         document.getElementById('enReaderEnTitle').textContent = lesson.enTitle || '';
 
         const mediaSlot = document.getElementById('enReaderMediaSlot');
@@ -4288,7 +4571,7 @@
         const stage = document.getElementById('enSrsStageWrap');
         if (!allCards.length) {
           stage.innerHTML = '<div class="rounded-xl p-6 text-center space-y-3" style="background: var(--bg-subtle); border: 1px solid var(--border-strong);">' +
-            '<p class="text-sm font-bold" style="color: var(--text-primary);">جعبه‌ی مرور تو هنوز خالی است!</p>' +
+            '<p class="text-sm font-bold" style="color: var(--text-primary);">فلش‌کارت‌های تو هنوز خالی است</p>' +
             '<p class="text-xs leading-6" style="color: var(--text-secondary);">از داخل بخش «واژگان و آزمون» هر خان یا از «بانک مرجع»، دکمه‌ی <strong>+ مرور</strong> را بزن، یا همین الان ۱۵ اصطلاح و فعل پایه را به‌عنوان بسته شروع اضافه کن.</p>' +
             '<button id="enSeedStarterSrsBtn" type="button" class="px-4 py-2.5 rounded-xl text-xs font-bold text-white cursor-pointer" style="background: #1D4ED8;">افزودن ۱۵ کارت پایه‌ی شروع</button>' +
           '</div>';
@@ -4296,7 +4579,7 @@
         }
         if (!due.length) {
           stage.innerHTML = '<div class="rounded-xl p-6 text-center space-y-2" style="background: rgba(21, 128, 61, 0.09); border: 1px solid rgba(21, 128, 61, 0.3);">' +
-            '<div class="text-base font-extrabold" style="color: #15803d;">آفرین! مرور امروزت کامل شد.</div>' +
+            '<div class="text-base font-extrabold" style="color: #15803d;">مرور امروزت کامل شد</div>' +
             '<p class="text-xs leading-6" style="color: var(--text-secondary);">فردا دوباره سر بزن تا کارت‌های جدید سررسید شوند، یا از خان‌ها واژگان بیشتری اضافه کن.</p>' +
           '</div>';
           return;
@@ -4309,7 +4592,7 @@
           '</div>' +
           '<div class="en-srs-card" id="enSrsFlipCard">' +
             '<div dir="ltr" class="text-xl sm:text-2xl font-extrabold mb-3" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(card.front) + '</div>' +
-            '<button type="button" class="en-speak-btn mb-3" data-speak="' + escapeHtml(card.front.split('/')[0]) + '" title="پخش تلفظ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button>' +
+            '<button type="button" class="en-speak-btn mb-3" data-speak="' + escapeHtml(card.front) + '" title="پخش تلفظ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button>' +
             (enState.srsFlipped
               ? ('<div class="pt-3 mt-2 w-full" style="border-top: 1px dashed var(--border-strong);">' +
                   '<div class="text-base font-extrabold" style="color: var(--accent-teal);">' + escapeHtml(card.back) + '</div>' +
@@ -4321,7 +4604,7 @@
             ? '<div class="grid grid-cols-3 gap-2">' +
                 '<button type="button" class="py-2.5 px-2 rounded-xl text-xs font-extrabold cursor-pointer" data-srs-grade="again" data-srs-cid="' + escapeHtml(card.id) + '" style="background: rgba(185, 28, 28, 0.12); color: #b91c1c; border: 1px solid #b91c1c;">دوباره بپرس (جعبه ۱)</button>' +
                 '<button type="button" class="py-2.5 px-2 rounded-xl text-xs font-extrabold cursor-pointer" data-srs-grade="hard" data-srs-cid="' + escapeHtml(card.id) + '" style="background: rgba(180, 83, 9, 0.12); color: #b45309; border: 1px solid #b45309;">سخت بود (فردا)</button>' +
-                '<button type="button" class="py-2.5 px-2 rounded-xl text-xs font-extrabold text-white cursor-pointer" data-srs-grade="good" data-srs-cid="' + escapeHtml(card.id) + '" style="background: #15803d;">بلدم! (جعبه بعدی)</button>' +
+                '<button type="button" class="py-2.5 px-2 rounded-xl text-xs font-extrabold text-white cursor-pointer" data-srs-grade="good" data-srs-cid="' + escapeHtml(card.id) + '" style="background: #15803d;">بلدم (جعبه بعدی)</button>' +
               '</div>'
             : '<button type="button" id="enSrsShowAnsBtn" class="w-full py-2.5 rounded-xl text-xs font-extrabold text-white cursor-pointer" style="background: #1D4ED8;">نمایش پاسخ</button>') +
         '</div>';
@@ -4382,7 +4665,7 @@
           return '<div class="rounded-xl p-3.5" style="background: var(--bg-subtle); border: 1px solid var(--border-strong);">' +
             '<div class="flex items-center justify-between gap-2 mb-2">' +
               '<span dir="ltr" class="text-left text-sm font-bold leading-6" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + (idx + 1) + '. ' + escapeHtml(q.q) + '</span>' +
-              '<span class="en-level-pill shrink-0">' + escapeHtml(q.level) + '</span>' +
+              
             '</div>' +
             '<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">' + opts + '</div>' + exp +
           '</div>';
@@ -4446,7 +4729,7 @@
               '</div>' +
               '<p class="text-xs truncate mt-0.5" style="color: var(--text-secondary);">' + escapeHtml(l.shortDesc) + '</p>' +
             '</div>' +
-            '<span class="en-level-pill shrink-0">' + (isDone ? '✓ ' : '') + escapeHtml(l.level) + '</span>' +
+            (isDone ? '<span class="text-xs font-medium shrink-0" style="color: #15803d;">✓ تکمیل‌شده</span>' : '') +
           '</button>';
         }).join('') || '<div class="p-6 text-center text-sm" style="color: var(--text-secondary);">درسی پیدا نشد.</div>';
       }
@@ -4513,13 +4796,13 @@
         const filterBar = document.getElementById('enStoriesFilterBar');
         const khansMeta = [
           { id: 'all', label: 'همه‌ی خان‌ها' },
-          { id: 'khan-1', label: 'خان ۱ · A0' },
-          { id: 'khan-2', label: 'خان ۲ · A1' },
-          { id: 'khan-3', label: 'خان ۳ · A1→A2' },
-          { id: 'khan-4', label: 'خان ۴ · A2→B1' },
-          { id: 'khan-5', label: 'خان ۵ · B1' },
-          { id: 'khan-6', label: 'خان ۶ · B1→B2' },
-          { id: 'khan-7', label: 'خان ۷ · B2→C1' }
+          { id: 'khan-1', label: 'خان ۱' },
+          { id: 'khan-2', label: 'خان ۲' },
+          { id: 'khan-3', label: 'خان ۳' },
+          { id: 'khan-4', label: 'خان ۴' },
+          { id: 'khan-5', label: 'خان ۵' },
+          { id: 'khan-6', label: 'خان ۶' },
+          { id: 'khan-7', label: 'خان ۷' }
         ];
         if (filterBar) {
           filterBar.innerHTML = khansMeta.map(function (km) {
@@ -4588,7 +4871,7 @@
               '<div class="min-w-0 flex-1">' +
                 '<div class="flex flex-wrap items-center gap-1.5 mb-1">' +
                   '<span class="' + (isLong ? 'en-teacher-native' : 'en-teacher-ir') + '">' + (isLong ? 'داستان بلند' : 'داستان کوتاه') + '</span>' +
-                  '<span class="en-level-pill">' + escapeHtml(s.level) + '</span>' +
+                  
                   (s.durationLabel ? '<span class="en-meta-chip">' + escapeHtml(s.durationLabel) + '</span>' : '') +
                   (s.topic ? '<span class="en-meta-chip">' + escapeHtml(s.topic) + '</span>' : '') +
                 '</div>' +
@@ -4750,7 +5033,7 @@
             (ref.movieIdioms || []).slice(0, 4).forEach(function (r) { addCardToSrs('idm-' + r.phrase, r.phrase, r.fa, ''); });
             enState.srsFlipped = false;
             renderEnSrsView();
-            showToast('۱۵ کارت پایه‌ی شروع به جعبه‌ی مرور اضافه شد!');
+            showToast('۱۵ کارت پایه‌ی شروع به فلش‌کارت اضافه شد');
             return;
           }
           // Flip SRS card
@@ -4910,9 +5193,10 @@
           }
           const tabBtn = e.target.closest('button[data-khan-tab]');
           if (tabBtn) {
-            if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+            stopEnSpeech();
             enState.khanTab = tabBtn.getAttribute('data-khan-tab');
             renderEnKhanDetail();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
             return;
           }
           const spdBtn = e.target.closest('button[data-en-rate]');
@@ -5017,7 +5301,7 @@
                   enState.timerRunning = false;
                   const sb = document.getElementById('en432StartBtn');
                   if (sb) sb.textContent = 'شروع';
-                  showToast('زمان این دور تمام شد! حالا دور بعدی را سریع‌تر اجرا کن.');
+                  showToast('زمان این دور تمام شد؛ دور بعدی را شروع کن');
                 }
               }, 1000);
             }
