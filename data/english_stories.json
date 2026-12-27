@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": "32.0",
+    "version": "38.0",
     "studioAudioOnly": true,
     "shortCount": 7,
     "longCount": 7,
@@ -63,7 +63,8 @@
           "ans": 1,
           "explain": "Sam lives in a small apartment near a green park."
         }
-      ]
+      ],
+      "cefrGroup": "A1"
     },
     {
       "id": "st-short-02",
@@ -121,7 +122,8 @@
           "ans": 2,
           "explain": "Nadia picks up a thin blue book."
         }
-      ]
+      ],
+      "cefrGroup": "A1"
     },
     {
       "id": "st-short-03",
@@ -179,7 +181,8 @@
           "ans": 1,
           "explain": "Next weekend, Amir is going to try baking a chocolate cake."
         }
-      ]
+      ],
+      "cefrGroup": "A2"
     },
     {
       "id": "st-short-04",
@@ -237,7 +240,8 @@
           "ans": 1,
           "explain": "Three days later, the team reached out for a video call."
         }
-      ]
+      ],
+      "cefrGroup": "B1"
     },
     {
       "id": "st-short-05",
@@ -295,7 +299,8 @@
           "ans": 1,
           "explain": "Within two months of daily shadowing, fast everyday speech sounded like music."
         }
-      ]
+      ],
+      "cefrGroup": "B1"
     },
     {
       "id": "st-short-06",
@@ -353,7 +358,8 @@
           "ans": 1,
           "explain": "out of your mind یک اصطلاح بسیار رایج در فیلم‌ها به معنی «دیوونه شدی؟ / عقلت رو از دست دادی؟» است."
         }
-      ]
+      ],
+      "cefrGroup": "B2-C1"
     },
     {
       "id": "st-short-07",
@@ -411,7 +417,8 @@
           "ans": 1,
           "explain": "English stops being a school subject you study and becomes a living tool."
         }
-      ]
+      ],
+      "cefrGroup": "B2-C1"
     },
     {
       "id": "st-long-01",
@@ -492,7 +499,8 @@
           "ans": 1,
           "explain": "کمی خسته است اما خیلی خوشحال."
         }
-      ]
+      ],
+      "cefrGroup": "A1"
     },
     {
       "id": "st-long-02",
@@ -573,7 +581,8 @@
           "ans": 1,
           "explain": "تصمیم می‌گیرد پیش از خوردن اولین جرعه، اسم و شماره‌تلفنش را صفحه‌ی اول بنویسد."
         }
-      ]
+      ],
+      "cefrGroup": "A1"
     },
     {
       "id": "st-long-03",
@@ -654,7 +663,8 @@
           "ans": 1,
           "explain": "در پایان داستان می‌گوید همان ساعت‌های آرام داخل قطار بهترین بخش سفرش بود."
         }
-      ]
+      ],
+      "cefrGroup": "A2"
     },
     {
       "id": "st-long-04",
@@ -735,7 +745,8 @@
           "ans": 1,
           "explain": "برای اینکه یادش بماند یک تغییر مسیر غیرمنتظره می‌تواند به راهی بهتر ختم شود."
         }
-      ]
+      ],
+      "cefrGroup": "B1"
     },
     {
       "id": "st-long-05",
@@ -816,7 +827,8 @@
           "ans": 1,
           "explain": "آگهی ازدواج نشان داد آرتور و کلارا بهار ۱۹۴۷ در شیکاگو ازدواج کردند."
         }
-      ]
+      ],
+      "cefrGroup": "B1"
     },
     {
       "id": "st-long-06",
@@ -897,7 +909,8 @@
           "ans": 1,
           "explain": "ماه بعد همه‌ی آن مشتریان به همراه دوستانشان برگشتند و آن گوشه شلوغ‌ترین نقطه‌ی محله شد."
         }
-      ]
+      ],
+      "cefrGroup": "B2-C1"
     },
     {
       "id": "st-long-07",
@@ -978,7 +991,8 @@
           "ans": 1,
           "explain": "فناوری دقیقه‌ها را اندازه می‌گیرد، اما تنها توجه تعیین می‌کند آیا آن دقیقه‌ها واقعاً زیست شده‌اند."
         }
-      ]
+      ],
+      "cefrGroup": "B2-C1"
     }
   ]
 }
