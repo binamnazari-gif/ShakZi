@@ -504,7 +504,7 @@
           "text": "Thank you. That's very kind of you."
         }
       ],
-      "audioUrl": "",
+      "audioUrl": "assets/audio/en/dialogue_01.mp3",
       "videoUrl": ""
     },
     {
@@ -568,7 +568,7 @@
           "text": "Nice. I used to go hiking a lot, but I don't have much time now."
         }
       ],
-      "audioUrl": "",
+      "audioUrl": "assets/audio/en/dialogue_02.mp3",
       "videoUrl": ""
     },
     {
@@ -636,7 +636,7 @@
           "text": "Thanks. Keep the change."
         }
       ],
-      "audioUrl": "",
+      "audioUrl": "assets/audio/en/dialogue_03.mp3",
       "videoUrl": ""
     },
     {
@@ -696,7 +696,7 @@
           "text": "Great, I'll take it."
         }
       ],
-      "audioUrl": "",
+      "audioUrl": "assets/audio/en/dialogue_04.mp3",
       "videoUrl": ""
     },
     {
@@ -756,7 +756,7 @@
           "text": "No problem."
         }
       ],
-      "audioUrl": "",
+      "audioUrl": "assets/audio/en/dialogue_05.mp3",
       "videoUrl": ""
     },
     {
@@ -820,7 +820,7 @@
           "text": "Yes, much better."
         }
       ],
-      "audioUrl": "",
+      "audioUrl": "assets/audio/en/dialogue_06.mp3",
       "videoUrl": ""
     },
     {
@@ -876,7 +876,7 @@
           "text": "Ha! Me too. It's great for learning English."
         }
       ],
-      "audioUrl": "",
+      "audioUrl": "assets/audio/en/dialogue_07.mp3",
       "videoUrl": ""
     },
     {
@@ -928,7 +928,7 @@
           "text": "Yeah, I totally agree."
         }
       ],
-      "audioUrl": "",
+      "audioUrl": "assets/audio/en/dialogue_08.mp3",
       "videoUrl": ""
     },
     {
@@ -988,7 +988,7 @@
           "text": "Great. Thanks for understanding."
         }
       ],
-      "audioUrl": "",
+      "audioUrl": "assets/audio/en/dialogue_09.mp3",
       "videoUrl": ""
     },
     {
@@ -1064,7 +1064,7 @@
           "text": "Yes, the password is on the card."
         }
       ],
-      "audioUrl": "",
+      "audioUrl": "assets/audio/en/dialogue_10.mp3",
       "videoUrl": ""
     },
     {
@@ -1120,7 +1120,7 @@
           "text": "You should feel better in a few days."
         }
       ],
-      "audioUrl": "",
+      "audioUrl": "assets/audio/en/dialogue_11.mp3",
       "videoUrl": ""
     },
     {
@@ -1168,7 +1168,7 @@
           "text": "It won't happen again, I promise."
         }
       ],
-      "audioUrl": "",
+      "audioUrl": "assets/audio/en/dialogue_12.mp3",
       "videoUrl": ""
     },
     {
@@ -1183,7 +1183,7 @@
       "shortDesc": "گفتگوی واقعی برای موقعیت «نجات مکالمه وقتی نمی‌فهمی» با پخش صوتی، جدول عبارات کلیدی و تمرین نقش‌آفرینی",
       "bodyHtml": "<p>مهم‌ترین مهارت یک زبان‌آموز این نیست که همه‌چیز را بفهمد؛ این است که وقتی نفهمید، مکالمه را نجات بدهد. این جمله‌ها را مثل آب خوردن حفظ کن:</p>\n<div class=\"en-example-box\"><div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">Sorry, I didn&#x27;t catch that.</span><button type=\"button\" class=\"en-speak-btn\" data-speak=\"Sorry, I didn&#x27;t catch that\" title=\"پخش تلفظ انگلیسی\" aria-label=\"پخش تلفظ\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"></polygon><path d=\"M15.54 8.46a5 5 0 0 1 0 7.07\"></path></svg></button></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">Could you say that again, please?</span><button type=\"button\" class=\"en-speak-btn\" data-speak=\"Could you say that again, please?\" title=\"پخش تلفظ انگلیسی\" aria-label=\"پخش تلفظ\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"></polygon><path d=\"M15.54 8.46a5 5 0 0 1 0 7.07\"></path></svg></button></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">Could you speak a bit more slowly?</span><button type=\"button\" class=\"en-speak-btn\" data-speak=\"Could you speak a bit more slowly?\" title=\"پخش تلفظ انگلیسی\" aria-label=\"پخش تلفظ\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"></polygon><path d=\"M15.54 8.46a5 5 0 0 1 0 7.07\"></path></svg></button></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">Sorry, what does &quot;___&quot; mean?</span></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">What do you mean by &quot;___&quot;?</span></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">So you mean ___, right?</span></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">How do you say &quot;___&quot; in English?</span></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">I&#x27;m not sure how to say this, but ...</span><button type=\"button\" class=\"en-speak-btn\" data-speak=\"I&#x27;m not sure how to say this, but\" title=\"پخش تلفظ انگلیسی\" aria-label=\"پخش تلفظ\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"></polygon><path d=\"M15.54 8.46a5 5 0 0 1 0 7.07\"></path></svg></button></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">Let me think for a second.</span><button type=\"button\" class=\"en-speak-btn\" data-speak=\"Let me think for a second\" title=\"پخش تلفظ انگلیسی\" aria-label=\"پخش تلفظ\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"></polygon><path d=\"M15.54 8.46a5 5 0 0 1 0 7.07\"></path></svg></button></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">Sorry, my English isn&#x27;t perfect, but I&#x27;ll try.</span><button type=\"button\" class=\"en-speak-btn\" data-speak=\"Sorry, my English isn&#x27;t perfect, but I&#x27;ll try\" title=\"پخش تلفظ انگلیسی\" aria-label=\"پخش تلفظ\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"></polygon><path d=\"M15.54 8.46a5 5 0 0 1 0 7.07\"></path></svg></button></div></div>\n<div class=\"en-exercise-card\"><div class=\"en-exercise-head\">تمرین ۴.۱ — گفتگو را کامل کن</div><div class=\"en-exercise-body\"><div class=\"en-example-box\"><div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">A: Hi! I&#x27;m Jack. Nice to (1) ___ you.</span></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">B: Nice to meet you (2) ___. I&#x27;m Reza.</span></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">A: Where are you (3) ___?</span></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">B: I&#x27;m from Iran. (4) ___ about you?</span></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">A: I&#x27;m from London. So, what do you (5) ___?</span></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">B: I&#x27;m an engineer. I (6) ___ for a big company.</span></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">A: Cool. How (7) ___ have you been learning English?</span></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">B: For about a year. Sorry, could you speak a bit more (8) ___?</span></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">A: Of course! Sorry about that.</span><button type=\"button\" class=\"en-speak-btn\" data-speak=\"Of course! Sorry about that\" title=\"پخش تلفظ انگلیسی\" aria-label=\"پخش تلفظ\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"></polygon><path d=\"M15.54 8.46a5 5 0 0 1 0 7.07\"></path></svg></button></div></div></div><div class=\"en-answer-wrap\"><button type=\"button\" class=\"en-reveal-btn\" onclick=\"this.nextElementSibling.classList.toggle('hidden'); this.textContent = this.nextElementSibling.classList.contains('hidden') ? 'نمایش پاسخ و راهنما' : 'پنهان کردن پاسخ';\">نمایش پاسخ و راهنما</button><div class=\"en-answer-box hidden\"><span dir=\"ltr\" class=\"en-inline-ltr\">1. meet   2. too   3. from   4. How (or What)</span><br><span dir=\"ltr\" class=\"en-inline-ltr\">5. do     6. work  7. long   8. slowly</span></div></div></div>\n<div class=\"en-exercise-card\"><div class=\"en-exercise-head\">تمرین ۴.۲ — بهترین جواب را انتخاب کن</div><div class=\"en-exercise-body\"><div class=\"en-example-box\"><div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">1. &quot;How&#x27;s it going?&quot;</span><button type=\"button\" class=\"en-speak-btn\" data-speak=\"How&#x27;s it going?\" title=\"پخش تلفظ انگلیسی\" aria-label=\"پخش تلفظ\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"></polygon><path d=\"M15.54 8.46a5 5 0 0 1 0 7.07\"></path></svg></button></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">a) I&#x27;m going to work.   b) Pretty good, thanks. You?   c) Yes, it is.</span><button type=\"button\" class=\"en-speak-btn\" data-speak=\"a) I&#x27;m going to work. b) Pretty good, thanks. You? c) Yes, it is\" title=\"پخش تلفظ انگلیسی\" aria-label=\"پخش تلفظ\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"></polygon><path d=\"M15.54 8.46a5 5 0 0 1 0 7.07\"></path></svg></button></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">2. &quot;Do you mind if I sit here?&quot;</span><button type=\"button\" class=\"en-speak-btn\" data-speak=\"Do you mind if I sit here?\" title=\"پخش تلفظ انگلیسی\" aria-label=\"پخش تلفظ\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"></polygon><path d=\"M15.54 8.46a5 5 0 0 1 0 7.07\"></path></svg></button></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">a) Yes, sit.   b) No, not at all. Go ahead.   c) I don&#x27;t mind you.</span><button type=\"button\" class=\"en-speak-btn\" data-speak=\"a) Yes, sit. b) No, not at all. Go ahead. c) I don&#x27;t mind you\" title=\"پخش تلفظ انگلیسی\" aria-label=\"پخش تلفظ\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"></polygon><path d=\"M15.54 8.46a5 5 0 0 1 0 7.07\"></path></svg></button></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">3. &quot;Thanks for your help!&quot;</span><button type=\"button\" class=\"en-speak-btn\" data-speak=\"Thanks for your help!\" title=\"پخش تلفظ انگلیسی\" aria-label=\"پخش تلفظ\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"></polygon><path d=\"M15.54 8.46a5 5 0 0 1 0 7.07\"></path></svg></button></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">a) No problem.   b) Yes, thanks.   c) Welcome to you.</span><button type=\"button\" class=\"en-speak-btn\" data-speak=\"a) No problem. b) Yes, thanks. c) Welcome to you\" title=\"پخش تلفظ انگلیسی\" aria-label=\"پخش تلفظ\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"></polygon><path d=\"M15.54 8.46a5 5 0 0 1 0 7.07\"></path></svg></button></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">4. &quot;I&#x27;m sorry I&#x27;m late.&quot;</span><button type=\"button\" class=\"en-speak-btn\" data-speak=\"I&#x27;m sorry I&#x27;m late\" title=\"پخش تلفظ انگلیسی\" aria-label=\"پخش تلفظ\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"></polygon><path d=\"M15.54 8.46a5 5 0 0 1 0 7.07\"></path></svg></button></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">a) Yes, you are.   b) Don&#x27;t worry about it.   c) No sorry.</span><button type=\"button\" class=\"en-speak-btn\" data-speak=\"a) Yes, you are. b) Don&#x27;t worry about it. c) No sorry\" title=\"پخش تلفظ انگلیسی\" aria-label=\"پخش تلفظ\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"></polygon><path d=\"M15.54 8.46a5 5 0 0 1 0 7.07\"></path></svg></button></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">5. &quot;Would you like some tea?&quot;</span><button type=\"button\" class=\"en-speak-btn\" data-speak=\"Would you like some tea?\" title=\"پخش تلفظ انگلیسی\" aria-label=\"پخش تلفظ\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"></polygon><path d=\"M15.54 8.46a5 5 0 0 1 0 7.07\"></path></svg></button></div>\n<div class=\"en-ex-line\" dir=\"ltr\"><span class=\"en-ex-txt\">a) Yes, I would like.   b) Yes, please. I&#x27;d love some.   c) I like tea.</span><button type=\"button\" class=\"en-speak-btn\" data-speak=\"a) Yes, I would like. b) Yes, please. I&#x27;d love some. c) I like tea\" title=\"پخش تلفظ انگلیسی\" aria-label=\"پخش تلفظ\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"></polygon><path d=\"M15.54 8.46a5 5 0 0 1 0 7.07\"></path></svg></button></div></div></div><div class=\"en-answer-wrap\"><button type=\"button\" class=\"en-reveal-btn\" onclick=\"this.nextElementSibling.classList.toggle('hidden'); this.textContent = this.nextElementSibling.classList.contains('hidden') ? 'نمایش پاسخ و راهنما' : 'پنهان کردن پاسخ';\">نمایش پاسخ و راهنما</button><div class=\"en-answer-box hidden\"><span dir=\"ltr\" class=\"en-inline-ltr\">1. b   2. b   (No = &quot;I don&#x27;t mind&quot; = it&#x27;s OK)   3. a   4. b   5. b</span></div></div></div>",
       "dialogueLines": [],
-      "audioUrl": "",
+      "audioUrl": "assets/audio/en/dialogue_13.mp3",
       "videoUrl": ""
     },
     {
@@ -2956,7 +2956,49 @@
       "challengeSlice": [
         0,
         4
-      ]
+      ],
+      "miniStory": {
+        "title": "داستان کوتاه خان ۱ · صبح آرام سَم (Sam's Quiet Morning)",
+        "level": "A0–A1",
+        "audioUrl": "assets/audio/en/story_khan1.mp3",
+        "enText": "Sam wakes up at seven o'clock every morning. He washes his face and makes a hot cup of coffee. Sam lives in a small apartment near a green park. At eight o'clock, he walks to the bus stop. The street is quiet and cool. On the bus, Sam listens to slow English words on his phone. He repeats each word softly: school, street, water, very, think, thank you. At nine o'clock, Sam arrives at his office. His coworker says, \"Good morning, Sam! How are you today?\" Sam smiles and answers, \"I am great, thank you!\" Every small step makes Sam more confident.",
+        "faText": "سَم هر روز صبح ساعت هفت بیدار می‌شود. صورتش را می‌شوید و یک فنجان قهوه داغ درست می‌کند. سَم در یک آپارتمان کوچک نزدیک یک پارک سرسبز زندگی می‌کند. ساعت هشت پیاده تا ایستگاه اتوبوس می‌رود. خیابان آرام و خنک است. در اتوبوس، سَم روی گوشی‌اش به کلمات آهسته‌ی انگلیسی گوش می‌دهد و هر کلمه را آرام تکرار می‌کند. ساعت نه به دفتر کارش می‌رسد. همکارش می‌گوید: «صبح بخیر سَم! امروز چطوری؟» سَم لبخند می‌زند و جواب می‌دهد: «عالی‌ام، ممنون!» هر قدم کوچک، سَم را بااعتمادبه‌نفس‌تر می‌کند.",
+        "questions": [
+          {
+            "q": "What time does Sam wake up every morning?",
+            "options": [
+              "At 6 o'clock",
+              "At 7 o'clock",
+              "At 8 o'clock",
+              "At 9 o'clock"
+            ],
+            "answer": 1,
+            "explain": "در جمله‌ی اول شنیدی: Sam wakes up at seven o'clock every morning."
+          },
+          {
+            "q": "What does Sam do on the bus?",
+            "options": [
+              "He sleeps",
+              "He reads a newspaper",
+              "He listens to slow English words and repeats them",
+              "He calls his friend"
+            ],
+            "answer": 2,
+            "explain": "در اتوبوس به کلمات آهسته انگلیسی گوش می‌دهد و آن‌ها را آرام تکرار می‌کند."
+          },
+          {
+            "q": "Where does Sam live?",
+            "options": [
+              "In a big house",
+              "Near a green park",
+              "Next to his office",
+              "In another city"
+            ],
+            "answer": 1,
+            "explain": "Sam lives in a small apartment near a green park."
+          }
+        ]
+      }
     },
     {
       "id": "khan-2",
@@ -3046,7 +3088,49 @@
       "challengeSlice": [
         4,
         8
-      ]
+      ],
+      "miniStory": {
+        "title": "داستان کوتاه خان ۲ · کتابفروشی نادیا (Nadia's Bookstore)",
+        "level": "A1",
+        "audioUrl": "assets/audio/en/story_khan2.mp3",
+        "enText": "Nadia works at a small bookstore in the city center. She loves her job because she meets interesting people every day. On Tuesday morning, a young man walks into the shop and looks around. He seems a little lost. Nadia smiles and asks, \"Hi! Can I help you find something?\" The man says, \"Yes, please. I am looking for an easy English storybook for my sister. She is learning English right now.\" Nadia walks to the front shelf and picks up a thin blue book. She says, \"This one is wonderful. The sentences are short, and the story is very funny.\" The man buys the book, thanks Nadia, and leaves with a big smile.",
+        "faText": "نادیا در یک کتابفروشی کوچک در مرکز شهر کار می‌کند. شغلش را دوست دارد چون هر روز آدم‌های جالبی می‌بیند. صبح سه‌شنبه، مرد جوانی وارد مغازه می‌شود و اطراف را نگاه می‌کند؛ کمی سردرگم به نظر می‌رسد. نادیا لبخند می‌زند و می‌پرسد: «سلام! می‌توانم برای پیدا کردن چیزی کمکتان کنم؟» مرد می‌گوید: «بله لطفاً. دنبال یک کتاب داستان ساده انگلیسی برای خواهرم می‌گردم؛ الان دارد انگلیسی یاد می‌گیرد.» نادیا سمت قفسه جلویی می‌رود، یک کتاب آبی نازک برمی‌دارد و می‌گوید: «این یکی عالی است؛ جمله‌هایش کوتاه و داستانش خیلی بامزه است.» مرد کتاب را می‌خرد و با لبخند بزرگ بیرون می‌رود.",
+        "questions": [
+          {
+            "q": "Why does Nadia love her job?",
+            "options": [
+              "It pays a lot",
+              "She meets interesting people every day",
+              "It is close to her house",
+              "She works only on Tuesdays"
+            ],
+            "answer": 1,
+            "explain": "She loves her job because she meets interesting people every day."
+          },
+          {
+            "q": "Who is the young man buying the book for?",
+            "options": [
+              "For himself",
+              "For his friend",
+              "For his sister",
+              "For his teacher"
+            ],
+            "answer": 2,
+            "explain": "I am looking for an easy English storybook for my sister."
+          },
+          {
+            "q": "What color is the book Nadia recommends?",
+            "options": [
+              "Red",
+              "Green",
+              "Blue",
+              "Yellow"
+            ],
+            "answer": 2,
+            "explain": "Nadia picks up a thin blue book."
+          }
+        ]
+      }
     },
     {
       "id": "khan-3",
@@ -3132,7 +3216,49 @@
       "challengeSlice": [
         8,
         13
-      ]
+      ],
+      "miniStory": {
+        "title": "داستان کوتاه خان ۳ · اولین پاستای امیر (Amir's First Pasta)",
+        "level": "A1–A2",
+        "audioUrl": "assets/audio/en/story_khan3.mp3",
+        "enText": "Last Friday, Amir decided to cook dinner for his friends for the very first time. He wanted to make pasta with fresh tomato sauce. At five o'clock, he went to the supermarket and bought tomatoes, garlic, olive oil, and cheese. When he got home, he started cooking right away. Everything smelled delicious, until he realized he forgot to buy salt! He knocked on his neighbor's door and borrowed a small cup of salt. Thirty minutes later, his three friends arrived. They ate together, laughed for hours, and told him it was the best pasta they had ever tasted. Next weekend, Amir is going to try baking a chocolate cake!",
+        "faText": "جمعه‌ی گذشته، امیر تصمیم گرفت برای اولین بار برای دوستانش شام بپزد. می‌خواست پاستا با سس گوجه تازه درست کند. ساعت پنج رفت سوپرمارکت و گوجه، سیر، روغن زیتون و پنیر خرید. وقتی رسید خانه، بلافاصله آشپزی را شروع کرد. همه چیز بوی فوق‌العاده‌ای می‌داد تا اینکه فهمید یادش رفته نمک بخرد! در خانه‌ی همسایه را زد و یک فنجان کوچک نمک قرض گرفت. سی دقیقه بعد، سه دوستش رسیدند. با هم شام خوردند، ساعت‌ها خندیدند و گفتند بهترین پاستایی بوده که تا حالا خورده‌اند. آخر هفته‌ی آینده، امیر قرار است پختن کیک شکلاتی را امتحان کند!",
+        "questions": [
+          {
+            "q": "What ingredient did Amir forget to buy?",
+            "options": [
+              "Garlic",
+              "Cheese",
+              "Salt",
+              "Olive oil"
+            ],
+            "answer": 2,
+            "explain": "He realized he forgot to buy salt, so he borrowed some from his neighbor."
+          },
+          {
+            "q": "How did Amir solve the problem?",
+            "options": [
+              "He ordered pizza",
+              "He went back to the supermarket",
+              "He borrowed salt from his neighbor",
+              "He cooked without salt"
+            ],
+            "answer": 2,
+            "explain": "He knocked on his neighbor's door and borrowed a small cup of salt."
+          },
+          {
+            "q": "What is Amir going to make next weekend?",
+            "options": [
+              "Soup",
+              "A chocolate cake",
+              "Pizza",
+              "Salad"
+            ],
+            "answer": 1,
+            "explain": "Next weekend, Amir is going to try baking a chocolate cake."
+          }
+        ]
+      }
     },
     {
       "id": "khan-4",
@@ -3218,7 +3344,49 @@
       "challengeSlice": [
         13,
         18
-      ]
+      ],
+      "miniStory": {
+        "title": "داستان کوتاه خان ۴ · فصل جدید سارا (Sara's New Chapter)",
+        "level": "A2–B1",
+        "audioUrl": "assets/audio/en/story_khan4.mp3",
+        "enText": "For two years, Sara had dreamed of working remotely so she could travel while doing her job. She had already updated her portfolio and practiced for interviews, but she kept putting off sending applications because she felt nervous. One rainy afternoon, she came across a job post for a product designer at a small startup. She told herself, \"If I do not try today, I will regret it later.\" She sent her application, and three days later, the team reached out for a video call. Even though her heart was racing, she spoke calmly about her past projects. The following Monday, she got the offer and finally kicked off her new chapter.",
+        "faText": "دو سال بود که سارا رؤیای دورکاری را داشت تا بتواند هم‌زمان با کارش سفر کند. نمونه‌کارهایش را به‌روز کرده و برای مصاحبه تمرین کرده بود، اما مدام ارسال درخواست‌ها را عقب می‌انداخت چون استرس داشت. یک عصر بارانی، به آگهی استخدام طراح محصول در یک استارتاپ کوچک برخورد کرد. به خودش گفت: «اگر امروز امتحان نکنم، بعداً پشیمان می‌شوم.» درخواستش را فرستاد و سه روز بعد تیم برای تماس تصویری پیام داد. با اینکه قلبش تند می‌زد، آرام درباره پروژه‌های قبلی‌اش صحبت کرد. دوشنبه‌ی بعد، پیشنهاد کاری را گرفت و بالاخره فصل جدید زندگی‌اش را شروع کرد.",
+        "questions": [
+          {
+            "q": "Why did Sara keep putting off sending job applications?",
+            "options": [
+              "Her portfolio wasn't ready",
+              "She felt nervous",
+              "She didn't have internet",
+              "She preferred working in an office"
+            ],
+            "answer": 1,
+            "explain": "She kept putting off sending applications because she felt nervous."
+          },
+          {
+            "q": "What does 'came across' mean in the story?",
+            "options": [
+              "Crossed a street",
+              "Found by chance",
+              "Rejected an offer",
+              "Wrote a resume"
+            ],
+            "answer": 1,
+            "explain": "come across یک فعل عبارتی پرکاربرد به معنی «به‌طور تصادفی به چیزی برخوردن/پیدا کردن» است."
+          },
+          {
+            "q": "How long after applying did the startup reach out?",
+            "options": [
+              "The same day",
+              "Three days later",
+              "Two weeks later",
+              "A month later"
+            ],
+            "answer": 1,
+            "explain": "Three days later, the team reached out for a video call."
+          }
+        ]
+      }
     },
     {
       "id": "khan-5",
@@ -3308,7 +3476,49 @@
       "challengeSlice": [
         18,
         22
-      ]
+      ],
+      "miniStory": {
+        "title": "داستان کوتاه خان ۵ · شوک کافه در سیاتل (The Seattle Coffee Shock)",
+        "level": "B1",
+        "audioUrl": "assets/audio/en/story_khan5.mp3",
+        "enText": "When Kevin first landed in Seattle, he thought his English was pretty solid. After all, he had studied grammar for years and could read news articles easily. But at his very first coffee shop, the barista looked at him and said quickly, \"Whaddaya wanna get today?\" Kevin froze for three seconds. He had no idea what those sounds meant, until he realized she was simply asking, \"What do you want to get today?\" Instead of feeling embarrassed, Kevin laughed and asked her to repeat it. That afternoon, he started paying attention to how people actually link words together. Within two months of daily shadowing, fast everyday speech no longer sounded like a blur—it sounded like music.",
+        "faText": "وقتی کوین برای اولین بار در سیاتل فرود آمد، فکر می‌کرد انگلیسی‌اش کاملاً قوی است؛ بالاخره سال‌ها گرامر خوانده بود و اخبار را راحت می‌خواند. اما در اولین کافی‌شاپ، باریستا نگاهش کرد و سریع گفت: «Whaddaya wanna get today?» کوین سه ثانیه خشکش زد! هیچ ایده‌ای نداشت آن صداها یعنی چه، تا اینکه فهمید فقط پرسیده «امروز چی می‌خوای بگیری؟» کوین به‌جای خجالت کشیدن، خندید و از او خواست تکرار کند. همان عصر شروع کرد به دقت کردن در نحوه چسباندن کلمات در گفتار واقعی. ظرف دو ماه شدویینگ روزانه، گفتار سریع دیگر شبیه همهمه نبود—شبیه موسیقی شد.",
+        "questions": [
+          {
+            "q": "Why did Kevin freeze at the coffee shop?",
+            "options": [
+              "He forgot his wallet",
+              "The barista spoke with fast connected speech",
+              "He didn't know coffee names",
+              "The shop was too noisy"
+            ],
+            "answer": 1,
+            "explain": "باریستا جمله‌ی What do you want to get today را به‌صورت متصل (Whaddaya wanna get today) گفت."
+          },
+          {
+            "q": "How did Kevin react instead of feeling embarrassed?",
+            "options": [
+              "He walked out",
+              "He laughed and asked her to repeat it",
+              "He pointed at the menu silently",
+              "He spoke in his native language"
+            ],
+            "answer": 1,
+            "explain": "Instead of feeling embarrassed, Kevin laughed and asked her to repeat it."
+          },
+          {
+            "q": "What helped fast speech sound like music within two months?",
+            "options": [
+              "Memorizing grammar rules",
+              "Daily shadowing and noticing linked words",
+              "Reading more news articles",
+              "Taking a written test"
+            ],
+            "answer": 1,
+            "explain": "Within two months of daily shadowing, fast everyday speech sounded like music."
+          }
+        ]
+      }
     },
     {
       "id": "khan-6",
@@ -3393,7 +3603,49 @@
       "challengeSlice": [
         22,
         26
-      ]
+      ],
+      "miniStory": {
+        "title": "داستان کوتاه خان ۶ · چالش سی‌روزه‌ی زیرنویس (The 30-Day Subtitle Deal)",
+        "level": "B1–B2",
+        "audioUrl": "assets/audio/en/story_khan6.mp3",
+        "enText": "Every Friday night, Hannah and her brother used to watch American sitcoms with subtitles turned on in their native language. They enjoyed the jokes, yet their listening skills barely improved. One evening, Hannah suggested a deal: \"Let us switch to English subtitles for thirty days and see what happens.\" At first, her brother thought she was out of her mind. During the first episode, they had to pause ten times to catch idioms like \"cut me some slack\" and \"hang in there.\" By week three, though, something clicked. They stopped staring at the bottom of the screen and started catching the humor straight from the actors' tone. It turned out to be the smartest language hack they had ever tried.",
+        "faText": "هر شب جمعه، هانا و برادرش سریال‌های کمدی آمریکایی را با زیرنویس زبان مادری می‌دیدند. از شوخی‌ها لذت می‌بردند، اما مهارت شنیداری‌شان تقریباً هیچ پیشرفتی نمی‌کرد. یک شب هانا پیشنهادی داد: «بیا سی روز برویم روی زیرنویس انگلیسی ببینیم چه می‌شود.» اولش برادرش فکر کرد عقلش را از دست داده! در قسمت اول مجبور شدند ده بار مکث کنند تا اصطلاحاتی مثل cut me some slack و hang in there را بفهمند. اما تا هفته‌ی سوم، ناگهان قفلش باز شد؛ دیگر به پایین صفحه خیره نمی‌شدند و طنز را مستقیم از لحن بازیگران می‌گرفتند. این هوشمند‌ترین ترفند زبانی بود که امتحان کرده بودند.",
+        "questions": [
+          {
+            "q": "What was the problem with watching shows with native-language subtitles?",
+            "options": [
+              "The subtitles were inaccurate",
+              "Their listening skills barely improved",
+              "They couldn't understand the jokes",
+              "It took too much time"
+            ],
+            "answer": 1,
+            "explain": "مغز فقط زیرنویس فارسی را می‌خواند و گوش به زبان انگلیسی عادت نمی‌کرد."
+          },
+          {
+            "q": "When did things finally 'click' for Hannah and her brother?",
+            "options": [
+              "After one day",
+              "By week three",
+              "After six months",
+              "Never"
+            ],
+            "answer": 1,
+            "explain": "By week three, though, something clicked."
+          },
+          {
+            "q": "What does 'out of her mind' mean in the story?",
+            "options": [
+              "Very tired",
+              "Crazy / unreasonable",
+              "Forgetful",
+              "Excited"
+            ],
+            "answer": 1,
+            "explain": "out of your mind یک اصطلاح بسیار رایج در فیلم‌ها به معنی «دیوونه شدی؟ / عقلت رو از دست دادی؟» است."
+          }
+        ]
+      }
     },
     {
       "id": "khan-7",
@@ -3477,7 +3729,171 @@
         30
       ],
       "has432Timer": true,
-      "hasRoadmapAndChecklist": true
+      "hasRoadmapAndChecklist": true,
+      "miniStory": {
+        "title": "داستان کوتاه خان ۷ · روانی واقعی چیست؟ (What Real Fluency Feels Like)",
+        "level": "B2–C1",
+        "audioUrl": "assets/audio/en/story_khan7.mp3",
+        "enText": "People often assume that fluency means knowing every rare word in the dictionary or speaking with zero mistakes. In reality, true fluency is much simpler—and far more liberating. It is the moment your brain stops running a slow translation desk in the background and starts reacting directly to ideas. You do not wait for the perfect sentence; you trust your instincts, paraphrase when a word slips your mind, and stay focused on the human being in front of you. Even native speakers pause, restart a thought, or search for a better phrase. Once you drop the fear of sounding imperfect, English stops being a school subject you study and becomes a living tool you think, laugh, and build your world with.",
+        "faText": "آدم‌ها اغلب تصور می‌کنند «روانی زبان» یعنی دانستن تک‌تک کلمات نادر دیکشنری یا حرف زدن بدون حتی یک اشتباه. در واقعیت، روانی واقعی خیلی ساده‌تر و بسیار رهایی‌بخش‌تر است. آن لحظه‌ای است که مغزت دیگر در پس‌زمینه یک میز ترجمه‌ی کند را اداره نمی‌کند و مستقیم به ایده‌ها واکنش نشان می‌دهد. منتظر جمله‌ی بی‌نقص نمی‌مانی؛ به غریزه‌ات اعتماد می‌کنی، وقتی کلمه‌ای یادت رفت با کلمات دیگر توضیحش می‌دهی و حواست روی آدم روبه‌رویت می‌ماند. حتی بومی‌زبان‌ها هم مکث می‌کنند و دنبال عبارت بهتر می‌گردند. وقتی ترس از بی‌نقص نبودن را کنار بگذاری، انگلیسی دیگر یک درس مدرسه نیست؛ ابزاری زنده برای فکر کردن و ساختن دنیای توست.",
+        "questions": [
+          {
+            "q": "According to the narrator, what is true fluency?",
+            "options": [
+              "Knowing every rare word in the dictionary",
+              "Never making a single grammar mistake",
+              "Reacting directly to ideas without slow mental translation",
+              "Speaking faster than native speakers"
+            ],
+            "answer": 2,
+            "explain": "روانی واقعی لحظه‌ای است که مغز ترجمه‌ی ذهنی کند را متوقف می‌کند و مستقیم به ایده‌ها واکنش نشان می‌دهد."
+          },
+          {
+            "q": "What should you do when a specific word slips your mind?",
+            "options": [
+              "Stop talking immediately",
+              "Paraphrase using simpler words and keep going",
+              "Switch back to your native language",
+              "Open a dictionary mid-sentence"
+            ],
+            "answer": 1,
+            "explain": "You trust your instincts and paraphrase when a word slips your mind."
+          },
+          {
+            "q": "What happens once you drop the fear of sounding imperfect?",
+            "options": [
+              "You stop learning new words",
+              "English becomes a living tool rather than a school subject",
+              "You no longer need to listen to podcasts",
+              "Your accent disappears overnight"
+            ],
+            "answer": 1,
+            "explain": "English stops being a school subject you study and becomes a living tool."
+          }
+        ]
+      }
+    }
+  ],
+  "placementTest": [
+    {
+      "level": "A0",
+      "q": "۱. کدام تلفظ برای کلمه‌ی «school» در انگلیسی آمریکایی درست است؟",
+      "options": [
+        "es-kool (با صدای «اِ» در ابتدا)",
+        "skool (شروع مستقیم با صدای س)",
+        "shkool",
+        "sokool"
+      ],
+      "answer": 1,
+      "explain": "در انگلیسی هیچ مصوت «اِ» پیش از خوشه‌های s وجود ندارد؛ مستقیم از صدای /s/ شروع می‌شود."
+    },
+    {
+      "level": "A1",
+      "q": "۲. کدام جمله برای گفتن «من معلم هستم» درست است؟",
+      "options": [
+        "I teacher.",
+        "I am teacher.",
+        "I am a teacher.",
+        "I is a teacher."
+      ],
+      "answer": 2,
+      "explain": "در انگلیسی برای شغل مفرد همیشه فعل to be و حرف تعریف a/an لازم است: I am a teacher."
+    },
+    {
+      "level": "A1",
+      "q": "۳. جمله‌ی «او هر روز قهوه می‌نوشد» کدام است؟",
+      "options": [
+        "She drink coffee every day.",
+        "She drinks coffee every day.",
+        "She is drink coffee every day.",
+        "She drinking coffee every day."
+      ],
+      "answer": 1,
+      "explain": "در زمان حال ساده برای سوم‌شخص مفرد (he/she/it) فعل s می‌گیرد."
+    },
+    {
+      "level": "A2",
+      "q": "۴. کدام جمله برای پرسیدن «دیشب کجا رفتی؟» درست است؟",
+      "options": [
+        "Where you went last night?",
+        "Where did you went last night?",
+        "Where did you go last night?",
+        "Where were you go last night?"
+      ],
+      "answer": 2,
+      "explain": "وقتی did می‌آید، فعل اصلی به شکل ساده (go) برمی‌گردد."
+    },
+    {
+      "level": "A2",
+      "q": "۵. «من تا حالا سه بار رفته‌ام استانبول» به انگلیسی طبیعی:",
+      "options": [
+        "I went to Istanbul three times in my life.",
+        "I have been to Istanbul three times.",
+        "I am going to Istanbul three times.",
+        "I was in Istanbul three times now."
+      ],
+      "answer": 1,
+      "explain": "برای تجربه‌های زندگی بدون زمان دقیق، از حال کامل (have been to) استفاده می‌شود."
+    },
+    {
+      "level": "B1",
+      "q": "۶. در جمله‌ی «I ran into an old friend at the mall»، عبارت ran into یعنی چه؟",
+      "options": [
+        "با او تصادف کردم",
+        "به‌طور اتفاقی او را دیدم",
+        "از دست او فرار کردم",
+        "با او قرار گذاشتم"
+      ],
+      "answer": 1,
+      "explain": "run into someone یعنی «به‌طور اتفاقی به کسی برخوردن»."
+    },
+    {
+      "level": "B1",
+      "q": "۷. کدام جمله شرطی نوع دوم (موقعیت خیالی در حال) درست است؟",
+      "options": [
+        "If I will have more time, I learn Spanish.",
+        "If I had more time, I would learn Spanish.",
+        "If I have more time, I would learn Spanish.",
+        "If I had more time, I will learn Spanish."
+      ],
+      "answer": 1,
+      "explain": "در شرطی نوع دوم: If + گذشته ساده ... would + فعل ساده."
+    },
+    {
+      "level": "B2",
+      "q": "۸. در یک فیلم آمریکایی می‌شنوی: «You shoulda told me!» — شکل کاملش چیست؟",
+      "options": [
+        "You should tell me",
+        "You should have told me",
+        "You should to tell me",
+        "You shall have told me"
+      ],
+      "answer": 1,
+      "explain": "shoulda شکل متصل و سریع should have در گفتار طبیعی آمریکایی است."
+    },
+    {
+      "level": "B2",
+      "q": "۹. وقتی کسی در سریال می‌گوید «Don't jump the gun!»، منظورش چیست؟",
+      "options": [
+        "شلیک نکن!",
+        "عجله نکن و زود تصمیم نگیر!",
+        "ورزش را شروع کن!",
+        "صدایت را پایین بیاور!"
+      ],
+      "answer": 1,
+      "explain": "jump the gun یعنی پیش از موعد و با عجله دست به کار یا قضاوت زدن."
+    },
+    {
+      "level": "C1",
+      "q": "۱۰. کدام جمله تفاوت ظریف «used to» و «be used to» را درست به کار برده است؟",
+      "options": [
+        "I am used to wake up early now.",
+        "I used to waking up early.",
+        "I am used to waking up early now.",
+        "I use to waking up early."
+      ],
+      "answer": 2,
+      "explain": "be used to + verb-ing یعنی «به کاری عادت دارم»؛ در حالی که used to + verb یعنی «قبلاً انجام می‌دادم و الان نه»."
     }
   ]
 }
