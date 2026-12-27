@@ -661,6 +661,265 @@
       font-weight: 600;
     }
   
+
+    /* === SHAKZI v39: STORIES/VIDEOS BRANCHES, GRAMMAR & FLASHCARDS === */
+    .en-branch-switch {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.45rem;
+      padding: 0.3rem;
+      border-radius: 0.9rem;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+    }
+    .en-branch-btn {
+      padding: 0.6rem 0.75rem;
+      border-radius: 0.7rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      background: transparent;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .en-branch-btn.active {
+      background: var(--bg-surface);
+      color: var(--accent-teal);
+      border-color: var(--border-strong);
+      box-shadow: 0 1px 4px rgba(28, 25, 23, 0.06);
+    }
+    .en-tick-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.35rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      transition: all 0.15s ease;
+      flex-shrink: 0;
+    }
+    .en-tick-btn:hover { border-color: var(--accent-teal); color: var(--text-primary); }
+    .en-tick-btn.done {
+      background: rgba(21, 128, 61, 0.12);
+      border-color: rgba(21, 128, 61, 0.4);
+      color: #15803d;
+    }
+    [data-theme="dark"] .en-tick-btn.done {
+      background: rgba(34, 197, 94, 0.14);
+      border-color: rgba(34, 197, 94, 0.4);
+      color: #4ade80;
+    }
+    .en-tick-box {
+      width: 1rem;
+      height: 1rem;
+      border-radius: 0.3rem;
+      border: 1.5px solid currentColor;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.68rem;
+      line-height: 1;
+    }
+    .en-tick-btn.done .en-tick-box {
+      background: #15803d;
+      border-color: #15803d;
+      color: #ffffff;
+    }
+    .en-video-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 1rem;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.15s ease;
+    }
+    .en-video-card.done {
+      border-color: rgba(21, 128, 61, 0.38);
+    }
+    .en-yt-thumb-wrap {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #11141C;
+      cursor: pointer;
+      overflow: hidden;
+    }
+    .en-yt-thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .en-yt-play-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(11, 13, 20, 0.28);
+      transition: background 0.15s ease;
+    }
+    .en-yt-thumb-wrap:hover .en-yt-play-overlay { background: rgba(11, 13, 20, 0.12); }
+    .en-yt-play-circle {
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      background: rgba(29, 78, 216, 0.92);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.35);
+    }
+    .en-grammar-formula {
+      direction: ltr;
+      text-align: left;
+      font-family: 'Plus Jakarta Sans', ui-monospace, monospace;
+      font-size: 0.82rem;
+      line-height: 1.75;
+      white-space: pre-line;
+      padding: 0.85rem 1rem;
+      border-radius: 0.85rem;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-left: 3px solid var(--accent-teal);
+      color: var(--text-primary);
+    }
+    .en-trap-box {
+      padding: 0.9rem 1rem;
+      border-radius: 0.9rem;
+      background: rgba(185, 28, 28, 0.06);
+      border: 1px solid rgba(185, 28, 28, 0.22);
+    }
+    [data-theme="dark"] .en-trap-box {
+      background: rgba(239, 68, 68, 0.08);
+      border-color: rgba(239, 68, 68, 0.26);
+    }
+    .en-ows-unit-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 1rem;
+      padding: 0.95rem 1rem;
+      text-align: right;
+      cursor: pointer;
+      transition: border-color 0.16s ease, transform 0.16s ease;
+    }
+    .en-ows-unit-card:hover {
+      border-color: var(--accent-teal);
+      transform: translateY(-1px);
+    }
+    .en-ows-flip-card {
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-strong);
+      border-radius: 1.25rem;
+      padding: 1.5rem 1.25rem;
+      min-height: 230px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    /* === SHAKZI v37: NATIVE BOTTOM NAVIGATION BAR & MOBILE SAFE-AREA === */
+    body {
+      padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px));
+    }
+    .shakzi-bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 45;
+      background-color: var(--bg-surface);
+      border-top: 1px solid var(--border-strong);
+      box-shadow: 0 -4px 20px rgba(28, 25, 23, 0.06);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+    }
+    [data-theme="dark"] .shakzi-bottom-nav {
+      box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.35);
+    }
+    .shakzi-bottom-nav-inner {
+      max-width: 44rem;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      height: 62px;
+    }
+    .bnav-tab {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      padding: 6px 4px;
+      color: var(--text-muted);
+      font-size: 11px;
+      font-weight: 500;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      transition: color 0.16s ease;
+    }
+    .bnav-tab:hover {
+      color: var(--text-primary);
+    }
+    .bnav-icon-wrap {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 28px;
+      border-radius: 999px;
+      transition: background-color 0.18s ease, transform 0.16s ease;
+    }
+    .bnav-tab svg {
+      width: 20px;
+      height: 20px;
+      transition: transform 0.16s ease;
+    }
+    .bnav-tab.active {
+      color: var(--accent-teal);
+      font-weight: 700;
+    }
+    .bnav-tab.active .bnav-icon-wrap {
+      background-color: var(--bg-accent-soft);
+    }
+    .bnav-tab.active::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 28px;
+      height: 2.5px;
+      border-radius: 0 0 999px 999px;
+      background-color: var(--accent-teal);
+    }
+    #toastBox {
+      bottom: calc(78px + env(safe-area-inset-bottom, 0px)) !important;
+      white-space: nowrap;
+      max-width: calc(100vw - 2rem);
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    @media (max-width: 639px) {
+      .shakzi-mobile-hide-back {
+        display: none !important;
+      }
+    }
+
     /* === SHAKZI ENGLISH ACADEMY: SEVEN KHANS PRO (v30) === */
     .en-card {
       background: var(--bg-surface);
@@ -1366,7 +1625,7 @@
   <header class="site-header sticky top-0 z-30">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <!-- Top Bar: Brand + Theme Toggle -->
-      <div class="h-14 flex items-center justify-between gap-4">
+      <div class="h-[52px] flex items-center justify-between gap-3">
         <button id="brandHomeBtn" type="button" class="flex items-center gap-3 text-start focus:outline-none">
           <span class="inline-flex items-center gap-2">
             <span class="brand-logo-mask" role="img" aria-label="لوگوی شکزی"></span>
@@ -1377,7 +1636,7 @@
         </button>
 
         <div class="flex items-center gap-2">
-        <div id="enTopHeaderBadges" class="hidden items-center gap-1.5"><span id="enUserLevelBadge" class="en-level-pill">تعیین سطح نشده</span><span id="enStreakBadge" class="en-streak-chip">۰ روز پیاپی</span></div>
+        <div id="enTopHeaderBadges" class="hidden items-center gap-1.5"><span id="enStreakBadge" class="en-streak-chip">۰ روز پیاپی</span></div>
         <button id="installAppBtn" type="button" class="pill-btn hidden px-3 py-2 rounded-lg text-[13px] font-medium items-center gap-2" title="نصب شکزی روی صفحه‌ی اصلی">
           <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
@@ -1404,45 +1663,6 @@
         </button>
         </div>
       </div>
-
-      <!-- Quiet Editorial Navigation -->
-      <nav class="flex items-center gap-2 border-t overflow-x-auto" style="border-color: var(--border-color);" aria-label="صفحات اصلی">
-        <button id="navTopicsBtn" type="button" class="nav-tab active text-sm flex items-center gap-2 shrink-0">
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="8" y1="6" x2="21" y2="6"></line>
-            <line x1="8" y1="12" x2="21" y2="12"></line>
-            <line x1="8" y1="18" x2="21" y2="18"></line>
-            <line x1="3" y1="6" x2="3.01" y2="6"></line>
-            <line x1="3" y1="12" x2="3.01" y2="12"></line>
-            <line x1="3" y1="18" x2="3.01" y2="18"></line>
-          </svg>
-          <span>دانشنامه</span>
-        </button>
-        <button id="navArchiveBtn" type="button" class="nav-tab text-sm flex items-center gap-2 shrink-0">
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-            <polyline points="14 2 14 8 20 8"></polyline>
-            <line x1="16" y1="13" x2="8" y2="13"></line>
-            <line x1="16" y1="17" x2="8" y2="17"></line>
-          </svg>
-          <span>مقالات</span>
-        </button>
-        <button id="navLibraryBtn" type="button" class="nav-tab text-sm flex items-center gap-2 shrink-0">
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
-            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
-          </svg>
-          <span>کتابخانه</span>
-        </button>
-        <button id="navEnglishBtn" type="button" class="nav-tab text-sm flex items-center gap-2 shrink-0">
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="10"></circle>
-            <line x1="2" y1="12" x2="22" y2="12"></line>
-            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-          </svg>
-          <span>انگلیسی</span>
-        </button>
-      </nav>
     </div>
   </header>
 
@@ -1641,7 +1861,7 @@
       <!-- Book Table of Contents Mode -->
       <div id="bookTocWrap" class="hidden space-y-4">
         <div class="flex items-center justify-between gap-3">
-          <button id="backToLibraryBtn" type="button" class="pill-btn h-9 px-3 rounded-lg text-sm font-medium flex items-center gap-2">
+          <button id="backToLibraryBtn" type="button" class="shakzi-mobile-hide-back pill-btn h-9 px-3 rounded-lg text-sm font-medium flex items-center gap-2">
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
               <line x1="5" y1="12" x2="19" y2="12"></line>
               <polyline points="12 5 19 12 12 19"></polyline>
@@ -1755,7 +1975,7 @@
       <!-- Collection Detail Mode (Chapters / Entries List) -->
       <div id="topicsListWrap" class="hidden space-y-4">
         <div class="flex items-center justify-between gap-3">
-          <button id="backToTopicsHomeBtn" type="button" class="pill-btn h-9 px-3 rounded-lg text-sm font-medium flex items-center gap-2">
+          <button id="backToTopicsHomeBtn" type="button" class="shakzi-mobile-hide-back pill-btn h-9 px-3 rounded-lg text-sm font-medium flex items-center gap-2">
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
               <line x1="5" y1="12" x2="19" y2="12"></line>
               <polyline points="12 5 19 12 12 19"></polyline>
@@ -1832,9 +2052,9 @@
       <div id="englishHeaderCard" class="en-card rounded-2xl p-3.5 sm:p-4 mb-4">
         <div class="en-subtab-bar !pt-0 !pb-2.5 mb-2.5" style="border-bottom: 1px solid var(--border-color);">
           <button id="enOpenMapBtn" type="button" class="en-subtab-btn active" data-en-nav="map">نقشه‌ی هفت خان</button>
-          <button id="enOpenStoriesBtn" type="button" class="en-subtab-btn" data-en-nav="stories">داستان (۱۴)</button>
-          <button id="enOpenSrsBtn" type="button" class="en-subtab-btn" data-en-nav="srs">فلش‌کارت (<span id="enSrsDueCount">۰</span>)</button>
-          <button id="enOpenPlacementBtn" type="button" class="en-subtab-btn" data-en-nav="placement">تعیین سطح</button>
+          <button id="enOpenStoriesBtn" type="button" class="en-subtab-btn" data-en-nav="stories">داستان و ویدیو</button>
+          <button id="enOpenGrammarBtn" type="button" class="en-subtab-btn" data-en-nav="grammar">گرامر</button>
+          <button id="enOpenSrsBtn" type="button" class="en-subtab-btn" data-en-nav="srs">فلش‌کارت</button>
           <button id="enOpenRefBtn" type="button" class="en-subtab-btn" data-en-nav="ref">بانک مرجع</button>
           <button id="enOpenSearchBtn" type="button" class="en-subtab-btn" data-en-nav="search">جستجو</button>
         </div>
@@ -1856,7 +2076,7 @@
       <!-- VIEW 2: INSIDE A SINGLE KHAN -->
       <div id="enKhanDetailView" class="hidden space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <button id="enBackToMapBtn" type="button" class="en-pill-btn inline-flex items-center gap-1.5">
+          <button id="enBackToMapBtn" type="button" class="shakzi-mobile-hide-back en-pill-btn inline-flex items-center gap-1.5">
             <span>→</span>
             <span>بازگشت به نقشه‌ی هفت خان</span>
           </button>
@@ -1916,7 +2136,7 @@
           <!-- 3. Videos -->
           <div class="en-khan-acc-item" data-acc-item="videos">
             <button type="button" class="en-khan-acc-head" data-khan-tab="videos" aria-expanded="false">
-              <span>۳. ویدیوهای آموزشی</span>
+              <span>۳. ویدیوهای داستان‌خوانی</span>
               <svg class="en-khan-acc-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
             </button>
             <div id="enKhanTabVideos" class="en-khan-acc-body hidden space-y-4">
@@ -1955,7 +2175,6 @@
                     <p class="text-xs mt-1" style="color: var(--text-secondary);">۱۲ پرسش و پاسخ انگلیسی برای تثبیت گرامر، تلفظ و مکالمه‌ی واقعی این خان.</p>
                   </div>
                   <div class="flex flex-wrap items-center gap-2">
-                    <button id="enQuizFaToggleBtn" type="button" class="en-pill-btn text-xs" aria-pressed="false">ترجمه‌ی فارسی: خاموش</button>
                     <span id="enKhanQuizScore" class="text-xs font-medium" style="color: var(--accent-teal);">۰ / ۱۲</span>
                   </div>
                 </div>
@@ -2017,55 +2236,28 @@
         </article>
       </div>
 
-      <!-- VIEW 4: LEITNER SRS FLASHCARD REVIEW -->
+      <!-- VIEW 4: GRADED FLASHCARDS -->
       <div id="enSrsView" class="hidden space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <button id="enSrsBackBtn" type="button" class="en-pill-btn">→ بازگشت به نقشه‌ی هفت خان</button>
-          <div class="en-audio-toolbar">
-              <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
-                <span class="en-speed-label">سرعت پخش</span>
-                <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
-                <button type="button" class="en-speed-opt" data-en-rate="0.75">۰.۷۵×</button>
-                <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
-              </div>
-            </div>
+          <button id="enSrsBackBtn" type="button" class="shakzi-mobile-hide-back en-pill-btn">→ بازگشت به نقشه‌ی هفت خان</button>
+          <span id="enOwsMasteryBadge" class="text-xs font-bold" style="color: var(--accent-teal);">۰ از ۳۶۰ واژه</span>
         </div>
-        <div class="en-card rounded-2xl p-4 sm:p-6 space-y-4">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <div>
-              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text-primary);">جعبه‌ی مرور هوشمند (لایتنر ۵مرحله‌ای)</h2>
-              <p class="text-xs mt-0.5" style="color: var(--text-secondary);">کارت‌هایی که بلدی به جعبه‌ی بعدی می‌روند (۳، ۷، ۱۴ و ۳۰ روز بعد) و کارت‌های سخت دوباره فردا پرسیده می‌شوند.</p>
-            </div>
-            <span id="enSrsTotalBadge" class="en-level-pill">۰ کارت</span>
-          </div>
-          <div id="enSrsBoxesSummary" class="grid grid-cols-5 gap-1.5 text-center"></div>
-          <div id="enSrsStageWrap"></div>
-        </div>
+        <div id="enSrsStageWrap" class="space-y-4"></div>
       </div>
 
-      <!-- VIEW 5: DYNAMIC PLACEMENT TEST (v32) -->
-      <div id="enPlacementView" class="hidden space-y-4">
-        <div class="flex items-center justify-between gap-2">
-          <button id="enPlacementBackBtn" type="button" class="en-pill-btn">→ بازگشت به نقشه‌ی هفت خان</button>
-          <button id="enPlacementResetBtn" type="button" class="en-pill-btn active">آزمون جدید (ریست)</button>
+      <!-- VIEW 5: GRADED GRAMMAR -->
+      <div id="enGrammarView" class="hidden space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <button id="enGrammarBackBtn" type="button" class="shakzi-mobile-hide-back en-pill-btn">→ بازگشت به نقشه‌ی هفت خان</button>
+          <span id="enGrammarProgressBadge" class="text-xs font-bold" style="color: var(--accent-teal);">۰ از ۵۴ درس</span>
         </div>
-        <div class="en-card rounded-2xl p-4 sm:p-6 space-y-4">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <div>
-              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text-primary);">آزمون تعیین سطح هوشمند</h2>
-              <p class="text-xs mt-1 leading-6" style="color: var(--text-secondary);">هر بار ریست کنی ۱۰ سؤال تازه از بانک ۵۰ سؤالی انتخاب می‌شود. پس از پاسخ به هر ۱۰ سؤال، نتیجه‌ی دقیق در انتهای صفحه نمایش داده می‌شود.</p>
-            </div>
-            <span id="enPlacementAttemptBadge" class="en-level-pill shrink-0">آزمون ۱</span>
-          </div>
-          <div id="enPlacementQuestionsWrap" class="space-y-3"></div>
-          <div id="enPlacementResultBox" class="hidden pt-2"></div>
-        </div>
+        <div id="enGrammarBody" class="space-y-4"></div>
       </div>
 
       <!-- VIEW 6: GLOBAL SEARCH -->
       <div id="enSearchView" class="hidden space-y-4">
         <div class="flex items-center justify-between gap-2">
-          <button id="enSearchBackBtn" type="button" class="en-pill-btn">→ بازگشت به نقشه‌ی هفت خان</button>
+          <button id="enSearchBackBtn" type="button" class="shakzi-mobile-hide-back en-pill-btn">→ بازگشت به نقشه‌ی هفت خان</button>
         </div>
         <div class="en-card rounded-2xl p-4 sm:p-5">
           <input id="enSearchInput" type="search" placeholder="جستجو در کل ۴۷ درس، گرامر، گفتگو یا اصطلاح…" class="w-full px-3.5 py-2.5 rounded-xl text-sm focus:outline-none mb-4" style="background: var(--bg-subtle); border: 1px solid var(--border-strong); color: var(--text-primary);">
@@ -2076,7 +2268,7 @@
       <!-- VIEW 7: FULL REFERENCE BANK -->
       <div id="enFullRefView" class="hidden space-y-4">
         <div class="flex items-center justify-between gap-2">
-          <button id="enRefBackBtn" type="button" class="en-pill-btn">→ بازگشت به نقشه‌ی هفت خان</button>
+          <button id="enRefBackBtn" type="button" class="shakzi-mobile-hide-back en-pill-btn">→ بازگشت به نقشه‌ی هفت خان</button>
         </div>
         <div class="en-card rounded-2xl p-4 sm:p-5">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
@@ -2099,34 +2291,27 @@
         </div>
       </div>
 
-      <!-- VIEW 8: STUDIO-ONLY GRADED STORIES (SHORT & LONG) -->
+      <!-- VIEW 8: GRADED AUDIO STORIES & YOUTUBE VIDEOS (2 BRANCHES) -->
       <div id="enStoriesView" class="hidden space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <button id="enStoriesBackBtn" type="button" class="en-pill-btn">→ بازگشت به نقشه‌ی هفت خان</button>
-          <div class="en-audio-toolbar">
+          <button id="enStoriesBackBtn" type="button" class="shakzi-mobile-hide-back en-pill-btn">→ بازگشت به نقشه‌ی هفت خان</button>
+          <div id="enStoriesAudioToolbarWrap"><div class="en-audio-toolbar">
               <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
                 <span class="en-speed-label">سرعت پخش</span>
                 <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
                 <button type="button" class="en-speed-opt" data-en-rate="0.75">۰.۷۵×</button>
                 <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
               </div>
-            </div>
+            </div></div>
         </div>
-        <div class="en-card rounded-2xl p-4 sm:p-5 space-y-3">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <div>
-              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text-primary);">داستان‌های صوتی استودیویی (کوتاه و بلند)</h2>
-              <p class="text-xs mt-0.5 leading-6" style="color: var(--text-secondary);">همه‌ی داستان‌ها دارای فایل صوتی استودیویی طبیعی آمریکایی هستند. ابتدا <strong>بدون باز کردن متن</strong> گوش بده؛ بعد در صورت نیاز متن، ترجمه، واژگان و پرسش‌ها را باز کن.</p>
-            </div>
-            <span id="enStoriesCountBadge" class="en-level-pill">۱۴ داستان</span>
+        <div class="en-card rounded-2xl p-4 sm:p-5 space-y-3.5">
+          <div class="en-branch-switch" role="tablist" aria-label="انتخاب شاخه داستان یا ویدیو">
+            <button type="button" class="en-branch-btn active" data-media-branch="audio">داستان‌های صوتی (۱۴)</button>
+            <button type="button" class="en-branch-btn" data-media-branch="video">ویدیوهای یوتیوب (۲۰۰)</button>
           </div>
-          <div id="enStoriesLengthBar" class="flex flex-wrap items-center gap-1.5">
-            <button type="button" class="en-pill-btn active text-xs" data-story-len="all">همه (۱۴)</button>
-            <button type="button" class="en-pill-btn text-xs" data-story-len="short">داستان کوتاه (۷)</button>
-            <button type="button" class="en-pill-btn text-xs" data-story-len="long">داستان بلند (۷)</button>
-          </div>
-          <div id="enStoriesFilterBar" class="en-subtab-bar"></div>
-          <input id="enStoriesSearchInput" type="search" placeholder="جستجو در عنوان، موضوع یا متن داستان‌ها…" class="w-full px-3.5 py-2 rounded-xl text-xs sm:text-sm focus:outline-none" style="background: var(--bg-subtle); border: 1px solid var(--border-strong); color: var(--text-primary);">
+          <div id="enMediaLevelBar" class="en-subtab-bar !py-0"></div>
+          <div id="enMediaProgressRow" class="flex items-center justify-between text-xs" style="color: var(--text-secondary);"></div>
+          <input id="enStoriesSearchInput" type="search" placeholder="جستجو در عنوان، موضوع یا کانال…" class="w-full px-3.5 py-2 rounded-xl text-xs sm:text-sm focus:outline-none" style="background: var(--bg-subtle); border: 1px solid var(--border-strong); color: var(--text-primary);">
         </div>
         <div id="enStoriesList" class="space-y-3"></div>
       </div>
@@ -2144,6 +2329,55 @@
       شکزی – آرشیو پژوهشی
     </div>
   </footer>
+
+  <!-- Fixed Bottom Navigation Bar (v37) -->
+  <nav id="bottomNav" class="shakzi-bottom-nav" aria-label="صفحات اصلی">
+    <div class="shakzi-bottom-nav-inner">
+      <button id="navTopicsBtn" type="button" class="bnav-tab active">
+        <span class="bnav-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="8" y1="6" x2="21" y2="6"></line>
+            <line x1="8" y1="12" x2="21" y2="12"></line>
+            <line x1="8" y1="18" x2="21" y2="18"></line>
+            <line x1="3" y1="6" x2="3.01" y2="6"></line>
+            <line x1="3" y1="12" x2="3.01" y2="12"></line>
+            <line x1="3" y1="18" x2="3.01" y2="18"></line>
+          </svg>
+        </span>
+        <span>دانشنامه</span>
+      </button>
+      <button id="navArchiveBtn" type="button" class="bnav-tab">
+        <span class="bnav-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+          </svg>
+        </span>
+        <span>مقالات</span>
+      </button>
+      <button id="navLibraryBtn" type="button" class="bnav-tab">
+        <span class="bnav-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>
+        </span>
+        <span>کتابخانه</span>
+      </button>
+      <button id="navEnglishBtn" type="button" class="bnav-tab">
+        <span class="bnav-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+        </span>
+        <span>انگلیسی</span>
+      </button>
+    </div>
+  </nav>
 
   <script>
     (function () {
@@ -2170,8 +2404,14 @@
       let INITIAL_ENTRIES = [];
       let INLINE_ENGLISH_COURSE = null;
       let INLINE_ENGLISH_STORIES = null;
+      let INLINE_ENGLISH_VIDEOS = null;
+      let INLINE_ENGLISH_GRAMMAR = null;
+      let INLINE_ENGLISH_FLASHCARDS = null;
       let englishLoading = false;
       let englishStoriesLoading = false;
+      let englishVideosLoading = false;
+      let englishGrammarLoading = false;
+      let englishFlashcardsLoading = false;
       let dataLoadError = '';
 
       async function fetchJsonData(url) {
@@ -2198,6 +2438,15 @@
           }
           if (!INLINE_ENGLISH_STORIES && !englishStoriesLoading) {
             fetchJsonData('data/english_stories.json').then(function (d) { if (d) INLINE_ENGLISH_STORIES = d; }).catch(function () {});
+          }
+          if (!INLINE_ENGLISH_VIDEOS && !englishVideosLoading) {
+            fetchJsonData('data/english_videos.json').then(function (d) { if (d) INLINE_ENGLISH_VIDEOS = d; }).catch(function () {});
+          }
+          if (!INLINE_ENGLISH_GRAMMAR && !englishGrammarLoading) {
+            fetchJsonData('data/english_grammar.json').then(function (d) { if (d) INLINE_ENGLISH_GRAMMAR = d; }).catch(function () {});
+          }
+          if (!INLINE_ENGLISH_FLASHCARDS && !englishFlashcardsLoading) {
+            fetchJsonData('data/english_flashcards.json').then(function (d) { if (d) INLINE_ENGLISH_FLASHCARDS = d; }).catch(function () {});
           }
           INITIAL_BOOKS.forEach(function (b) {
             if (b.dataFile && typeof bookDataCache !== 'undefined' && !bookDataCache[b.id]) {
@@ -3770,12 +4019,15 @@
       const STORAGE_EN_SRS = 'shakzi_en_srs_v1';
       const STORAGE_EN_STREAK = 'shakzi_en_streak_v1';
       const STORAGE_EN_LAST = 'shakzi_en_last_v1';
-      const STORAGE_EN_LEVEL = 'shakzi_en_placement_v1';
+      const STORAGE_EN_DONE_STORIES = 'shakzi_en_done_stories_v38';
+      const STORAGE_EN_DONE_VIDEOS = 'shakzi_en_done_videos_v38';
+      const STORAGE_EN_DONE_GRAMMAR = 'shakzi_en_done_grammar_v38';
+      const STORAGE_EN_OWS_KNOWN = 'shakzi_en_ows_known_v38';
 
       const SRS_INTERVALS = [0, 1, 3, 7, 14, 30]; // days per Leitner box 1..5
 
       const enState = {
-        mode: 'map', // 'map' | 'khan' | 'lesson' | 'srs' | 'placement' | 'search' | 'ref'
+        mode: 'map', // 'map' | 'khan' | 'lesson' | 'stories' | 'grammar' | 'srs' | 'search' | 'ref'
         activeKhanId: 'khan-1',
         khanTab: 'lessons',
         activeLessonId: null,
@@ -3785,16 +4037,23 @@
         refTab: 'irregular',
         refSearch: '',
         quizAnswered: {},
-        quizShowFa: false,
         storyAnswered: {},
-        storiesFilterKhan: 'all',
-        storiesLengthFilter: 'all',
+        mediaBranch: 'audio', // 'audio' | 'video'
+        mediaLevel: 'A1', // 'all' | 'A1' | 'A2' | 'B1' | 'B2-C1'
         storiesSearch: '',
-        placementQuestions: [],
-        lastPlacementKeys: [],
-        placementAttempt: 0,
-        placementAnswered: {},
-        placementResult: null,
+        doneStories: [],
+        doneVideos: [],
+        grammarTier: 'essential', // 'essential' | 'intermediate' | 'advanced'
+        activeGrammarId: null,
+        doneGrammar: [],
+        grammarAnswered: {},
+        owsTab: 'elementary', // 'elementary' | 'intermediate' | 'advanced' | 'personal'
+        activeOwsUnitId: null,
+        owsCardIdx: 0,
+        owsFlipped: false,
+        owsKnown: [],
+        fcOnlyUnknown: false,
+        fcShuffledIds: null,
         doneLessons: [],
         doneChallenge: [],
         doneChecklist: [],
@@ -3849,7 +4108,10 @@
           enState.srsCards = JSON.parse(localStorage.getItem(STORAGE_EN_SRS) || '{}');
           enState.activityDates = JSON.parse(localStorage.getItem(STORAGE_EN_STREAK) || '[]');
           enState.lastVisited = JSON.parse(localStorage.getItem(STORAGE_EN_LAST) || 'null');
-          enState.placementResult = JSON.parse(localStorage.getItem(STORAGE_EN_LEVEL) || 'null');
+          enState.doneStories = JSON.parse(localStorage.getItem(STORAGE_EN_DONE_STORIES) || '[]');
+          enState.doneVideos = JSON.parse(localStorage.getItem(STORAGE_EN_DONE_VIDEOS) || '[]');
+          enState.doneGrammar = JSON.parse(localStorage.getItem(STORAGE_EN_DONE_GRAMMAR) || '[]');
+          enState.owsKnown = JSON.parse(localStorage.getItem(STORAGE_EN_OWS_KNOWN) || '[]');
           const savedRate = parseFloat(localStorage.getItem(STORAGE_EN_RATE) || '1');
           if ([0.5, 0.75, 1].includes(savedRate)) enState.rate = savedRate;
           enState.voiceName = localStorage.getItem(STORAGE_EN_VOICE) || '';
@@ -3864,7 +4126,10 @@
           localStorage.setItem(STORAGE_EN_SRS, JSON.stringify(enState.srsCards));
           localStorage.setItem(STORAGE_EN_STREAK, JSON.stringify(enState.activityDates));
           localStorage.setItem(STORAGE_EN_LAST, JSON.stringify(enState.lastVisited));
-          localStorage.setItem(STORAGE_EN_LEVEL, JSON.stringify(enState.placementResult));
+          localStorage.setItem(STORAGE_EN_DONE_STORIES, JSON.stringify(enState.doneStories));
+          localStorage.setItem(STORAGE_EN_DONE_VIDEOS, JSON.stringify(enState.doneVideos));
+          localStorage.setItem(STORAGE_EN_DONE_GRAMMAR, JSON.stringify(enState.doneGrammar));
+          localStorage.setItem(STORAGE_EN_OWS_KNOWN, JSON.stringify(enState.owsKnown));
           localStorage.setItem(STORAGE_EN_RATE, String(enState.rate));
           localStorage.setItem(STORAGE_EN_VOICE, enState.voiceName || '');
         } catch (e) {}
@@ -3889,29 +4154,32 @@
       let enSpriteEndAt = 0;
       let enSpriteOnEnd = null;
       let enSpriteActiveUrl = '';
+      let enSpriteTimer = null;
 
       function normalizeSpeakKey(text) {
         return String(text || '')
-          .replace(/^(Alex|Maya|Daniel|Sarah|Ryan|Emma|Liam|Chloe):\s*/i, '')
-          .replace(/\(.*?\)|\[.*?\]/g, '')
+          .replace(/^[A-Za-z]+:\s*/, '')
+          .replace(/→.*/g, '')
+          .replace(/\(.*?\)|\[.*?\]/g, ' ')
           .toLowerCase()
           .replace(/[^a-z0-9]+/g, ' ')
           .trim();
       }
 
       function stopEnSpeech() {
+        if (enSpriteTimer) {
+          clearInterval(enSpriteTimer);
+          enSpriteTimer = null;
+        }
         if (enSpriteAudio) {
           try { enSpriteAudio.pause(); } catch (e) {}
         }
         enSpriteEndAt = 0;
         enSpriteOnEnd = null;
-        if ('speechSynthesis' in window) {
-          try { window.speechSynthesis.cancel(); } catch (e) {}
-        }
       }
 
       function populateEnVoiceSelects() {
-        // Studio audio sprites replace browser TTS voices
+        // 100% studio American male audio sprites — zero browser TTS
       }
 
       function syncEnSpeedControls() {
@@ -3940,26 +4208,37 @@
         if (hit && sprites.files && sprites.files[hit[0]]) {
           const url = sprites.files[hit[0]];
           const startSec = hit[1];
-          const endSec = hit[2];
+          const endSec = hit[2] + 0.04;
           if (!enSpriteAudio) {
             enSpriteAudio = new Audio();
             enSpriteAudio.preload = 'auto';
-            enSpriteAudio.addEventListener('timeupdate', function () {
-              if (enSpriteEndAt > 0 && enSpriteAudio.currentTime >= enSpriteEndAt) {
-                enSpriteAudio.pause();
-                enSpriteEndAt = 0;
-                const cb = enSpriteOnEnd;
-                enSpriteOnEnd = null;
-                if (typeof cb === 'function') cb();
-              }
+            enSpriteAudio.addEventListener('ended', function () {
+              const cb = enSpriteOnEnd;
+              stopEnSpeech();
+              if (typeof cb === 'function') cb();
             });
           }
           enSpriteOnEnd = typeof onEnd === 'function' ? onEnd : null;
           enSpriteEndAt = endSec;
+          const finishClip = function () {
+            const cb = enSpriteOnEnd;
+            stopEnSpeech();
+            if (typeof cb === 'function') cb();
+          };
           const startPlay = function () {
             try {
               enSpriteAudio.playbackRate = rate;
               enSpriteAudio.currentTime = startSec;
+              if (enSpriteTimer) clearInterval(enSpriteTimer);
+              enSpriteTimer = setInterval(function () {
+                if (!enSpriteAudio || enSpriteEndAt <= 0) {
+                  if (enSpriteTimer) { clearInterval(enSpriteTimer); enSpriteTimer = null; }
+                  return;
+                }
+                if (enSpriteAudio.currentTime >= enSpriteEndAt) {
+                  finishClip();
+                }
+              }, 20);
               const pr = enSpriteAudio.play();
               if (pr && typeof pr.catch === 'function') pr.catch(function () {});
             } catch (e) {}
@@ -3974,21 +4253,6 @@
           } else {
             enSpriteAudio.addEventListener('loadedmetadata', startPlay, { once: true });
           }
-          return;
-        }
-        // Fallback only for rare ad-hoc inline lesson phrases not in the studio sprite map
-        if ('speechSynthesis' in window) {
-          const utt = new SpeechSynthesisUtterance(text);
-          utt.lang = 'en-US';
-          utt.rate = rate;
-          const all = window.speechSynthesis.getVoices() || [];
-          const pref = all.find(function (v) {
-            const n = (v.name || '').toLowerCase();
-            return (v.lang || '').toLowerCase().startsWith('en-us') && (n.includes('andrew') || n.includes('guy') || n.includes('brian') || n.includes('christopher') || n.includes('alex') || n.includes('male'));
-          });
-          if (pref) utt.voice = pref;
-          if (typeof onEnd === 'function') utt.onend = onEnd;
-          window.speechSynthesis.speak(utt);
         }
       }
 
@@ -4012,14 +4276,10 @@
         const sb = document.getElementById('enStreakBadge');
         if (sb) sb.textContent = streak > 0 ? (toFaNum(streak) + ' روز پیاپی') : 'شروع زنجیره‌ی امروز';
 
-        const dueCnt = getDueSrsCards().length;
-        const srsEl = document.getElementById('enSrsDueCount');
-        if (srsEl) srsEl.textContent = toFaNum(dueCnt);
-
-        const lvlEl = document.getElementById('enUserLevelBadge');
-        if (lvlEl) {
-          lvlEl.textContent = enState.placementResult ? ('سطح تو: ' + enState.placementResult.level) : 'تعیین سطح نشده';
-        }
+        const gProg = document.getElementById('enGrammarProgressBadge');
+        if (gProg) gProg.textContent = toFaNum(enState.doneGrammar.length) + ' از ۳۶ درس';
+        const oProg = document.getElementById('enOwsMasteryBadge');
+        if (oProg) oProg.textContent = toFaNum(enState.owsKnown.length) + ' از ۲۷۰ واژه';
       }
 
       function openEnglishView() {
@@ -4058,13 +4318,13 @@
         populateEnVoiceSelects();
         syncEnSpeedControls();
 
-        const modes = ['map', 'khan', 'lesson', 'srs', 'placement', 'search', 'ref', 'stories'];
+        const modes = ['map', 'khan', 'lesson', 'srs', 'grammar', 'search', 'ref', 'stories'];
         const ids = {
           map: 'enKhansMapView',
           khan: 'enKhanDetailView',
           lesson: 'enLessonReader',
           srs: 'enSrsView',
-          placement: 'enPlacementView',
+          grammar: 'enGrammarView',
           search: 'enSearchView',
           ref: 'enFullRefView',
           stories: 'enStoriesView'
@@ -4082,7 +4342,7 @@
         else if (enState.mode === 'khan') renderEnKhanDetail();
         else if (enState.mode === 'lesson') renderEnLessonReader();
         else if (enState.mode === 'srs') renderEnSrsView();
-        else if (enState.mode === 'placement') renderEnPlacementView();
+        else if (enState.mode === 'grammar') renderEnGrammarView();
         else if (enState.mode === 'search') renderEnSearchResults();
         else if (enState.mode === 'ref') renderEnFullReference();
         else if (enState.mode === 'stories') renderEnStoriesView();
@@ -4102,7 +4362,7 @@
             targetKhan = khans.find(function (k) { return k.id === enState.lastVisited.khanId; }) || khans[0];
           }
           if (!targetLesson) {
-            const startKhanId = enState.placementResult ? enState.placementResult.khanId : 'khan-1';
+            const startKhanId = 'khan-1';
             targetKhan = khans.find(function (k) { return k.id === startKhanId; }) || khans[0];
             const firstUndone = targetKhan.lessonIds.find(function (id) { return !enState.doneLessons.includes(id); }) || targetKhan.lessonIds[0];
             targetLesson = lessons.find(function (l) { return l.id === firstUndone; });
@@ -4381,16 +4641,9 @@
         tbl += '</tbody></table>';
         document.getElementById('enKhanVocabWrap').innerHTML = tbl;
 
-        // Khan's 12 English Q&A Mastery + Practical Challenge Questions (v35)
+        // Khan's 12 Pure-English Q&A Mastery + Practical Challenge Questions (v38: no Persian translation)
         const allQ = INLINE_ENGLISH_COURSE.quizzes || [];
         const indices = khan.quizIndices || [];
-        const showFa = !!enState.quizShowFa;
-        const faToggleBtn = document.getElementById('enQuizFaToggleBtn');
-        if (faToggleBtn) {
-          faToggleBtn.classList.toggle('active', showFa);
-          faToggleBtn.setAttribute('aria-pressed', showFa ? 'true' : 'false');
-          faToggleBtn.textContent = showFa ? 'ترجمه‌ی فارسی: روشن' : 'ترجمه‌ی فارسی: خاموش';
-        }
         let right = 0;
         indices.forEach(function (qi) {
           if (typeof enState.quizAnswered[qi] === 'number' && allQ[qi] && enState.quizAnswered[qi] === allQ[qi].answer) right++;
@@ -4403,8 +4656,6 @@
           const chosen = enState.quizAnswered[qi];
           const answered = typeof chosen === 'number';
           const qEnText = q.qEn || q.q || '';
-          const qFaText = q.qFa || '';
-          const expFaText = q.explainFa || q.explain || '';
           const optsHtml = q.options.map(function (opt, oIdx) {
             let cls = 'en-quiz-opt';
             if (answered) {
@@ -4413,16 +4664,9 @@
             }
             return '<button type="button" class="' + cls + '" data-qidx="' + qi + '" data-oidx="' + oIdx + '" ' + (answered ? 'disabled' : '') + '>' + escapeHtml(opt) + '</button>';
           }).join('');
-          const faQHtml = (showFa && qFaText)
-            ? '<div class="text-xs leading-6 mb-2.5 px-2.5 py-1.5 rounded-lg" style="background: var(--bg-surface); border-inline-start: 2px solid var(--accent-teal); color: var(--text-secondary);">' + escapeHtml(qFaText) + '</div>'
-            : '';
-          const expHtml = (answered && showFa && expFaText)
-            ? '<div class="text-xs mt-2.5 p-3 rounded-lg leading-6" style="background: var(--bg-surface); border: 1px solid var(--border-strong); color: var(--text-primary);"><strong>توضیح:</strong> ' + escapeHtml(expFaText) + '</div>'
-            : '';
           return '<div class="rounded-xl p-3.5" style="background: var(--bg-subtle); border: 1px solid var(--border-color);">' +
-            '<div dir="ltr" class="text-left text-sm font-semibold leading-6 ' + (faQHtml ? 'mb-1.5' : 'mb-2.5') + '" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + (localIdx + 1) + '. ' + escapeHtml(qEnText) + '</div>' +
-            faQHtml +
-            '<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">' + optsHtml + '</div>' + expHtml +
+            '<div dir="ltr" class="text-left text-sm font-semibold leading-6 mb-2.5" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + (localIdx + 1) + '. ' + escapeHtml(qEnText) + '</div>' +
+            '<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">' + optsHtml + '</div>' +
           '</div>';
         }).join('');
 
@@ -4522,7 +4766,7 @@
           }).join('');
           mediaHtml += '<div class="space-y-2.5">' +
             '<div class="flex flex-wrap items-center justify-between gap-2">' +
-              '<h3 class="text-xs sm:text-sm font-extrabold" style="color: var(--text-primary);">ویدیوهای آموزشی این درس (' + toFaNum(lesson.videos.length) + ' مدرس)</h3>' +
+              '<h3 class="text-xs sm:text-sm font-extrabold" style="color: var(--text-primary);">ویدیوهای داستان‌خوانی این درس (' + toFaNum(lesson.videos.length) + ' مدرس)</h3>' +
               '<span class="text-[11px]" style="color: var(--text-secondary);">ابتدا ویدیو را ببین؛ هر زمان خواستی متن درس را پایین باز کن</span>' +
             '</div>' +
             '<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">' + vidsHtml + '</div>' +
@@ -4559,160 +4803,377 @@
         window.scrollTo({ top: 0, behavior: 'instant' });
       }
 
+      function getActiveFcCards(unit) {
+        if (!unit || !unit.cards) return [];
+        const knownSet = new Set(enState.owsKnown || []);
+        let cards = unit.cards.slice();
+        if (Array.isArray(enState.fcShuffledIds) && enState.fcShuffledIds.length) {
+          const byId = {};
+          cards.forEach(function (c) { byId[c.id] = c; });
+          const ordered = [];
+          enState.fcShuffledIds.forEach(function (id) { if (byId[id]) ordered.push(byId[id]); });
+          if (ordered.length === cards.length) cards = ordered;
+        }
+        if (enState.fcOnlyUnknown) {
+          cards = cards.filter(function (c) { return !knownSet.has(c.id); });
+        }
+        return cards;
+      }
+
       function renderEnSrsView() {
-        const allCards = Object.values(enState.srsCards);
-        const due = getDueSrsCards();
-        document.getElementById('enSrsTotalBadge').textContent = toFaNum(allCards.length) + ' کارت (' + toFaNum(due.length) + ' آماده مرور)';
-
-        // 5 Leitner Box counters
-        const boxCounts = [0, 0, 0, 0, 0, 0];
-        allCards.forEach(function (c) { const b = Math.min(5, Math.max(1, c.box || 1)); boxCounts[b]++; });
-        const boxLabels = ['', 'جعبه ۱', 'جعبه ۲', 'جعبه ۳', 'جعبه ۴', 'تسلط'];
-        document.getElementById('enSrsBoxesSummary').innerHTML = [1, 2, 3, 4, 5].map(function (b) {
-          return '<div class="p-2 rounded-xl" style="background: var(--bg-subtle); border: 1px solid var(--border-color);">' +
-            '<div class="text-[11px] font-bold" style="color: var(--text-secondary);">' + boxLabels[b] + '</div>' +
-            '<div class="text-sm font-extrabold mt-0.5" style="color: ' + (b === 5 ? '#15803d' : 'var(--accent-teal)') + ';">' + toFaNum(boxCounts[b]) + '</div>' +
-          '</div>';
-        }).join('');
-
-        const stage = document.getElementById('enSrsStageWrap');
-        if (!allCards.length) {
-          stage.innerHTML = '<div class="rounded-xl p-6 text-center space-y-3" style="background: var(--bg-subtle); border: 1px solid var(--border-strong);">' +
-            '<p class="text-sm font-bold" style="color: var(--text-primary);">فلش‌کارت‌های تو هنوز خالی است</p>' +
-            '<p class="text-xs leading-6" style="color: var(--text-secondary);">از داخل بخش «واژگان و آزمون» هر خان یا از «بانک مرجع»، دکمه‌ی <strong>+ مرور</strong> را بزن، یا همین الان ۱۵ اصطلاح و فعل پایه را به‌عنوان بسته شروع اضافه کن.</p>' +
-            '<button id="enSeedStarterSrsBtn" type="button" class="px-4 py-2.5 rounded-xl text-xs font-bold text-white cursor-pointer" style="background: #1D4ED8;">افزودن ۱۵ کارت پایه‌ی شروع</button>' +
-          '</div>';
-          return;
-        }
-        if (!due.length) {
-          stage.innerHTML = '<div class="rounded-xl p-6 text-center space-y-2" style="background: rgba(21, 128, 61, 0.09); border: 1px solid rgba(21, 128, 61, 0.3);">' +
-            '<div class="text-base font-extrabold" style="color: #15803d;">مرور امروزت کامل شد</div>' +
-            '<p class="text-xs leading-6" style="color: var(--text-secondary);">فردا دوباره سر بزن تا کارت‌های جدید سررسید شوند، یا از خان‌ها واژگان بیشتری اضافه کن.</p>' +
-          '</div>';
-          return;
-        }
-        const card = due[0];
-        stage.innerHTML = '<div class="space-y-3">' +
-          '<div class="flex items-center justify-between text-xs" style="color: var(--text-secondary);">' +
-            '<span>کارت فعلی · جعبه‌ی ' + toFaNum(card.box || 1) + ' از ۵</span>' +
-            '<span>باقیمانده‌ی امروز: ' + toFaNum(due.length) + '</span>' +
-          '</div>' +
-          '<div class="en-srs-card" id="enSrsFlipCard">' +
-            '<div dir="ltr" class="text-xl sm:text-2xl font-extrabold mb-3" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(card.front) + '</div>' +
-            '<button type="button" class="en-speak-btn mb-3" data-speak="' + escapeHtml(card.front) + '" title="پخش تلفظ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button>' +
-            (enState.srsFlipped
-              ? ('<div class="pt-3 mt-2 w-full" style="border-top: 1px dashed var(--border-strong);">' +
-                  '<div class="text-base font-extrabold" style="color: var(--accent-teal);">' + escapeHtml(card.back) + '</div>' +
-                  (card.example ? '<div dir="ltr" class="text-xs mt-2 font-medium" style="color: var(--text-secondary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(card.example) + '</div>' : '') +
-                 '</div>')
-              : '<div class="text-xs font-semibold mt-1" style="color: var(--text-secondary);">برای دیدن معنی فارسی روی کارت بزن</div>') +
-          '</div>' +
-          (enState.srsFlipped
-            ? '<div class="grid grid-cols-3 gap-2">' +
-                '<button type="button" class="py-2.5 px-2 rounded-xl text-xs font-extrabold cursor-pointer" data-srs-grade="again" data-srs-cid="' + escapeHtml(card.id) + '" style="background: rgba(185, 28, 28, 0.12); color: #b91c1c; border: 1px solid #b91c1c;">دوباره بپرس (جعبه ۱)</button>' +
-                '<button type="button" class="py-2.5 px-2 rounded-xl text-xs font-extrabold cursor-pointer" data-srs-grade="hard" data-srs-cid="' + escapeHtml(card.id) + '" style="background: rgba(180, 83, 9, 0.12); color: #b45309; border: 1px solid #b45309;">سخت بود (فردا)</button>' +
-                '<button type="button" class="py-2.5 px-2 rounded-xl text-xs font-extrabold text-white cursor-pointer" data-srs-grade="good" data-srs-cid="' + escapeHtml(card.id) + '" style="background: #15803d;">بلدم (جعبه بعدی)</button>' +
-              '</div>'
-            : '<button type="button" id="enSrsShowAnsBtn" class="w-full py-2.5 rounded-xl text-xs font-extrabold text-white cursor-pointer" style="background: #1D4ED8;">نمایش پاسخ</button>') +
-        '</div>';
-      }
-
-      function pickFreshPlacementQuestions() {
-        const bank = (INLINE_ENGLISH_COURSE && INLINE_ENGLISH_COURSE.placementBank) || [];
-        if (!bank.length) {
-          enState.placementQuestions = (INLINE_ENGLISH_COURSE && INLINE_ENGLISH_COURSE.placementTest) || [];
-          enState.placementAnswered = {};
-          return;
-        }
-        const bySlot = {};
-        bank.forEach(function (q, idx) {
-          const sl = typeof q.slot === 'number' ? q.slot : (idx % 10);
-          if (!bySlot[sl]) bySlot[sl] = [];
-          bySlot[sl].push(Object.assign({ _k: 'pb-' + idx }, q));
-        });
-        const prev = new Set(enState.lastPlacementKeys || []);
-        const picked = [];
-        for (let sl = 0; sl < 10; sl++) {
-          const pool = bySlot[sl] || [];
-          if (!pool.length) continue;
-          const fresh = pool.filter(function (item) { return !prev.has(item._k); });
-          const candidates = fresh.length ? fresh : pool;
-          const chosen = candidates[Math.floor(Math.random() * candidates.length)];
-          picked.push(chosen);
-        }
-        enState.lastPlacementKeys = picked.map(function (x) { return x._k; });
-        enState.placementQuestions = picked;
-        enState.placementAnswered = {};
-        enState.placementAttempt = (enState.placementAttempt || 0) + 1;
-      }
-
-      function renderEnPlacementView(scrollResult) {
-        if (!enState.placementQuestions || !enState.placementQuestions.length) {
-          pickFreshPlacementQuestions();
-        }
-        const qs = enState.placementQuestions || [];
-        const ansCount = Object.keys(enState.placementAnswered).length;
-        const wrap = document.getElementById('enPlacementQuestionsWrap');
-        const resBox = document.getElementById('enPlacementResultBox');
-        const attBadge = document.getElementById('enPlacementAttemptBadge');
-        if (attBadge) attBadge.textContent = 'آزمون ' + toFaNum(enState.placementAttempt || 1) + ' · ' + toFaNum(ansCount) + ' / ' + toFaNum(qs.length);
-
-        wrap.innerHTML = qs.map(function (q, idx) {
-          const chosen = enState.placementAnswered[idx];
-          const answered = typeof chosen === 'number';
-          const opts = q.options.map(function (opt, oIdx) {
-            let cls = 'en-quiz-opt';
-            if (answered) {
-              if (oIdx === q.answer) cls += ' correct';
-              else if (oIdx === chosen) cls += ' wrong';
-            }
-            return '<button type="button" class="' + cls + '" data-pl-idx="' + idx + '" data-pl-oidx="' + oIdx + '" ' + (answered ? 'disabled' : '') + '>' + escapeHtml(opt) + '</button>';
-          }).join('');
-          const exp = answered ? '<div class="text-xs mt-2 p-2.5 rounded-lg leading-6" style="background: var(--bg-surface); border: 1px solid var(--border-strong); color: var(--text-primary);"><strong>توضیح:</strong> ' + escapeHtml(q.explain) + '</div>' : '';
-          return '<div class="rounded-xl p-3.5" style="background: var(--bg-subtle); border: 1px solid var(--border-strong);">' +
-            '<div class="flex items-center justify-between gap-2 mb-2">' +
-              '<span dir="ltr" class="text-left text-sm font-bold leading-6" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + (idx + 1) + '. ' + escapeHtml(q.q) + '</span>' +
-              
-            '</div>' +
-            '<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">' + opts + '</div>' + exp +
-          '</div>';
-        }).join('');
-
-        if (ansCount >= qs.length && qs.length > 0) {
-          let score = 0;
-          qs.forEach(function (q, i) { if (enState.placementAnswered[i] === q.answer) score++; });
-          let level = 'A0', khanId = 'khan-1', khanLabel = 'خان اول · شکستن طلسم و پرورش شنیداری';
-          if (score <= 2) { level = 'A0'; khanId = 'khan-1'; khanLabel = 'خان اول · شکستن طلسم و پرورش شنیداری'; }
-          else if (score <= 4) { level = 'A1'; khanId = 'khan-2'; khanLabel = 'خان دوم · اولین جمله‌ها و معرفی خود'; }
-          else if (score <= 5) { level = 'A2'; khanId = 'khan-3'; khanLabel = 'خان سوم · روایت گذشته و برنامه‌ی آینده'; }
-          else if (score <= 7) { level = 'B1'; khanId = 'khan-4'; khanLabel = 'خان چهارم · ربط دادن ایده‌ها و مکالمه واقعی'; }
-          else if (score === 8) { level = 'B1+'; khanId = 'khan-5'; khanLabel = 'خان پنجم · جمله‌های پیچیده و گفتار متصل'; }
-          else if (score === 9) { level = 'B2'; khanId = 'khan-6'; khanLabel = 'خان ششم · رمزگشایی فیلم، سریال و سفر'; }
-          else { level = 'B2–C1'; khanId = 'khan-7'; khanLabel = 'خان هفتم · روانی کامل و فیلم بدون زیرنویس'; }
-
-          enState.placementResult = { score: score, total: qs.length, level: level, khanId: khanId };
-          saveEnProgress();
-          recordEnActivity();
-          updateEnHeaderStats();
-
-          resBox.classList.remove('hidden');
-          resBox.innerHTML = '<div class="rounded-xl p-4 space-y-2.5" style="background: rgba(21, 128, 61, 0.1); border: 1.5px solid #15803d;">' +
-            '<div class="flex flex-wrap items-center justify-between gap-2">' +
-              '<div class="text-base font-extrabold" style="color: #15803d;">نتیجه‌ی تعیین سطح تو: ' + escapeHtml(level) + ' (' + toFaNum(score) + ' از ' + toFaNum(qs.length) + ')</div>' +
-              '<div class="flex items-center gap-2">' +
-                '<button type="button" class="px-4 py-2 rounded-xl text-xs font-extrabold text-white cursor-pointer" style="background: #15803d;" data-open-khan="' + khanId + '">شروع از ' + escapeHtml(khanLabel.split('·')[0].trim()) + ' ‹</button>' +
-                '<button type="button" class="en-pill-btn text-xs" id="enPlacementBottomResetBtn">آزمون جدید</button>' +
-              '</div>' +
-            '</div>' +
-            '<p class="text-xs leading-6" style="color: var(--text-primary);">پیشنهاد هوشمند: مسیرت را از <strong>' + escapeHtml(khanLabel) + '</strong> شروع کن. هر زمان بخواهی می‌توانی دوباره آزمون جدید با سؤال‌های متفاوت بدهی.</p>' +
-          '</div>';
-          if (scrollResult) {
-            setTimeout(function () { resBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, 60);
+        if (!INLINE_ENGLISH_FLASHCARDS) {
+          const fcWrap = document.getElementById('enSrsStageWrap');
+          if (!englishFlashcardsLoading) {
+            englishFlashcardsLoading = true;
+            if (fcWrap) fcWrap.innerHTML = '<div class="p-8 text-center text-sm" style="color: var(--text-muted);">در حال بارگذاری فلش‌کارت‌ها…</div>';
+            fetchJsonData('data/english_flashcards.json').then(function (data) {
+              INLINE_ENGLISH_FLASHCARDS = data;
+              englishFlashcardsLoading = false;
+              if (state.view === 'english' && enState.mode === 'srs') renderEnSrsView();
+            }).catch(function () {
+              englishFlashcardsLoading = false;
+              showToast('خطا در دریافت فایل فلش‌کارت‌ها.');
+            });
           }
-        } else {
-          resBox.classList.add('hidden');
-          resBox.innerHTML = '';
+          return;
         }
+        const wrap = document.getElementById('enSrsStageWrap');
+        const fcData = INLINE_ENGLISH_FLASHCARDS || { meta: { levels: [] }, units: [] };
+        const units = fcData.units || [];
+        const knownSet = new Set(enState.owsKnown || []);
+        const totalAll = units.reduce(function (acc, u) { return acc + (u.cards ? u.cards.length : 0); }, 0);
+
+        const badge = document.getElementById('enOwsMasteryBadge');
+        if (badge) badge.textContent = toFaNum(enState.owsKnown.length) + ' از ' + toFaNum(totalAll) + ' واژه';
+
+        // Active Flip-Card Study Deck
+        if (enState.activeOwsUnitId) {
+          const unit = units.find(function (u) { return u.id === enState.activeOwsUnitId; });
+          if (!unit || !unit.cards || !unit.cards.length) {
+            enState.activeOwsUnitId = null;
+            renderEnSrsView();
+            return;
+          }
+          const unitKnown = unit.cards.filter(function (c) { return knownSet.has(c.id); }).length;
+          const activeCards = getActiveFcCards(unit);
+
+          if (!activeCards.length) {
+            wrap.innerHTML =
+              '<div class="en-card rounded-2xl p-5 sm:p-6 space-y-4 text-center">' +
+                '<div class="flex items-center justify-between gap-2 pb-3" style="border-bottom: 1px solid var(--border-color);">' +
+                  '<button type="button" id="enOwsBackToUnitsBtn" class="en-pill-btn text-xs">→ بازگشت به فهرست بسته‌ها</button>' +
+                  '<span class="text-xs font-bold" style="color: #15803d;">تسلط کامل: ' + toFaNum(unitKnown) + '/' + toFaNum(unit.cards.length) + ' ✓</span>' +
+                '</div>' +
+                '<div class="text-base font-extrabold" style="color: #15803d;">همه‌ی کارت‌های این بسته را بلدی!</div>' +
+                '<p class="text-xs leading-6" style="color: var(--text-secondary);">اگر می‌خواهی دوباره همه‌ی کارت‌های این بسته را مرور کنی، فیلتر را خاموش کن.</p>' +
+                '<button type="button" id="enFcResetFilterBtn" class="en-pill-btn active text-xs">نمایش همه‌ی کارت‌های بسته</button>' +
+              '</div>';
+            return;
+          }
+
+          const idx = Math.max(0, Math.min(enState.owsCardIdx || 0, activeCards.length - 1));
+          enState.owsCardIdx = idx;
+          const card = activeCards[idx];
+          const isKnown = knownSet.has(card.id);
+          const sprites = INLINE_ENGLISH_COURSE && INLINE_ENGLISH_COURSE.audioSprites;
+          const hasAudio = !!(sprites && sprites.map && sprites.map[normalizeSpeakKey(card.word)]);
+
+          wrap.innerHTML =
+            '<div class="en-card rounded-2xl p-4 sm:p-6 space-y-4">' +
+              '<div class="flex flex-wrap items-center justify-between gap-2 pb-3" style="border-bottom: 1px solid var(--border-color);">' +
+                '<button type="button" id="enOwsBackToUnitsBtn" class="en-pill-btn text-xs">→ بازگشت به فهرست بسته‌ها</button>' +
+                '<span class="text-xs font-bold" style="color: var(--accent-teal);">کارت ' + toFaNum(idx + 1) + ' از ' + toFaNum(activeCards.length) + ' · تسلط: ' + toFaNum(unitKnown) + '/' + toFaNum(unit.cards.length) + '</span>' +
+              '</div>' +
+              '<div class="flex flex-wrap items-center justify-between gap-2">' +
+                '<div>' +
+                  '<h3 class="text-base font-extrabold" style="color: var(--text-primary);">' + escapeHtml(unit.titleFa) + '</h3>' +
+                  '<div dir="ltr" class="text-left text-xs mt-0.5" style="color: var(--text-secondary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(unit.titleEn) + '</div>' +
+                '</div>' +
+                '<div class="flex items-center gap-1.5">' +
+                  '<button type="button" id="enFcShuffleBtn" class="en-pill-btn text-[11px] ' + (enState.fcShuffledIds ? 'active' : '') + '">بر زدن</button>' +
+                  '<button type="button" id="enFcFilterUnknownBtn" class="en-pill-btn text-[11px] ' + (enState.fcOnlyUnknown ? 'active' : '') + '">فقط مرورنشده‌ها</button>' +
+                '</div>' +
+              '</div>' +
+              '<div class="en-ows-flip-card" id="enOwsFlipCard">' +
+                '<div class="flex items-center gap-2 mb-2">' +
+                  '<span class="en-meta-chip">' + escapeHtml(card.pos) + '</span>' +
+                  (isKnown ? '<span class="text-xs font-bold" style="color: #15803d;">✓ بلد هستی</span>' : '') +
+                '</div>' +
+                '<div dir="ltr" class="text-2xl sm:text-3xl font-extrabold" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(card.word) + '</div>' +
+                '<div dir="ltr" class="text-xs sm:text-sm mt-1 mb-3" style="color: var(--text-muted); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(card.ipa) + '</div>' +
+                (hasAudio ? '<button type="button" class="en-speak-btn mb-2" data-speak="' + escapeHtml(card.word) + '" title="پخش تلفظ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button>' : '') +
+                (enState.owsFlipped
+                  ? ('<div class="pt-4 mt-3 w-full text-right space-y-2.5" style="border-top: 1px dashed var(--border-strong);">' +
+                      '<div class="text-lg font-extrabold text-center" style="color: var(--accent-teal);">' + escapeHtml(card.fa) + '</div>' +
+                      '<div class="rounded-xl p-3 space-y-1" style="background: var(--bg-subtle); border: 1px solid var(--border-color);">' +
+                        '<div dir="ltr" class="text-left text-sm font-semibold leading-6" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(card.example) + '</div>' +
+                        '<div class="text-xs leading-6" style="color: var(--text-secondary);">' + escapeHtml(card.exampleFa) + '</div>' +
+                      '</div>' +
+                      '<div class="rounded-xl p-2.5 text-xs leading-6" style="background: var(--bg-accent-soft); color: var(--text-primary);">' +
+                        '<strong>نکته‌ی کاربردی و هم‌آیی:</strong> ' + escapeHtml(card.note) +
+                      '</div>' +
+                    '</div>')
+                  : '<div class="text-xs font-semibold mt-2" style="color: var(--text-secondary);">برای دیدن معنی، مثال و نکته‌ی کاربردی روی کارت بزن</div>') +
+              '</div>' +
+              (enState.owsFlipped
+                ? ('<div class="grid grid-cols-2 gap-2.5">' +
+                    '<button type="button" class="py-2.5 px-3 rounded-xl text-xs font-extrabold cursor-pointer" data-ows-mark="review" data-ows-cid="' + escapeHtml(card.id) + '" style="background: var(--bg-subtle); color: var(--text-primary); border: 1px solid var(--border-strong);">نیاز به مرور مجدد</button>' +
+                    '<button type="button" class="py-2.5 px-3 rounded-xl text-xs font-extrabold text-white cursor-pointer" data-ows-mark="known" data-ows-cid="' + escapeHtml(card.id) + '" style="background: #15803d;">بلدم · کارت بعدی ✓</button>' +
+                  '</div>')
+                : '<button type="button" id="enOwsRevealBtn" class="w-full py-2.5 rounded-xl text-xs font-extrabold text-white cursor-pointer" style="background: var(--accent-teal);">نمایش پاسخ و مثال</button>') +
+              '<div class="flex items-center justify-between gap-2 pt-2" style="border-top: 1px solid var(--border-color);">' +
+                '<button type="button" id="enOwsPrevCardBtn" class="en-pill-btn text-xs" ' + (idx === 0 ? 'disabled style="opacity:.45"' : '') + '>کارت قبلی</button>' +
+                '<button type="button" id="enOwsNextCardBtn" class="en-pill-btn text-xs" ' + (idx >= activeCards.length - 1 ? 'disabled style="opacity:.45"' : '') + '>کارت بعدی</button>' +
+              '</div>' +
+            '</div>';
+          return;
+        }
+
+        // Hub view: Clean progress bar + 3 levels + Personal SRS tab (zero extra text above/below)
+        const duePersonal = getDueSrsCards().length;
+        const pctAll = totalAll ? Math.round((enState.owsKnown.length / totalAll) * 100) : 0;
+
+        let tabsHtml =
+          '<div class="en-card rounded-2xl p-4 sm:p-5 space-y-3.5">' +
+            '<div class="space-y-1.5">' +
+              '<div class="flex items-center justify-between text-xs" style="color: var(--text-secondary);">' +
+                '<span>پیشرفت فلش‌کارت‌ها: ' + toFaNum(enState.owsKnown.length) + ' از ' + toFaNum(totalAll) + '</span>' +
+                '<span class="font-extrabold" style="color: var(--accent-teal);">' + toFaNum(pctAll) + '٪</span>' +
+              '</div>' +
+              '<div class="w-full h-2 rounded-full overflow-hidden" style="background: var(--bg-subtle);"><div class="h-full rounded-full transition-all" style="width:' + pctAll + '%; background: var(--accent-teal);"></div></div>' +
+            '</div>' +
+            '<div class="en-subtab-bar !py-0">' +
+              '<button type="button" class="en-subtab-btn ' + (enState.owsTab === 'elementary' ? 'active' : '') + '" data-ows-tab="elementary">مقدماتی</button>' +
+              '<button type="button" class="en-subtab-btn ' + (enState.owsTab === 'intermediate' ? 'active' : '') + '" data-ows-tab="intermediate">متوسط</button>' +
+              '<button type="button" class="en-subtab-btn ' + (enState.owsTab === 'advanced' ? 'active' : '') + '" data-ows-tab="advanced">پیشرفته</button>' +
+              '<button type="button" class="en-subtab-btn ' + (enState.owsTab === 'personal' ? 'active' : '') + '" data-ows-tab="personal">مرور شخصی (' + toFaNum(duePersonal) + ')</button>' +
+            '</div>' +
+          '</div>';
+
+        if (enState.owsTab === 'personal') {
+          const allCards = Object.values(enState.srsCards);
+          const due = getDueSrsCards();
+          let bodyHtml = '';
+          if (!allCards.length) {
+            bodyHtml = '<div class="en-card rounded-2xl p-6 text-center space-y-2">' +
+              '<p class="text-sm font-bold" style="color: var(--text-primary);">جعبه‌ی مرور شخصی خالی است</p>' +
+              '<p class="text-xs leading-6" style="color: var(--text-secondary);">واژگانی که از داخل درس‌ها، داستان‌ها یا بانک مرجع با دکمه‌ی «+ مرور» ذخیره کنی اینجا می‌آیند.</p>' +
+            '</div>';
+          } else if (!due.length) {
+            bodyHtml = '<div class="en-card rounded-2xl p-6 text-center space-y-2">' +
+              '<div class="text-base font-extrabold" style="color: #15803d;">مرور شخصی امروزت کامل شد</div>' +
+              '<p class="text-xs leading-6" style="color: var(--text-secondary);">مجموع کارت‌های ذخیره‌شده: ' + toFaNum(allCards.length) + ' کارت.</p>' +
+            '</div>';
+          } else {
+            const card = due[0];
+            bodyHtml = '<div class="en-card rounded-2xl p-4 sm:p-6 space-y-3">' +
+              '<div class="flex items-center justify-between text-xs" style="color: var(--text-secondary);">' +
+                '<span>جعبه‌ی ' + toFaNum(card.box || 1) + ' از ۵</span>' +
+                '<span>باقیمانده: ' + toFaNum(due.length) + '</span>' +
+              '</div>' +
+              '<div class="en-ows-flip-card" id="enSrsFlipCard">' +
+                '<div dir="ltr" class="text-xl sm:text-2xl font-extrabold mb-2" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(card.front) + '</div>' +
+                '<button type="button" class="en-speak-btn mb-2" data-speak="' + escapeHtml(card.front) + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button>' +
+                (enState.srsFlipped
+                  ? ('<div class="pt-3 mt-2 w-full" style="border-top: 1px dashed var(--border-strong);">' +
+                      '<div class="text-base font-extrabold" style="color: var(--accent-teal);">' + escapeHtml(card.back) + '</div>' +
+                      (card.example ? '<div dir="ltr" class="text-xs mt-2" style="color: var(--text-secondary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(card.example) + '</div>' : '') +
+                    '</div>')
+                  : '<div class="text-xs font-semibold mt-1" style="color: var(--text-secondary);">برای دیدن معنی روی کارت بزن</div>') +
+              '</div>' +
+              (enState.srsFlipped
+                ? '<div class="grid grid-cols-3 gap-2">' +
+                    '<button type="button" class="py-2.5 px-2 rounded-xl text-xs font-extrabold cursor-pointer" data-srs-grade="again" data-srs-cid="' + escapeHtml(card.id) + '" style="background: rgba(185, 28, 28, 0.12); color: #b91c1c; border: 1px solid #b91c1c;">دوباره</button>' +
+                    '<button type="button" class="py-2.5 px-2 rounded-xl text-xs font-extrabold cursor-pointer" data-srs-grade="hard" data-srs-cid="' + escapeHtml(card.id) + '" style="background: rgba(180, 83, 9, 0.12); color: #b45309; border: 1px solid #b45309;">سخت بود</button>' +
+                    '<button type="button" class="py-2.5 px-2 rounded-xl text-xs font-extrabold text-white cursor-pointer" data-srs-grade="good" data-srs-cid="' + escapeHtml(card.id) + '" style="background: #15803d;">بلدم</button>' +
+                  '</div>'
+                : '<button type="button" id="enSrsShowAnsBtn" class="w-full py-2.5 rounded-xl text-xs font-extrabold text-white cursor-pointer" style="background: var(--accent-teal);">نمایش پاسخ</button>') +
+            '</div>';
+          }
+          wrap.innerHTML = tabsHtml + bodyHtml;
+          return;
+        }
+
+        const lvlUnits = units.filter(function (u) { return u.level === enState.owsTab; });
+        const gridHtml = '<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">' + lvlUnits.map(function (u) {
+          const cnt = u.cards ? u.cards.length : 0;
+          const kCnt = (u.cards || []).filter(function (c) { return knownSet.has(c.id); }).length;
+          const pct = cnt ? Math.round((kCnt / cnt) * 100) : 0;
+          const allDone = cnt > 0 && kCnt >= cnt;
+          return '<button type="button" class="en-ows-unit-card" data-ows-unit="' + escapeHtml(u.id) + '">' +
+            '<div class="flex items-center justify-between gap-2 mb-1">' +
+              '<span class="text-sm font-extrabold" style="color: var(--text-primary);">' + escapeHtml(u.titleFa) + '</span>' +
+              '<span class="text-xs font-extrabold shrink-0" style="color: ' + (allDone ? '#15803d' : 'var(--accent-teal)') + ';">' + toFaNum(kCnt) + ' / ' + toFaNum(cnt) + (allDone ? ' ✓' : '') + '</span>' +
+            '</div>' +
+            '<div dir="ltr" class="text-left text-xs mt-0.5 mb-2.5" style="color: var(--text-secondary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(u.titleEn) + '</div>' +
+            '<div class="w-full h-1.5 rounded-full overflow-hidden" style="background: var(--bg-subtle);"><div class="h-full rounded-full" style="width:' + pct + '%; background:' + (allDone ? '#15803d' : 'var(--accent-teal)') + ';"></div></div>' +
+          '</button>';
+        }).join('') + '</div>';
+
+        wrap.innerHTML = tabsHtml + gridHtml;
+      }
+
+      function renderEnGrammarView() {
+        if (!INLINE_ENGLISH_GRAMMAR) {
+          const gWrap = document.getElementById('enGrammarBody');
+          if (!englishGrammarLoading) {
+            englishGrammarLoading = true;
+            if (gWrap) gWrap.innerHTML = '<div class="p-8 text-center text-sm" style="color: var(--text-muted);">در حال بارگذاری درس‌های گرامر…</div>';
+            fetchJsonData('data/english_grammar.json').then(function (data) {
+              INLINE_ENGLISH_GRAMMAR = data;
+              englishGrammarLoading = false;
+              if (state.view === 'english' && enState.mode === 'grammar') renderEnGrammarView();
+            }).catch(function () {
+              englishGrammarLoading = false;
+              showToast('خطا در دریافت فایل گرامر.');
+            });
+          }
+          return;
+        }
+        const wrap = document.getElementById('enGrammarBody');
+        const gData = INLINE_ENGLISH_GRAMMAR || { meta: { tiers: [] }, units: [] };
+        const tiers = (gData.meta && gData.meta.tiers) || [];
+        const units = gData.units || [];
+        const doneSet = new Set(enState.doneGrammar || []);
+
+        const progBadge = document.getElementById('enGrammarProgressBadge');
+        if (progBadge) progBadge.textContent = toFaNum(enState.doneGrammar.length) + ' از ' + toFaNum(units.length) + ' درس';
+
+        // Detail Reader for a single Grammar Unit
+        if (enState.activeGrammarId) {
+          const uIdx = units.findIndex(function (u) { return u.id === enState.activeGrammarId; });
+          const u = units[uIdx];
+          if (!u) {
+            enState.activeGrammarId = null;
+            renderEnGrammarView();
+            return;
+          }
+          const isDone = doneSet.has(u.id);
+          const prevU = uIdx > 0 ? units[uIdx - 1] : null;
+          const nextU = uIdx < units.length - 1 ? units[uIdx + 1] : null;
+
+          const keyNoteHtml = u.keyNote ? (
+            '<div class="rounded-xl p-3.5 text-xs sm:text-[13px] leading-7" style="background: var(--bg-accent-soft); border-right: 3px solid var(--accent-teal); color: var(--text-primary);">' +
+              '<div class="text-xs font-extrabold mb-1" style="color: var(--accent-teal);">نکته‌ی کلیدی مکالمه و نگارش</div>' +
+              '<div>' + escapeHtml(u.keyNote) + '</div>' +
+            '</div>'
+          ) : '';
+
+          const exHtml = (u.examples || []).map(function (ex) {
+            return '<div class="rounded-xl p-3 space-y-1" style="background: var(--bg-subtle); border: 1px solid var(--border-color);">' +
+              '<div dir="ltr" class="text-left text-sm font-semibold leading-6" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(ex.en) + '</div>' +
+              '<div class="text-xs leading-6" style="color: var(--text-secondary);">' + escapeHtml(ex.fa) + '</div>' +
+            '</div>';
+          }).join('');
+
+          const trap = u.persianTrap || {};
+          const trapHtml = trap.wrong ? (
+            '<div class="en-trap-box space-y-2">' +
+              '<div class="text-xs font-extrabold" style="color: #b91c1c;">تله‌ی رایج فارسی‌زبانان</div>' +
+              '<div dir="ltr" class="text-left text-xs sm:text-sm font-semibold" style="color: #b91c1c; font-family: \'Plus Jakarta Sans\', sans-serif;">✗ ' + escapeHtml(trap.wrong) + '</div>' +
+              '<div dir="ltr" class="text-left text-xs sm:text-sm font-semibold" style="color: #15803d; font-family: \'Plus Jakarta Sans\', sans-serif;">✓ ' + escapeHtml(trap.right) + '</div>' +
+              '<p class="text-xs leading-6" style="color: var(--text-primary);">' + escapeHtml(trap.why) + '</p>' +
+            '</div>'
+          ) : '';
+
+          const prHtml = (u.practice || []).map(function (pq, pIdx) {
+            const pKey = u.id + '-p-' + pIdx;
+            const chosen = enState.grammarAnswered[pKey];
+            const answered = typeof chosen === 'number';
+            const opts = (pq.options || []).map(function (opt, oIdx) {
+              let cls = 'en-quiz-opt';
+              if (answered) {
+                if (oIdx === pq.answer) cls += ' correct';
+                else if (oIdx === chosen) cls += ' wrong';
+              }
+              return '<button type="button" class="' + cls + '" data-gr-pkey="' + pKey + '" data-gr-oidx="' + oIdx + '" ' + (answered ? 'disabled' : '') + '>' + escapeHtml(opt) + '</button>';
+            }).join('');
+            const exp = answered
+              ? '<div class="text-xs mt-2 p-2.5 rounded-lg leading-6" style="background: var(--bg-surface); border: 1px solid var(--border-strong); color: var(--text-primary);">' + escapeHtml(pq.exp) + '</div>'
+              : '';
+            return '<div class="rounded-xl p-3.5" style="background: var(--bg-subtle); border: 1px solid var(--border-color);">' +
+              '<div dir="ltr" class="text-left text-sm font-semibold mb-2.5" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + (pIdx + 1) + '. ' + escapeHtml(pq.q) + '</div>' +
+              '<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">' + opts + '</div>' + exp +
+            '</div>';
+          }).join('');
+
+          wrap.innerHTML =
+            '<article class="en-card rounded-2xl p-4 sm:p-6 space-y-5">' +
+              '<div class="flex flex-wrap items-center justify-between gap-2 pb-3" style="border-bottom: 1px solid var(--border-color);">' +
+                '<button type="button" id="enGrammarBackToListBtn" class="en-pill-btn text-xs">→ فهرست درس‌های گرامر</button>' +
+                '<button type="button" class="en-tick-btn ' + (isDone ? 'done' : '') + '" data-grammar-toggle="' + escapeHtml(u.id) + '">' +
+                  '<span class="en-tick-box">' + (isDone ? '✓' : '') + '</span>' +
+                  '<span>' + (isDone ? 'تکمیل شده' : 'علامت تکمیل') + '</span>' +
+                '</button>' +
+              '</div>' +
+              '<div>' +
+                '<div class="text-xs font-semibold mb-1" style="color: var(--accent-teal);">درس ' + toFaNum(u.unitNum) + '</div>' +
+                '<h2 class="text-lg sm:text-xl font-extrabold" style="color: var(--text-primary);">' + escapeHtml(u.titleFa) + '</h2>' +
+                '<div dir="ltr" class="text-left text-xs sm:text-sm font-semibold mt-0.5" style="color: var(--text-secondary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(u.titleEn) + '</div>' +
+              '</div>' +
+              '<div class="space-y-2">' +
+                '<h3 class="text-sm font-extrabold" style="color: var(--text-primary);">منطق و کاربرد اصلی</h3>' +
+                '<p class="text-sm leading-7" style="color: var(--text-secondary);">' + escapeHtml(u.coreRule) + '</p>' +
+              '</div>' +
+              '<div class="space-y-2">' +
+                '<h3 class="text-sm font-extrabold" style="color: var(--text-primary);">الگوی ساختاری</h3>' +
+                '<div class="en-grammar-formula">' + escapeHtml(u.formula) + '</div>' +
+              '</div>' +
+              keyNoteHtml +
+              '<div class="space-y-2">' +
+                '<h3 class="text-sm font-extrabold" style="color: var(--text-primary);">مثال‌های طبیعی آمریکایی</h3>' +
+                '<div class="space-y-2">' + exHtml + '</div>' +
+              '</div>' +
+              trapHtml +
+              '<div class="space-y-2.5 pt-2" style="border-top: 1px solid var(--border-color);">' +
+                '<h3 class="text-sm font-extrabold" style="color: var(--text-primary);">تمرین سریع تثبیت</h3>' +
+                '<div class="space-y-2.5">' + prHtml + '</div>' +
+              '</div>' +
+              '<div class="flex items-center justify-between gap-2 pt-3" style="border-top: 1px solid var(--border-color);">' +
+                (prevU ? '<button type="button" class="en-pill-btn text-xs" data-open-grammar="' + escapeHtml(prevU.id) + '">درس قبلی</button>' : '<span></span>') +
+                (nextU ? '<button type="button" class="en-pill-btn active text-xs" data-open-grammar="' + escapeHtml(nextU.id) + '">درس بعدی</button>' : '<span></span>') +
+              '</div>' +
+            '</article>';
+          return;
+        }
+
+        // Grammar Hub: Clean progress bar + 3 level tabs (zero extra text above/below)
+        const pct = units.length ? Math.round((enState.doneGrammar.length / units.length) * 100) : 0;
+        const tierUnits = units.filter(function (u) { return u.tier === enState.grammarTier; });
+
+        const hdrHtml =
+          '<div class="en-card rounded-2xl p-4 sm:p-5 space-y-3.5">' +
+            '<div class="space-y-1.5">' +
+              '<div class="flex items-center justify-between text-xs" style="color: var(--text-secondary);">' +
+                '<span>پیشرفت گرامر: ' + toFaNum(enState.doneGrammar.length) + ' از ' + toFaNum(units.length) + ' درس</span>' +
+                '<span class="font-extrabold" style="color: var(--accent-teal);">' + toFaNum(pct) + '٪</span>' +
+              '</div>' +
+              '<div class="w-full h-2 rounded-full overflow-hidden" style="background: var(--bg-subtle);"><div class="h-full rounded-full transition-all" style="width:' + pct + '%; background: var(--accent-teal);"></div></div>' +
+            '</div>' +
+            '<div class="en-subtab-bar !py-0">' +
+              tiers.map(function (t) {
+                return '<button type="button" class="en-subtab-btn ' + (enState.grammarTier === t.id ? 'active' : '') + '" data-grammar-tier="' + escapeHtml(t.id) + '">' + escapeHtml(t.titleFa.split('—')[0].trim()) + '</button>';
+              }).join('') +
+            '</div>' +
+          '</div>';
+
+        const listHtml = '<div class="space-y-2.5">' + tierUnits.map(function (u) {
+          const isDone = doneSet.has(u.id);
+          return '<div class="en-card rounded-2xl p-3.5 sm:p-4 flex items-center justify-between gap-3" style="border-color:' + (isDone ? 'rgba(21,128,61,0.38)' : 'var(--border-color)') + ';">' +
+            '<button type="button" class="min-w-0 flex-1 text-right cursor-pointer" data-open-grammar="' + escapeHtml(u.id) + '">' +
+              '<div class="flex items-center gap-2 flex-wrap">' +
+                '<span class="text-xs font-extrabold" style="color: var(--accent-teal);">درس ' + toFaNum(u.unitNum) + '</span>' +
+                '<span class="text-sm font-extrabold" style="color: var(--text-primary);">' + escapeHtml(u.titleFa) + '</span>' +
+              '</div>' +
+              '<div dir="ltr" class="text-left text-xs mt-0.5 truncate" style="color: var(--text-secondary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(u.titleEn) + '</div>' +
+            '</button>' +
+            '<button type="button" class="en-tick-btn ' + (isDone ? 'done' : '') + '" data-grammar-toggle="' + escapeHtml(u.id) + '" aria-label="تکمیل درس">' +
+              '<span class="en-tick-box">' + (isDone ? '✓' : '') + '</span>' +
+            '</button>' +
+          '</div>';
+        }).join('') + '</div>';
+
+        wrap.innerHTML = hdrHtml + listHtml;
       }
 
       function renderEnSearchResults() {
@@ -4771,11 +5232,32 @@
       }
 
       function renderEnStoriesView() {
-        if (!INLINE_ENGLISH_STORIES) {
+        const branch = enState.mediaBranch || 'audio';
+        document.querySelectorAll('[data-media-branch]').forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-media-branch') === branch);
+        });
+        const toolbarWrap = document.getElementById('enStoriesAudioToolbarWrap');
+        if (toolbarWrap) toolbarWrap.classList.toggle('hidden', branch !== 'audio');
+
+        const levelBar = document.getElementById('enMediaLevelBar');
+        const progRow = document.getElementById('enMediaProgressRow');
+        const listEl = document.getElementById('enStoriesList');
+        const q = (enState.storiesSearch || '').trim().toLowerCase();
+
+        const levelDefs = [
+          { id: 'all', label: 'همه‌ی سطوح' },
+          { id: 'A1', label: 'مقدماتی ۱' },
+          { id: 'A2', label: 'مقدماتی ۲' },
+          { id: 'B1', label: 'متوسط' },
+          { id: 'B2-C1', label: 'پیشرفته' }
+        ];
+
+        if (branch === 'audio') {
+          if (!INLINE_ENGLISH_STORIES) {
           const stList = document.getElementById('enStoriesList');
           if (!englishStoriesLoading) {
             englishStoriesLoading = true;
-            if (stList) stList.innerHTML = '<div class="p-8 text-center text-sm" style="color: var(--text-muted);">در حال بارگذاری ۱۰۰ داستان کوتاه سطح‌بندی‌شده…</div>';
+            if (stList) stList.innerHTML = '<div class="p-8 text-center text-sm" style="color: var(--text-muted);">در حال بارگذاری داستان‌های سطح‌بندی‌شده…</div>';
             fetchJsonData('data/english_stories.json').then(function (data) {
               INLINE_ENGLISH_STORIES = data;
               englishStoriesLoading = false;
@@ -4787,121 +5269,182 @@
           }
           return;
         }
-        const allStories = ((INLINE_ENGLISH_STORIES && Array.isArray(INLINE_ENGLISH_STORIES.stories)) ? INLINE_ENGLISH_STORIES.stories : [])
-          .filter(function (s) { return !!s.audioUrl; });
+          const allStories = ((INLINE_ENGLISH_STORIES && Array.isArray(INLINE_ENGLISH_STORIES.stories)) ? INLINE_ENGLISH_STORIES.stories : [])
+            .filter(function (st) { return !!st.audioUrl; });
+          const doneSet = new Set(enState.doneStories || []);
 
-        const shortCnt = allStories.filter(function (s) { return s.length !== 'long'; }).length;
-        const longCnt = allStories.filter(function (s) { return s.length === 'long'; }).length;
-        document.querySelectorAll('#enStoriesLengthBar [data-story-len]').forEach(function (b) {
-          const lv = b.getAttribute('data-story-len');
-          b.classList.toggle('active', enState.storiesLengthFilter === lv);
-          if (lv === 'all') b.textContent = 'همه (' + toFaNum(allStories.length) + ')';
-          else if (lv === 'short') b.textContent = 'داستان کوتاه (' + toFaNum(shortCnt) + ')';
-          else if (lv === 'long') b.textContent = 'داستان بلند (' + toFaNum(longCnt) + ')';
-        });
+          if (levelBar) {
+            levelBar.innerHTML = levelDefs.map(function (lv) {
+              const cnt = lv.id === 'all' ? allStories.length : allStories.filter(function (st) { return st.cefrGroup === lv.id; }).length;
+              return '<button type="button" class="en-subtab-btn ' + (enState.mediaLevel === lv.id ? 'active' : '') + '" data-media-level="' + lv.id + '">' + lv.label + ' (' + toFaNum(cnt) + ')</button>';
+            }).join('');
+          }
 
-        const filterBar = document.getElementById('enStoriesFilterBar');
-        const khansMeta = [
-          { id: 'all', label: 'همه‌ی خان‌ها' },
-          { id: 'khan-1', label: 'خان ۱' },
-          { id: 'khan-2', label: 'خان ۲' },
-          { id: 'khan-3', label: 'خان ۳' },
-          { id: 'khan-4', label: 'خان ۴' },
-          { id: 'khan-5', label: 'خان ۵' },
-          { id: 'khan-6', label: 'خان ۶' },
-          { id: 'khan-7', label: 'خان ۷' }
-        ];
-        if (filterBar) {
-          filterBar.innerHTML = khansMeta.map(function (km) {
-            return '<button type="button" class="en-subtab-btn ' + (enState.storiesFilterKhan === km.id ? 'active' : '') + '" data-story-filter="' + km.id + '">' + km.label + '</button>';
+          const filtered = allStories.filter(function (st) {
+            if (enState.mediaLevel !== 'all' && st.cefrGroup !== enState.mediaLevel) return false;
+            if (q) {
+              const hay = ((st.titleEn || '') + ' ' + (st.titleFa || '') + ' ' + (st.topic || '') + ' ' + (st.en || '') + ' ' + (st.fa || '')).toLowerCase();
+              if (!hay.includes(q)) return false;
+            }
+            return true;
+          });
+
+          const doneInFilter = filtered.filter(function (st) { return doneSet.has(st.id); }).length;
+          if (progRow) {
+            progRow.innerHTML = '<span>تکمیل‌شده در این سطح: <strong>' + toFaNum(doneInFilter) + ' از ' + toFaNum(filtered.length) + '</strong> داستان</span>' +
+              '<span class="font-bold" style="color: var(--accent-teal);">کل: ' + toFaNum(enState.doneStories.length) + ' / ' + toFaNum(allStories.length) + '</span>';
+          }
+
+          if (!filtered.length) {
+            listEl.innerHTML = '<div class="en-card rounded-2xl p-6 text-center text-sm" style="color: var(--text-secondary);">داستانی با این فیلتر پیدا نشد.</div>';
+            return;
+          }
+
+          const chev = '<svg class="en-exp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"></polyline></svg>';
+          listEl.innerHTML = filtered.map(function (st) {
+            const isDone = doneSet.has(st.id);
+            const vocabHtml = (st.vocab || []).map(function (v) {
+              const cid = 'stv-' + st.id + '-' + v.en;
+              return '<div class="flex items-center justify-between gap-2 py-1.5" style="border-bottom: 1px solid var(--border-color);">' +
+                '<div class="flex items-center gap-2 min-w-0">' +
+                  '<button type="button" class="en-speak-btn shrink-0" data-speak="' + escapeHtml(v.en) + '" title="تلفظ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button>' +
+                  '<span dir="ltr" class="text-xs sm:text-sm font-bold" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(v.en) + '</span>' +
+                  '<span class="text-xs" style="color: var(--text-secondary);">— ' + escapeHtml(v.fa) + '</span>' +
+                '</div>' +
+                makeSrsBtn(cid, v.en, v.fa, st.titleEn) +
+              '</div>';
+            }).join('');
+
+            const qsHtml = (st.questions || []).map(function (qu, qIdx) {
+              const qKey = st.id + '-q-' + qIdx;
+              const chosen = enState.storyAnswered[qKey];
+              const answered = typeof chosen === 'number';
+              const correctIdx = typeof qu.ans === 'number' ? qu.ans : qu.answer;
+              const opts = (qu.options || []).map(function (opt, oIdx) {
+                let cls = 'en-quiz-opt';
+                if (answered) {
+                  if (oIdx === correctIdx) cls += ' correct';
+                  else if (oIdx === chosen) cls += ' wrong';
+                }
+                return '<button type="button" class="' + cls + '" data-libst-key="' + qKey + '" data-libst-oidx="' + oIdx + '" ' + (answered ? 'disabled' : '') + '>' + escapeHtml(opt) + '</button>';
+              }).join('');
+              return '<div class="rounded-xl p-3" style="background: var(--bg-subtle); border: 1px solid var(--border-color);">' +
+                '<div dir="ltr" class="text-left text-xs sm:text-sm font-bold mb-2" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(qu.q) + '</div>' +
+                '<div class="grid grid-cols-1 sm:grid-cols-3 gap-1.5">' + opts + '</div>' +
+              '</div>';
+            }).join('');
+
+            return '<article class="en-story-item ' + (isDone ? 'done' : '') + '" data-story-card="' + escapeHtml(st.id) + '" style="border-color:' + (isDone ? 'rgba(21,128,61,0.42)' : 'var(--border-color)') + ';">' +
+              '<div class="flex items-start justify-between gap-2.5 mb-2.5">' +
+                '<div class="min-w-0 flex-1">' +
+                  '<div class="flex flex-wrap items-center gap-1.5 mb-1">' +
+                    '<span class="en-meta-chip">' + escapeHtml(st.cefrGroup || st.level || '') + '</span>' +
+                    (st.durationLabel ? '<span class="en-meta-chip">' + escapeHtml(st.durationLabel) + '</span>' : '') +
+                  '</div>' +
+                  '<h3 class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);">' + escapeHtml(st.titleFa) + '</h3>' +
+                  '<div dir="ltr" class="text-left text-xs font-semibold" style="color: var(--text-secondary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(st.titleEn) + '</div>' +
+                '</div>' +
+                '<button type="button" class="en-tick-btn ' + (isDone ? 'done' : '') + '" data-story-done="' + escapeHtml(st.id) + '">' +
+                  '<span class="en-tick-box">' + (isDone ? '✓' : '') + '</span>' +
+                  '<span>' + (isDone ? 'تکمیل شد' : 'تکمیل') + '</span>' +
+                '</button>' +
+              '</div>' +
+              '<audio controls preload="metadata" class="w-full rounded-xl mb-3" src="' + escapeHtml(st.audioUrl) + '"></audio>' +
+              '<div class="space-y-2">' +
+                '<details class="en-text-expander">' +
+                  '<summary><span>نمایش متن انگلیسی داستان</span>' + chev + '</summary>' +
+                  '<div class="en-text-expander-body"><p dir="ltr" class="text-left text-sm leading-7 whitespace-pre-line" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(st.en) + '</p></div>' +
+                '</details>' +
+                '<details class="en-text-expander">' +
+                  '<summary><span>نمایش ترجمه‌ی فارسی</span>' + chev + '</summary>' +
+                  '<div class="en-text-expander-body"><p class="text-xs sm:text-sm leading-7 whitespace-pre-line" style="color: var(--text-secondary);">' + escapeHtml(st.fa) + '</p></div>' +
+                '</details>' +
+                (vocabHtml ? '<details class="en-text-expander"><summary><span>واژگان کلیدی (' + toFaNum((st.vocab || []).length) + ' واژه)</span>' + chev + '</summary><div class="en-text-expander-body">' + vocabHtml + '</div></details>' : '') +
+                (qsHtml ? '<details class="en-text-expander"><summary><span>پرسش‌های درک مطلب (' + toFaNum((st.questions || []).length) + ' سؤال)</span>' + chev + '</summary><div class="en-text-expander-body space-y-2">' + qsHtml + '</div></details>' : '') +
+              '</div>' +
+            '</article>';
+          }).join('');
+          syncEnSpeedControls();
+          return;
+        }
+
+        // Branch 2: 200 CEFR-Graded YouTube Videos (50 per level)
+        if (!INLINE_ENGLISH_VIDEOS) {
+          const stList = document.getElementById('enStoriesList');
+          if (!englishVideosLoading) {
+            englishVideosLoading = true;
+            if (stList) stList.innerHTML = '<div class="p-8 text-center text-sm" style="color: var(--text-muted);">در حال بارگذاری ۲۰۰ ویدیوی داستان‌خوانی…</div>';
+            fetchJsonData('data/english_videos.json').then(function (data) {
+              INLINE_ENGLISH_VIDEOS = data;
+              englishVideosLoading = false;
+              if (state.view === 'english' && enState.mode === 'stories') renderEnStoriesView();
+            }).catch(function () {
+              englishVideosLoading = false;
+              showToast('خطا در دریافت فهرست ویدیوها.');
+            });
+          }
+          return;
+        }
+        const allVideos = (INLINE_ENGLISH_VIDEOS && Array.isArray(INLINE_ENGLISH_VIDEOS.videos)) ? INLINE_ENGLISH_VIDEOS.videos : [];
+        const doneVidSet = new Set(enState.doneVideos || []);
+        const activeVidLevel = enState.mediaLevel === 'all' ? 'A1' : enState.mediaLevel;
+        enState.mediaLevel = activeVidLevel;
+
+        if (levelBar) {
+          levelBar.innerHTML = levelDefs.filter(function (lv) { return lv.id !== 'all'; }).map(function (lv) {
+            const cnt = allVideos.filter(function (v) { return v.level === lv.id; }).length;
+            return '<button type="button" class="en-subtab-btn ' + (activeVidLevel === lv.id ? 'active' : '') + '" data-media-level="' + lv.id + '">' + lv.label + ' (' + toFaNum(cnt) + ')</button>';
           }).join('');
         }
 
-        const q = (enState.storiesSearch || '').trim().toLowerCase();
-        const filtered = allStories.filter(function (s) {
-          if (enState.storiesLengthFilter === 'short' && s.length === 'long') return false;
-          if (enState.storiesLengthFilter === 'long' && s.length !== 'long') return false;
-          if (enState.storiesFilterKhan !== 'all' && s.khanId !== enState.storiesFilterKhan) return false;
+        const filteredVids = allVideos.filter(function (v) {
+          if (v.level !== activeVidLevel) return false;
           if (q) {
-            const hay = ((s.titleEn || '') + ' ' + (s.titleFa || '') + ' ' + (s.topic || '') + ' ' + (s.level || '') + ' ' + (s.en || '') + ' ' + (s.fa || '')).toLowerCase();
+            const hay = ((v.title || '') + ' ' + (v.titleFa || '') + ' ' + (v.channel || '') + ' ' + (v.topic || '')).toLowerCase();
             if (!hay.includes(q)) return false;
           }
           return true;
         });
 
-        const badge = document.getElementById('enStoriesCountBadge');
-        if (badge) badge.textContent = toFaNum(filtered.length) + ' داستان استودیویی';
+        const doneInLevel = filteredVids.filter(function (v) { return doneVidSet.has(v.id); }).length;
+        if (progRow) {
+          progRow.innerHTML = '<span>دیده‌شده در این سطح: <strong>' + toFaNum(doneInLevel) + ' از ' + toFaNum(filteredVids.length) + '</strong> ویدیو</span>' +
+            '<span class="font-bold" style="color: var(--accent-teal);">کل دیده‌شده: ' + toFaNum(enState.doneVideos.length) + ' / ' + toFaNum(allVideos.length) + '</span>';
+        }
 
-        const listEl = document.getElementById('enStoriesList');
-        if (!filtered.length) {
-          listEl.innerHTML = '<div class="en-card rounded-2xl p-6 text-center text-sm" style="color: var(--text-secondary);">داستانی با این فیلتر پیدا نشد.</div>';
+        if (!filteredVids.length) {
+          listEl.innerHTML = '<div class="en-card rounded-2xl p-6 text-center text-sm" style="color: var(--text-secondary);">ویدیویی با این جستجو پیدا نشد.</div>';
           return;
         }
 
-        const chev = '<svg class="en-exp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"></polyline></svg>';
-        listEl.innerHTML = filtered.map(function (s) {
-          const isLong = s.length === 'long';
-          const vocabHtml = (s.vocab || []).map(function (v) {
-            const cid = 'stv-' + s.id + '-' + v.en;
-            return '<div class="flex items-center justify-between gap-2 py-1.5" style="border-bottom: 1px solid var(--border-color);">' +
-              '<div class="flex items-center gap-2 min-w-0">' +
-                '<button type="button" class="en-speak-btn shrink-0" data-speak="' + escapeHtml(v.en) + '" title="تلفظ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button>' +
-                '<span dir="ltr" class="text-xs sm:text-sm font-bold" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(v.en) + '</span>' +
-                '<span class="text-xs" style="color: var(--text-secondary);">— ' + escapeHtml(v.fa) + '</span>' +
-              '</div>' +
-              makeSrsBtn(cid, v.en, v.fa, s.titleEn) +
-            '</div>';
-          }).join('');
-
-          const qsHtml = (s.questions || []).map(function (qu, qIdx) {
-            const qKey = s.id + '-q-' + qIdx;
-            const chosen = enState.storyAnswered[qKey];
-            const answered = typeof chosen === 'number';
-            const correctIdx = typeof qu.ans === 'number' ? qu.ans : qu.answer;
-            const opts = (qu.options || []).map(function (opt, oIdx) {
-              let cls = 'en-quiz-opt';
-              if (answered) {
-                if (oIdx === correctIdx) cls += ' correct';
-                else if (oIdx === chosen) cls += ' wrong';
-              }
-              return '<button type="button" class="' + cls + '" data-libst-key="' + qKey + '" data-libst-oidx="' + oIdx + '" ' + (answered ? 'disabled' : '') + '>' + escapeHtml(opt) + '</button>';
-            }).join('');
-            const expHtml = (answered && qu.explain) ? '<div class="text-xs mt-2 p-2 rounded-lg leading-5" style="background: var(--bg-surface); border: 1px solid var(--border-color); color: var(--text-secondary);"><strong>توضیح:</strong> ' + escapeHtml(qu.explain) + '</div>' : '';
-            return '<div class="rounded-xl p-3" style="background: var(--bg-subtle); border: 1px solid var(--border-color);">' +
-              '<div dir="ltr" class="text-left text-xs sm:text-sm font-bold mb-2" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(qu.q) + '</div>' +
-              '<div class="grid grid-cols-1 sm:grid-cols-3 gap-1.5">' + opts + '</div>' + expHtml +
-            '</div>';
-          }).join('');
-
-          return '<article class="en-story-item featured" data-story-card="' + escapeHtml(s.id) + '">' +
-            '<div class="flex flex-wrap items-start justify-between gap-2 mb-2.5">' +
-              '<div class="min-w-0 flex-1">' +
-                '<div class="flex flex-wrap items-center gap-1.5 mb-1">' +
-                  '<span class="' + (isLong ? 'en-teacher-native' : 'en-teacher-ir') + '">' + (isLong ? 'داستان بلند' : 'داستان کوتاه') + '</span>' +
-                  
-                  (s.durationLabel ? '<span class="en-meta-chip">' + escapeHtml(s.durationLabel) + '</span>' : '') +
-                  (s.topic ? '<span class="en-meta-chip">' + escapeHtml(s.topic) + '</span>' : '') +
-                '</div>' +
-                '<h3 class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);">' + escapeHtml(s.titleFa) + '</h3>' +
-                '<div dir="ltr" class="text-left text-xs font-semibold" style="color: var(--text-secondary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(s.titleEn) + '</div>' +
-              '</div>' +
+        listEl.innerHTML = '<div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">' + filteredVids.map(function (v, idx) {
+          const isDone = doneVidSet.has(v.id);
+          const ytUrl = 'https://www.youtube.com/watch?v=' + encodeURIComponent(v.id);
+          const thumbUrl = 'https://i.ytimg.com/vi/' + encodeURIComponent(v.id) + '/hqdefault.jpg';
+          return '<article class="en-video-card ' + (isDone ? 'done' : '') + '">' +
+            '<div class="en-yt-thumb-wrap" data-yt-embed="' + escapeHtml(v.id) + '">' +
+              '<img src="' + thumbUrl + '" alt="' + escapeHtml(v.title) + '" loading="lazy">' +
+              '<div class="en-yt-play-overlay"><div class="en-yt-play-circle"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg></div></div>' +
             '</div>' +
-            '<audio controls preload="metadata" class="w-full rounded-xl mb-3" src="' + escapeHtml(s.audioUrl) + '"></audio>' +
-            '<div class="space-y-2">' +
-              '<details class="en-text-expander">' +
-                '<summary><span>نمایش متن انگلیسی داستان</span>' + chev + '</summary>' +
-                '<div class="en-text-expander-body"><p dir="ltr" class="text-left text-sm leading-7 whitespace-pre-line" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(s.en) + '</p></div>' +
-              '</details>' +
-              '<details class="en-text-expander">' +
-                '<summary><span>نمایش ترجمه‌ی فارسی</span>' + chev + '</summary>' +
-                '<div class="en-text-expander-body"><p class="text-xs sm:text-sm leading-7 whitespace-pre-line" style="color: var(--text-secondary);">' + escapeHtml(s.fa) + '</p></div>' +
-              '</details>' +
-              (vocabHtml ? '<details class="en-text-expander"><summary><span>واژگان کلیدی (' + toFaNum((s.vocab || []).length) + ' واژه · افزودن به فلش‌کارت)</span>' + chev + '</summary><div class="en-text-expander-body">' + vocabHtml + '</div></details>' : '') +
-              (qsHtml ? '<details class="en-text-expander"><summary><span>پرسش‌های درک مطلب (' + toFaNum((s.questions || []).length) + ' سؤال)</span>' + chev + '</summary><div class="en-text-expander-body space-y-2">' + qsHtml + '</div></details>' : '') +
+            '<div class="p-3.5 flex-1 flex flex-col justify-between gap-2.5">' +
+              '<div class="space-y-1">' +
+                '<div class="flex items-center justify-between gap-2">' +
+                  '<span class="en-meta-chip">' + toFaNum(idx + 1) + ' · ' + escapeHtml(v.topic) + '</span>' +
+                  '<button type="button" class="en-tick-btn ' + (isDone ? 'done' : '') + '" data-video-done="' + escapeHtml(v.id) + '">' +
+                    '<span class="en-tick-box">' + (isDone ? '✓' : '') + '</span>' +
+                    '<span>' + (isDone ? 'دیده شد' : 'تکمیل') + '</span>' +
+                  '</button>' +
+                '</div>' +
+                '<h3 class="text-sm font-extrabold leading-6" style="color: var(--text-primary);">' + escapeHtml(v.titleFa) + '</h3>' +
+                '<div dir="ltr" class="text-left text-xs leading-5 line-clamp-2" style="color: var(--text-secondary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(v.title) + '</div>' +
+              '</div>' +
+              '<div class="flex items-center justify-between gap-2 pt-2 text-xs" style="border-top: 1px solid var(--border-color); color: var(--text-muted);">' +
+                '<span class="truncate font-medium">' + escapeHtml(v.channel) + '</span>' +
+                '<a href="' + ytUrl + '" target="_blank" rel="noopener noreferrer" class="font-bold shrink-0" style="color: var(--accent-teal);">باز کردن در یوتیوب ↗</a>' +
+              '</div>' +
             '</div>' +
           '</article>';
-        }).join('');
-        syncEnSpeedControls();
+        }).join('') + '</div>';
       }
 
       function update432Clock() {
@@ -4913,17 +5456,14 @@
 
       function initEnglishEvents() {
         loadEnProgress();
-        if ('speechSynthesis' in window) {
-          window.speechSynthesis.onvoiceschanged = populateEnVoiceSelects;
-          populateEnVoiceSelects();
-        }
+        populateEnVoiceSelects();
         syncEnSpeedControls();
 
         const navEn = document.getElementById('navEnglishBtn');
         if (navEn) navEn.addEventListener('click', openEnglishView);
 
         document.getElementById('enOpenMapBtn').addEventListener('click', function () {
-          if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+          stopEnSpeech();
           enState.mode = 'map';
           renderEnglishView();
           window.scrollTo({ top: 0, behavior: 'instant' });
@@ -4933,14 +5473,21 @@
           renderEnglishView();
           window.scrollTo({ top: 0, behavior: 'instant' });
         });
+        document.getElementById('enOpenGrammarBtn').addEventListener('click', function () {
+          stopEnSpeech();
+          enState.activeGrammarId = null;
+          enState.mode = 'grammar';
+          renderEnglishView();
+          window.scrollTo({ top: 0, behavior: 'instant' });
+        });
         document.getElementById('enOpenSrsBtn').addEventListener('click', function () {
+          stopEnSpeech();
           enState.srsFlipped = false;
+          enState.owsFlipped = false;
+          enState.activeOwsUnitId = null;
           enState.mode = 'srs';
           renderEnglishView();
-        });
-        document.getElementById('enOpenPlacementBtn').addEventListener('click', function () {
-          enState.mode = 'placement';
-          renderEnglishView();
+          window.scrollTo({ top: 0, behavior: 'instant' });
         });
         document.getElementById('enOpenSearchBtn').addEventListener('click', function () {
           enState.mode = 'search';
@@ -4952,23 +5499,18 @@
           renderEnglishView();
         });
 
-        ['enBackToMapBtn', 'enSrsBackBtn', 'enPlacementBackBtn', 'enSearchBackBtn', 'enRefBackBtn', 'enStoriesBackBtn'].forEach(function (bid) {
+        ['enBackToMapBtn', 'enSrsBackBtn', 'enGrammarBackBtn', 'enSearchBackBtn', 'enRefBackBtn', 'enStoriesBackBtn'].forEach(function (bid) {
           const el = document.getElementById(bid);
           if (el) el.addEventListener('click', function () {
-            if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+            stopEnSpeech();
             enState.mode = 'map';
             renderEnglishView();
           });
         });
 
-        document.getElementById('enPlacementResetBtn').addEventListener('click', function () {
-          pickFreshPlacementQuestions();
-          renderEnPlacementView(false);
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-          showToast('آزمون جدید با ۱۰ سؤال متفاوت آماده شد.');
-        });
+
         document.getElementById('enBackToKhanBtn').addEventListener('click', function () {
-          if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+          stopEnSpeech();
           enState.mode = 'khan';
           renderEnglishView();
         });
@@ -5027,6 +5569,189 @@
 
         // Delegated clicks inside #englishView
         document.getElementById('englishView').addEventListener('click', function (e) {
+          // v38: Stories & Videos branch switch + CEFR level filter + completion ticks
+          const brBtn = e.target.closest('button[data-media-branch]');
+          if (brBtn) {
+            stopEnSpeech();
+            enState.mediaBranch = brBtn.getAttribute('data-media-branch') || 'audio';
+            if (enState.mediaBranch === 'video' && enState.mediaLevel === 'all') enState.mediaLevel = 'A1';
+            renderEnStoriesView();
+            return;
+          }
+          const mlBtn = e.target.closest('button[data-media-level]');
+          if (mlBtn) {
+            enState.mediaLevel = mlBtn.getAttribute('data-media-level') || 'A1';
+            renderEnStoriesView();
+            return;
+          }
+          const stDoneBtn = e.target.closest('button[data-story-done]');
+          if (stDoneBtn) {
+            const sid = stDoneBtn.getAttribute('data-story-done');
+            const pos = enState.doneStories.indexOf(sid);
+            if (pos === -1) { enState.doneStories.push(sid); recordEnActivity(); }
+            else enState.doneStories.splice(pos, 1);
+            saveEnProgress();
+            renderEnStoriesView();
+            return;
+          }
+          const vidDoneBtn = e.target.closest('button[data-video-done]');
+          if (vidDoneBtn) {
+            const vid = vidDoneBtn.getAttribute('data-video-done');
+            const pos = enState.doneVideos.indexOf(vid);
+            if (pos === -1) { enState.doneVideos.push(vid); recordEnActivity(); }
+            else enState.doneVideos.splice(pos, 1);
+            saveEnProgress();
+            renderEnStoriesView();
+            return;
+          }
+
+          // v39: Grammar handlers
+          const grTierBtn = e.target.closest('button[data-grammar-tier]');
+          if (grTierBtn) {
+            enState.grammarTier = grTierBtn.getAttribute('data-grammar-tier') || 'essential';
+            enState.activeGrammarId = null;
+            renderEnGrammarView();
+            return;
+          }
+          const openGrBtn = e.target.closest('button[data-open-grammar]');
+          if (openGrBtn) {
+            enState.activeGrammarId = openGrBtn.getAttribute('data-open-grammar');
+            renderEnGrammarView();
+            window.scrollTo({ top: 0, behavior: 'instant' });
+            return;
+          }
+          if (e.target.closest('#enGrammarBackToListBtn')) {
+            enState.activeGrammarId = null;
+            renderEnGrammarView();
+            window.scrollTo({ top: 0, behavior: 'instant' });
+            return;
+          }
+          const grToggle = e.target.closest('button[data-grammar-toggle]');
+          if (grToggle) {
+            const gid = grToggle.getAttribute('data-grammar-toggle');
+            const pos = enState.doneGrammar.indexOf(gid);
+            if (pos === -1) { enState.doneGrammar.push(gid); recordEnActivity(); }
+            else enState.doneGrammar.splice(pos, 1);
+            saveEnProgress();
+            updateEnHeaderStats();
+            renderEnGrammarView();
+            return;
+          }
+          const grOpt = e.target.closest('button[data-gr-pkey]');
+          if (grOpt) {
+            enState.grammarAnswered[grOpt.getAttribute('data-gr-pkey')] = Number(grOpt.getAttribute('data-gr-oidx'));
+            recordEnActivity();
+            renderEnGrammarView();
+            return;
+          }
+
+          // v39: Flashcard handlers (including Shuffle & Unmastered-only filter)
+          const owsTabBtn = e.target.closest('button[data-ows-tab]');
+          if (owsTabBtn) {
+            enState.owsTab = owsTabBtn.getAttribute('data-ows-tab') || 'elementary';
+            enState.activeOwsUnitId = null;
+            enState.owsFlipped = false;
+            enState.fcShuffledIds = null;
+            enState.fcOnlyUnknown = false;
+            renderEnSrsView();
+            return;
+          }
+          const owsUnitBtn = e.target.closest('button[data-ows-unit]');
+          if (owsUnitBtn) {
+            enState.activeOwsUnitId = owsUnitBtn.getAttribute('data-ows-unit');
+            enState.owsCardIdx = 0;
+            enState.owsFlipped = false;
+            enState.fcShuffledIds = null;
+            enState.fcOnlyUnknown = false;
+            renderEnSrsView();
+            window.scrollTo({ top: 0, behavior: 'instant' });
+            return;
+          }
+          if (e.target.closest('#enOwsBackToUnitsBtn')) {
+            enState.activeOwsUnitId = null;
+            enState.owsFlipped = false;
+            enState.fcShuffledIds = null;
+            enState.fcOnlyUnknown = false;
+            renderEnSrsView();
+            window.scrollTo({ top: 0, behavior: 'instant' });
+            return;
+          }
+          if (e.target.id === 'enFcShuffleBtn') {
+            const fcUnits = (INLINE_ENGLISH_FLASHCARDS && INLINE_ENGLISH_FLASHCARDS.units) || [];
+            const curU = fcUnits.find(function (u) { return u.id === enState.activeOwsUnitId; });
+            if (curU && curU.cards) {
+              if (enState.fcShuffledIds) {
+                enState.fcShuffledIds = null;
+              } else {
+                const ids = curU.cards.map(function (c) { return c.id; });
+                for (let i = ids.length - 1; i > 0; i--) {
+                  const j = Math.floor(Math.random() * (i + 1));
+                  const tmp = ids[i]; ids[i] = ids[j]; ids[j] = tmp;
+                }
+                enState.fcShuffledIds = ids;
+              }
+              enState.owsCardIdx = 0;
+              enState.owsFlipped = false;
+              renderEnSrsView();
+            }
+            return;
+          }
+          if (e.target.id === 'enFcFilterUnknownBtn') {
+            enState.fcOnlyUnknown = !enState.fcOnlyUnknown;
+            enState.owsCardIdx = 0;
+            enState.owsFlipped = false;
+            renderEnSrsView();
+            return;
+          }
+          if (e.target.id === 'enFcResetFilterBtn') {
+            enState.fcOnlyUnknown = false;
+            enState.owsCardIdx = 0;
+            enState.owsFlipped = false;
+            renderEnSrsView();
+            return;
+          }
+          if ((e.target.closest('#enOwsFlipCard') && !e.target.closest('button[data-speak]')) || e.target.id === 'enOwsRevealBtn') {
+            enState.owsFlipped = !enState.owsFlipped;
+            renderEnSrsView();
+            return;
+          }
+          const owsMark = e.target.closest('button[data-ows-mark]');
+          if (owsMark) {
+            const cid = owsMark.getAttribute('data-ows-cid');
+            const act = owsMark.getAttribute('data-ows-mark');
+            const pos = enState.owsKnown.indexOf(cid);
+            if (act === 'known' && pos === -1) enState.owsKnown.push(cid);
+            else if (act === 'review' && pos !== -1) enState.owsKnown.splice(pos, 1);
+            saveEnProgress();
+            recordEnActivity();
+            updateEnHeaderStats();
+            const fcUnits = (INLINE_ENGLISH_FLASHCARDS && INLINE_ENGLISH_FLASHCARDS.units) || [];
+            const curU = fcUnits.find(function (u) { return u.id === enState.activeOwsUnitId; });
+            const activeCards = getActiveFcCards(curU);
+            if (enState.fcOnlyUnknown && act === 'known') {
+              enState.owsFlipped = false;
+              if (enState.owsCardIdx >= activeCards.length) enState.owsCardIdx = Math.max(0, activeCards.length - 1);
+            } else if (activeCards.length && enState.owsCardIdx < activeCards.length - 1) {
+              enState.owsCardIdx++;
+              enState.owsFlipped = false;
+            } else {
+              enState.owsFlipped = false;
+              showToast('مرور این بسته کامل شد!');
+            }
+            renderEnSrsView();
+            return;
+          }
+          if (e.target.id === 'enOwsPrevCardBtn') {
+            if (enState.owsCardIdx > 0) { enState.owsCardIdx--; enState.owsFlipped = false; renderEnSrsView(); }
+            return;
+          }
+          if (e.target.id === 'enOwsNextCardBtn') {
+            const fcUnits = (INLINE_ENGLISH_FLASHCARDS && INLINE_ENGLISH_FLASHCARDS.units) || [];
+            const curU = fcUnits.find(function (u) { return u.id === enState.activeOwsUnitId; });
+            const activeCards = getActiveFcCards(curU);
+            if (activeCards.length && enState.owsCardIdx < activeCards.length - 1) { enState.owsCardIdx++; enState.owsFlipped = false; renderEnSrsView(); }
+            return;
+          }
           if (e.target.id === 'enBannerPlacementBtn') {
             enState.mode = 'placement';
             renderEnglishView();
@@ -5151,7 +5876,7 @@
             return;
           }
           if (e.target.closest('button[data-story-stop]')) {
-            if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+            stopEnSpeech();
             return;
           }
           // Stories library comprehension option (in-place update so open <details> stay open!)
@@ -5255,12 +5980,7 @@
             renderEnglishView();
             return;
           }
-          if (e.target.closest('#enQuizFaToggleBtn')) {
-            enState.quizShowFa = !enState.quizShowFa;
-            const curK = (INLINE_ENGLISH_COURSE.khans || []).find(function (k) { return k.id === enState.activeKhanId; });
-            if (curK) renderKhanVocabAndQuiz(curK);
-            return;
-          }
+
           if (e.target.closest('#enQuizResetKhanBtn')) {
             const curK = (INLINE_ENGLISH_COURSE.khans || []).find(function (k) { return k.id === enState.activeKhanId; });
             if (curK) {
@@ -5396,6 +6116,158 @@
             enSpeak(txt, enState.rate, function () { setTimeout(step, 4000); });
           }
           step();
+        });
+        initShakziBackNavigation();
+      }
+
+      // === SHAKZI v37: STEP-BY-STEP HARDWARE BACK NAVIGATION & EXIT GUARD ===
+      const shakziTabBackStack = [];
+      let shakziLastExitBackAt = 0;
+      let shakziIgnoringPop = false;
+
+      function shakziPushHistoryGuard() {
+        try {
+          window.history.pushState({ shakziGuard: true, ts: Date.now() }, '');
+        } catch (e) {}
+      }
+
+      function shakziRecordTabSwitch(targetTab) {
+        const curTab = (state.view === 'reader') ? 'catalog' : state.view;
+        if (curTab && targetTab && curTab !== targetTab) {
+          if (shakziTabBackStack[shakziTabBackStack.length - 1] !== curTab) {
+            shakziTabBackStack.push(curTab);
+            if (shakziTabBackStack.length > 6) shakziTabBackStack.shift();
+          }
+        }
+      }
+
+      function shakziPauseAllAudio() {
+        stopEnSpeech();
+        document.querySelectorAll('audio').forEach(function (au) {
+          try { if (!au.paused) au.pause(); } catch (e) {}
+        });
+      }
+
+      function handleShakziBackStep() {
+        // 1. English subviews: lesson -> khan -> map
+        if (state.view === 'english') {
+          shakziPauseAllAudio();
+          if (enState.mode === 'grammar' && enState.activeGrammarId) {
+            enState.activeGrammarId = null;
+            renderEnglishView();
+            window.scrollTo({ top: 0, behavior: 'instant' });
+            return true;
+          }
+          if (enState.mode === 'srs' && enState.activeOwsUnitId) {
+            enState.activeOwsUnitId = null;
+            enState.owsFlipped = false;
+            renderEnglishView();
+            window.scrollTo({ top: 0, behavior: 'instant' });
+            return true;
+          }
+          if (enState.mode === 'lesson') {
+            enState.mode = 'khan';
+            renderEnglishView();
+            window.scrollTo({ top: 0, behavior: 'instant' });
+            return true;
+          }
+          if (enState.mode !== 'map') {
+            enState.mode = 'map';
+            renderEnglishView();
+            window.scrollTo({ top: 0, behavior: 'instant' });
+            return true;
+          }
+        }
+
+        // 2. Library subviews: chapter -> book TOC -> library shelf
+        if (state.view === 'library') {
+          if (state.library.activeBookId && state.library.activeChapterNum) {
+            openBookToc(state.library.activeBookId);
+            return true;
+          }
+          if (state.library.activeBookId) {
+            openLibraryView();
+            return true;
+          }
+        }
+
+        // 3. Article reader -> articles catalog
+        if (state.view === 'reader') {
+          closeReader();
+          return true;
+        }
+
+        // 4. Topics (Encyclopedia) subviews: topic reader -> collection list -> topics home
+        if (state.view === 'topics') {
+          if (state.topics.activeTopicId) {
+            closeTopicDetail();
+            return true;
+          }
+          if (state.topics.activeCollectionId) {
+            openTopicsView();
+            return true;
+          }
+        }
+
+        // 5. Top-level tab history: step back to previous tab or home ('topics')
+        while (shakziTabBackStack.length > 0) {
+          const prevTab = shakziTabBackStack.pop();
+          if (prevTab && prevTab !== state.view) {
+            if (prevTab === 'topics') openTopicsView();
+            else if (prevTab === 'catalog') closeReader();
+            else if (prevTab === 'library') openLibraryView();
+            else if (prevTab === 'english') openEnglishView();
+            return true;
+          }
+        }
+
+        if (state.view !== 'topics') {
+          openTopicsView();
+          return true;
+        }
+
+        // 6. At true home root (topics home, empty stack)
+        return false;
+      }
+
+      function initShakziBackNavigation() {
+        const tabMap = [
+          ['navTopicsBtn', 'topics'],
+          ['navArchiveBtn', 'catalog'],
+          ['navLibraryBtn', 'library'],
+          ['navEnglishBtn', 'english']
+        ];
+        tabMap.forEach(function (pair) {
+          const btn = document.getElementById(pair[0]);
+          if (!btn) return;
+          btn.addEventListener('click', function () {
+            shakziPauseAllAudio();
+            shakziRecordTabSwitch(pair[1]);
+          }, true);
+        });
+
+        try {
+          window.history.replaceState({ shakziRoot: true }, '');
+          shakziPushHistoryGuard();
+        } catch (e) {}
+
+        window.addEventListener('popstate', function () {
+          if (shakziIgnoringPop) return;
+          const handled = handleShakziBackStep();
+          if (handled) {
+            shakziLastExitBackAt = 0;
+            shakziPushHistoryGuard();
+            return;
+          }
+          const now = Date.now();
+          if (now - shakziLastExitBackAt > 2400) {
+            shakziLastExitBackAt = now;
+            showToast('برای خروج، یک بار دیگر دکمه‌ی برگشت را بزنید');
+            shakziPushHistoryGuard();
+          } else {
+            shakziIgnoringPop = true;
+            try { window.history.back(); } catch (e) {}
+          }
         });
       }
 
