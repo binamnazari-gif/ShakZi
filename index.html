@@ -661,45 +661,175 @@
       font-weight: 600;
     }
   
-    /* === SHAKZI ENGLISH ACADEMY (v27) === */
+    /* === SHAKZI ENGLISH ACADEMY (v28) === */
+    .en-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-card);
+    }
+    .en-subtab-bar {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      overflow-x: auto;
+      padding: 0.75rem 0.1rem 0.15rem;
+      margin-top: 0.85rem;
+      border-top: 1px solid var(--border-color);
+      scrollbar-width: none;
+    }
+    .en-subtab-bar::-webkit-scrollbar { display: none; }
     .en-subtab-btn {
       padding: 0.5rem 0.9rem;
       border-radius: 0.65rem;
       font-size: 0.84rem;
-      font-weight: 600;
-      color: var(--text-muted);
-      background: transparent;
-      border: 1px solid transparent;
+      font-weight: 700;
+      color: var(--text-secondary);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
       transition: all 0.18s ease;
       white-space: nowrap;
+      cursor: pointer;
     }
     .en-subtab-btn:hover {
-      color: var(--text);
-      background: var(--surface-2);
+      color: var(--text-primary);
+      border-color: var(--border-strong);
     }
     .en-subtab-btn.active {
-      color: #fff;
-      background: var(--accent);
-      border-color: var(--accent);
+      color: #FFFFFF !important;
+      background: #1D4ED8 !important;
+      border-color: #1D4ED8 !important;
+      box-shadow: 0 2px 6px rgba(29, 78, 216, 0.25);
+    }
+    [data-theme="dark"] .en-subtab-btn.active {
+      background: #2563EB !important;
+      border-color: #3B82F6 !important;
+      color: #FFFFFF !important;
+    }
+    .en-pill-btn {
+      padding: 0.45rem 0.85rem;
+      border-radius: 0.65rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      transition: all 0.16s ease;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .en-pill-btn:hover {
+      color: var(--text-primary);
+      background: var(--bg-subtle);
+    }
+    .en-pill-btn.active {
+      color: #FFFFFF !important;
+      background: #1D4ED8 !important;
+      border-color: #1D4ED8 !important;
+    }
+    [data-theme="dark"] .en-pill-btn.active {
+      background: #2563EB !important;
+      border-color: #3B82F6 !important;
+      color: #FFFFFF !important;
+    }
+    /* Segmented Speed Control (0.5x / 0.75x / 1x) */
+    .en-speed-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      padding: 0.2rem;
+      border-radius: 0.7rem;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+    }
+    .en-speed-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      padding: 0 0.45rem;
+      white-space: nowrap;
+    }
+    .en-speed-opt {
+      padding: 0.26rem 0.55rem;
+      border-radius: 0.5rem;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      background: transparent;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .en-speed-opt:hover {
+      color: var(--text-primary);
+    }
+    .en-speed-opt.active {
+      background: #1D4ED8;
+      color: #FFFFFF;
+      border-color: #1D4ED8;
+    }
+    [data-theme="dark"] .en-speed-opt.active {
+      background: #2563EB;
+      border-color: #3B82F6;
+      color: #FFFFFF;
     }
     .en-level-pill {
       display: inline-flex;
       align-items: center;
-      padding: 0.18rem 0.55rem;
+      padding: 0.2rem 0.55rem;
       border-radius: 999px;
       font-size: 0.72rem;
       font-weight: 700;
       letter-spacing: 0.02em;
       font-family: 'Plus Jakarta Sans', 'IRANSansX', sans-serif;
-      background: var(--surface-2);
-      color: var(--accent);
-      border: 1px solid var(--border);
+      background: var(--bg-accent-soft);
+      color: var(--accent-teal);
+      border: 1px solid var(--accent-badge-border);
     }
+    /* Module Card & Clear Hierarchy vs Lessons */
     .en-module-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
       border-radius: 1rem;
       overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+    .en-module-head {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.95rem 1rem;
+      text-align: start;
+      background: var(--bg-subtle);
+      border: none;
+      border-inline-start: 4px solid var(--accent-teal);
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+    .en-module-head:hover {
+      filter: brightness(0.98);
+    }
+    [data-theme="dark"] .en-module-head:hover {
+      filter: brightness(1.08);
+    }
+    .en-mod-chevron {
+      width: 1.15rem;
+      height: 1.15rem;
+      color: var(--text-secondary);
+      transition: transform 0.2s ease;
+      flex-shrink: 0;
+    }
+    .en-module-card.collapsed .en-mod-chevron {
+      transform: rotate(90deg);
+    }
+    .en-module-card.collapsed .en-module-lessons {
+      display: none;
+    }
+    .en-module-lessons {
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border-strong);
     }
     .en-lesson-row {
       display: flex;
@@ -707,13 +837,38 @@
       justify-content: space-between;
       gap: 0.75rem;
       width: 100%;
-      padding: 0.85rem 1rem;
+      padding: 0.85rem 1rem 0.85rem 0.9rem;
       text-align: start;
-      border-top: 1px solid var(--border);
+      background: transparent;
+      border: none;
+      border-top: 1px solid var(--border-color);
       transition: background 0.15s ease;
+      cursor: pointer;
+    }
+    .en-lesson-row:first-child {
+      border-top: none;
     }
     .en-lesson-row:hover {
-      background: var(--surface-2);
+      background: var(--bg-accent-soft);
+    }
+    .en-lesson-num {
+      width: 1.75rem;
+      height: 1.75rem;
+      border-radius: 0.55rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.74rem;
+      font-weight: 800;
+      flex-shrink: 0;
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+    }
+    .en-lesson-num.done {
+      background: #15803d;
+      border-color: #15803d;
+      color: #FFFFFF;
     }
     .en-done-dot {
       width: 1.35rem;
@@ -723,59 +878,82 @@
       align-items: center;
       justify-content: center;
       font-size: 0.72rem;
+      font-weight: 800;
       flex-shrink: 0;
-      border: 1.5px solid var(--border);
+      border: 1.5px solid var(--border-strong);
       color: transparent;
+      background: var(--bg-surface);
     }
     .en-done-dot.done {
       background: #15803d;
       border-color: #15803d;
-      color: #fff;
+      color: #FFFFFF;
     }
+    /* High-Readability Lesson Prose */
     .en-prose {
-      line-height: 1.95;
-      color: var(--text);
+      line-height: 2;
+      font-size: 0.96rem;
+      color: var(--text-primary);
     }
     .en-prose h3 {
       font-size: 1.12rem;
-      font-weight: 700;
-      margin: 1.6rem 0 0.65rem;
-      color: var(--text);
-      padding-bottom: 0.35rem;
-      border-bottom: 1px solid var(--border);
+      font-weight: 800;
+      margin: 1.65rem 0 0.7rem;
+      color: var(--text-primary);
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border-strong);
     }
     .en-prose h4 {
       font-size: 1rem;
-      font-weight: 700;
-      margin: 1.2rem 0 0.45rem;
-      color: var(--accent);
+      font-weight: 800;
+      margin: 1.25rem 0 0.5rem;
+      color: var(--accent-teal);
     }
     .en-prose p {
-      margin: 0.65rem 0;
+      margin: 0.7rem 0;
+      color: var(--text-primary);
+    }
+    .en-prose li {
+      color: var(--text-primary);
+    }
+    .en-prose strong {
+      color: var(--text-primary);
+      font-weight: 800;
     }
     .en-table-wrap {
       overflow-x: auto;
-      margin: 0.9rem 0 1.15rem;
-      border: 1px solid var(--border);
+      margin: 0.95rem 0 1.2rem;
+      border: 1px solid var(--border-strong);
       border-radius: 0.75rem;
+      background: var(--bg-surface);
     }
     .en-table {
       width: 100%;
       border-collapse: collapse;
       font-size: 0.9rem;
+      color: var(--text-primary);
     }
     .en-table th {
-      background: var(--surface-2);
-      color: var(--text);
-      font-weight: 700;
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      font-weight: 800;
       text-align: start;
-      padding: 0.65rem 0.85rem;
-      border-bottom: 1px solid var(--border);
+      padding: 0.7rem 0.85rem;
+      border-bottom: 1px solid var(--border-strong);
+      white-space: nowrap;
     }
     .en-table td {
-      padding: 0.6rem 0.85rem;
-      border-bottom: 1px solid var(--border);
+      padding: 0.68rem 0.85rem;
+      border-bottom: 1px solid var(--border-color);
       vertical-align: middle;
+      color: var(--text-primary);
+      line-height: 1.75;
+    }
+    .en-table tbody tr:nth-child(even) {
+      background: rgba(28, 25, 23, 0.02);
+    }
+    [data-theme="dark"] .en-table tbody tr:nth-child(even) {
+      background: rgba(255, 255, 255, 0.025);
     }
     .en-table tr:last-child td {
       border-bottom: none;
@@ -792,14 +970,15 @@
       gap: 0.5rem;
     }
     .en-example-box {
-      background: var(--surface-2);
-      border-inline-start: 3px solid var(--accent);
-      border-radius: 0.7rem;
-      padding: 0.75rem 0.95rem;
-      margin: 0.85rem 0 1.1rem;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-inline-start: 3.5px solid var(--accent-teal);
+      border-radius: 0.75rem;
+      padding: 0.8rem 1rem;
+      margin: 0.9rem 0 1.15rem;
       display: flex;
       flex-direction: column;
-      gap: 0.4rem;
+      gap: 0.45rem;
     }
     .en-ex-line {
       display: flex;
@@ -807,10 +986,12 @@
       justify-content: space-between;
       gap: 0.6rem;
       font-family: 'Plus Jakarta Sans', 'IRANSansX', sans-serif;
-      font-size: 0.95rem;
-      line-height: 1.6;
-      padding: 0.22rem 0;
-      border-bottom: 1px dashed var(--border);
+      font-size: 0.96rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      line-height: 1.65;
+      padding: 0.25rem 0;
+      border-bottom: 1px dashed var(--border-strong);
     }
     .en-ex-line:last-child {
       border-bottom: none;
@@ -818,93 +999,98 @@
     .en-ex-txt {
       flex: 1;
       text-align: left;
+      color: var(--text-primary);
     }
     .en-ex-line-fa {
       font-size: 0.9rem;
-      color: var(--text-muted);
+      color: var(--text-secondary);
     }
     .en-speak-btn {
-      width: 1.85rem;
-      height: 1.85rem;
+      width: 1.95rem;
+      height: 1.95rem;
       border-radius: 999px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      color: var(--accent);
-      background: var(--surface);
-      border: 1px solid var(--border);
+      color: var(--accent-teal);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
       transition: all 0.15s ease;
       cursor: pointer;
     }
     .en-speak-btn:hover, .en-speak-btn.speaking {
-      background: var(--accent);
-      color: #fff;
-      border-color: var(--accent);
+      background: #1D4ED8;
+      color: #FFFFFF;
+      border-color: #1D4ED8;
     }
     .en-speak-btn svg {
-      width: 0.92rem;
-      height: 0.92rem;
+      width: 0.95rem;
+      height: 0.95rem;
     }
     .en-tip-box {
-      background: rgba(180, 83, 9, 0.08);
-      border: 1px solid rgba(180, 83, 9, 0.25);
+      background: rgba(180, 83, 9, 0.09);
+      border: 1px solid rgba(180, 83, 9, 0.28);
       border-inline-start: 3.5px solid #b45309;
       border-radius: 0.75rem;
-      padding: 0.8rem 1rem;
-      margin: 0.95rem 0;
-      font-size: 0.92rem;
-      line-height: 1.85;
+      padding: 0.85rem 1rem;
+      margin: 1rem 0;
+      font-size: 0.93rem;
+      line-height: 1.9;
+      color: var(--text-primary);
     }
     [data-theme="dark"] .en-tip-box {
-      background: rgba(245, 158, 11, 0.1);
-      border-color: rgba(245, 158, 11, 0.28);
+      background: rgba(245, 158, 11, 0.12);
+      border-color: rgba(245, 158, 11, 0.3);
       border-inline-start-color: #f59e0b;
     }
     .en-exercise-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
       border-radius: 0.85rem;
       margin: 1.25rem 0;
       overflow: hidden;
     }
     .en-exercise-head {
-      background: var(--surface-2);
-      padding: 0.65rem 1rem;
-      font-weight: 700;
+      background: var(--bg-subtle);
+      padding: 0.7rem 1rem;
+      font-weight: 800;
       font-size: 0.92rem;
-      color: var(--accent);
-      border-bottom: 1px solid var(--border);
+      color: var(--accent-teal);
+      border-bottom: 1px solid var(--border-strong);
     }
     .en-exercise-body {
-      padding: 0.85rem 1rem;
+      padding: 0.9rem 1rem;
+      color: var(--text-primary);
     }
     .en-answer-wrap {
-      padding: 0 1rem 0.9rem;
+      padding: 0 1rem 0.95rem;
     }
     .en-reveal-btn {
       font-size: 0.82rem;
-      font-weight: 600;
-      padding: 0.42rem 0.85rem;
+      font-weight: 700;
+      padding: 0.45rem 0.9rem;
       border-radius: 0.55rem;
-      background: var(--surface-2);
-      color: var(--accent);
-      border: 1px solid var(--border);
+      background: var(--bg-accent-soft);
+      color: var(--accent-teal);
+      border: 1px solid var(--accent-badge-border);
       cursor: pointer;
       transition: all 0.15s ease;
     }
     .en-reveal-btn:hover {
-      background: var(--accent);
-      color: #fff;
+      background: #1D4ED8;
+      color: #FFFFFF;
+      border-color: #1D4ED8;
     }
     .en-answer-box {
       margin-top: 0.65rem;
-      padding: 0.75rem 0.95rem;
+      padding: 0.8rem 1rem;
       border-radius: 0.65rem;
-      background: rgba(21, 128, 61, 0.08);
-      border: 1px solid rgba(21, 128, 61, 0.25);
-      font-size: 0.88rem;
-      line-height: 1.8;
+      background: rgba(21, 128, 61, 0.09);
+      border: 1px solid rgba(21, 128, 61, 0.28);
+      font-size: 0.9rem;
+      line-height: 1.85;
+      color: var(--text-primary);
     }
     .en-inline-ltr {
       display: inline-block;
@@ -912,11 +1098,11 @@
       font-family: 'Plus Jakarta Sans', 'IRANSansX', sans-serif;
     }
     .en-dialogue-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
       border-radius: 0.9rem;
-      padding: 0.9rem;
-      margin: 1rem 0 1.2rem;
+      padding: 0.95rem;
+      margin: 1rem 0 1.25rem;
     }
     .en-dl-controls {
       display: flex;
@@ -924,49 +1110,52 @@
       gap: 0.5rem;
       margin-bottom: 0.85rem;
       padding-bottom: 0.75rem;
-      border-bottom: 1px solid var(--border);
+      border-bottom: 1px solid var(--border-color);
     }
     .en-dl-btn {
       font-size: 0.8rem;
-      font-weight: 600;
-      padding: 0.42rem 0.8rem;
+      font-weight: 700;
+      padding: 0.44rem 0.85rem;
       border-radius: 0.55rem;
-      background: var(--surface-2);
-      color: var(--text);
-      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
       cursor: pointer;
+      transition: all 0.15s ease;
     }
     .en-dl-btn:hover, .en-dl-btn.active {
-      background: var(--accent);
-      color: #fff;
-      border-color: var(--accent);
+      background: #1D4ED8;
+      color: #FFFFFF;
+      border-color: #1D4ED8;
     }
     .en-dl-row {
       display: flex;
       align-items: center;
       gap: 0.65rem;
-      padding: 0.55rem 0.7rem;
+      padding: 0.6rem 0.75rem;
       border-radius: 0.65rem;
       margin-bottom: 0.45rem;
-      background: var(--surface-2);
+      background: var(--bg-subtle);
+      color: var(--text-primary);
       font-family: 'Plus Jakarta Sans', 'IRANSansX', sans-serif;
-      font-size: 0.94rem;
+      font-size: 0.95rem;
     }
     .en-dl-row.role-b {
-      background: rgba(37, 99, 235, 0.07);
+      background: var(--bg-accent-soft);
     }
     .en-dl-row.dl-active {
-      outline: 2px solid var(--accent);
+      outline: 2px solid var(--accent-teal);
     }
     .en-dl-spk {
       font-weight: 800;
       font-size: 0.78rem;
-      color: var(--accent);
+      color: var(--accent-teal);
       min-width: 3.2rem;
     }
     .en-dl-txt {
       flex: 1;
       text-align: left;
+      color: var(--text-primary);
     }
     .en-dialogue-card.hide-role-b .en-dl-row.role-b .en-dl-txt {
       filter: blur(6px);
@@ -978,26 +1167,28 @@
     }
     .en-dl-sep {
       text-align: center;
-      color: var(--text-muted);
+      color: var(--text-secondary);
       font-size: 0.85rem;
-      margin: 0.4rem 0;
+      margin: 0.45rem 0;
     }
     .en-quiz-opt {
       width: 100%;
       text-align: left;
       direction: ltr;
       font-family: 'Plus Jakarta Sans', 'IRANSansX', sans-serif;
-      padding: 0.65rem 0.9rem;
+      padding: 0.68rem 0.9rem;
       border-radius: 0.65rem;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      font-size: 0.92rem;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      font-size: 0.93rem;
+      font-weight: 500;
       transition: all 0.15s ease;
       cursor: pointer;
     }
     .en-quiz-opt:hover:not(:disabled) {
-      border-color: var(--accent);
-      background: var(--surface-2);
+      border-color: var(--accent-teal);
+      background: var(--bg-accent-soft);
     }
     .en-quiz-opt.correct {
       background: rgba(21, 128, 61, 0.14);
@@ -1486,32 +1677,24 @@
 
     <!-- ENGLISH ACADEMY VIEW -->
     <section id="englishView" class="hidden max-w-4xl mx-auto">
-      <!-- Top Hero & Speech Bar -->
-      <div id="englishHeaderCard" class="rounded-2xl p-4 sm:p-5 mb-4" style="background: var(--surface); border: 1px solid var(--border);">
-        <div class="flex flex-wrap items-start justify-between gap-3 mb-3">
-          <div>
-            <div class="flex items-center gap-2 mb-1">
-              <span class="en-level-pill">A0 → C1</span>
-              <span class="text-xs font-semibold" style="color: var(--text-muted);">دوره‌ی علمی و تعاملی فارسی‌زبان‌ها</span>
-            </div>
-            <h1 class="text-lg sm:text-xl font-extrabold" style="color: var(--text);">زبان انگلیسی از صفر تا مکالمه و فیلم بدون زیرنویس</h1>
+      <!-- Clean Compact Header -->
+      <div id="englishHeaderCard" class="en-card rounded-2xl p-4 sm:p-5 mb-4">
+        <div class="flex items-center justify-between gap-3 mb-3">
+          <div class="flex items-center gap-2.5">
+            <h1 class="text-lg sm:text-xl font-extrabold" style="color: var(--text-primary);">زبان انگلیسی</h1>
+            <span class="en-level-pill">A0 → C1</span>
           </div>
-          <!-- Voice & Speed Controls -->
-          <div class="flex flex-wrap items-center gap-1.5">
-            <button id="enAccentBtn" type="button" class="pill-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold" title="تغییر لهجه‌ی تلفظ">لهجه: آمریکایی (US)</button>
-            <button id="enSpeedBtn" type="button" class="pill-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold" title="تغییر سرعت پخش برای شدویینگ">سرعت: ۱× عادی</button>
-          </div>
+          <span id="enProgressPct" class="text-xs font-extrabold px-2.5 py-1 rounded-full" style="background: var(--bg-accent-soft); color: var(--accent-teal);">۰٪</span>
         </div>
         <!-- Progress Bar -->
-        <div class="flex items-center justify-between text-xs mb-1.5" style="color: var(--text-muted);">
-          <span id="enProgressLabel">پیشرفت دوره: ۰ از ۴۷ درس</span>
-          <span id="enProgressPct" class="font-bold" style="color: var(--accent);">۰٪</span>
+        <div class="flex items-center justify-between text-xs mb-1.5" style="color: var(--text-secondary);">
+          <span id="enProgressLabel" class="font-medium">پیشرفت دوره: ۰ از ۴۷ درس</span>
         </div>
-        <div class="w-full h-2 rounded-full overflow-hidden" style="background: var(--surface-2);">
-          <div id="enProgressFill" class="h-full rounded-full transition-all duration-300" style="width: 0%; background: var(--accent);"></div>
+        <div class="w-full h-2 rounded-full overflow-hidden" style="background: var(--bg-subtle);">
+          <div id="enProgressFill" class="h-full rounded-full transition-all duration-300" style="width: 0%; background: var(--accent-teal);"></div>
         </div>
         <!-- Sub-tabs -->
-        <div class="flex items-center gap-1.5 overflow-x-auto pt-3 mt-3" style="border-top: 1px solid var(--border);">
+        <div class="en-subtab-bar">
           <button type="button" class="en-subtab-btn active" data-en-subtab="curriculum">مسیر یادگیری</button>
           <button type="button" class="en-subtab-btn" data-en-subtab="practice">تمرینگاه و شدویینگ</button>
           <button type="button" class="en-subtab-btn" data-en-subtab="reference">بانک مرجع</button>
@@ -1521,14 +1704,14 @@
 
       <!-- SUBTAB 1: CURRICULUM LIST -->
       <div id="enSubCurriculum">
-        <div class="flex flex-col sm:flex-row gap-2 mb-4">
-          <input id="enSearchInput" type="search" placeholder="جستجو در ۴۷ درس، گرامر، گفتگو یا اصطلاح…" class="flex-1 px-3.5 py-2.5 rounded-xl text-sm focus:outline-none" style="background: var(--surface); border: 1px solid var(--border); color: var(--text);">
-          <div class="flex items-center gap-1.5 overflow-x-auto">
-            <button type="button" class="en-filter-pill pill-btn px-3 py-2 rounded-xl text-xs font-semibold shrink-0" data-en-filter="all" style="background: var(--accent); color: #fff;">همه</button>
-            <button type="button" class="en-filter-pill pill-btn px-3 py-2 rounded-xl text-xs font-semibold shrink-0" data-en-filter="A0-A1">شروع و پایه</button>
-            <button type="button" class="en-filter-pill pill-btn px-3 py-2 rounded-xl text-xs font-semibold shrink-0" data-en-filter="grammar">گرامر</button>
-            <button type="button" class="en-filter-pill pill-btn px-3 py-2 rounded-xl text-xs font-semibold shrink-0" data-en-filter="dialogue">۱۳ گفتگو</button>
-            <button type="button" class="en-filter-pill pill-btn px-3 py-2 rounded-xl text-xs font-semibold shrink-0" data-en-filter="movies">فیلم و روانی</button>
+        <div class="flex flex-col sm:flex-row gap-2.5 mb-4">
+          <input id="enSearchInput" type="search" placeholder="جستجو در ۴۷ درس، گرامر، گفتگو یا اصطلاح…" class="flex-1 px-3.5 py-2.5 rounded-xl text-sm focus:outline-none" style="background: var(--bg-surface); border: 1px solid var(--border-strong); color: var(--text-primary);">
+          <div class="flex items-center gap-1.5 overflow-x-auto pb-0.5">
+            <button type="button" class="en-filter-pill en-pill-btn active shrink-0" data-en-filter="all">همه</button>
+            <button type="button" class="en-filter-pill en-pill-btn shrink-0" data-en-filter="A0-A1">شروع و پایه</button>
+            <button type="button" class="en-filter-pill en-pill-btn shrink-0" data-en-filter="grammar">گرامر</button>
+            <button type="button" class="en-filter-pill en-pill-btn shrink-0" data-en-filter="dialogue">۱۳ گفتگو</button>
+            <button type="button" class="en-filter-pill en-pill-btn shrink-0" data-en-filter="movies">فیلم و روانی</button>
           </div>
         </div>
         <div id="enModulesContainer" class="space-y-4"></div>
@@ -1537,26 +1720,34 @@
       <!-- LESSON READER VIEW (Hidden until lesson opened) -->
       <div id="enLessonReader" class="hidden">
         <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-          <button id="enBackToListBtn" type="button" class="pill-btn px-3 py-2 rounded-xl text-xs font-semibold inline-flex items-center gap-1.5">
-            <span>←</span>
+          <button id="enBackToListBtn" type="button" class="en-pill-btn inline-flex items-center gap-1.5">
+            <span>→</span>
             <span>بازگشت به فهرست دروس</span>
           </button>
-          <button id="enToggleDoneBtn" type="button" class="pill-btn px-3.5 py-2 rounded-xl text-xs font-semibold">علامت‌گذاری به‌عنوان تکمیل‌شده</button>
+          <button id="enToggleDoneBtn" type="button" class="en-pill-btn">علامت‌گذاری به‌عنوان تکمیل‌شده</button>
         </div>
-        <article class="rounded-2xl p-5 sm:p-7" style="background: var(--surface); border: 1px solid var(--border);">
-          <div class="flex flex-wrap items-center gap-2 mb-2">
-            <span id="enReaderModuleBadge" class="text-xs font-semibold px-2.5 py-1 rounded-lg" style="background: var(--surface-2); color: var(--text-muted);"></span>
-            <span id="enReaderLevelBadge" class="en-level-pill"></span>
+        <article class="en-card rounded-2xl p-5 sm:p-7">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3 pb-3" style="border-bottom: 1px solid var(--border-color);">
+            <div class="flex flex-wrap items-center gap-2">
+              <span id="enReaderModuleBadge" class="text-xs font-bold px-2.5 py-1 rounded-lg" style="background: var(--bg-subtle); color: var(--text-secondary);"></span>
+              <span id="enReaderLevelBadge" class="en-level-pill"></span>
+            </div>
+            <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
+              <span class="en-speed-label">سرعت صدا:</span>
+              <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
+              <button type="button" class="en-speed-opt" data-en-rate="0.75">۰.۷۵×</button>
+              <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
+            </div>
           </div>
-          <h2 id="enReaderTitle" class="text-xl sm:text-2xl font-extrabold mb-1" style="color: var(--text);"></h2>
-          <p id="enReaderEnTitle" dir="ltr" class="text-xs font-semibold mb-4 text-left" style="color: var(--text-muted); font-family: 'Plus Jakarta Sans', sans-serif;"></p>
+          <h2 id="enReaderTitle" class="text-xl sm:text-2xl font-extrabold mb-1" style="color: var(--text-primary);"></h2>
+          <p id="enReaderEnTitle" dir="ltr" class="text-xs font-semibold mb-4 text-left" style="color: var(--text-secondary); font-family: 'Plus Jakarta Sans', sans-serif;"></p>
           <!-- Optional Future Audio/Video Slot -->
           <div id="enReaderMediaSlot" class="hidden mb-5"></div>
           <div id="enReaderBody" class="en-prose"></div>
           <!-- Prev / Next Lesson -->
-          <div class="flex items-center justify-between gap-3 pt-5 mt-6" style="border-top: 1px solid var(--border);">
-            <button id="enPrevLessonBtn" type="button" class="pill-btn px-3.5 py-2 rounded-xl text-xs font-semibold">درس قبلی</button>
-            <button id="enNextLessonBtn" type="button" class="pill-btn px-3.5 py-2 rounded-xl text-xs font-semibold">درس بعدی</button>
+          <div class="flex items-center justify-between gap-3 pt-5 mt-6" style="border-top: 1px solid var(--border-strong);">
+            <button id="enPrevLessonBtn" type="button" class="en-pill-btn">درس قبلی</button>
+            <button id="enNextLessonBtn" type="button" class="en-pill-btn">درس بعدی</button>
           </div>
         </article>
       </div>
@@ -1564,57 +1755,65 @@
       <!-- SUBTAB 2: PRACTICE & SHADOWING STUDIO -->
       <div id="enSubPractice" class="hidden space-y-5">
         <!-- Shadowing Studio -->
-        <div class="rounded-2xl p-4 sm:p-5" style="background: var(--surface); border: 1px solid var(--border);">
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <div class="en-card rounded-2xl p-4 sm:p-5">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-3">
             <div>
-              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text);">استودیو سایه‌گویی (Shadowing) و گفتار متصل</h2>
-              <p class="text-xs mt-0.5" style="color: var(--text-muted);">ابتدا جمله‌ی نوشتاری و شکل گفتاری واقعی فیلم‌ها را ببین، بعد با مکث ۴ ثانیه‌ای هم‌زمان تکرار کن.</p>
+              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text-primary);">استودیو سایه‌گویی (Shadowing) و گفتار متصل</h2>
+              <p class="text-xs mt-1 leading-6" style="color: var(--text-secondary);">جمله‌ی نوشتاری و شکل گفتاری واقعی فیلم‌ها را ببین، سرعت دلخواهت را انتخاب کن و با مکث ۴ ثانیه‌ای هم‌زمان تکرار کن.</p>
             </div>
-            <button id="enShadowPlayAllBtn" type="button" class="px-3.5 py-2 rounded-xl text-xs font-bold text-white" style="background: var(--accent);">پخش خودکار بسته با مکث</button>
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
+              <span class="en-speed-label">سرعت صدا:</span>
+              <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
+              <button type="button" class="en-speed-opt" data-en-rate="0.75">۰.۷۵×</button>
+              <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
+            </div>
+              <button id="enShadowPlayAllBtn" type="button" class="px-3.5 py-2 rounded-xl text-xs font-bold text-white cursor-pointer" style="background: #1D4ED8;">پخش خودکار با مکث</button>
+            </div>
           </div>
           <div id="enShadowTabs" class="flex items-center gap-1.5 overflow-x-auto pb-2 mb-3"></div>
           <div id="enShadowList" class="space-y-2.5"></div>
         </div>
 
         <!-- Nation's 4-3-2 Fluency Timer -->
-        <div class="rounded-2xl p-4 sm:p-5" style="background: var(--surface); border: 1px solid var(--border);">
+        <div class="en-card rounded-2xl p-4 sm:p-5">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
             <div>
-              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text);">تایمر تمرین ۴-۳-۲ پاول نیشن (موتور روانی گفتار)</h2>
-              <p class="text-xs mt-0.5" style="color: var(--text-muted);">یک موضوع را ۴ دقیقه تعریف کن، سپس همان حرف را در ۳ دقیقه و بار آخر در ۲ دقیقه سریع‌تر بگو.</p>
+              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text-primary);">تایمر تمرین ۴-۳-۲ پاول نیشن (موتور روانی گفتار)</h2>
+              <p class="text-xs mt-1 leading-6" style="color: var(--text-secondary);">یک موضوع را ۴ دقیقه تعریف کن، سپس همان حرف را در ۳ دقیقه و بار آخر در ۲ دقیقه سریع‌تر بگو.</p>
             </div>
-            <button id="en432PickTopicBtn" type="button" class="pill-btn px-3 py-1.5 rounded-lg text-xs font-semibold">موضوع تصادفی جدید</button>
+            <button id="en432PickTopicBtn" type="button" class="en-pill-btn">موضوع تصادفی جدید</button>
           </div>
-          <div id="en432TopicBox" class="rounded-xl p-3 mb-3 text-sm font-bold" style="background: var(--surface-2); color: var(--text);">موضوع: خودت و کارهای روزمره‌ات را معرفی کن</div>
+          <div id="en432TopicBox" class="rounded-xl p-3.5 mb-3 text-sm font-bold" style="background: var(--bg-subtle); color: var(--text-primary); border: 1px solid var(--border-color);">موضوع: خودت و کارهای روزمره‌ات را معرفی کن</div>
           <div class="flex flex-wrap items-center justify-between gap-3">
-            <div class="flex items-center gap-1.5">
-              <button type="button" class="en-432-stage pill-btn px-3 py-1.5 rounded-lg text-xs font-bold" data-mins="4" style="background: var(--accent); color: #fff;">دور ۱ · ۴ دقیقه</button>
-              <button type="button" class="en-432-stage pill-btn px-3 py-1.5 rounded-lg text-xs font-bold" data-mins="3">دور ۲ · ۳ دقیقه</button>
-              <button type="button" class="en-432-stage pill-btn px-3 py-1.5 rounded-lg text-xs font-bold" data-mins="2">دور ۳ · ۲ دقیقه</button>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <button type="button" class="en-432-stage en-pill-btn active" data-mins="4">دور ۱ · ۴ دقیقه</button>
+              <button type="button" class="en-432-stage en-pill-btn" data-mins="3">دور ۲ · ۳ دقیقه</button>
+              <button type="button" class="en-432-stage en-pill-btn" data-mins="2">دور ۳ · ۲ دقیقه</button>
             </div>
             <div class="flex items-center gap-2">
-              <span id="en432Clock" dir="ltr" class="text-2xl font-extrabold tabular-nums px-2" style="color: var(--accent); font-family: 'Plus Jakarta Sans', monospace;">04:00</span>
-              <button id="en432StartBtn" type="button" class="px-3.5 py-2 rounded-xl text-xs font-bold text-white" style="background: var(--accent);">شروع</button>
-              <button id="en432ResetBtn" type="button" class="pill-btn px-3 py-2 rounded-xl text-xs font-semibold">بازنشانی</button>
+              <span id="en432Clock" dir="ltr" class="text-2xl font-extrabold tabular-nums px-2" style="color: var(--accent-teal); font-family: 'Plus Jakarta Sans', monospace;">04:00</span>
+              <button id="en432StartBtn" type="button" class="px-4 py-2 rounded-xl text-xs font-bold text-white cursor-pointer" style="background: #1D4ED8;">شروع</button>
+              <button id="en432ResetBtn" type="button" class="en-pill-btn">بازنشانی</button>
             </div>
           </div>
         </div>
 
         <!-- Interactive Quiz -->
-        <div class="rounded-2xl p-4 sm:p-5" style="background: var(--surface); border: 1px solid var(--border);">
+        <div class="en-card rounded-2xl p-4 sm:p-5">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
             <div>
-              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text);">آزمون هوشمند تله‌های فارسی‌زبان‌ها</h2>
-              <p class="text-xs mt-0.5" style="color: var(--text-muted);">۲۸ سؤال کلیدی از پرتکرارترین خطاهای گرامری، آوایی و گفتار متصل با توضیح فوری</p>
+              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text-primary);">آزمون هوشمند تله‌های فارسی‌زبان‌ها</h2>
+              <p class="text-xs mt-1 leading-6" style="color: var(--text-secondary);">۲۸ سؤال کلیدی از پرتکرارترین خطاهای گرامری، آوایی و گفتار متصل با توضیح فوری</p>
             </div>
             <span id="enQuizScoreBadge" class="en-level-pill">امتیاز: ۰ / ۰</span>
           </div>
           <div id="enQuizFilterBar" class="flex items-center gap-1.5 overflow-x-auto pb-2 mb-3">
-            <button type="button" class="en-qf-btn pill-btn px-3 py-1.5 rounded-lg text-xs font-semibold" data-qlevel="all" style="background: var(--accent); color: #fff;">همه‌ی سطوح</button>
-            <button type="button" class="en-qf-btn pill-btn px-3 py-1.5 rounded-lg text-xs font-semibold" data-qlevel="A1">A1</button>
-            <button type="button" class="en-qf-btn pill-btn px-3 py-1.5 rounded-lg text-xs font-semibold" data-qlevel="A2">A2</button>
-            <button type="button" class="en-qf-btn pill-btn px-3 py-1.5 rounded-lg text-xs font-semibold" data-qlevel="B1">B1</button>
-            <button type="button" class="en-qf-btn pill-btn px-3 py-1.5 rounded-lg text-xs font-semibold" data-qlevel="B2">B2</button>
+            <button type="button" class="en-qf-btn en-pill-btn active" data-qlevel="all">همه‌ی سطوح</button>
+            <button type="button" class="en-qf-btn en-pill-btn" data-qlevel="A1">A1</button>
+            <button type="button" class="en-qf-btn en-pill-btn" data-qlevel="A2">A2</button>
+            <button type="button" class="en-qf-btn en-pill-btn" data-qlevel="B1">B1</button>
+            <button type="button" class="en-qf-btn en-pill-btn" data-qlevel="B2">B2</button>
           </div>
           <div id="enQuizContainer" class="space-y-3"></div>
         </div>
@@ -1622,14 +1821,22 @@
 
       <!-- SUBTAB 3: SEARCHABLE REFERENCE BANK -->
       <div id="enSubReference" class="hidden">
-        <div class="rounded-2xl p-4 sm:p-5" style="background: var(--surface); border: 1px solid var(--border);">
-          <div class="flex flex-col sm:flex-row gap-2 mb-4">
-            <input id="enRefSearch" type="search" placeholder="جستجوی فعل، اصطلاح یا معنی فارسی…" class="flex-1 px-3.5 py-2.5 rounded-xl text-sm focus:outline-none" style="background: var(--surface-2); border: 1px solid var(--border); color: var(--text);">
+        <div class="en-card rounded-2xl p-4 sm:p-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
             <div class="flex items-center gap-1.5 overflow-x-auto">
-              <button type="button" class="en-ref-tab pill-btn px-3 py-2 rounded-xl text-xs font-semibold shrink-0" data-ref="irregular" style="background: var(--accent); color: #fff;">فعل‌های بی‌قاعده (۶۸)</button>
-              <button type="button" class="en-ref-tab pill-btn px-3 py-2 rounded-xl text-xs font-semibold shrink-0" data-ref="phrasal">فعل‌های عبارتی (۴۰)</button>
-              <button type="button" class="en-ref-tab pill-btn px-3 py-2 rounded-xl text-xs font-semibold shrink-0" data-ref="idioms">اصطلاحات سریال (۴۷)</button>
+              <button type="button" class="en-ref-tab en-pill-btn active shrink-0" data-ref="irregular">فعل‌های بی‌قاعده (۶۸)</button>
+              <button type="button" class="en-ref-tab en-pill-btn shrink-0" data-ref="phrasal">فعل‌های عبارتی (۴۰)</button>
+              <button type="button" class="en-ref-tab en-pill-btn shrink-0" data-ref="idioms">اصطلاحات سریال (۴۷)</button>
             </div>
+            <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
+              <span class="en-speed-label">سرعت صدا:</span>
+              <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
+              <button type="button" class="en-speed-opt" data-en-rate="0.75">۰.۷۵×</button>
+              <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
+            </div>
+          </div>
+          <div class="mb-3">
+            <input id="enRefSearch" type="search" placeholder="جستجوی فعل، اصطلاح یا معنی فارسی…" class="w-full px-3.5 py-2.5 rounded-xl text-sm focus:outline-none" style="background: var(--bg-subtle); border: 1px solid var(--border-strong); color: var(--text-primary);">
           </div>
           <div id="enRefTableWrap" class="en-table-wrap"></div>
         </div>
@@ -1637,26 +1844,26 @@
 
       <!-- SUBTAB 4: 12-MONTH ROADMAP & 30-DAY CHALLENGE -->
       <div id="enSubRoadmap" class="hidden space-y-5">
-        <div class="rounded-2xl p-4 sm:p-5" style="background: var(--surface); border: 1px solid var(--border);">
-          <h2 class="text-base sm:text-lg font-extrabold mb-1" style="color: var(--text);">نقشه‌ی ۱۲ ماهه (از صفر تا مکالمه و فیلم بدون زیرنویس)</h2>
-          <p class="text-xs mb-3" style="color: var(--text-muted);">طراحی‌شده برای روزی ۶۰ دقیقه تمرین؛ اگر روزی ۳۰ دقیقه وقت داری، هر ردیف را دو ماه حساب کن.</p>
+        <div class="en-card rounded-2xl p-4 sm:p-5">
+          <h2 class="text-base sm:text-lg font-extrabold mb-1" style="color: var(--text-primary);">نقشه‌ی ۱۲ ماهه</h2>
+          <p class="text-xs mb-3 leading-6" style="color: var(--text-secondary);">طراحی‌شده برای روزی ۶۰ دقیقه تمرین؛ اگر روزی ۳۰ دقیقه وقت داری، هر ردیف را دو ماه حساب کن.</p>
           <div id="enRoadmapMonthsWrap" class="en-table-wrap"></div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4" id="enDailyPlansWrap"></div>
         </div>
 
-        <div class="rounded-2xl p-4 sm:p-5" style="background: var(--surface); border: 1px solid var(--border);">
+        <div class="en-card rounded-2xl p-4 sm:p-5">
           <div class="flex items-center justify-between gap-2 mb-3">
             <div>
-              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text);">چالش تعاملی ۳۰ روزه‌ی حرف زدن</h2>
-              <p class="text-xs mt-0.5" style="color: var(--text-muted);">هر روز ۲ دقیقه درباره‌ی موضوع همان روز بلند حرف بزن، صدایت را ضبط کن و تیکش را بزن.</p>
+              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text-primary);">چالش تعاملی ۳۰ روزه‌ی حرف زدن</h2>
+              <p class="text-xs mt-1 leading-6" style="color: var(--text-secondary);">هر روز ۲ دقیقه درباره‌ی موضوع همان روز بلند حرف بزن، صدایت را ضبط کن و تیکش را بزن.</p>
             </div>
             <span id="enChallengeCount" class="en-level-pill">۰ / ۳۰</span>
           </div>
           <div id="enChallengeList" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
         </div>
 
-        <div class="rounded-2xl p-4 sm:p-5" style="background: var(--surface); border: 1px solid var(--border);">
-          <h2 class="text-base sm:text-lg font-extrabold mb-2" style="color: var(--text);">چک‌لیست پایانی «روان شدن»</h2>
+        <div class="en-card rounded-2xl p-4 sm:p-5">
+          <h2 class="text-base sm:text-lg font-extrabold mb-2" style="color: var(--text-primary);">چک‌لیست پایانی «روان شدن»</h2>
           <div id="enChecklistWrap" class="space-y-2"></div>
         </div>
       </div>
@@ -3283,11 +3490,12 @@
 
 
       // =====================================================================
-      // SHAKZI ENGLISH ACADEMY ENGINE (v27)
+      // SHAKZI ENGLISH ACADEMY ENGINE (v28)
       // =====================================================================
       const STORAGE_EN_DONE = 'shakzi_en_done_v1';
       const STORAGE_EN_CHALLENGE = 'shakzi_en_challenge_v1';
       const STORAGE_EN_CHECKLIST = 'shakzi_en_checklist_v1';
+      const STORAGE_EN_RATE = 'shakzi_en_rate_v1';
 
       const enState = {
         subtab: 'curriculum',
@@ -3296,6 +3504,7 @@
         activeLessonId: null,
         accent: 'en-US',
         rate: 1.0,
+        collapsedMods: {},
         shadowSetId: 'sh-a1',
         quizLevel: 'all',
         quizAnswered: {},
@@ -3307,8 +3516,7 @@
         timerMins: 4,
         timerLeft: 240,
         timerRunning: false,
-        timerInterval: null,
-        shadowLoopStop: false
+        timerInterval: null
       };
 
       function loadEnProgress() {
@@ -3316,6 +3524,8 @@
           enState.doneLessons = JSON.parse(localStorage.getItem(STORAGE_EN_DONE) || '[]');
           enState.doneChallenge = JSON.parse(localStorage.getItem(STORAGE_EN_CHALLENGE) || '[]');
           enState.doneChecklist = JSON.parse(localStorage.getItem(STORAGE_EN_CHECKLIST) || '[]');
+          const savedRate = parseFloat(localStorage.getItem(STORAGE_EN_RATE) || '1');
+          if ([0.5, 0.75, 1].includes(savedRate)) enState.rate = savedRate;
         } catch (e) {}
       }
 
@@ -3324,7 +3534,15 @@
           localStorage.setItem(STORAGE_EN_DONE, JSON.stringify(enState.doneLessons));
           localStorage.setItem(STORAGE_EN_CHALLENGE, JSON.stringify(enState.doneChallenge));
           localStorage.setItem(STORAGE_EN_CHECKLIST, JSON.stringify(enState.doneChecklist));
+          localStorage.setItem(STORAGE_EN_RATE, String(enState.rate));
         } catch (e) {}
+      }
+
+      function syncEnSpeedControls() {
+        document.querySelectorAll('.en-speed-opt').forEach(function (btn) {
+          const r = parseFloat(btn.getAttribute('data-en-rate'));
+          btn.classList.toggle('active', r === enState.rate);
+        });
       }
 
       function enSpeak(text, customRate, onEnd) {
@@ -3335,10 +3553,10 @@
         }
         window.speechSynthesis.cancel();
         const utt = new SpeechSynthesisUtterance(text);
-        utt.lang = enState.accent;
+        utt.lang = 'en-US';
         utt.rate = customRate || enState.rate;
         const voices = window.speechSynthesis.getVoices() || [];
-        const preferred = voices.find(function (v) { return v.lang === enState.accent; }) ||
+        const preferred = voices.find(function (v) { return v.lang === 'en-US'; }) ||
                           voices.find(function (v) { return v.lang && v.lang.startsWith('en'); });
         if (preferred) utt.voice = preferred;
         if (typeof onEnd === 'function') utt.onend = onEnd;
@@ -3370,6 +3588,7 @@
         document.getElementById('topicsView').classList.add('hidden');
         document.getElementById('englishView').classList.remove('hidden');
         syncTopNav();
+        syncEnSpeedControls();
         if (!INLINE_ENGLISH_COURSE) {
           const enWrap = document.getElementById('enModulesContainer');
           if (!englishLoading) {
@@ -3393,6 +3612,7 @@
       function renderEnglishView() {
         if (!INLINE_ENGLISH_COURSE || !INLINE_ENGLISH_COURSE.lessons) return;
         updateEnProgressBar();
+        syncEnSpeedControls();
         document.querySelectorAll('.en-subtab-btn').forEach(function (btn) {
           btn.classList.toggle('active', btn.getAttribute('data-en-subtab') === enState.subtab);
         });
@@ -3440,39 +3660,49 @@
           });
           if (!modLessons.length) return;
           const doneInMod = modLessons.filter(function (l) { return enState.doneLessons.includes(l.id); }).length;
-          htmlOut += '<div class="en-module-card">' +
-            '<div class="p-4 flex flex-wrap items-center justify-between gap-2" style="background: var(--surface-2);">' +
-              '<div>' +
-                '<div class="flex items-center gap-2">' +
+          const isCollapsed = !q && flt === 'all' && !!enState.collapsedMods[mod.id];
+
+          htmlOut += '<div class="en-module-card ' + (isCollapsed ? 'collapsed' : '') + '" data-en-mod-card="' + escapeHtml(mod.id) + '">' +
+            '<button type="button" class="en-module-head" data-en-mod-toggle="' + escapeHtml(mod.id) + '">' +
+              '<div class="min-w-0 flex-1">' +
+                '<div class="flex items-center gap-2 flex-wrap">' +
                   '<span class="en-level-pill">' + escapeHtml(mod.level) + '</span>' +
-                  '<h3 class="text-sm sm:text-base font-extrabold" style="color: var(--text);">' + escapeHtml(mod.title) + '</h3>' +
+                  '<h3 class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);">' + escapeHtml(mod.title) + '</h3>' +
                 '</div>' +
-                '<p class="text-xs mt-1" style="color: var(--text-muted);">' + escapeHtml(mod.desc) + '</p>' +
+                '<p class="text-xs mt-1 leading-5" style="color: var(--text-secondary);">' + escapeHtml(mod.desc) + '</p>' +
               '</div>' +
-              '<span class="text-xs font-semibold" style="color: var(--text-muted);">' + toFaNum(doneInMod) + ' / ' + toFaNum(modLessons.length) + '</span>' +
-            '</div>' +
-            '<div>';
+              '<div class="flex items-center gap-2 shrink-0">' +
+                '<span class="text-xs font-bold px-2 py-0.5 rounded-md" style="background: var(--bg-surface); color: var(--text-secondary); border: 1px solid var(--border-color);">' + toFaNum(doneInMod) + ' / ' + toFaNum(modLessons.length) + '</span>' +
+                '<svg class="en-mod-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>' +
+              '</div>' +
+            '</button>' +
+            '<div class="en-module-lessons">';
 
           modLessons.forEach(function (l) {
             const isDone = enState.doneLessons.includes(l.id);
+            const numMatch = (l.code || '').match(/[\d۰-۹]+/);
+            const badgeTxt = isDone ? '✓' : (numMatch ? toFaNum(numMatch[0]) : '•');
             htmlOut += '<button type="button" class="en-lesson-row" data-en-lesson="' + escapeHtml(l.id) + '">' +
-              '<div class="flex items-center gap-3 min-w-0">' +
-                '<span class="en-done-dot ' + (isDone ? 'done' : '') + '">' + (isDone ? '✓' : '') + '</span>' +
-                '<div class="min-w-0">' +
-                  '<div class="flex items-center gap-2 flex-wrap">' +
-                    '<span class="text-xs font-bold" style="color: var(--accent);">' + escapeHtml(l.code) + '</span>' +
-                    '<span class="text-sm font-bold truncate" style="color: var(--text);">' + escapeHtml(l.title) + '</span>' +
+              '<div class="flex items-center gap-3 min-w-0 flex-1">' +
+                '<span class="en-lesson-num ' + (isDone ? 'done' : '') + '">' + badgeTxt + '</span>' +
+                '<div class="min-w-0 flex-1">' +
+                  '<div class="flex items-center gap-1.5 flex-wrap">' +
+                    '<span class="text-xs font-extrabold" style="color: var(--accent-teal);">' + escapeHtml(l.code) + '</span>' +
+                    '<span class="text-sm font-bold" style="color: var(--text-primary);">' + escapeHtml(l.title) + '</span>' +
                   '</div>' +
-                  '<p class="text-xs truncate mt-0.5" style="color: var(--text-muted);">' + escapeHtml(l.shortDesc) + '</p>' +
+                  '<p class="text-xs truncate mt-0.5" style="color: var(--text-secondary);">' + escapeHtml(l.shortDesc) + '</p>' +
                 '</div>' +
               '</div>' +
-              '<span class="en-level-pill shrink-0">' + escapeHtml(l.level) + '</span>' +
+              '<div class="flex items-center gap-1.5 shrink-0">' +
+                '<span class="en-level-pill">' + escapeHtml(l.level) + '</span>' +
+                '<svg class="w-4 h-4 shrink-0" style="color: var(--text-secondary);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>' +
+              '</div>' +
             '</button>';
           });
           htmlOut += '</div></div>';
         });
 
-        wrap.innerHTML = htmlOut || '<div class="p-8 text-center text-sm" style="color: var(--text-muted);">درسی با این فیلتر یا جستجو پیدا نشد.</div>';
+        wrap.innerHTML = htmlOut || '<div class="en-card rounded-2xl p-8 text-center text-sm" style="color: var(--text-secondary);">درسی با این فیلتر یا جستجو پیدا نشد.</div>';
       }
 
       function renderEnLessonReader() {
@@ -3502,12 +3732,14 @@
         mediaSlot.classList.toggle('hidden', !mediaHtml);
 
         document.getElementById('enReaderBody').innerHTML = lesson.bodyHtml;
+        syncEnSpeedControls();
 
         const isDone = enState.doneLessons.includes(lesson.id);
         const doneBtn = document.getElementById('enToggleDoneBtn');
         doneBtn.textContent = isDone ? 'تکمیل شده (لغو علامت)' : 'علامت‌گذاری به‌عنوان تکمیل‌شده';
         doneBtn.style.background = isDone ? '#15803d' : '';
-        doneBtn.style.color = isDone ? '#fff' : '';
+        doneBtn.style.borderColor = isDone ? '#15803d' : '';
+        doneBtn.style.color = isDone ? '#FFFFFF' : '';
 
         const prevBtn = document.getElementById('enPrevLessonBtn');
         const nextBtn = document.getElementById('enNextLessonBtn');
@@ -3527,24 +3759,21 @@
         if (!tabsEl || !listEl || !sets.length) return;
         tabsEl.innerHTML = sets.map(function (s) {
           const act = s.id === enState.shadowSetId;
-          return '<button type="button" class="en-sh-tab pill-btn px-3 py-1.5 rounded-lg text-xs font-semibold shrink-0" data-sh-id="' + s.id + '" style="' + (act ? 'background: var(--accent); color: #fff;' : '') + '">' + escapeHtml(s.level) + ' · ' + escapeHtml(s.title.split('·')[1] || s.title) + '</button>';
+          return '<button type="button" class="en-sh-tab en-pill-btn shrink-0 ' + (act ? 'active' : '') + '" data-sh-id="' + s.id + '">' + escapeHtml(s.level) + ' · ' + escapeHtml(s.title.split('·')[1] || s.title) + '</button>';
         }).join('');
 
         const cur = sets.find(function (s) { return s.id === enState.shadowSetId; }) || sets[0];
         listEl.innerHTML = cur.items.map(function (it, idx) {
-          return '<div class="en-sh-card rounded-xl p-3.5" data-sh-idx="' + idx + '" style="background: var(--surface-2); border: 1px solid var(--border);">' +
-            '<div class="flex items-start justify-between gap-2 mb-1.5">' +
+          return '<div class="en-sh-card rounded-xl p-3.5" data-sh-idx="' + idx + '" style="background: var(--bg-subtle); border: 1px solid var(--border-strong);">' +
+            '<div class="flex items-start justify-between gap-2.5 mb-1.5">' +
               '<div dir="ltr" class="text-left flex-1" style="font-family: \'Plus Jakarta Sans\', sans-serif;">' +
-                '<div class="text-sm font-bold" style="color: var(--text);">' + escapeHtml(it.written) + '</div>' +
-                '<div class="text-xs font-semibold mt-1" style="color: var(--accent);">گفتار طبیعی: ' + escapeHtml(it.spoken) + '</div>' +
+                '<div class="text-sm font-bold" style="color: var(--text-primary);">' + escapeHtml(it.written) + '</div>' +
+                '<div class="text-xs font-bold mt-1" style="color: var(--accent-teal);">گفتار طبیعی: ' + escapeHtml(it.spoken) + '</div>' +
               '</div>' +
-              '<div class="flex items-center gap-1 shrink-0">' +
-                '<button type="button" class="en-speak-btn" data-speak="' + escapeHtml(it.written) + '" title="پخش عادی"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button>' +
-                '<button type="button" class="pill-btn px-2 py-1 rounded-lg text-[11px] font-bold" data-speak-slow="' + escapeHtml(it.written) + '" title="پخش آهسته ۰.۷۵×">۰.۷۵×</button>' +
-              '</div>' +
+              '<button type="button" class="en-speak-btn shrink-0" data-speak="' + escapeHtml(it.written) + '" title="پخش با سرعت انتخاب‌شده"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button>' +
             '</div>' +
-            '<div class="text-xs mt-1" style="color: var(--text);">' + escapeHtml(it.fa) + '</div>' +
-            '<div class="text-[11px] mt-1" style="color: var(--text-muted);">نکته: ' + escapeHtml(it.note) + '</div>' +
+            '<div class="text-xs font-medium mt-1.5" style="color: var(--text-primary);">' + escapeHtml(it.fa) + '</div>' +
+            '<div class="text-xs mt-1 leading-5" style="color: var(--text-secondary);">نکته: ' + escapeHtml(it.note) + '</div>' +
           '</div>';
         }).join('');
       }
@@ -3576,10 +3805,10 @@
             }
             return '<button type="button" class="' + cls + '" data-qidx="' + origIdx + '" data-oidx="' + oIdx + '" ' + (answered ? 'disabled' : '') + '>' + escapeHtml(opt) + '</button>';
           }).join('');
-          const expHtml = answered ? '<div class="text-xs mt-2 p-2.5 rounded-lg" style="background: var(--surface); border: 1px solid var(--border); color: var(--text);"><strong>توضیح:</strong> ' + escapeHtml(q.explain) + '</div>' : '';
-          return '<div class="rounded-xl p-3.5" style="background: var(--surface-2); border: 1px solid var(--border);">' +
-            '<div class="flex items-center justify-between gap-2 mb-2">' +
-              '<span class="text-sm font-bold" style="color: var(--text);">' + escapeHtml(q.q) + '</span>' +
+          const expHtml = answered ? '<div class="text-xs mt-2.5 p-3 rounded-lg leading-6" style="background: var(--bg-surface); border: 1px solid var(--border-strong); color: var(--text-primary);"><strong>توضیح:</strong> ' + escapeHtml(q.explain) + '</div>' : '';
+          return '<div class="rounded-xl p-3.5" style="background: var(--bg-subtle); border: 1px solid var(--border-strong);">' +
+            '<div class="flex items-center justify-between gap-2 mb-2.5">' +
+              '<span class="text-sm font-bold leading-6" style="color: var(--text-primary);">' + escapeHtml(q.q) + '</span>' +
               '<span class="en-level-pill shrink-0">' + escapeHtml(q.level) + '</span>' +
             '</div>' +
             '<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">' + optsHtml + '</div>' +
@@ -3646,20 +3875,20 @@
         }
         const dailyWrap = document.getElementById('enDailyPlansWrap');
         if (dailyWrap) {
-          const d60 = (rm.daily60 || []).map(function (r) { return '<li class="flex justify-between gap-2 text-xs py-1 border-b" style="border-color: var(--border);"><span>' + escapeHtml(r.task) + '</span><strong style="color: var(--accent);">' + escapeHtml(r.time) + '</strong></li>'; }).join('');
-          const d30 = (rm.daily30 || []).map(function (r) { return '<li class="flex justify-between gap-2 text-xs py-1 border-b" style="border-color: var(--border);"><span>' + escapeHtml(r.task) + '</span><strong style="color: var(--accent);">' + escapeHtml(r.time) + '</strong></li>'; }).join('');
+          const d60 = (rm.daily60 || []).map(function (r) { return '<li class="flex justify-between gap-2 text-xs py-1.5 border-b" style="border-color: var(--border-color); color: var(--text-primary);"><span>' + escapeHtml(r.task) + '</span><strong style="color: var(--accent-teal);">' + escapeHtml(r.time) + '</strong></li>'; }).join('');
+          const d30 = (rm.daily30 || []).map(function (r) { return '<li class="flex justify-between gap-2 text-xs py-1.5 border-b" style="border-color: var(--border-color); color: var(--text-primary);"><span>' + escapeHtml(r.task) + '</span><strong style="color: var(--accent-teal);">' + escapeHtml(r.time) + '</strong></li>'; }).join('');
           dailyWrap.innerHTML =
-            '<div class="rounded-xl p-3.5" style="background: var(--surface-2); border: 1px solid var(--border);"><h3 class="text-sm font-bold mb-2">برنامه‌ی روزانه‌ی ۶۰ دقیقه</h3><ul>' + d60 + '</ul></div>' +
-            '<div class="rounded-xl p-3.5" style="background: var(--surface-2); border: 1px solid var(--border);"><h3 class="text-sm font-bold mb-2">برنامه‌ی حداقلی ۳۰ دقیقه (روزهای شلوغ)</h3><ul>' + d30 + '</ul></div>';
+            '<div class="rounded-xl p-3.5" style="background: var(--bg-subtle); border: 1px solid var(--border-strong);"><h3 class="text-sm font-extrabold mb-2" style="color: var(--text-primary);">برنامه‌ی روزانه‌ی ۶۰ دقیقه</h3><ul>' + d60 + '</ul></div>' +
+            '<div class="rounded-xl p-3.5" style="background: var(--bg-subtle); border: 1px solid var(--border-strong);"><h3 class="text-sm font-extrabold mb-2" style="color: var(--text-primary);">برنامه‌ی حداقلی ۳۰ دقیقه (روزهای شلوغ)</h3><ul>' + d30 + '</ul></div>';
         }
         const chList = document.getElementById('enChallengeList');
         if (chList && rm.challenge30) {
           document.getElementById('enChallengeCount').textContent = toFaNum(enState.doneChallenge.length) + ' / ' + toFaNum(rm.challenge30.length);
           chList.innerHTML = rm.challenge30.map(function (c, i) {
             const done = enState.doneChallenge.includes(i);
-            return '<button type="button" class="en-ch-item flex items-center gap-2.5 p-2.5 rounded-xl text-start text-xs transition" data-ch-idx="' + i + '" style="background: var(--surface-2); border: 1px solid ' + (done ? '#15803d' : 'var(--border)') + ';">' +
+            return '<button type="button" class="en-ch-item flex items-center gap-2.5 p-3 rounded-xl text-start text-xs transition cursor-pointer" data-ch-idx="' + i + '" style="background: var(--bg-subtle); color: var(--text-primary); border: 1px solid ' + (done ? '#15803d' : 'var(--border-strong)') + ';">' +
               '<span class="en-done-dot ' + (done ? 'done' : '') + '">' + (done ? '✓' : '') + '</span>' +
-              '<span><strong style="color: var(--accent);">روز ' + escapeHtml(c.day) + ':</strong> ' + escapeHtml(c.topic) + '</span>' +
+              '<span class="leading-5"><strong style="color: var(--accent-teal);">روز ' + escapeHtml(c.day) + ':</strong> ' + escapeHtml(c.topic) + '</span>' +
             '</button>';
           }).join('');
         }
@@ -3667,9 +3896,9 @@
         if (chkWrap && rm.fluencyChecklist) {
           chkWrap.innerHTML = rm.fluencyChecklist.map(function (txt, i) {
             const done = enState.doneChecklist.includes(i);
-            return '<button type="button" class="en-chk-item w-full flex items-center gap-2.5 p-2.5 rounded-xl text-start text-xs" data-chk-idx="' + i + '" style="background: var(--surface-2); border: 1px solid ' + (done ? '#15803d' : 'var(--border)') + ';">' +
+            return '<button type="button" class="en-chk-item w-full flex items-center gap-2.5 p-3 rounded-xl text-start text-xs cursor-pointer" data-chk-idx="' + i + '" style="background: var(--bg-subtle); color: var(--text-primary); border: 1px solid ' + (done ? '#15803d' : 'var(--border-strong)') + ';">' +
               '<span class="en-done-dot ' + (done ? 'done' : '') + '">' + (done ? '✓' : '') + '</span>' +
-              '<span>' + escapeHtml(txt) + '</span>' +
+              '<span class="leading-5">' + escapeHtml(txt) + '</span>' +
             '</button>';
           }).join('');
         }
@@ -3684,23 +3913,14 @@
 
       function initEnglishEvents() {
         loadEnProgress();
+        syncEnSpeedControls();
         const navEn = document.getElementById('navEnglishBtn');
         if (navEn) navEn.addEventListener('click', openEnglishView);
-
-        // Accent & Speed toggles
-        document.getElementById('enAccentBtn').addEventListener('click', function () {
-          enState.accent = enState.accent === 'en-US' ? 'en-GB' : 'en-US';
-          this.textContent = enState.accent === 'en-US' ? 'لهجه: آمریکایی (US)' : 'لهجه: بریتانیایی (UK)';
-          showToast(enState.accent === 'en-US' ? 'لهجه‌ی تلفظ روی آمریکایی تنظیم شد.' : 'لهجه‌ی تلفظ روی بریتانیایی تنظیم شد.');
-        });
-        document.getElementById('enSpeedBtn').addEventListener('click', function () {
-          enState.rate = enState.rate === 1.0 ? 0.75 : 1.0;
-          this.textContent = enState.rate === 1.0 ? 'سرعت: ۱× عادی' : 'سرعت: ۰٫۷۵× شدویینگ';
-        });
 
         // Subtabs
         document.querySelectorAll('.en-subtab-btn').forEach(function (btn) {
           btn.addEventListener('click', function () {
+            if ('speechSynthesis' in window) window.speechSynthesis.cancel();
             enState.subtab = this.getAttribute('data-en-subtab');
             if (enState.subtab !== 'curriculum') enState.activeLessonId = null;
             renderEnglishView();
@@ -3716,9 +3936,7 @@
           btn.addEventListener('click', function () {
             enState.filter = this.getAttribute('data-en-filter');
             document.querySelectorAll('.en-filter-pill').forEach(function (b) {
-              const act = b === btn;
-              b.style.background = act ? 'var(--accent)' : '';
-              b.style.color = act ? '#fff' : '';
+              b.classList.toggle('active', b === btn);
             });
             renderEnCurriculum();
           });
@@ -3726,17 +3944,29 @@
 
         // Delegated clicks inside #englishView
         document.getElementById('englishView').addEventListener('click', function (e) {
+          // Speed control (0.5x / 0.75x / 1x)
+          const spdBtn = e.target.closest('button[data-en-rate]');
+          if (spdBtn) {
+            e.stopPropagation();
+            enState.rate = parseFloat(spdBtn.getAttribute('data-en-rate')) || 1;
+            saveEnProgress();
+            syncEnSpeedControls();
+            return;
+          }
+          // Module accordion toggle
+          const modBtn = e.target.closest('button[data-en-mod-toggle]');
+          if (modBtn) {
+            const modId = modBtn.getAttribute('data-en-mod-toggle');
+            enState.collapsedMods[modId] = !enState.collapsedMods[modId];
+            const card = modBtn.closest('.en-module-card');
+            if (card) card.classList.toggle('collapsed', !!enState.collapsedMods[modId]);
+            return;
+          }
           // Speak button
           const spk = e.target.closest('button[data-speak]');
           if (spk) {
             e.stopPropagation();
             enSpeak(spk.getAttribute('data-speak'));
-            return;
-          }
-          const spkSlow = e.target.closest('button[data-speak-slow]');
-          if (spkSlow) {
-            e.stopPropagation();
-            enSpeak(spkSlow.getAttribute('data-speak-slow'), 0.72);
             return;
           }
           // Play full dialogue with shadowing pauses
@@ -3845,7 +4075,7 @@
           function step() {
             cards.forEach(function (c) { c.style.outline = ''; });
             if (idx >= cur.items.length) return;
-            if (cards[idx]) cards[idx].style.outline = '2px solid var(--accent)';
+            if (cards[idx]) cards[idx].style.outline = '2px solid var(--accent-teal)';
             const txt = cur.items[idx].written;
             idx++;
             enSpeak(txt, enState.rate, function () {
@@ -3864,9 +4094,7 @@
             enState.timerLeft = enState.timerMins * 60;
             document.getElementById('en432StartBtn').textContent = 'شروع';
             document.querySelectorAll('.en-432-stage').forEach(function (b) {
-              const act = b === btn;
-              b.style.background = act ? 'var(--accent)' : '';
-              b.style.color = act ? '#fff' : '';
+              b.classList.toggle('active', b === btn);
             });
             update432Clock();
           });
@@ -3911,9 +4139,7 @@
           btn.addEventListener('click', function () {
             enState.quizLevel = this.getAttribute('data-qlevel');
             document.querySelectorAll('.en-qf-btn').forEach(function (b) {
-              const act = b === btn;
-              b.style.background = act ? 'var(--accent)' : '';
-              b.style.color = act ? '#fff' : '';
+              b.classList.toggle('active', b === btn);
             });
             renderEnQuiz();
           });
@@ -3924,9 +4150,7 @@
           btn.addEventListener('click', function () {
             enState.refTab = this.getAttribute('data-ref');
             document.querySelectorAll('.en-ref-tab').forEach(function (b) {
-              const act = b === btn;
-              b.style.background = act ? 'var(--accent)' : '';
-              b.style.color = act ? '#fff' : '';
+              b.classList.toggle('active', b === btn);
             });
             renderEnReference();
           });
