@@ -5,7 +5,7 @@
     "subtitle": "دوره‌ی جامع و علمی برای فارسی‌زبان‌ها؛ از آواشناسی و گرامر پایه تا گفتار متصل، سایه‌گویی و منابع سطح‌بندی‌شده",
     "lessonCount": 47,
     "moduleCount": 8,
-    "version": "33.0",
+    "version": "35.0",
     "lessonVideoCount": 128,
     "gradedStoryCount": 100
   },
@@ -2582,340 +2582,1012 @@
   ],
   "quizzes": [
     {
-      "level": "A1",
-      "q": "کدام جمله برای گفتن سن درست است؟",
+      "qEn": "Someone asks: 'How old are you?' Which answer is natural in English?",
+      "qFa": "کسی می‌پرسد: «چند سالت است؟» کدام پاسخ در انگلیسی درست و طبیعی است؟",
       "options": [
-        "I have 28 years.",
+        "My age has 28.",
         "I am 28 years old.",
-        "I have 28 years old.",
-        "I am having 28."
+        "I have 28 years.",
+        "I have 28 years old."
       ],
       "answer": 1,
-      "explain": "در انگلیسی برای سن همیشه از فعل to be استفاده می‌کنیم (I'm 28)، نه have."
+      "explainFa": "در انگلیسی برای گفتن سن همیشه از فعل to be (I am 28) استفاده می‌کنیم، نه have."
     },
     {
-      "level": "A1",
-      "q": "کدام جمله برای معرفی شغل درست است؟",
+      "qEn": "You meet a new neighbor for the first time. How do you introduce yourself naturally?",
+      "qFa": "برای اولین بار همسایه‌ی جدیدت را می‌بینی. چطور به شکل طبیعی خودت را معرفی می‌کنی؟",
       "options": [
-        "She is engineer.",
-        "She is an engineer.",
-        "She is a engineer.",
-        "She has engineer."
-      ],
-      "answer": 1,
-      "explain": "قبل از شغل در انگلیسی همیشه a/an می‌آید و چون engineer با صدای مصوت شروع می‌شود، an درست است."
-    },
-    {
-      "level": "A1",
-      "q": "جای خالی را پر کن: I need ___ advice.",
-      "options": [
-        "an",
-        "a",
-        "some",
-        "many"
-      ],
-      "answer": 2,
-      "explain": "کلمه‌ی advice غیرقابل‌شمارش است؛ پس نه a/an می‌گیرد و نه جمع بسته می‌شود. از some استفاده می‌کنیم."
-    },
-    {
-      "level": "A1",
-      "q": "جای خالی را پر کن: It takes ___ hour to get there.",
-      "options": [
-        "a",
-        "an",
-        "the",
-        "—"
-      ],
-      "answer": 1,
-      "explain": "حرف h در hour بی‌صداست و کلمه با صدای مصوت /aʊ/ شروع می‌شود؛ پس an hour درست است."
-    },
-    {
-      "level": "A1",
-      "q": "کدام جمله منفی درست است؟",
-      "options": [
-        "She doesn't works on Fridays.",
-        "She don't work on Fridays.",
-        "She doesn't work on Fridays.",
-        "She isn't work on Fridays."
-      ],
-      "answer": 2,
-      "explain": "بعد از does و doesn't، فعل اصلی همیشه به شکل ساده و بدون s می‌آید."
-    },
-    {
-      "level": "A1",
-      "q": "جای خالی را پر کن: I ___ the answer right now.",
-      "options": [
-        "am knowing",
-        "know",
-        "knowing",
-        "am know"
-      ],
-      "answer": 1,
-      "explain": "فعل know از فعل‌های حالت (stative verbs) است و در حال استمراری به کار نمی‌رود."
-    },
-    {
-      "level": "A1",
-      "q": "کدام گزینه برای پرسیدن «این اطراف بانک هست؟» درست است؟",
-      "options": [
-        "Have a bank near here?",
-        "Does it have a bank near here?",
-        "Is there a bank near here?",
-        "Are there a bank near here?"
-      ],
-      "answer": 2,
-      "explain": "برای بیان «وجود دارد / هست» در یک مکان از there is / there are استفاده می‌کنیم، نه have."
-    },
-    {
-      "level": "A1",
-      "q": "حرف اضافه‌ی درست چیست؟ My birthday is ___ June 10th.",
-      "options": [
-        "in",
-        "at",
-        "on",
-        "to"
-      ],
-      "answer": 2,
-      "explain": "برای روزها و تاریخ‌های مشخص (June 10th، Monday) همیشه از on استفاده می‌کنیم."
-    },
-    {
-      "level": "A1",
-      "q": "تلفظ ed در کلمه‌ی «worked» کدام است؟",
-      "options": [
-        "/ɪd/ (وُرکید)",
-        "/d/ (وُرکد)",
-        "/t/ (وُرکت)",
-        "تلفظ نمی‌شود"
-      ],
-      "answer": 2,
-      "explain": "بعد از صدای بی‌واک /k/، پسوند ed به شکل /t/ تلفظ می‌شود (وُرکت) و هجای جدید نمی‌سازد."
-    },
-    {
-      "level": "A1",
-      "q": "کدام جمله برای تولد درست است؟",
-      "options": [
-        "I born in 1995.",
-        "I was born in 1995.",
-        "I am born in 1995.",
-        "I did born in 1995."
-      ],
-      "answer": 1,
-      "explain": "ساختار «به دنیا آمدم» در انگلیسی مجهولِ گذشته است: I was born."
-    },
-    {
-      "level": "A2",
-      "q": "کدام جمله برای مقایسه درست است؟",
-      "options": [
-        "Tehran is bigger from Shiraz.",
-        "Tehran is more bigger than Shiraz.",
-        "Tehran is bigger than Shiraz.",
-        "Tehran is big than Shiraz."
-      ],
-      "answer": 2,
-      "explain": "در انگلیسی برای مقایسه از than استفاده می‌کنیم (نه from) و صفت یک‌هجایی با er ساخته می‌شود."
-    },
-    {
-      "level": "A2",
-      "q": "جای خالی را پر کن: Did you ___ the movie last night?",
-      "options": [
-        "saw",
-        "seen",
-        "see",
-        "seeing"
-      ],
-      "answer": 2,
-      "explain": "بعد از did و didn't همیشه شکل ساده‌ی فعل می‌آید، نه گذشته."
-    },
-    {
-      "level": "A2",
-      "q": "کدام جمله برای بیان هدف درست است؟",
-      "options": [
-        "I went to the shop for buy bread.",
-        "I went to the shop to buy bread.",
-        "I went to the shop for buying bread.",
-        "I went to the shop buy bread."
-      ],
-      "answer": 1,
-      "explain": "برای بیان هدفِ انجام یک کار از to + فعل ساده استفاده می‌کنیم، نه for."
-    },
-    {
-      "level": "A2",
-      "q": "تفاوت bored و boring چیست؟ کدام جمله یعنی «حوصله‌ام سر رفته»؟",
-      "options": [
-        "I'm boring.",
-        "I'm bored.",
-        "I'm bore.",
-        "I have bored."
-      ],
-      "answer": 1,
-      "explain": "صفت‌های ed-دار احساس فرد را نشان می‌دهند (I'm bored = حوصله‌ام سر رفته)؛ I'm boring یعنی «من آدم کسل‌کننده‌ای هستم»!"
-    },
-    {
-      "level": "A2",
-      "q": "کدام جمله درباره‌ی آینده طبیعی و درست است؟",
-      "options": [
-        "Tomorrow I go to Mashhad.",
-        "Tomorrow I'm going to Mashhad.",
-        "Tomorrow I will to go to Mashhad.",
-        "Tomorrow I going to Mashhad."
-      ],
-      "answer": 1,
-      "explain": "برخلاف فارسی، در انگلیسی برای برنامه‌ی قطعی آینده از حال استمراری یا going to استفاده می‌کنیم."
-    },
-    {
-      "level": "B1",
-      "q": "جای خالی را پر کن: I ___ here since 2018.",
-      "options": [
-        "live",
-        "lived",
-        "have lived",
-        "am living"
-      ],
-      "answer": 2,
-      "explain": "برای کاری که در گذشته شروع شده و تا الان ادامه دارد، از حال کامل (have/has + p.p.) همراه با since/for استفاده می‌کنیم."
-    },
-    {
-      "level": "B1",
-      "q": "کدام جمله درست است؟",
-      "options": [
-        "I have seen him yesterday.",
-        "I saw him yesterday.",
-        "I did saw him yesterday.",
-        "I was see him yesterday."
-      ],
-      "answer": 1,
-      "explain": "وقتی زمان تمام‌شده‌ی مشخص (yesterday، last year، in 2019) داریم، حتماً گذشته‌ی ساده می‌آید، نه حال کامل."
-    },
-    {
-      "level": "B1",
-      "q": "جای خالی را پر کن: It's free! You ___ pay.",
-      "options": [
-        "mustn't",
-        "don't have to",
-        "shouldn't to",
-        "can't to"
-      ],
-      "answer": 1,
-      "explain": "don't have to یعنی «لازم نیست»، اما mustn't یعنی «ممنوع است»."
-    },
-    {
-      "level": "B1",
-      "q": "جای خالی را پر کن: If it ___ tomorrow, we'll stay home.",
-      "options": [
-        "will rain",
-        "rains",
-        "rained",
-        "raining"
-      ],
-      "answer": 1,
-      "explain": "در شرطی نوع اول، بعد از if زمان حال ساده می‌آید و will هرگز در جمله‌ی if قرار نمی‌گیرد."
-    },
-    {
-      "level": "B1",
-      "q": "کدام جمله درست است؟",
-      "options": [
-        "He said me he was busy.",
-        "He told he was busy.",
-        "He told me he was busy.",
-        "He said to busy."
-      ],
-      "answer": 2,
-      "explain": "بعد از tell حتماً شنونده می‌آید (told me)، اما بعد از say مستقیماً جمله می‌آید (said he was busy)."
-    },
-    {
-      "level": "B1",
-      "q": "کدام گزینه بعد از حرف اضافه درست است؟ I'm looking forward to ___ you.",
-      "options": [
-        "see",
-        "seeing",
-        "saw",
-        "seen"
-      ],
-      "answer": 1,
-      "explain": "در عبارت look forward to، کلمه‌ی to حرف اضافه است؛ پس فعل بعد از آن حتماً ing می‌گیرد."
-    },
-    {
-      "level": "B1",
-      "q": "تفاوت «I stopped smoking» و «I stopped to smoke» چیست؟",
-      "options": [
-        "هر دو یک معنی دارند",
-        "اولی یعنی سیگار را ترک کردم؛ دومی یعنی ایستادم تا سیگار بکشم",
-        "دومی یعنی سیگار را ترک کردم",
-        "اولی از نظر گرامری غلط است"
-      ],
-      "answer": 1,
-      "explain": "stop + ing یعنی ترک کردن یک کار؛ stop + to یعنی توقف کردن برای انجام کار دیگر."
-    },
-    {
-      "level": "B2",
-      "q": "کدام جمله با فعل عبارتی جداشدنی درست است؟",
-      "options": [
-        "Turn off it, please.",
-        "Turn it off, please.",
-        "Turn to off it.",
-        "It turn off, please."
-      ],
-      "answer": 1,
-      "explain": "در فعل‌های عبارتی جداشدنی، اگر مفعول ضمیر باشد (it، him، them) حتماً باید وسط فعل و حرف اضافه بیاید."
-    },
-    {
-      "level": "B2",
-      "q": "در گفتار سریع فیلم‌ها، «Whaddaya wanna do?» معادل کدام جمله است؟",
-      "options": [
-        "Where did you want to go?",
-        "What do you want to do?",
-        "What did you do?",
-        "Why do you want to do it?"
-      ],
-      "answer": 1,
-      "explain": "What do you → Whaddaya و want to → wanna."
-    },
-    {
-      "level": "B2",
-      "q": "در کدام جمله نمی‌توان به‌جای going to گفت gonna؟",
-      "options": [
-        "I'm going to call her.",
-        "It's going to rain.",
-        "I'm going to the supermarket.",
-        "We're going to watch a movie."
-      ],
-      "answer": 2,
-      "explain": "کاهش gonna فقط وقتی جای going to می‌نشیند که بعدش فعل بیاید، نه اسم مکان (the supermarket)."
-    },
-    {
-      "level": "B2",
-      "q": "اگر کسی در کافه تعارف کند «Want another cup?» و نخواهی، کدام جواب در سریال‌ها طبیعی‌ترین است؟",
-      "options": [
-        "I'm good, thanks.",
-        "I'm full, no.",
-        "No, I don't want.",
-        "Thanks, I'm fine good."
+        "Hi, I'm Amir. Nice to meet you.",
+        "Hi, I am knowing you.",
+        "Good morning, I call Amir.",
+        "Hello, my name has Amir."
       ],
       "answer": 0,
-      "explain": "عبارت «I'm good, thanks» طبیعی‌ترین و رایج‌ترین راه مؤدبانه برای رد کردن تعارف در انگلیسی محاوره‌ای است."
+      "explainFa": "طبیعی‌ترین معرفی کوتاه در انگلیسی آمریکایی: Hi, I'm [Name]. Nice to meet you."
     },
     {
-      "level": "B2",
-      "q": "وقتی وسط مکالمه می‌شنوی «Let's call it a day»، یعنی چه؟",
+      "qEn": "Which word starts with a clean /s/ sound without an extra 'e' before it?",
+      "qFa": "کدام کلمه با صدای تمیز /s/ شروع می‌شود و نباید قبلش صدای «اِ» اضافه کرد؟",
       "options": [
-        "بیایید فردا زنگ بزنیم",
-        "برای امروز کار کافی است، تمامش کنیم",
-        "روز خوبی داشته باشی",
-        "اسمش را بگذاریم یک روز"
+        "Apple",
+        "School",
+        "Under",
+        "Open"
       ],
       "answer": 1,
-      "explain": "call it a day یعنی کار یا تمرین امروز را تمام کنیم و بس کنیم."
+      "explainFa": "در خوشه‌های آغازین با s مثل school و street نباید قبل از s مصوت «اِ» تلفظ کرد."
     },
     {
-      "level": "B2",
-      "q": "کدام جواب به سؤال «Do you mind if I sit here?» یعنی «اشکالی ندارد، بفرمایید»؟",
+      "qEn": "Which pair shows the difference between the /w/ and /v/ sounds?",
+      "qFa": "کدام جفت کلمه تفاوت دقیق دو صدای /w/ و /v/ را نشان می‌دهد؟",
       "options": [
-        "Yes, sit.",
-        "No, not at all. Go ahead.",
-        "Yes, I mind.",
-        "Yes, of course."
+        "wine / vine",
+        "cat / hat",
+        "book / look",
+        "pen / ten"
+      ],
+      "answer": 0,
+      "explainFa": "در wine لب‌ها گرد می‌شوند (/w/) اما در vine دندان‌های بالا به لب پایین می‌خورند (/v/)."
+    },
+    {
+      "qEn": "Someone says: 'Tell me about your family.' Which sentence is correct?",
+      "qFa": "کسی می‌گوید: «از خانواده‌ات بگو.» کدام جمله از نظر دستوری درست است؟",
+      "options": [
+        "My family are have four people.",
+        "There is four people in my family.",
+        "I am having two brother.",
+        "I have one brother and one sister."
+      ],
+      "answer": 3,
+      "explainFa": "برای بیان داشتن اعضای خانواده از I have استفاده می‌شود."
+    },
+    {
+      "qEn": "How do you talk about your typical morning routine?",
+      "qFa": "چطور درباره‌ی برنامه‌ی معمول صبحگاهی خودت صحبت می‌کنی؟",
+      "options": [
+        "I am wake up at seven usually.",
+        "I waking up at seven every day.",
+        "Usually I am make coffee at seven.",
+        "I usually wake up at seven and make coffee."
+      ],
+      "answer": 3,
+      "explainFa": "برای عادت‌های روزمره از زمان حال ساده (wake up / make) با قید usually استفاده می‌کنیم."
+    },
+    {
+      "qEn": "A friend asks: 'What is your neighborhood like?' Which reply fits best?",
+      "qFa": "دوستت می‌پرسد: «محله‌ات چطور جایی است؟» کدام پاسخ مناسب‌تر است؟",
+      "options": [
+        "It has very quiet and park.",
+        "It's quiet, safe, and close to a nice park.",
+        "My neighborhood have many quiet.",
+        "I like my neighborhood is quiet."
       ],
       "answer": 1,
-      "explain": "چون سؤال می‌پرسد «آیا ناراحت می‌شوی / اشکالی دارد؟»، جواب «نه اصلاً» (No, not at all) یعنی اجازه می‌دهی!"
+      "explainFa": "برای توصیف یک مکان از It's + صفت (quiet, safe, close to...) استفاده می‌کنیم."
+    },
+    {
+      "qEn": "Which syllable is stressed in the word 'photograph'?",
+      "qFa": "تأکید (استرس) در کلمه‌ی photograph روی کدام بخش است؟",
+      "options": [
+        "PHO-to-graph",
+        "pho-TO-graph",
+        "All syllables equally",
+        "pho-to-GRAPH"
+      ],
+      "answer": 0,
+      "explainFa": "در photograph تأکید روی هجای اول (PHO) است و هجای دوم به مصوت کوتاه شوآ کاهش می‌یابد."
+    },
+    {
+      "qEn": "How do you say '7:15' naturally in American English?",
+      "qFa": "ساعت ۷:۱۵ را در انگلیسی آمریکایی چطور طبیعی می‌گوییم؟",
+      "options": [
+        "Fifteen past seven o'clock",
+        "Seven and fifteen",
+        "Quarter before seven",
+        "Seven fifteen"
+      ],
+      "answer": 3,
+      "explainFa": "در انگلیسی آمریکایی روزمره ساده‌ترین و رایج‌ترین بیان ساعت، خواندن عدد ساعت و دقیقه است: seven fifteen."
+    },
+    {
+      "qEn": "Which word has the soft, unstressed 'schwa' /ə/ sound in the first syllable?",
+      "qFa": "در کدام کلمه هجای اول با مصوت خنثی و کوتاه «شوآ» (/ə/) تلفظ می‌شود؟",
+      "options": [
+        "apple",
+        "after",
+        "about",
+        "angry"
+      ],
+      "answer": 2,
+      "explainFa": "حرف a در ابتدای about بدون تأکید و خیلی کوتاه به شکل شوآ تلفظ می‌شود."
+    },
+    {
+      "qEn": "You didn't catch someone's phone number. What is the polite way to ask?",
+      "qFa": "شماره‌تلفن طرف مقابل را درست نشنیدی. مؤدبانه‌ترین راه برای درخواست تکرار چیست؟",
+      "options": [
+        "Say again fast.",
+        "I no hear your number.",
+        "Could you repeat that a little slower, please?",
+        "Repeat your number now."
+      ],
+      "answer": 2,
+      "explainFa": "ساختار Could you repeat that..., please? مؤدبانه‌ترین و رایج‌ترین جمله برای درخواست تکرار است."
+    },
+    {
+      "qEn": "How do you read the date 'March 3' aloud in American English?",
+      "qFa": "تاریخ March 3 در انگلیسی آمریکایی چطور با صدای بلند خوانده می‌شود؟",
+      "options": [
+        "Three of March",
+        "March third",
+        "March three",
+        "The March three"
+      ],
+      "answer": 1,
+      "explainFa": "در گفتار انگلیسی برای روزهای ماه همیشه از اعداد ترتیبی (third، نه three) استفاده می‌کنیم."
+    },
+    {
+      "qEn": "Someone asks: 'What do you do for a living?' Which reply is correct?",
+      "qFa": "کسی می‌پرسد: «شغلت چیست؟» کدام پاسخ درست است؟",
+      "options": [
+        "I am work graphic designer.",
+        "I do a graphic designer.",
+        "I work as a graphic designer.",
+        "My job is work design."
+      ],
+      "answer": 2,
+      "explainFa": "برای بیان شغل از I work as a... یا I'm a... استفاده می‌کنیم."
+    },
+    {
+      "qEn": "Which sentence about your daily job or studies is grammatically correct?",
+      "qFa": "کدام جمله درباره‌ی کار یا تحصیل روزانه از نظر دستوری درست است؟",
+      "options": [
+        "My sister works at a hospital downtown.",
+        "My sister working at a hospital.",
+        "My sister is work at a hospital.",
+        "My sister work at a hospital downtown."
+      ],
+      "answer": 0,
+      "explainFa": "در زمان حال ساده برای سوم‌شخص مفرد (he/she/it) فعل s می‌گیرد: works."
+    },
+    {
+      "qEn": "At a café, the barista asks: 'What can I get for you?' What sounds most natural?",
+      "qFa": "در کافه باریستا می‌پرسد: «چی براتون بیارم؟» کدام پاسخ طبیعی‌تر است؟",
+      "options": [
+        "Can I get a medium iced latte, please?",
+        "I want that you make latte.",
+        "Give me one iced latte.",
+        "I take coffee medium now."
+      ],
+      "answer": 0,
+      "explainFa": "در کافه‌های آمریکایی عبارت Can I get a... یا I'll have a... بسیار طبیعی و مؤدبانه است."
+    },
+    {
+      "qEn": "Someone asks: 'What do you do in your free time?' Pick the best answer.",
+      "qFa": "کسی می‌پرسد: «در اوقات فراغتت چه کار می‌کنی؟» بهترین پاسخ را انتخاب کن.",
+      "options": [
+        "I like go walk in free time.",
+        "I am enjoy to read books.",
+        "I enjoy reading science books and going for walks.",
+        "My hobby is play reading."
+      ],
+      "answer": 2,
+      "explainFa": "بعد از فعل enjoy همیشه فعل با ing- می‌آید (enjoy reading / going)."
+    },
+    {
+      "qEn": "How do you ask politely where the nearest subway station is?",
+      "qFa": "چطور مؤدبانه می‌پرسی نزدیک‌ترین ایستگاه مترو کجاست؟",
+      "options": [
+        "Tell me where subway is.",
+        "Excuse me, where is the nearest subway station?",
+        "Where does the subway station?",
+        "Excuse me, is where subway?"
+      ],
+      "answer": 1,
+      "explainFa": "سؤال مکان با فعل to be به شکل Excuse me, where is...? ساخته می‌شود."
+    },
+    {
+      "qEn": "Which sentence correctly uses 'there is' or 'there are' to describe your home?",
+      "qFa": "کدام جمله برای توصیف خانه به درستی از there is یا there are استفاده کرده است؟",
+      "options": [
+        "It has two bedrooms in there.",
+        "There is two bedrooms in my apartment.",
+        "My apartment have there two bedrooms.",
+        "There are two bright bedrooms and a small balcony."
+      ],
+      "answer": 3,
+      "explainFa": "چون two bright bedrooms جمع است، باید از There are استفاده کنیم."
+    },
+    {
+      "qEn": "Your friend invites you to dinner, and you want to check the time. What do you ask?",
+      "qFa": "دوستت تو را به شام دعوت می‌کند و می‌خواهی ساعت را بپرسی. چه می‌گویی؟",
+      "options": [
+        "When time I come?",
+        "At what clock do I coming?",
+        "What time should I come over?",
+        "What hour I am come?"
+      ],
+      "answer": 2,
+      "explainFa": "What time should I come over? یک پرسش کاملاً طبیعی و محاوره‌ای آمریکایی است."
+    },
+    {
+      "qEn": "Choose the correct negative sentence in the Present Simple.",
+      "qFa": "جمله‌ی منفی درست در زمان حال ساده را انتخاب کن.",
+      "options": [
+        "He doesn't drinks coffee after 5 p.m.",
+        "He doesn't drink coffee after 5 p.m.",
+        "He don't drink coffee after 5 p.m.",
+        "He isn't drink coffee after 5 p.m."
+      ],
+      "answer": 1,
+      "explainFa": "منفی حال ساده برای he/she/it با doesn't + فعل ساده (بدون s) ساخته می‌شود."
+    },
+    {
+      "qEn": "At a grocery store, you want to know the price of apples. What do you ask?",
+      "qFa": "در فروشگاه می‌خواهی قیمت سیب‌ها را بپرسی. چه می‌گویی؟",
+      "options": [
+        "What is money for apples?",
+        "How much are these apples?",
+        "How many cost these apples?",
+        "How much is these apples?"
+      ],
+      "answer": 1,
+      "explainFa": "برای پرسیدن قیمت اسم جمع (these apples) از How much are...? استفاده می‌کنیم."
+    },
+    {
+      "qEn": "Which sentence describes something happening right now?",
+      "qFa": "کدام جمله کاری را توصیف می‌کند که دقیقاً همین لحظه در حال انجام است؟",
+      "options": [
+        "I wait for the bus right now.",
+        "I'm waiting for the bus right now.",
+        "I waiting for the bus right now.",
+        "I waited for the bus right now."
+      ],
+      "answer": 1,
+      "explainFa": "برای کار در جریان همین لحظه از حال استمراری (am/is/are + V-ing) استفاده می‌کنیم."
+    },
+    {
+      "qEn": "A coworker says: 'Thanks so much for your help!' What is the most natural reply?",
+      "qFa": "همکاری می‌گوید: «خیلی ممنون بابت کمکت.» طبیعی‌ترین پاسخ چیست؟",
+      "options": [
+        "It is nothing problem.",
+        "No problem at all, anytime.",
+        "Thank you also to me.",
+        "Yes, I helped you."
+      ],
+      "answer": 1,
+      "explainFa": "در انگلیسی آمریکایی No problem / Anytime / Happy to help رایج‌ترین پاسخ‌ها به تشکر هستند."
+    },
+    {
+      "qEn": "Which question correctly asks about a friend's favorite food?",
+      "qFa": "کدام پرسش درباره‌ی غذای موردعلاقه‌ی یک دوست به درستی ساخته شده است؟",
+      "options": [
+        "What kind of food are you like?",
+        "Do you what food like?",
+        "Which food you liking most?",
+        "What kind of food do you like most?"
+      ],
+      "answer": 3,
+      "explainFa": "برای سؤال کردن از فعل اصلی like در حال ساده از فعل کمکی do استفاده می‌کنیم."
+    },
+    {
+      "qEn": "A friend asks: 'How was your weekend?' Pick the most natural past-tense answer.",
+      "qFa": "دوستت می‌پرسد: «آخرهفته‌ات چطور بود؟» طبیعی‌ترین پاسخ در زمان گذشته را انتخاب کن.",
+      "options": [
+        "It is great, we drive to the coast yesterday.",
+        "It was great, we drived to the coast.",
+        "We were go to the coast and stay.",
+        "It was great! We drove to the coast and stayed by the beach."
+      ],
+      "answer": 3,
+      "explainFa": "گذشته‌ی فعل بی‌قاعده‌ی drive برابر با drove و گذشته‌ی stay برابر با stayed است."
+    },
+    {
+      "qEn": "Which sentence correctly talks about a trip you took last year?",
+      "qFa": "کدام جمله درباره‌ی سفری که پارسال رفتی به درستی بیان شده است؟",
+      "options": [
+        "Last summer I have flown to Istanbul.",
+        "Last summer I flied to Istanbul.",
+        "Last summer I was fly to Istanbul.",
+        "Last summer I flew to Istanbul and visited three museums."
+      ],
+      "answer": 3,
+      "explainFa": "وقتی زمان مشخصی در گذشته داریم (last summer) از گذشته‌ی ساده استفاده می‌کنیم؛ گذشته‌ی fly می‌شود flew."
+    },
+    {
+      "qEn": "You want to tell a friend about your concrete plan for next Saturday. Which fits best?",
+      "qFa": "می‌خواهی برنامه‌ی قطعی شنبه‌ی آینده‌ات را به دوستت بگویی. کدام جمله مناسب‌تر است؟",
+      "options": [
+        "I went to visit my cousin next Saturday.",
+        "I visit my cousin next Saturday afternoon.",
+        "I going visit my cousin.",
+        "I'm going to visit my cousin in the afternoon."
+      ],
+      "answer": 3,
+      "explainFa": "برای برنامه‌ها و تصمیم‌های از پیش تعیین‌شده در آینده از be going to استفاده می‌کنیم."
+    },
+    {
+      "qEn": "At a restaurant, the server asks if you are ready to order. What do you say?",
+      "qFa": "در رستوران گارسون می‌پرسد آماده‌ی سفارش دادن هستید یا نه. چه می‌گویی؟",
+      "options": [
+        "Yes, I'll have the grilled salmon with a side salad.",
+        "Give me salmon with salad.",
+        "Yes, I ordered salmon right now.",
+        "Yes, I am going to eating salmon."
+      ],
+      "answer": 0,
+      "explainFa": "برای تصمیم‌های لحظه‌ای (مثل سفارش در رستوران) از I'll have... استفاده می‌کنیم."
+    },
+    {
+      "qEn": "Choose the correct negative sentence about yesterday.",
+      "qFa": "جمله‌ی منفی درست درباره‌ی دیروز را انتخاب کن.",
+      "options": [
+        "I didn't have enough time to finish the book.",
+        "I didn't had enough time to finish the book.",
+        "I wasn't have enough time.",
+        "I don't had enough time yesterday."
+      ],
+      "answer": 0,
+      "explainFa": "بعد از didn't همیشه شکل ساده‌ی فعل (have) می‌آید، نه had."
+    },
+    {
+      "qEn": "Someone asks: 'What were you doing when I called you?' Pick the right answer.",
+      "qFa": "کسی می‌پرسد: «وقتی زنگ زدم داشتی چه کار می‌کردی؟» پاسخ درست را انتخاب کن.",
+      "options": [
+        "I was cook dinner when you called.",
+        "I cooked dinner, so I wasn't hearing my phone.",
+        "I am cooking dinner when you called.",
+        "I was cooking dinner, so I didn't hear my phone."
+      ],
+      "answer": 3,
+      "explainFa": "برای کاری که در لحظه‌ای از گذشته در جریان بوده از گذشته‌ی استمراری (was cooking) استفاده می‌کنیم."
+    },
+    {
+      "qEn": "How do you ask a friend about the last movie they watched?",
+      "qFa": "چطور از دوستت درباره‌ی آخرین فیلمی که دیده سؤال می‌پرسی؟",
+      "options": [
+        "What did the last movie you watch?",
+        "What was the last movie you watched, and did you like it?",
+        "What movie you watched last?",
+        "Did you liked the last movie you saw?"
+      ],
+      "answer": 1,
+      "explainFa": "در پرسش دوم بعد از did فعل ساده (like) می‌آید و پرسش اول با was ساخته می‌شود."
+    },
+    {
+      "qEn": "You want to compare two cafés in your city. Which sentence is natural?",
+      "qFa": "می‌خواهی دو کافه در شهرت را مقایسه کنی. کدام جمله طبیعی است؟",
+      "options": [
+        "The corner café is quieter and cheaper than the one downtown.",
+        "The corner café is more quiet and more cheap.",
+        "The corner café is quieter as downtown.",
+        "The corner café is quietest than downtown."
+      ],
+      "answer": 0,
+      "explainFa": "صفات کوتاه مثل quiet و cheap با er- و حرف than مقایسه می‌شوند."
+    },
+    {
+      "qEn": "At a clothing store, the jacket is too tight. What do you ask the salesperson?",
+      "qFa": "در فروشگاه لباس، ژاکت تنگ است. از فروشنده چه می‌پرسی؟",
+      "options": [
+        "Does this jacket have large?",
+        "Do you have this in a larger size?",
+        "Can I have bigger this jacket?",
+        "Have you this jacket more big?"
+      ],
+      "answer": 1,
+      "explainFa": "Do you have this in a larger/smaller size? عبارت استاندارد خرید لباس در انگلیسی است."
+    },
+    {
+      "qEn": "Which sentence correctly uses 'used to' for a childhood habit?",
+      "qFa": "کدام جمله برای بیان عادت دوران کودکی به درستی از used to استفاده کرده است؟",
+      "options": [
+        "We use to rode our bikes every summer.",
+        "We used to ride our bikes to the river every summer.",
+        "We used to riding our bikes.",
+        "We were used to ride our bikes."
+      ],
+      "answer": 1,
+      "explainFa": "ساختار عادت گذشته used to + فعل ساده است."
+    },
+    {
+      "qEn": "You forgot your umbrella and it starts raining. Your friend offers to drive you. How do you respond?",
+      "qFa": "چترت را جا گذاشته‌ای و باران می‌گیرد. دوستت پیشنهاد می‌دهد تو را برساند. چه می‌گویی؟",
+      "options": [
+        "That would be awesome, thank you so much!",
+        "Yes, you drive me now.",
+        "That will awesome.",
+        "I am going to thanking you."
+      ],
+      "answer": 0,
+      "explainFa": "That would be awesome / That's so kind of you پاسخ‌های بسیار طبیعی برای پذیرش لطف هستند."
+    },
+    {
+      "qEn": "Which sentence correctly describes a goal for next year?",
+      "qFa": "کدام جمله هدفی را برای سال آینده به درستی بیان می‌کند؟",
+      "options": [
+        "Next year I am plan read twenty books.",
+        "Next year I planned reading twenty books.",
+        "Next year I plan to read twenty books in English.",
+        "Next year I plan to reading twenty books."
+      ],
+      "answer": 2,
+      "explainFa": "بعد از فعل plan مصدر با to می‌آید: plan to read."
+    },
+    {
+      "qEn": "A colleague asks: 'How long have you lived in this city?' Which reply is accurate?",
+      "qFa": "همکاری می‌پرسد: «چند وقت است در این شهر زندگی می‌کنی؟» کدام پاسخ دقیق است؟",
+      "options": [
+        "I live here since five years.",
+        "I am living here for five years.",
+        "I've lived here for five years.",
+        "I lived here since 2021."
+      ],
+      "answer": 2,
+      "explainFa": "برای کاری که در گذشته شروع شده و هنوز ادامه دارد از حال کامل (have lived) همراه با for برای طول مدت استفاده می‌کنیم."
+    },
+    {
+      "qEn": "You want to politely reschedule a meeting because something came up. What do you say?",
+      "qFa": "می‌خواهی به دلیل پیش آمدن کاری، زمان جلسه را مؤدبانه جابه‌جا کنی. چه می‌گویی؟",
+      "options": [
+        "I cannot come, change the meeting to Thursday.",
+        "Something came up—would it be possible to move our call to Thursday?",
+        "I didn't come today, let's Thursday.",
+        "Move our meeting because I have work."
+      ],
+      "answer": 1,
+      "explainFa": "عبارت Something came up + Would it be possible to...? حرفه‌ای‌ترین و طبیعی‌ترین راه برای تغییر زمان جلسه است."
+    },
+    {
+      "qEn": "Which sentence correctly uses a phrasal verb meaning 'to find a solution'?",
+      "qFa": "کدام جمله به درستی از فعل عبارتی به معنای «پیدا کردن راه‌حل / سر در آوردن» استفاده کرده است؟",
+      "options": [
+        "Don't worry, we'll turn down this bug.",
+        "Don't worry, we'll give up this bug.",
+        "Don't worry, we'll figure out how to fix this bug.",
+        "Don't worry, we'll run out of this bug."
+      ],
+      "answer": 2,
+      "explainFa": "فعل عبارتی figure out به معنای «فهمیدن و پیدا کردن راه‌حل» است."
+    },
+    {
+      "qEn": "Someone asks: 'Have you ever traveled alone?' Pick the best follow-up answer.",
+      "qFa": "کسی می‌پرسد: «تا حالا تنها سفر کرده‌ای؟» بهترین پاسخ را انتخاب کن.",
+      "options": [
+        "Yes, I did! I have gone to Prague two years ago.",
+        "Yes, I ever traveled alone.",
+        "Yes, I have! I went to Prague by myself two years ago.",
+        "Yes, I have gone to Prague two years ago."
+      ],
+      "answer": 2,
+      "explainFa": "پاسخ کوتاه با حال کامل (Yes, I have) و سپس جزئیات با زمان مشخص (two years ago) در گذشته‌ی ساده (went) می‌آید."
+    },
+    {
+      "qEn": "How do you express a polite disagreement during a team discussion?",
+      "qFa": "در یک بحث تیمی چطور مخالفت خودت را مؤدبانه بیان می‌کنی؟",
+      "options": [
+        "No, that is a bad idea, listen to me.",
+        "You are totally wrong about this idea.",
+        "I see your point, though I think a simpler approach might work better.",
+        "I disagree you completely."
+      ],
+      "answer": 2,
+      "explainFa": "شروع با I see your point, though... مخالفت را حرفه‌ای، محترمانه و طبیعی منتقل می‌کند."
+    },
+    {
+      "qEn": "Which sentence uses the First Conditional correctly for a real future situation?",
+      "qFa": "کدام جمله از شرطی نوع اول برای موقعیت واقعی در آینده به درستی استفاده کرده است؟",
+      "options": [
+        "If we leave by six, we would beat traffic.",
+        "If we leave by six, we'll beat the evening traffic.",
+        "If we will leave by six, we beat traffic.",
+        "If we left by six, we will beat traffic."
+      ],
+      "answer": 1,
+      "explainFa": "در شرطی نوع اول بخش if حال ساده (leave) و بخش نتیجه will + فعل ساده (we'll beat) است."
+    },
+    {
+      "qEn": "You want to give friendly advice to a friend who feels burned out. What do you say?",
+      "qFa": "می‌خواهی به دوستی که دچار فرسودگی شغلی شده توصیه‌ی دوستانه بکنی. چه می‌گویی؟",
+      "options": [
+        "You should taking a rest.",
+        "You should take a couple of days off and disconnect from work.",
+        "Why don't you taking a break?",
+        "You must to take days off right now."
+      ],
+      "answer": 1,
+      "explainFa": "بعد از should فعل ساده می‌آید: should take a couple of days off."
+    },
+    {
+      "qEn": "Which sentence correctly explains the reason you chose a particular hobby?",
+      "qFa": "کدام جمله دلیل انتخاب یک سرگرمی را با حرف ربط درست توضیح می‌دهد؟",
+      "options": [
+        "I started cycling although it helps me clear my mind.",
+        "I started cycling because it helps me clear my mind after work.",
+        "I started cycling because of it helps me.",
+        "I started cycling so it helps me."
+      ],
+      "answer": 1,
+      "explainFa": "قبل از یک جمله‌ی کامل (فاعل + فعل) از because استفاده می‌کنیم، نه because of."
+    },
+    {
+      "qEn": "Choose the sentence where 'since' is used accurately.",
+      "qFa": "جمله‌ای را انتخاب کن که در آن since به درستی به کار رفته باشد.",
+      "options": [
+        "She hasn't missed a single workout since January.",
+        "She doesn't miss a workout since January.",
+        "She didn't miss a workout since January.",
+        "She hasn't missed a workout since three months."
+      ],
+      "answer": 0,
+      "explainFa": "since با نقطه‌ی شروع زمان (January) و در زمان حال کامل (hasn't missed) می‌آید."
+    },
+    {
+      "qEn": "At a hotel check-in, your room is too noisy. How do you ask for a room change?",
+      "qFa": "در هتل اتاقت خیلی پرسرصدا است. چطور مؤدبانه درخواست تغییر اتاق می‌کنی؟",
+      "options": [
+        "Can you changing my room now?",
+        "I want change room because loud.",
+        "Excuse me, my room faces the main road—would it be possible to switch to a quieter one?",
+        "My room is noise, give me another room."
+      ],
+      "answer": 2,
+      "explainFa": "بیان محترمانه‌ی مشکل + Would it be possible to switch to...? بسیار حرفه‌ای و مؤثر است."
+    },
+    {
+      "qEn": "Which sentence correctly uses 'look forward to'?",
+      "qFa": "کدام جمله به درستی از عبارت look forward to استفاده کرده است؟",
+      "options": [
+        "I look forward meet your team.",
+        "I'm looking forward to meet your team.",
+        "I'm really looking forward to meeting your team next week.",
+        "I'm looking forward for meeting your team."
+      ],
+      "answer": 2,
+      "explainFa": "در look forward to کلمه‌ی to حرف اضافه است، پس فعل بعد از آن حتماً ing- می‌گیرد (meeting)."
+    },
+    {
+      "qEn": "Your friend says: 'I'm thinking about switching careers.' How do you keep the conversation going?",
+      "qFa": "دوستت می‌گوید: «دارم به تغییر شغل فکر می‌کنم.» چطور گفت‌وگو را طبیعی ادامه می‌دهی؟",
+      "options": [
+        "Oh really? What kind of field are you leaning toward?",
+        "Tell me what do you work next.",
+        "That is job change.",
+        "Why you switch?"
+      ],
+      "answer": 0,
+      "explainFa": "واکنش کوتاه (Oh really?) + پرسش باز (What kind of field are you leaning toward?) مکالمه را زنده نگه می‌دارد."
+    },
+    {
+      "qEn": "Someone asks: 'What would you do if you had an extra month off?' Pick the right Second Conditional reply.",
+      "qFa": "کسی می‌پرسد: «اگر یک ماه مرخصی اضافه داشتی چه کار می‌کردی؟» پاسخ درست شرطی نوع دوم را انتخاب کن.",
+      "options": [
+        "I will travel across Japan if I had time.",
+        "I would traveled across Japan.",
+        "I'd travel across Japan by train and practice photography.",
+        "I travel across Japan by train."
+      ],
+      "answer": 2,
+      "explainFa": "در شرطی نوع دوم (موقعیت فرضی) نتیجه‌ی جمله با would + فعل ساده (I'd travel) بیان می‌شود."
+    },
+    {
+      "qEn": "In fast American English, how does 'What are you going to do tonight?' usually sound?",
+      "qFa": "در گفتار طبیعی و سریع آمریکایی، جمله‌ی What are you going to do tonight? معمولاً چطور شنیده می‌شود؟",
+      "options": [
+        "Where you gonna tonight?",
+        "What are you go to do tonight?",
+        "Whaddaya gonna do tonight?",
+        "What did you gonna do tonight?"
+      ],
+      "answer": 2,
+      "explainFa": "در گفتار متصل آمریکایی What are you به Whaddaya و going to به gonna کاهش می‌یابد."
+    },
+    {
+      "qEn": "Which sentence correctly connects two ideas with a relative clause?",
+      "qFa": "کدام جمله دو ایده را با جمله‌ی موصولی به درستی به هم وصل کرده است؟",
+      "options": [
+        "The podcast what you recommended helped me.",
+        "The podcast that you recommended helped me understand American idioms.",
+        "The podcast that you recommended it helped me.",
+        "The podcast who you recommended helped me."
+      ],
+      "answer": 1,
+      "explainFa": "برای اشیا از that/which استفاده می‌کنیم و ضمیر مفعولی تکراری (it) را حذف می‌کنیم."
+    },
+    {
+      "qEn": "You want to describe a mistake from the past using the Past Perfect. Which sentence is right?",
+      "qFa": "می‌خواهی اشتباهی در گذشته را با زمان گذشته‌ی کامل توضیح دهی. کدام جمله درست است؟",
+      "options": [
+        "By the time we got to the airport, boarding had already closed.",
+        "By the time we got to the airport, boarding already closed had.",
+        "By the time we get to the airport, boarding had closed.",
+        "By the time we had got to the airport, boarding closes."
+      ],
+      "answer": 0,
+      "explainFa": "اتفاقی که زودتر از یک نقطه‌ی دیگر در گذشته رخ داده با گذشته‌ی کامل (had already closed) بیان می‌شود."
+    },
+    {
+      "qEn": "What does a native speaker actually mean when they say: 'I shoulda called you earlier'?",
+      "qFa": "وقتی یک نیتیو می‌گوید I shoulda called you earlier منظورش دقیقاً چیست؟",
+      "options": [
+        "I should call you tomorrow.",
+        "I was going to call you later.",
+        "I should have called you earlier.",
+        "I shouldn't have called you."
+      ],
+      "answer": 2,
+      "explainFa": "shoulda شکل محاوره‌ای و پیوسته‌ی should have است و حسرت یا نقد به گذشته‌ی خود را نشان می‌دهد."
+    },
+    {
+      "qEn": "Which sentence uses the Passive Voice naturally to describe a landmark?",
+      "qFa": "کدام جمله برای توصیف یک بنای تاریخی به شکل طبیعی از مجهول استفاده کرده است؟",
+      "options": [
+        "This bridge has designed last year.",
+        "This bridge was designed in 1933 and renovated last year.",
+        "This bridge designed in 1933.",
+        "This bridge was design in 1933."
+      ],
+      "answer": 1,
+      "explainFa": "مجهول گذشته‌ی ساده با was/were + قسمت سوم فعل (was designed) ساخته می‌شود."
+    },
+    {
+      "qEn": "Choose the sentence that correctly contrasts two ideas with 'although' or 'despite'.",
+      "qFa": "جمله‌ای را انتخاب کن که تضاد بین دو ایده را با although یا despite به درستی بیان کرده باشد.",
+      "options": [
+        "Although the heavy rain, we enjoyed walking.",
+        "Despite of the heavy rain, we enjoyed walking.",
+        "Despite the heavy rain, we still enjoyed walking through the old town.",
+        "Despite it rained heavily, we enjoyed walking."
+      ],
+      "answer": 2,
+      "explainFa": "بعد از Despite مستقیماً گروه اسمی (the heavy rain) یا V-ing می‌آید؛ نه جمله‌ی کامل و نه of."
+    },
+    {
+      "qEn": "Your friend asks why you turned down a job offer. Which reply uses reported speech correctly?",
+      "qFa": "دوستت می‌پرسد چرا آن پیشنهاد شغلی را رد کردی. کدام پاسخ از نقل‌قول غیرمستقیم به درستی استفاده کرده است؟",
+      "options": [
+        "The manager told that I would travel.",
+        "The manager told me I would have to travel every single week.",
+        "The manager told me I will have to travel every week.",
+        "The manager said me I would travel."
+      ],
+      "answer": 1,
+      "explainFa": "بعد از told مفعول می‌آید (told me) و will در نقل‌قول گذشته به would تبدیل می‌شود."
+    },
+    {
+      "qEn": "Which sentence shows the difference between 'used to' and 'be used to'?",
+      "qFa": "کدام جمله به درستی معنای «عادت داشتن به چیزی در حال حاضر» را نشان می‌دهد؟",
+      "options": [
+        "I get used wake up early.",
+        "I used to waking up early now.",
+        "I'm finally getting used to wake up early.",
+        "I'm finally getting used to waking up early for my new schedule."
+      ],
+      "answer": 3,
+      "explainFa": "ساختار get/be used to به معنای «عادت کردن/داشتن» همیشه با اسم یا V-ing (waking up) می‌آید."
+    },
+    {
+      "qEn": "How does 'Did you see that?' typically blend together in natural American speech?",
+      "qFa": "عبارت Did you see that? در گفتار طبیعی آمریکایی معمولاً چطور در هم ادغام می‌شود؟",
+      "options": [
+        "Did you to see that?",
+        "Do you saw that?",
+        "You did see that?",
+        "Didja see that?"
+      ],
+      "answer": 3,
+      "explainFa": "تلفیق d و y در Did you به صدای /dʒ/ تبدیل می‌شود: Didja."
+    },
+    {
+      "qEn": "A teammate looks stressed before a presentation. Which natural encouragement fits best?",
+      "qFa": "هم‌تیمی‌ات پیش از ارائه استرس دارد. کدام جمله‌ی دلگرم‌کننده‌ی طبیعی مناسب‌تر است؟",
+      "options": [
+        "You are having this presentation.",
+        "Don't stress yourself, speak good.",
+        "Take a deep breath—you've prepared well, you got this.",
+        "Make a breath and do not fear."
+      ],
+      "answer": 2,
+      "explainFa": "You got this یکی از پرکاربردترین و طبیعی‌ترین جملات دلگرمی در انگلیسی آمریکایی است."
+    },
+    {
+      "qEn": "Which sentence correctly uses 'stop + V-ing' to mean quitting a habit?",
+      "qFa": "کدام جمله به درستی از stop برای بیان «ترک کردن یک عادت» استفاده کرده است؟",
+      "options": [
+        "I stopped to check social media, so I never use it now.",
+        "I am stop checking social media.",
+        "I stopped checking social media before bed, and my sleep improved.",
+        "I stopped check social media before bed."
+      ],
+      "answer": 2,
+      "explainFa": "stop + V-ing یعنی «دست کشیدن از انجام کاری»، اما stop + to V یعنی «توقف کردن برای انجام کاری»."
+    },
+    {
+      "qEn": "In a TV show, a character says: 'Long story short, we missed the last ferry.' What does 'long story short' mean?",
+      "qFa": "در یک سریال، شخصیتی می‌گوید: Long story short, we missed the last ferry. این اصطلاح چه معنایی دارد؟",
+      "options": [
+        "To summarize quickly without all the details",
+        "We have plenty of time",
+        "We wrote a short book",
+        "The story is very boring"
+      ],
+      "answer": 0,
+      "explainFa": "Long story short دقیقاً معادل «خلاصه‌ی کلام / سرت را درد نیاورم» در فارسی است."
+    },
+    {
+      "qEn": "Your friend says: 'Let's call it a day.' What are they suggesting?",
+      "qFa": "دوستت می‌گوید: Let's call it a day. چه پیشنهادی می‌دهد؟",
+      "options": [
+        "Start a brand-new project",
+        "Schedule a phone call tomorrow",
+        "Stop working for today and finish up",
+        "Work through the night"
+      ],
+      "answer": 2,
+      "explainFa": "Call it a day یعنی «برای امروز کافیه، کار را تعطیل کنیم»."
+    },
+    {
+      "qEn": "At the airport, your flight is delayed by four hours. How do you ask the gate agent about rebooking?",
+      "qFa": "در فرودگاه پروازت ۴ ساعت تأخیر خورده. چطور از مسئول گیت درباره‌ی تغییر پرواز می‌پرسی؟",
+      "options": [
+        "Could you check if there's an earlier flight I could be rebooked on?",
+        "Is there flight before this I go?",
+        "Change my plane right now to fast one.",
+        "I want another ticket because delay."
+      ],
+      "answer": 0,
+      "explainFa": "Could you check if there's an earlier flight I could be rebooked on? کاملاً حرفه‌ای و طبیعی است."
+    },
+    {
+      "qEn": "Someone says: 'He showed up out of the blue.' What does 'out of the blue' mean?",
+      "qFa": "کسی می‌گوید: He showed up out of the blue. اصطلاح out of the blue یعنی چه؟",
+      "options": [
+        "Wearing a blue jacket",
+        "Very late at night",
+        "Feeling sad and tired",
+        "Completely unexpectedly"
+      ],
+      "answer": 3,
+      "explainFa": "Out of the blue یعنی «کاملاً ناگهانی و بی‌خبر / یهو از ناکجاآباد»."
+    },
+    {
+      "qEn": "Your coworker says: 'Let's make sure we're on the same page before the client call.' What do they mean?",
+      "qFa": "همکارت می‌گوید: Let's make sure we're on the same page. منظورش چیست؟",
+      "options": [
+        "Make sure we both share the same understanding and plan",
+        "Write a shorter email",
+        "Cancel the client call",
+        "Open the same PDF page on our screens"
+      ],
+      "answer": 0,
+      "explainFa": "On the same page یعنی «هم‌نظر، هماهنگ و دارای درک مشترک بودن»."
+    },
+    {
+      "qEn": "You want to decline a dinner invitation politely and suggest another time. Which idiom fits?",
+      "qFa": "می‌خواهی دعوت شام را مؤدبانه برای وقت دیگری بگذاری. کدام اصطلاح مناسب‌تر است؟",
+      "options": [
+        "I can't come, piece of cake.",
+        "I'm busy, let's break a leg.",
+        "Sorry, let's hit the road.",
+        "I'm swamped tonight—can I take a rain check?"
+      ],
+      "answer": 3,
+      "explainFa": "Take a rain check یعنی «این دعوت را برای یک فرصت دیگر نگه داریم»."
+    },
+    {
+      "qEn": "Which sentence uses the Third Conditional to express regret about a past decision?",
+      "qFa": "کدام جمله از شرطی نوع سوم برای بیان حسرت درباره‌ی یک تصمیم گذشته استفاده کرده است؟",
+      "options": [
+        "If I had backed up my files, I wouldn't have lost the draft.",
+        "If I backed up my files, I wouldn't lose the draft.",
+        "If I would have backed up my files, I didn't lose it.",
+        "If I had back up my files, I wouldn't have lost it."
+      ],
+      "answer": 0,
+      "explainFa": "ساختار شرطی نوع سوم: If + had + P.P. ، would(n't) have + P.P."
+    },
+    {
+      "qEn": "In a movie, someone says: 'I'm feeling a bit under the weather today.' How do they feel?",
+      "qFa": "در فیلمی کسی می‌گوید: I'm feeling a bit under the weather today. حالش چطور است؟",
+      "options": [
+        "Ready to go hiking",
+        "Slightly sick or unwell",
+        "Excited about the rain",
+        "Angry at their boss"
+      ],
+      "answer": 1,
+      "explainFa": "Under the weather اصطلاح رایجی به معنای «کمی ناخوش / کسالت داشتن» است."
+    },
+    {
+      "qEn": "You see your friend's car is gone and all the house lights are off. Make a logical deduction.",
+      "qFa": "می‌بینی ماشین دوستت نیست و چراغ‌های خانه خاموش است. کدام استنتاج درست است؟",
+      "options": [
+        "He can have left already.",
+        "He should have left already.",
+        "He must leave yesterday.",
+        "He must have left already."
+      ],
+      "answer": 3,
+      "explainFa": "برای نتیجه‌گیری تقریباً مطمئن درباره‌ی گذشته از must have + P.P. استفاده می‌کنیم."
+    },
+    {
+      "qEn": "Someone explains a tricky situation and asks if you agree. What does 'Fair enough' communicate?",
+      "qFa": "کسی موقعیتی را توضیح می‌دهد و تو می‌گویی Fair enough. این عبارت چه پیامی می‌رساند؟",
+      "options": [
+        "That is completely unfair",
+        "I didn't understand anything",
+        "Please explain it again",
+        "That's reasonable, I accept your point"
+      ],
+      "answer": 3,
+      "explainFa": "Fair enough یعنی «منطقیه / حق با توئه / قبول دارم»."
+    },
+    {
+      "qEn": "Your friend offers to split the bill, but you want to pay for both of you. What do you say?",
+      "qFa": "دوستت می‌گوید حساب را دونگی بدهیم، اما تو می‌خواهی مهمان تو باشد. چه می‌گویی؟",
+      "options": [
+        "It is my money on the table.",
+        "You don't pay, I give the bill.",
+        "Put your wallet away—it's on me today.",
+        "Let's call it a day for the bill."
+      ],
+      "answer": 2,
+      "explainFa": "It's on me یا My treat طبیعی‌ترین عبارات برای «مهمان من باش» در انگلیسی آمریکایی هستند."
+    },
+    {
+      "qEn": "In a dialogue, someone says: 'You need to read between the lines.' What are they advising?",
+      "qFa": "در مکالمه‌ای کسی می‌گوید: You need to read between the lines. چه توصیه‌ای می‌کند؟",
+      "options": [
+        "Skip the introduction",
+        "Look for the hidden or unspoken meaning",
+        "Read every sentence twice aloud",
+        "Write smaller notes"
+      ],
+      "answer": 1,
+      "explainFa": "Read between the lines یعنی «معنای پنهان و ناگفته‌ی پشت حرف‌ها را فهمیدن»."
+    },
+    {
+      "qEn": "You're summarizing a complex trade-off in a meeting. Which sentence sounds most fluent and C1-level?",
+      "qFa": "در جلسه‌ای می‌خواهی یک مصالحه‌ی پیچیده را جمع‌بندی کنی. کدام جمله روان‌تر و در سطح C1 است؟",
+      "options": [
+        "While the faster option cuts short-term costs, it introduces long-term maintenance risk.",
+        "Faster option is cheap now, but later maybe problem.",
+        "Because it cuts costs, however it has risk.",
+        "Although it is cheaper, but it has maintenance risk."
+      ],
+      "answer": 0,
+      "explainFa": "ساختار While [clause], [main clause] بدون تکرار but بسیار دقیق، روان و حرفه‌ای است."
+    },
+    {
+      "qEn": "Choose the sentence that uses formal inversion correctly for emphasis.",
+      "qFa": "جمله‌ای را انتخاب کن که از وارونگی رسمی (Inversion) برای تأکید به درستی استفاده کرده است.",
+      "options": [
+        "Not only did she finish ahead of schedule, but she also mentored two junior teammates.",
+        "Not only did she finished ahead of schedule, she mentored teammates.",
+        "Not only had she finish ahead of schedule, but she mentored teammates.",
+        "Not only she finished ahead of schedule, but she also mentored teammates."
+      ],
+      "answer": 0,
+      "explainFa": "آغاز جمله با Not only موجب وارونگی فعل کمکی و فاعل می‌شود: Not only did she finish..."
+    },
+    {
+      "qEn": "Which sentence expresses a Mixed Conditional (past decision affecting the present)?",
+      "qFa": "کدام جمله یک شرطی ترکیبی (تصمیم گذشته با اثر در زمان حال) را به درستی نشان می‌دهد؟",
+      "options": [
+        "If I took that fellowship in 2020, I would have lived in Boston today.",
+        "If I take that fellowship in 2020, I would be living there.",
+        "If I had taken that fellowship in 2020, I would be living in Boston today.",
+        "If I had taken that fellowship, I will live in Boston today."
+      ],
+      "answer": 2,
+      "explainFa": "شرطی ترکیبی: علت در گذشته (had taken) و نتیجه‌ی جاری در زمان حال (would be living today)."
+    },
+    {
+      "qEn": "In Paul Nation's 4-3-2 fluency technique, what is the core mechanism that builds speaking speed?",
+      "qFa": "در تکنیک ۴-۳-۲ پاول نیشن، سازوکار اصلی ساخت روانی گفتار چیست؟",
+      "options": [
+        "Retelling the exact same topic in 4, then 3, then 2 minutes under gentle time pressure",
+        "Translating every sentence word-for-word from Persian",
+        "Memorizing 400 new words every week",
+        "Speaking only when grammar is 100% spotless"
+      ],
+      "answer": 0,
+      "explainFa": "تکرار همان موضوع در زمان کوتاه‌تر (۴ ← ۳ ← ۲ دقیقه) مغز را از ترجمه‌ی ذهنی آزاد و بازیابی واژگان را خودکار می‌کند."
+    },
+    {
+      "qEn": "Which sentence expresses regret about a past choice using 'I wish' accurately?",
+      "qFa": "کدام جمله حسرت درباره‌ی انتخابی در گذشته را با I wish به درستی بیان می‌کند؟",
+      "options": [
+        "I wish I haven't rushed into signing it.",
+        "I wish I didn't rush into signing that lease last year.",
+        "I wish I wouldn't have rushed into signing it.",
+        "I wish I hadn't rushed into signing that lease without reading the fine print."
+      ],
+      "answer": 3,
+      "explainFa": "برای حسرت نسبت به گذشته، بعد از I wish از گذشته‌ی کامل (hadn't rushed) استفاده می‌کنیم."
+    },
+    {
+      "qEn": "You want to push back diplomatically on an unverified claim in a podcast or debate. Pick the sharpest phrasing.",
+      "qFa": "می‌خواهی در بحثی به شکل دیپلماتیک و دقیق یک ادعای اثبات‌نشده را به چالش بکشی. کدام عبارت دقیق‌تر است؟",
+      "options": [
+        "That sounds compelling on the surface, yet the underlying data doesn't really back it up.",
+        "I don't think data is good for your talk.",
+        "It is interesting, no true.",
+        "You are lying because no data."
+      ],
+      "answer": 0,
+      "explainFa": "On the surface, yet... doesn't back it up لحنی علمی، محترمانه و کاملاً نیتیو دارد."
+    },
+    {
+      "qEn": "Which formal connector properly introduces a surprising contrast between two independent sentences?",
+      "qFa": "کدام رابط رسمی برای بیان تضاد غیرمنتظره بین دو جمله‌ی مستقل درست به کار رفته است؟",
+      "options": [
+        "The prototype failed twice; nonetheless, the team uncovered a breakthrough design.",
+        "The prototype failed twice; provided that, they succeeded.",
+        "The prototype failed twice; whereas, they succeeded.",
+        "The prototype failed twice; consequently, they still succeeded."
+      ],
+      "answer": 0,
+      "explainFa": "nonetheless (با این حال / علی‌رغم این) رابط دقیق تضاد بین دو جمله‌ی مستقل است."
+    },
+    {
+      "qEn": "In a C1 discussion, what does 'a tenuous argument' mean?",
+      "qFa": "در یک بحث سطح بالا، عبارت a tenuous argument به چه معناست؟",
+      "options": [
+        "A weak argument resting on thin or shaky evidence",
+        "A short summary",
+        "A loud emotional speech",
+        "A very convincing and well-funded argument"
+      ],
+      "answer": 0,
+      "explainFa": "صفت tenuous به معنای «سست، ضعیف و کم‌بنیان» است."
+    },
+    {
+      "qEn": "Which Wh-cleft sentence puts crisp emphasis on what truly matters?",
+      "qFa": "کدام جمله‌ی شکافته (Wh-cleft) به درستی روی نکته‌ی اصلی تأکید می‌گذارد؟",
+      "options": [
+        "That sets great communicators apart is listening.",
+        "What sets great communicators apart is their ability to listen before responding.",
+        "What does set great communicators apart is listen.",
+        "What sets great communicators apart are their ability to listen."
+      ],
+      "answer": 1,
+      "explainFa": "عبارت What sets... apart فاعل مفرد محسوب می‌شود و با فعل is می‌آید."
+    },
+    {
+      "qEn": "How do you politely ask someone to keep confidential news quiet using 'would rather'?",
+      "qFa": "با ساختار would rather چطور محترمانه از کسی می‌خواهی خبری را فعلاً جایی نگوید؟",
+      "options": [
+        "I'd rather you not to mention this.",
+        "I'd rather you wouldn't mention this.",
+        "I'd rather you didn't mention this until the announcement goes live.",
+        "I'd rather you don't mention this yet."
+      ],
+      "answer": 2,
+      "explainFa": "وقتی بعد از would rather فاعل دیگری (you) بیاید، برای زمان حال/آینده از گذشته‌ی ساده (didn't mention) استفاده می‌شود."
+    },
+    {
+      "qEn": "When watching a movie without subtitles, what is the smartest strategy when you miss one unfamiliar word?",
+      "qFa": "هنگام دیدن فیلم بدون زیرنویس، وقتی یک کلمه‌ی ناآشنا را از دست می‌دهی هوشمندانه‌ترین کار چیست؟",
+      "options": [
+        "Stop watching and read a grammar textbook",
+        "Turn Persian subtitles back on for the whole movie",
+        "Stay with the scene's flow and infer meaning from tone and context instead of pausing every second",
+        "Pause and look up every single word immediately"
+      ],
+      "answer": 2,
+      "explainFa": "حفظ جریان شنیداری و حدس از بافت و لحن (Comprehension in flow) کلید شکستن وابستگی به زیرنویس است."
+    },
+    {
+      "qEn": "Which sentence uses the formal subjunctive accurately in American English?",
+      "qFa": "کدام جمله از وجه التزامی رسمی در انگلیسی آمریکایی به درستی استفاده کرده است؟",
+      "options": [
+        "The board recommended every department to submit.",
+        "The board recommended that every department submitted its audit.",
+        "The board recommended that every department submits its audit by Friday.",
+        "The board recommended that every department submit its audit by Friday."
+      ],
+      "answer": 3,
+      "explainFa": "در انگلیسی آمریکایی رسمی پس از recommend/insist/essential that فعل به صورت ساده‌ی بدون s (submit) می‌آید."
     }
   ],
   "reference": {
@@ -4072,7 +4744,15 @@
         0,
         1,
         2,
-        3
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
       ],
       "challengeSlice": [
         0,
@@ -4201,10 +4881,18 @@
       ],
       "vocabTitle": "۱۸ فعل بی‌قاعده‌ی پرکاربرد سطح A1",
       "quizIndices": [
-        4,
-        5,
-        6,
-        7
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
       ],
       "challengeSlice": [
         4,
@@ -4329,10 +5017,18 @@
       ],
       "vocabTitle": "۲۰ فعل بی‌قاعده‌ی کلیدی برای روایت گذشته",
       "quizIndices": [
-        8,
-        9,
-        10,
-        11
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
       ],
       "challengeSlice": [
         8,
@@ -4457,10 +5153,18 @@
       ],
       "vocabTitle": "۲۰ فعل عبارتی حیاتی زندگی روزمره (بخش ۱)",
       "quizIndices": [
-        12,
-        13,
-        14,
-        15
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
       ],
       "challengeSlice": [
         13,
@@ -4589,10 +5293,18 @@
       ],
       "vocabTitle": "۲۰ فعل عبارتی پرکاربرد (بخش ۲ · کامل کردن بسته)",
       "quizIndices": [
-        16,
-        17,
-        18,
-        19
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
       ],
       "challengeSlice": [
         18,
@@ -4716,10 +5428,18 @@
       ],
       "vocabTitle": "۴۷ اصطلاح و عبارت طلایی فیلم و سریال‌ها",
       "quizIndices": [
-        20,
-        21,
-        22,
-        23
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
       ],
       "challengeSlice": [
         22,
@@ -4840,10 +5560,18 @@
       ],
       "vocabTitle": "۱۸ فعل بی‌قاعده‌ی پایانی (تکمیل کل ۶۸ فعل)",
       "quizIndices": [
-        24,
-        25,
-        26,
-        27
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
       ],
       "challengeSlice": [
         26,
