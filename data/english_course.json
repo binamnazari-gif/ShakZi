@@ -5,7 +5,7 @@
     "subtitle": "دوره‌ی جامع و علمی برای فارسی‌زبان‌ها؛ از آواشناسی و گرامر پایه تا گفتار متصل، سایه‌گویی و منابع سطح‌بندی‌شده",
     "lessonCount": 47,
     "moduleCount": 8,
-    "version": "32.0",
+    "version": "33.0",
     "lessonVideoCount": 128,
     "gradedStoryCount": 100
   },
@@ -5678,5 +5678,1272 @@
       "answer": 1,
       "explain": "در جمله‌ی شکافته (Wh-cleft)، کل عبارت What makes his essays memorable فاعل مفرد محسوب می‌شود و فعل is می‌گیرد."
     }
-  ]
+  ],
+  "audioSprites": {
+    "files": [
+      "assets/audio/en/sprite_irregular.mp3",
+      "assets/audio/en/sprite_phrasal.mp3",
+      "assets/audio/en/sprite_idioms.mp3",
+      "assets/audio/en/sprite_shadowing.mp3",
+      "assets/audio/en/sprite_story_vocab.mp3",
+      "assets/audio/en/sprite_transcripts.mp3"
+    ],
+    "map": {
+      "be was were been": [
+        0,
+        0.0,
+        2.97
+      ],
+      "become became become": [
+        0,
+        5.76,
+        8.21
+      ],
+      "begin began begun": [
+        0,
+        10.85,
+        13.07
+      ],
+      "break broke broken": [
+        0,
+        15.47,
+        17.55
+      ],
+      "bring brought brought": [
+        0,
+        19.83,
+        21.69
+      ],
+      "build built built": [
+        0,
+        24.01,
+        25.93
+      ],
+      "buy bought bought": [
+        0,
+        28.3,
+        30.11
+      ],
+      "catch caught caught": [
+        0,
+        32.45,
+        34.32
+      ],
+      "choose chose chosen": [
+        0,
+        36.59,
+        38.66
+      ],
+      "come came come": [
+        0,
+        41.1,
+        43.07
+      ],
+      "cost cost cost": [
+        0,
+        45.17,
+        47.28
+      ],
+      "cut cut cut": [
+        0,
+        49.23,
+        50.36
+      ],
+      "do did done": [
+        0,
+        50.96,
+        51.22
+      ],
+      "draw drew drawn": [
+        0,
+        53.67,
+        55.62
+      ],
+      "drink drank drunk": [
+        0,
+        57.86,
+        59.98
+      ],
+      "drive drove driven": [
+        0,
+        61.99,
+        63.92
+      ],
+      "eat ate eaten": [
+        0,
+        65.91,
+        67.78
+      ],
+      "fall fell fallen": [
+        0,
+        70.11,
+        71.9
+      ],
+      "feel felt felt": [
+        0,
+        73.93,
+        76.01
+      ],
+      "find found found": [
+        0,
+        78.02,
+        79.89
+      ],
+      "fly flew flown": [
+        0,
+        81.91,
+        83.91
+      ],
+      "forget forgot forgotten": [
+        0,
+        85.71,
+        87.85
+      ],
+      "get got got": [
+        0,
+        89.63,
+        91.85
+      ],
+      "give gave given": [
+        0,
+        93.82,
+        95.64
+      ],
+      "go went gone": [
+        0,
+        97.59,
+        99.47
+      ],
+      "grow grew grown": [
+        0,
+        101.58,
+        103.57
+      ],
+      "have had had": [
+        0,
+        105.43,
+        107.52
+      ],
+      "hear heard heard": [
+        0,
+        109.12,
+        111.19
+      ],
+      "hold held held": [
+        0,
+        112.93,
+        115.16
+      ],
+      "keep kept kept": [
+        0,
+        116.85,
+        118.93
+      ],
+      "know knew known": [
+        0,
+        120.62,
+        122.7
+      ],
+      "leave left left": [
+        0,
+        124.39,
+        126.63
+      ],
+      "lend lent lent": [
+        0,
+        128.45,
+        130.52
+      ],
+      "let let let": [
+        0,
+        132.36,
+        134.47
+      ],
+      "lose lost lost": [
+        0,
+        136.19,
+        138.36
+      ],
+      "make made made": [
+        0,
+        140.01,
+        142.18
+      ],
+      "mean meant meant": [
+        0,
+        143.75,
+        145.88
+      ],
+      "meet met met": [
+        0,
+        147.48,
+        149.4
+      ],
+      "pay paid paid": [
+        0,
+        151.06,
+        153.03
+      ],
+      "put put put": [
+        0,
+        154.72,
+        156.74
+      ],
+      "read read read": [
+        0,
+        158.27,
+        160.18
+      ],
+      "ride rode ridden": [
+        0,
+        161.73,
+        163.7
+      ],
+      "ring rang rung": [
+        0,
+        165.1,
+        167.17
+      ],
+      "run ran run": [
+        0,
+        168.73,
+        170.7
+      ],
+      "say said said": [
+        0,
+        172.31,
+        174.31
+      ],
+      "see saw seen": [
+        0,
+        175.91,
+        177.97
+      ],
+      "sell sold sold": [
+        0,
+        179.38,
+        181.45
+      ],
+      "send sent sent": [
+        0,
+        182.91,
+        185.13
+      ],
+      "set set set": [
+        0,
+        186.66,
+        188.85
+      ],
+      "shut shut shut": [
+        0,
+        190.32,
+        192.49
+      ],
+      "sing sang sung": [
+        0,
+        194.11,
+        196.23
+      ],
+      "sit sat sat": [
+        0,
+        198.01,
+        200.21
+      ],
+      "sleep slept slept": [
+        0,
+        201.8,
+        203.81
+      ],
+      "speak spoke spoken": [
+        0,
+        205.54,
+        207.66
+      ],
+      "spend spent spent": [
+        0,
+        209.11,
+        211.32
+      ],
+      "stand stood stood": [
+        0,
+        212.94,
+        215.11
+      ],
+      "steal stole stolen": [
+        0,
+        216.56,
+        218.79
+      ],
+      "swim swam swum": [
+        0,
+        220.39,
+        222.73
+      ],
+      "take took taken": [
+        0,
+        224.13,
+        226.46
+      ],
+      "teach taught taught": [
+        0,
+        228.07,
+        230.06
+      ],
+      "tell told told": [
+        0,
+        231.6,
+        233.5
+      ],
+      "think thought thought": [
+        0,
+        234.91,
+        236.96
+      ],
+      "throw threw thrown": [
+        0,
+        238.26,
+        240.1
+      ],
+      "understand understood understood": [
+        0,
+        241.51,
+        246.77
+      ],
+      "wake woke woken": [
+        0,
+        248.7,
+        251.06
+      ],
+      "wear wore worn": [
+        0,
+        253.08,
+        255.42
+      ],
+      "win won won": [
+        0,
+        257.66,
+        259.96
+      ],
+      "write wrote written": [
+        0,
+        262.1,
+        264.34
+      ],
+      "get up": [
+        1,
+        0.0,
+        0.4
+      ],
+      "wake up": [
+        1,
+        1.44,
+        2.06
+      ],
+      "what s going on": [
+        1,
+        2.98,
+        3.71
+      ],
+      "come on": [
+        1,
+        4.66,
+        5.1
+      ],
+      "come back": [
+        1,
+        6.03,
+        6.61
+      ],
+      "come in": [
+        1,
+        7.6,
+        8.09
+      ],
+      "go out": [
+        1,
+        9.13,
+        9.63
+      ],
+      "hang out": [
+        1,
+        10.6,
+        11.13
+      ],
+      "find out": [
+        1,
+        12.06,
+        12.73
+      ],
+      "figure out": [
+        1,
+        13.66,
+        14.26
+      ],
+      "look for": [
+        1,
+        15.09,
+        15.73
+      ],
+      "look after": [
+        1,
+        16.64,
+        17.3
+      ],
+      "look forward to": [
+        1,
+        18.25,
+        19.13
+      ],
+      "look up": [
+        1,
+        20.0,
+        20.52
+      ],
+      "pick up": [
+        1,
+        21.39,
+        21.88
+      ],
+      "put on": [
+        1,
+        22.75,
+        23.29
+      ],
+      "take off": [
+        1,
+        23.92,
+        24.69
+      ],
+      "turn on off": [
+        1,
+        25.67,
+        27.02
+      ],
+      "turn up down": [
+        1,
+        27.77,
+        29.08
+      ],
+      "give up": [
+        1,
+        29.8,
+        30.42
+      ],
+      "give back": [
+        1,
+        31.24,
+        31.85
+      ],
+      "fill in out": [
+        1,
+        32.73,
+        34.01
+      ],
+      "show up": [
+        1,
+        34.84,
+        35.41
+      ],
+      "calm down": [
+        1,
+        36.23,
+        37.0
+      ],
+      "run out of": [
+        1,
+        37.81,
+        38.56
+      ],
+      "get along": [
+        1,
+        39.41,
+        40.13
+      ],
+      "get over": [
+        1,
+        41.04,
+        41.6
+      ],
+      "get back": [
+        1,
+        42.45,
+        43.09
+      ],
+      "set up": [
+        1,
+        43.94,
+        44.5
+      ],
+      "work out": [
+        1,
+        45.36,
+        45.9
+      ],
+      "break down": [
+        1,
+        46.82,
+        47.49
+      ],
+      "break up": [
+        1,
+        48.35,
+        48.88
+      ],
+      "catch up": [
+        1,
+        49.85,
+        50.45
+      ],
+      "check in out": [
+        1,
+        51.38,
+        52.61
+      ],
+      "hold on hang on": [
+        1,
+        53.5,
+        54.83
+      ],
+      "put off": [
+        1,
+        55.71,
+        56.27
+      ],
+      "sort out": [
+        1,
+        57.09,
+        57.68
+      ],
+      "freak out": [
+        1,
+        58.54,
+        59.1
+      ],
+      "mess up": [
+        1,
+        60.02,
+        60.58
+      ],
+      "make up": [
+        1,
+        61.42,
+        61.91
+      ],
+      "what s up": [
+        2,
+        0.0,
+        0.4
+      ],
+      "no way": [
+        2,
+        2.39,
+        3.89
+      ],
+      "just kidding": [
+        2,
+        4.78,
+        5.39
+      ],
+      "are you serious": [
+        2,
+        6.28,
+        7.36
+      ],
+      "never mind": [
+        2,
+        10.02,
+        10.58
+      ],
+      "my bad": [
+        2,
+        11.34,
+        11.81
+      ],
+      "no big deal": [
+        2,
+        12.49,
+        13.08
+      ],
+      "big deal": [
+        2,
+        13.93,
+        14.5
+      ],
+      "take it easy": [
+        2,
+        15.43,
+        16.07
+      ],
+      "hang on": [
+        2,
+        16.84,
+        17.4
+      ],
+      "i m in": [
+        2,
+        18.17,
+        18.69
+      ],
+      "i m down": [
+        2,
+        19.5,
+        20.01
+      ],
+      "it s up to you": [
+        2,
+        20.94,
+        21.54
+      ],
+      "whatever": [
+        2,
+        22.59,
+        23.39
+      ],
+      "fair enough": [
+        2,
+        24.25,
+        24.79
+      ],
+      "that makes sense": [
+        2,
+        25.63,
+        26.34
+      ],
+      "got it": [
+        2,
+        27.1,
+        27.45
+      ],
+      "you got this": [
+        2,
+        28.17,
+        29.28
+      ],
+      "that sucks": [
+        2,
+        30.07,
+        31.43
+      ],
+      "cool": [
+        2,
+        32.14,
+        32.49
+      ],
+      "gross": [
+        2,
+        33.41,
+        34.33
+      ],
+      "chill out": [
+        2,
+        34.86,
+        35.89
+      ],
+      "i m good": [
+        2,
+        36.64,
+        37.08
+      ],
+      "sounds good": [
+        2,
+        37.81,
+        38.33
+      ],
+      "fine by me": [
+        2,
+        39.25,
+        39.85
+      ],
+      "my treat": [
+        2,
+        40.81,
+        41.27
+      ],
+      "rain check": [
+        2,
+        42.27,
+        42.81
+      ],
+      "piece of cake": [
+        2,
+        43.71,
+        44.31
+      ],
+      "break a leg": [
+        2,
+        45.33,
+        46.1
+      ],
+      "call it a day": [
+        2,
+        46.96,
+        47.66
+      ],
+      "under the weather": [
+        2,
+        48.47,
+        49.41
+      ],
+      "on the same page": [
+        2,
+        50.22,
+        51.06
+      ],
+      "long story short": [
+        2,
+        51.84,
+        52.87
+      ],
+      "out of the blue": [
+        2,
+        53.63,
+        54.75
+      ],
+      "speak of the devil": [
+        2,
+        55.61,
+        56.58
+      ],
+      "give me a break": [
+        2,
+        57.38,
+        58.6
+      ],
+      "cut it out": [
+        2,
+        59.42,
+        60.28
+      ],
+      "i m not a big fan of": [
+        2,
+        61.04,
+        62.27
+      ],
+      "it s not my thing": [
+        2,
+        63.02,
+        63.92
+      ],
+      "hit the road": [
+        2,
+        64.72,
+        65.28
+      ],
+      "mind your own business": [
+        2,
+        66.11,
+        67.66
+      ],
+      "shut up": [
+        2,
+        68.35,
+        69.4
+      ],
+      "dude": [
+        2,
+        70.26,
+        70.75
+      ],
+      "cheers": [
+        2,
+        71.45,
+        71.97
+      ],
+      "mate": [
+        2,
+        72.79,
+        73.08
+      ],
+      "i usually get up at seven and make a cup of tea": [
+        3,
+        0.01,
+        2.71
+      ],
+      "she works in a hospital and she really enjoys her job": [
+        3,
+        4.68,
+        7.19
+      ],
+      "excuse me is there a pharmacy near here": [
+        3,
+        9.08,
+        11.17
+      ],
+      "i didn t have enough time to finish the book yesterday": [
+        3,
+        12.88,
+        15.19
+      ],
+      "could you speak a bit more slowly please": [
+        3,
+        17.03,
+        19.11
+      ],
+      "there are two parks near my apartment and it s very quiet": [
+        3,
+        20.96,
+        23.7
+      ],
+      "could i have a medium cappuccino and a piece of cake please": [
+        3,
+        25.75,
+        28.37
+      ],
+      "i m so sorry something came up could we make it six instead": [
+        3,
+        29.85,
+        33.36
+      ],
+      "i ve been learning english for about six months now": [
+        3,
+        35.1,
+        37.14
+      ],
+      "go straight ahead for two blocks then turn left at the lights": [
+        3,
+        38.66,
+        42.04
+      ],
+      "i used to live in a small town so i m still getting used to the traffic": [
+        3,
+        43.42,
+        46.76
+      ],
+      "do you mind if i open the window it s a bit warm in here": [
+        3,
+        48.37,
+        50.84
+      ],
+      "what are you going to do this weekend": [
+        3,
+        52.34,
+        53.44
+      ],
+      "i don t know what you want to eat it s up to you": [
+        3,
+        55.15,
+        56.79
+      ],
+      "you should have told me earlier i would have helped you": [
+        3,
+        57.53,
+        60.37
+      ],
+      "give me a second let me check if he s still in his office": [
+        3,
+        61.51,
+        64.3
+      ],
+      "did you see that movie last night it was kind of weird": [
+        3,
+        65.98,
+        68.62
+      ],
+      "i ve got to get out of here before the traffic gets worse": [
+        3,
+        69.96,
+        71.95
+      ],
+      "can i get a bottle of water it s getting a lot hotter": [
+        3,
+        73.34,
+        75.68
+      ],
+      "long story short we ran out of time and had to call it a day": [
+        3,
+        76.88,
+        79.83
+      ],
+      "honestly i see what you mean but i m not sure it ll work out": [
+        3,
+        80.67,
+        84.44
+      ],
+      "he showed up out of the blue and acted like it was no big deal": [
+        3,
+        85.29,
+        88.62
+      ],
+      "don t freak out take a deep breath and we ll figure it out together": [
+        3,
+        90.01,
+        92.91
+      ],
+      "fair enough let s catch up next week when things calm down a bit": [
+        3,
+        94.17,
+        96.77
+      ],
+      "featured story": [
+        4,
+        0.04,
+        0.97
+      ],
+      "listen first": [
+        4,
+        2.19,
+        3.13
+      ],
+      "neighborhood": [
+        4,
+        4.26,
+        5.0
+      ],
+      "corner bakery": [
+        4,
+        6.14,
+        7.1
+      ],
+      "wooden bench": [
+        4,
+        8.16,
+        9.1
+      ],
+      "crumb": [
+        4,
+        10.24,
+        10.76
+      ],
+      "local library": [
+        4,
+        12.01,
+        12.98
+      ],
+      "comfortable shoes": [
+        4,
+        14.16,
+        15.35
+      ],
+      "in a hurry": [
+        4,
+        16.4,
+        17.08
+      ],
+      "freeze": [
+        4,
+        18.17,
+        18.93
+      ],
+      "roasted coffee": [
+        4,
+        19.95,
+        21.0
+      ],
+      "clipped to the cover": [
+        4,
+        22.2,
+        23.12
+      ],
+      "huge relief": [
+        4,
+        24.46,
+        25.34
+      ],
+      "take a sip": [
+        4,
+        26.4,
+        27.1
+      ],
+      "stuck in heavy traffic": [
+        4,
+        28.33,
+        29.69
+      ],
+      "track maintenance": [
+        4,
+        30.82,
+        31.74
+      ],
+      "elderly photographer": [
+        4,
+        32.83,
+        33.99
+      ],
+      "skyline": [
+        4,
+        35.03,
+        35.8
+      ],
+      "mist": [
+        4,
+        36.79,
+        37.32
+      ],
+      "the real highlight": [
+        4,
+        38.25,
+        39.21
+      ],
+      "layoffs": [
+        4,
+        40.16,
+        40.9
+      ],
+      "disoriented": [
+        4,
+        41.86,
+        42.8
+      ],
+      "on your feet": [
+        4,
+        43.78,
+        44.5
+      ],
+      "financial forecasting": [
+        4,
+        45.5,
+        46.79
+      ],
+      "drop by": [
+        4,
+        47.71,
+        48.35
+      ],
+      "unexpected detour": [
+        4,
+        49.17,
+        50.32
+      ],
+      "creaky stairs": [
+        4,
+        51.12,
+        52.14
+      ],
+      "out of sheer curiosity": [
+        4,
+        52.97,
+        54.36
+      ],
+      "pry open": [
+        4,
+        55.18,
+        56.01
+      ],
+      "tuck beside": [
+        4,
+        57.04,
+        57.88
+      ],
+      "newspaper archives": [
+        4,
+        58.75,
+        60.09
+      ],
+      "evidently": [
+        4,
+        61.06,
+        61.69
+      ],
+      "go broke": [
+        4,
+        62.58,
+        63.28
+      ],
+      "keep afloat": [
+        4,
+        64.23,
+        64.94
+      ],
+      "caught off guard": [
+        4,
+        65.9,
+        66.72
+      ],
+      "wait out the storm": [
+        4,
+        67.57,
+        68.53
+      ],
+      "impromptu": [
+        4,
+        69.53,
+        70.24
+      ],
+      "have the room in stitches": [
+        4,
+        71.25,
+        72.61
+      ],
+      "write off as obsolete": [
+        4,
+        73.52,
+        74.86
+      ],
+      "peer through": [
+        4,
+        75.73,
+        76.44
+      ],
+      "tarnished": [
+        4,
+        77.39,
+        77.97
+      ],
+      "imperceptible": [
+        4,
+        79.0,
+        79.78
+      ],
+      "tactile reminder": [
+        4,
+        80.83,
+        81.91
+      ],
+      "ruthless accuracy": [
+        4,
+        82.96,
+        84.19
+      ],
+      "school street speak spring": [
+        5,
+        0.0,
+        0.49
+      ],
+      "think thank you this that brother": [
+        5,
+        1.18,
+        1.64
+      ],
+      "water very wine vine wait": [
+        5,
+        2.34,
+        5.06
+      ],
+      "i want a cup of coffee where do you live it is a good day to start": [
+        5,
+        5.78,
+        6.22
+      ],
+      "hi there is this seat taken": [
+        5,
+        6.95,
+        7.51
+      ],
+      "no not at all go right ahead": [
+        5,
+        8.22,
+        8.67
+      ],
+      "thanks i am alex by the way i just moved to this neighborhood last week": [
+        5,
+        9.36,
+        9.71
+      ],
+      "nice to meet you alex i am maya what do you do for a living": [
+        5,
+        10.45,
+        25.01
+      ],
+      "i am a software developer i usually work at this cafe in the mornings": [
+        5,
+        25.76,
+        29.78
+      ],
+      "hey sarah how was your weekend did you end up going to the mountains": [
+        5,
+        30.58,
+        33.54
+      ],
+      "yes we did we drove up early saturday morning and stayed at a small cabin near the lake": [
+        5,
+        34.26,
+        37.77
+      ],
+      "i just stayed home caught up on sleep and cleaned my apartment": [
+        5,
+        38.55,
+        41.7
+      ],
+      "next weekend my cousin is visiting so we are going to check out the new science museum": [
+        5,
+        42.39,
+        50.21
+      ],
+      "hey emma have you figured out how to fix the issue with the client presentation yet": [
+        5,
+        50.93,
+        54.36
+      ],
+      "almost i ran into a weird formatting bug this morning so i had to look up a workaround online": [
+        5,
+        55.22,
+        58.64
+      ],
+      "i have worked on this deck since tuesday and honestly i am starting to burn out a little": [
+        5,
+        59.38,
+        63.99
+      ],
+      "take a quick break and we will go through the final numbers together let us wrap this up": [
+        5,
+        64.77,
+        68.98
+      ],
+      "what are you going to do tonight": [
+        5,
+        69.76,
+        73.44
+      ],
+      "i want to get a cup of water": [
+        5,
+        74.21,
+        75.07
+      ],
+      "did you see what happened": [
+        5,
+        75.8,
+        76.84
+      ],
+      "i have got to go right now": [
+        5,
+        77.58,
+        78.57
+      ],
+      "you should have told me earlier": [
+        5,
+        79.34,
+        80.47
+      ],
+      "wait a second you turned down that job offer are you out of your mind": [
+        5,
+        81.26,
+        82.41
+      ],
+      "hear me out on paper it looked amazing no doubt but something just felt off": [
+        5,
+        83.17,
+        87.06
+      ],
+      "i read between the lines and realized i would have zero life outside work": [
+        5,
+        87.85,
+        91.2
+      ],
+      "fair enough that is a huge red flag let us grab lunch it is on me today": [
+        5,
+        91.94,
+        97.12
+      ],
+      "one habit that completely changed my daily routine is going for a twenty minute walk right after waking up before checking my phone": [
+        5,
+        97.9,
+        110.22
+      ],
+      "the first three days felt strange almost uncomfortable because my brain was used to instant noise": [
+        5,
+        111.46,
+        117.6
+      ],
+      "by the end of the first week something shifted my mind felt clearer and ideas came more easily": [
+        5,
+        118.31,
+        124.3
+      ],
+      "now it is your turn pick any daily habit set the timer to four minutes and just keep talking": [
+        5,
+        125.02,
+        130.81
+      ]
+    }
+  }
 }
