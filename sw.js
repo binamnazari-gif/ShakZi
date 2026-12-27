@@ -1,4 +1,4 @@
-const CACHE_NAME = 'shakzi-pwa-v26';
+const CACHE_NAME = 'shakzi-pwa-v27';
 const STATIC_ASSETS = [
   './',
   './index.html',
