@@ -1220,22 +1220,28 @@
       color: #15803d;
       border-color: rgba(21, 128, 61, 0.28);
     }
-    /* Vertical 5-Station Navigator at Bottom of Khan Detail */
-    .en-khan-vertical-nav {
+    /* Vertical 5-Station Accordion inside Khan Detail (v34) */
+    .en-khan-acc-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .en-khan-acc-item {
       background: var(--bg-surface);
       border: 1px solid var(--border-color);
       border-radius: 14px;
-      padding: 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
+      overflow: hidden;
+      transition: border-color 0.16s ease;
     }
-    [data-theme="dark"] .en-khan-vertical-nav { border-color: var(--border-strong); }
-    .en-khan-vtab-btn {
+    [data-theme="dark"] .en-khan-acc-item { border-color: var(--border-strong); }
+    .en-khan-acc-item.open {
+      border-color: var(--border-strong);
+      border-inline-start: 3px solid var(--accent-teal);
+    }
+    .en-khan-acc-head {
       width: 100%;
-      min-height: 44px;
-      padding: 10px 14px;
-      border-radius: 10px;
+      min-height: 48px;
+      padding: 12px 16px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -1245,28 +1251,33 @@
       font-weight: 500;
       color: var(--text-secondary);
       background: transparent;
-      border: 1px solid transparent;
+      border: none;
       cursor: pointer;
-      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+      transition: background-color 0.16s ease, color 0.16s ease;
     }
-    .en-khan-vtab-btn:hover {
+    .en-khan-acc-head:hover {
       background: var(--bg-subtle);
       color: var(--text-primary);
     }
-    .en-khan-vtab-btn.active {
-      background: var(--bg-accent-soft);
+    .en-khan-acc-item.open > .en-khan-acc-head {
       color: var(--accent-teal);
-      border-color: var(--accent-badge-border);
-      border-inline-start: 3px solid var(--accent-teal);
+      background: var(--bg-accent-soft);
       font-weight: 600;
     }
-    .en-khan-vtab-status {
-      font-size: 12px;
-      font-weight: 500;
+    .en-khan-acc-chev {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
       color: var(--text-muted);
+      transition: transform 0.18s ease, color 0.16s ease;
     }
-    .en-khan-vtab-btn.active .en-khan-vtab-status {
+    .en-khan-acc-item.open > .en-khan-acc-head .en-khan-acc-chev {
+      transform: rotate(180deg);
       color: var(--accent-teal);
+    }
+    .en-khan-acc-body {
+      padding: 12px 16px 16px;
+      border-top: 1px solid var(--border-color);
     }
     .en-lesson-row {
       padding: 12px 16px;
@@ -1857,14 +1868,27 @@
           <p id="enKhanDetailMission" class="text-sm leading-7" style="color: var(--text-secondary);"></p>
         </div>
 
-        <div id="enKhanTabLessons" class="space-y-2.5"></div>
+        <div id="enKhanAccordion" class="en-khan-acc-stack">
+          <!-- 1. Lessons -->
+          <div class="en-khan-acc-item open" data-acc-item="lessons">
+            <button type="button" class="en-khan-acc-head" data-khan-tab="lessons" aria-expanded="true">
+              <span>۱. درس‌ها</span>
+              <svg class="en-khan-acc-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div id="enKhanTabLessons" class="en-khan-acc-body space-y-2.5"></div>
+          </div>
 
-        <!-- Station 2: Studio Audio + Graded Mini-Story + Shadowing -->
-        <div id="enKhanTabAudio" class="hidden space-y-4">
-          <div class="en-card rounded-2xl p-4 sm:p-5 space-y-4">
-            <div class="flex flex-wrap items-center justify-between gap-2 pb-3" style="border-bottom: 1px solid var(--border-color);">
-              <span class="text-xs font-extrabold" style="color: var(--text-secondary);">تنظیم سرعت همه‌ی فایل‌های صوتی و گوینده:</span>
-              <div class="en-audio-toolbar">
+          <!-- 2. Audio, Story & Shadowing -->
+          <div class="en-khan-acc-item" data-acc-item="audio">
+            <button type="button" class="en-khan-acc-head" data-khan-tab="audio" aria-expanded="false">
+              <span>۲. صوت، داستان و سایه‌گویی</span>
+              <svg class="en-khan-acc-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div id="enKhanTabAudio" class="en-khan-acc-body hidden space-y-4">
+              <div class="space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2 pb-3" style="border-bottom: 1px solid var(--border-color);">
+                  <span class="text-xs font-medium" style="color: var(--text-secondary);">تنظیم سرعت فایل‌های صوتی</span>
+                  <div class="en-audio-toolbar">
               <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
                 <span class="en-speed-label">سرعت پخش</span>
                 <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
@@ -1872,36 +1896,47 @@
                 <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
               </div>
             </div>
-            </div>
-            <div id="enKhanAudioStudioWrap"></div>
-          </div>
-
-          <!-- Graded Mini-Story with Comprehension Questions -->
-          <div id="enKhanStoryWrap" class="en-card rounded-2xl p-4 sm:p-5"></div>
-
-          <div class="en-card rounded-2xl p-4 sm:p-5">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-              <div>
-                <h3 class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);">تمرین سایه‌گویی (Shadowing) همین خان</h3>
-                <p class="text-xs mt-0.5" style="color: var(--text-secondary);">جمله‌ی نوشتاری و گفتار طبیعی آمریکایی را بشنو و در مکث ۴ ثانیه‌ای بلند تکرار کن.</p>
+                </div>
+                <div id="enKhanAudioStudioWrap"></div>
               </div>
-              <button id="enShadowPlayAllBtn" type="button" class="px-3.5 py-2 rounded-xl text-xs font-bold text-white cursor-pointer" style="background: #1D4ED8;">پخش خودکار با مکث</button>
+              <div id="enKhanStoryWrap"></div>
+              <div class="pt-3" style="border-top: 1px solid var(--border-color);">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <div>
+                    <h3 class="text-sm sm:text-base font-semibold" style="color: var(--text-primary);">تمرین سایه‌گویی این خان</h3>
+                    <p class="text-xs mt-1" style="color: var(--text-secondary);">جمله‌ی نوشتاری و گفتار طبیعی آمریکایی را بشنو و در مکث ۴ ثانیه‌ای بلند تکرار کن.</p>
+                  </div>
+                  <button id="enShadowPlayAllBtn" type="button" class="en-pill-btn active text-xs">پخش خودکار با مکث</button>
+                </div>
+                <div id="enKhanShadowList" class="space-y-2.5"></div>
+              </div>
             </div>
-            <div id="enKhanShadowList" class="space-y-2.5"></div>
           </div>
-        </div>
 
-        <div id="enKhanTabVideos" class="hidden space-y-4">
-          <div id="enKhanVideosList" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
-        </div>
+          <!-- 3. Videos -->
+          <div class="en-khan-acc-item" data-acc-item="videos">
+            <button type="button" class="en-khan-acc-head" data-khan-tab="videos" aria-expanded="false">
+              <span>۳. ویدیوهای آموزشی</span>
+              <svg class="en-khan-acc-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div id="enKhanTabVideos" class="en-khan-acc-body hidden space-y-4">
+              <div id="enKhanVideosList" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+            </div>
+          </div>
 
-        <div id="enKhanTabPractice" class="hidden space-y-5">
-          <div class="en-card rounded-2xl p-4 sm:p-5">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-              <h3 id="enKhanVocabTitle" class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);"></h3>
-              <div class="flex flex-wrap items-center gap-2">
-                <button id="enAddKhanVocabToSrsBtn" type="button" class="en-pill-btn active text-xs">+ افزودن کل بسته به مرور لایتنر</button>
-                <div class="en-audio-toolbar">
+          <!-- 4. Vocab & Quiz -->
+          <div class="en-khan-acc-item" data-acc-item="practice">
+            <button type="button" class="en-khan-acc-head" data-khan-tab="practice" aria-expanded="false">
+              <span>۴. واژگان و آزمون</span>
+              <svg class="en-khan-acc-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div id="enKhanTabPractice" class="en-khan-acc-body hidden space-y-5">
+              <div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <h3 id="enKhanVocabTitle" class="text-sm sm:text-base font-semibold" style="color: var(--text-primary);"></h3>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <button id="enAddKhanVocabToSrsBtn" type="button" class="en-pill-btn active text-xs">افزودن کل بسته به فلش‌کارت</button>
+                    <div class="en-audio-toolbar">
               <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
                 <span class="en-speed-label">سرعت پخش</span>
                 <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
@@ -1909,59 +1944,44 @@
                 <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
               </div>
             </div>
+                  </div>
+                </div>
+                <div id="enKhanVocabWrap" class="en-table-wrap"></div>
+              </div>
+              <div class="pt-3" style="border-top: 1px solid var(--border-color);">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <div>
+                    <h3 class="text-sm sm:text-base font-semibold" style="color: var(--text-primary);">آزمون این خان</h3>
+                    <p class="text-xs mt-1" style="color: var(--text-secondary);">با پاسخ به این ۴ سؤال کلیدی، مطمئن شو تله‌های این خان را کامل رد کرده‌ای.</p>
+                  </div>
+                  <span id="enKhanQuizScore" class="text-xs font-medium" style="color: var(--accent-teal);">۰ / ۴</span>
+                </div>
+                <div id="enKhanQuizWrap" class="space-y-3"></div>
               </div>
             </div>
-            <div id="enKhanVocabWrap" class="en-table-wrap"></div>
           </div>
-          <div class="en-card rounded-2xl p-4 sm:p-5">
-            <div class="flex items-center justify-between gap-2 mb-3">
+
+          <!-- 5. Practical Challenge -->
+          <div class="en-khan-acc-item" data-acc-item="challenge">
+            <button type="button" class="en-khan-acc-head" data-khan-tab="challenge" aria-expanded="false">
+              <span>۵. چالش عملی</span>
+              <svg class="en-khan-acc-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div id="enKhanTabChallenge" class="en-khan-acc-body hidden space-y-4">
               <div>
-                <h3 class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);">آزمون این خان</h3>
-                <p class="text-xs mt-0.5" style="color: var(--text-secondary);">با پاسخ به این ۴ سؤال کلیدی، مطمئن شو تله‌های این خان را کامل رد کرده‌ای.</p>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <div>
+                    <h3 class="text-sm sm:text-base font-semibold" style="color: var(--text-primary);">چالش گفتاری این خان</h3>
+                    <p class="text-xs mt-1" style="color: var(--text-secondary);">هر روز ۲ دقیقه درباره‌ی موضوع روز بلند حرف بزن و تیکش را بزن تا زنجیره‌ی استمرارت ثبت شود.</p>
+                  </div>
+                  <span id="enKhanChallengeBadge" class="text-xs font-medium" style="color: var(--accent-teal);"></span>
+                </div>
+                <div id="enKhanChallengeList" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
               </div>
-              <span id="enKhanQuizScore" class="en-level-pill">۰ / ۴</span>
+              <div id="enKhanExtraTools" class="space-y-4"></div>
             </div>
-            <div id="enKhanQuizWrap" class="space-y-3"></div>
           </div>
         </div>
-
-        <div id="enKhanTabChallenge" class="hidden space-y-4">
-          <div class="en-card rounded-2xl p-4 sm:p-5">
-            <div class="flex items-center justify-between gap-2 mb-3">
-              <div>
-                <h3 class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);">چالش گفتاری این خان</h3>
-                <p class="text-xs mt-0.5" style="color: var(--text-secondary);">هر روز ۲ دقیقه درباره‌ی موضوع روز بلند حرف بزن و تیکش را بزن تا زنجیره‌ی استمرارت ثبت شود.</p>
-              </div>
-              <span id="enKhanChallengeBadge" class="en-level-pill"></span>
-            </div>
-            <div id="enKhanChallengeList" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
-          </div>
-          <div id="enKhanExtraTools" class="space-y-4"></div>
-        </div>
-
-        <nav id="enKhanBottomNav" class="en-khan-vertical-nav" aria-label="بخش‌های آموزشی این خان">
-          <div class="text-xs font-medium px-2 pb-1" style="color: var(--text-muted);">بخش‌های آموزشی این خان</div>
-          <button type="button" class="en-khan-vtab-btn active" data-khan-tab="lessons">
-            <span>۱. درس‌ها</span>
-            <span class="en-khan-vtab-status">در حال نمایش</span>
-          </button>
-          <button type="button" class="en-khan-vtab-btn" data-khan-tab="audio">
-            <span>۲. صوت، داستان و سایه‌گویی</span>
-            <span class="en-khan-vtab-status">مشاهده</span>
-          </button>
-          <button type="button" class="en-khan-vtab-btn" data-khan-tab="videos">
-            <span>۳. ویدیوهای آموزشی</span>
-            <span class="en-khan-vtab-status">مشاهده</span>
-          </button>
-          <button type="button" class="en-khan-vtab-btn" data-khan-tab="practice">
-            <span>۴. واژگان و آزمون</span>
-            <span class="en-khan-vtab-status">مشاهده</span>
-          </button>
-          <button type="button" class="en-khan-vtab-btn" data-khan-tab="challenge">
-            <span>۵. چالش عملی</span>
-            <span class="en-khan-vtab-status">مشاهده</span>
-          </button>
-        </nav>
 
         <div class="flex items-center justify-between gap-3 pt-1">
           <button id="enPrevKhanBtn" type="button" class="en-pill-btn">خان قبلی</button>
@@ -4171,11 +4191,11 @@
         document.getElementById('enKhanDetailMission').textContent = khan.mission;
         document.getElementById('enKhanDetailProgress').textContent = 'تکمیل‌شده: ' + toFaNum(doneCnt) + ' از ' + toFaNum(kLessons.length);
 
-        document.querySelectorAll('[data-khan-tab]').forEach(function (btn) {
-          const isAct = btn.getAttribute('data-khan-tab') === enState.khanTab;
-          btn.classList.toggle('active', isAct);
-          const stEl = btn.querySelector('.en-khan-vtab-status');
-          if (stEl) stEl.textContent = isAct ? 'در حال نمایش' : 'مشاهده';
+        document.querySelectorAll('#enKhanAccordion [data-acc-item]').forEach(function (item) {
+          const isOpen = item.getAttribute('data-acc-item') === enState.khanTab;
+          item.classList.toggle('open', isOpen);
+          const btn = item.querySelector('[data-khan-tab]');
+          if (btn) btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
         });
         document.getElementById('enKhanTabLessons').classList.toggle('hidden', enState.khanTab !== 'lessons');
         document.getElementById('enKhanTabAudio').classList.toggle('hidden', enState.khanTab !== 'audio');
@@ -5194,9 +5214,13 @@
           const tabBtn = e.target.closest('button[data-khan-tab]');
           if (tabBtn) {
             stopEnSpeech();
-            enState.khanTab = tabBtn.getAttribute('data-khan-tab');
+            const targetTab = tabBtn.getAttribute('data-khan-tab');
+            enState.khanTab = (enState.khanTab === targetTab) ? '' : targetTab;
             renderEnKhanDetail();
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+            if (enState.khanTab) {
+              const accEl = tabBtn.closest('[data-acc-item]');
+              if (accEl) setTimeout(function () { accEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, 40);
+            }
             return;
           }
           const spdBtn = e.target.closest('button[data-en-rate]');
