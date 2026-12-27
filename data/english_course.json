@@ -5,7 +5,7 @@
     "subtitle": "دوره‌ی جامع و علمی برای فارسی‌زبان‌ها؛ از آواشناسی و گرامر پایه تا گفتار متصل، سایه‌گویی و منابع سطح‌بندی‌شده",
     "lessonCount": 47,
     "moduleCount": 8,
-    "version": "31.0",
+    "version": "32.0",
     "lessonVideoCount": 128,
     "gradedStoryCount": 100
   },
@@ -19,7 +19,7 @@
     },
     {
       "id": "m2",
-      "title": "فصل ۲ · الفبا، آواشناسی و گوش‌سازی",
+      "title": "فصل ۲ · الفبا، آواشناسی و پرورش شنیداری",
       "enTitle": "Sounds, Rhythm & Intonation",
       "level": "A0–A1",
       "desc": "۲۰ مصوت انگلیسی، همخوان‌های سخت برای فارسی‌زبان‌ها، تأکید کلمه، شوا و آهنگ جمله"
@@ -2375,7 +2375,7 @@
       "level": "A1–C1",
       "type": "resources",
       "shortDesc": "نردبان دقیق و معتبر منابع شنیداری و ویدیویی از VOA و BBC تا Friends و Sherlock",
-      "bodyHtml": "<p>یک کتاب یا درس‌نامه به‌تنهایی هیچ‌کس را به فهمیدن فیلم بدون زیرنویس نمی‌رساند؛ باید گوش تو هزاران دقیقه صدای طبیعی بشنود، اما <strong>به ترتیب سطح (اصل i+1)</strong>. اگر در ماه اول بروی سراغ سریال پیچیده‌ای مثل <em>Succession</em>، فقط ناامید می‌شوی. این نردبان، معتبرترین منابع رایگان و استاندارد جهان را پله‌به‌پله برای فارسی‌زبان‌ها مرتب کرده است.</p>\n\n<h3>پله‌ی اول: سطوح A1 تا A2 (گوش‌سازی و جملات شفاف)</h3>\n<div class=\"en-table-wrap\"><table class=\"en-table\">\n<thead><tr><th>منبع</th><th>نوع</th><th>چرا عالی است و چطور کار کنی؟</th></tr></thead>\n<tbody>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>VOA Learning English</strong></td><td>پادکست و خبر آهسته</td><td>سرعت گفتار حدود ۳۰٪ آرام‌تر از عادی است و متن کامل (Transcript) دارد. روزی یک گزارش ۳ دقیقه‌ای گوش بده و سایه‌گویی کن.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>BBC Learning English (Easy English / 6 Minute Grammar)</strong></td><td>ویدیو و صوت</td><td>درس‌های بسیار کوتاه و استاندارد بریتانیایی؛ مناسب برای عادت دادن گوش به لهجه‌ی واضح.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>Extra English (YouTube)</strong></td><td>سریال آموزشی شبیه Friends</td><td>یک سیتکام واقعی اما با سرعت و واژگان طراحی‌شده برای زبان‌آموزان A1–A2. فوق‌العاده برای شکستن ترس از سریال.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>Bluey / Peppa Pig</strong></td><td>انیمیشن کوتاه</td><td>اپیزودهای ۷ دقیقه‌ای با مکالمات کاملاً واقعی و روزمره‌ی خانواده؛ بهترین تمرین برای زمان حال، گذشته و اصطلاحات ساده.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>Oxford Bookworms (Starter &amp; Stage 1)</strong></td><td>داستان سطح‌بندی‌شده + صوت</td><td>کتاب‌های داستانی بازنویسی‌شده با ۲۵۰ تا ۴۰۰ واژه‌ی پایه. خواندن هم‌زمان با فایل صوتی (Listening-While-Reading) سرعت درک را دو برابر می‌کند.</td></tr>\n</tbody></table></div>\n\n<h3>پله‌ی دوم: سطح B1 (شکستن دیوار زیرنویس انگلیسی و گفتار متصل)</h3>\n<div class=\"en-table-wrap\"><table class=\"en-table\">\n<thead><tr><th>منبع</th><th>نوع</th><th>چرا عالی است و چطور کار کنی؟</th></tr></thead>\n<tbody>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>BBC 6 Minute English</strong></td><td>پادکست هفتگی</td><td>طلایی‌ترین پادکست دنیا برای B1؛ شش دقیقه گفتگوی دو مجری درباره‌ی موضوعات جذاب روز به همراه فایل PDF متن و واژگان کلیدی.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>Rachel's English (YouTube)</strong></td><td>آموزش آواشناسی آمریکایی</td><td>بهترین کانال رایگان برای یادگیری گفتار متصل، Flap-T، شوا و آنالیز خط‌به‌خط صحنه‌های فیلم.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>Culips Everyday English</strong></td><td>پادکست مکالمه‌ی طبیعی</td><td>گفتگوهای صمیمی کانادایی و آمریکایی با توضیح دقیق اصطلاحات واقعی و سرعت طبیعی.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>Friends / How I Met Your Mother / The Big Bang Theory</strong></td><td>سریال سیتکام</td><td>با <strong>زیرنویس انگلیسی</strong> ببین و از هر قسمت یک صحنه‌ی ۲ دقیقه‌ای را با «روش ۶مرحله‌ای درس ۲۹» سایه‌گویی و دیکته کن.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>YouGlish.com</strong></td><td>موتور جستجوی تلفظ در یوتیوب</td><td>هر عبارت یا فعل عبارتی را تایپ کن تا ده‌ها بومی‌زبان را ببینی که همان عبارت را در جمله‌ی واقعی تلفظ می‌کنند (قابل فیلتر روی US / UK).</td></tr>\n</tbody></table></div>\n\n<h3>پله‌ی سوم: سطوح B2 تا C1 (فیلم بدون زیرنویس و مکالمه‌ی روان)</h3>\n<div class=\"en-table-wrap\"><table class=\"en-table\">\n<thead><tr><th>منبع</th><th>نوع</th><th>چرا عالی است و چطور کار کنی؟</th></tr></thead>\n<tbody>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>Luke's English Podcast</strong></td><td>پادکست طولانی و کمدی</td><td>یکی از محبوب‌ترین پادکست‌های تاریخ یادگیری انگلیسی (لهجه‌ی بریتانیایی طبیعی، طنز، داستان و تحلیل فیلم).</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>All Ears English</strong></td><td>پادکست آمریکایی</td><td>تمرکز مستقیم روی مکالمات واقعی، ظرافت‌های فرهنگی و اتصال طبیعی جملات به سبک آمریکایی.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>TED-Ed &amp; Kurzgesagt (YouTube)</strong></td><td>ویدیوهای علمی ۵–۱۰ دقیقه‌ای</td><td>واژگان غنی‌تر، روایت شفاف و زیرنویس انگلیسی دقیق؛ عالی برای گسترش دامنه‌ی لغت و فکر کردن به موضوعات جدی.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>Modern Family / Brooklyn Nine-Nine / The Office</strong></td><td>سریال کمدی سریع</td><td>شوخی‌های سریع‌تر و گفتار محاوره‌ای‌تر؛ مناسب برای تمرین دیدن صحنه‌های تکراری <strong>بدون زیرنویس</strong>.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>Sherlock / The Crown / Succession</strong></td><td>سریال پیشرفته (C1)</td><td>لهجه‌های متنوع، سرعت بالا و کنایه‌های ظریف؛ آزمون نهایی گوش بدون زیرنویس.</td></tr>\n</tbody></table></div>\n\n<div class=\"en-tip-box\"><strong>قانون طلایی انتخاب منبع (آزمون ۷۰ تا ۹۰ درصد):</strong> دو دقیقه از یک پادکست یا سریال را بدون زیرنویس گوش بده. اگر کمتر از ۷۰٪ موضوع کلی را فهمیدی، یک پله پایین‌تر بیا. اگر بالای ۹۰٪ را راحت فهمیدی، وقت رفتن به پله‌ی بعدی است. یک سریال را تا آخر دنبال کن؛ عادت کردن گوش به صدای همان ۶ شخصیت نصف مسیر فهمیدن بدون زیرنویس است.</div>",
+      "bodyHtml": "<p>یک کتاب یا درس‌نامه به‌تنهایی هیچ‌کس را به فهمیدن فیلم بدون زیرنویس نمی‌رساند؛ باید گوش تو هزاران دقیقه صدای طبیعی بشنود، اما <strong>به ترتیب سطح (اصل i+1)</strong>. اگر در ماه اول بروی سراغ سریال پیچیده‌ای مثل <em>Succession</em>، فقط ناامید می‌شوی. این نردبان، معتبرترین منابع رایگان و استاندارد جهان را پله‌به‌پله برای فارسی‌زبان‌ها مرتب کرده است.</p>\n\n<h3>پله‌ی اول: سطوح A1 تا A2 (پرورش شنیداری و جملات شفاف)</h3>\n<div class=\"en-table-wrap\"><table class=\"en-table\">\n<thead><tr><th>منبع</th><th>نوع</th><th>چرا عالی است و چطور کار کنی؟</th></tr></thead>\n<tbody>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>VOA Learning English</strong></td><td>پادکست و خبر آهسته</td><td>سرعت گفتار حدود ۳۰٪ آرام‌تر از عادی است و متن کامل (Transcript) دارد. روزی یک گزارش ۳ دقیقه‌ای گوش بده و سایه‌گویی کن.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>BBC Learning English (Easy English / 6 Minute Grammar)</strong></td><td>ویدیو و صوت</td><td>درس‌های بسیار کوتاه و استاندارد بریتانیایی؛ مناسب برای عادت دادن گوش به لهجه‌ی واضح.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>Extra English (YouTube)</strong></td><td>سریال آموزشی شبیه Friends</td><td>یک سیتکام واقعی اما با سرعت و واژگان طراحی‌شده برای زبان‌آموزان A1–A2. فوق‌العاده برای شکستن ترس از سریال.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>Bluey / Peppa Pig</strong></td><td>انیمیشن کوتاه</td><td>اپیزودهای ۷ دقیقه‌ای با مکالمات کاملاً واقعی و روزمره‌ی خانواده؛ بهترین تمرین برای زمان حال، گذشته و اصطلاحات ساده.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>Oxford Bookworms (Starter &amp; Stage 1)</strong></td><td>داستان سطح‌بندی‌شده + صوت</td><td>کتاب‌های داستانی بازنویسی‌شده با ۲۵۰ تا ۴۰۰ واژه‌ی پایه. خواندن هم‌زمان با فایل صوتی (Listening-While-Reading) سرعت درک را دو برابر می‌کند.</td></tr>\n</tbody></table></div>\n\n<h3>پله‌ی دوم: سطح B1 (شکستن دیوار زیرنویس انگلیسی و گفتار متصل)</h3>\n<div class=\"en-table-wrap\"><table class=\"en-table\">\n<thead><tr><th>منبع</th><th>نوع</th><th>چرا عالی است و چطور کار کنی؟</th></tr></thead>\n<tbody>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>BBC 6 Minute English</strong></td><td>پادکست هفتگی</td><td>طلایی‌ترین پادکست دنیا برای B1؛ شش دقیقه گفتگوی دو مجری درباره‌ی موضوعات جذاب روز به همراه فایل PDF متن و واژگان کلیدی.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>Rachel's English (YouTube)</strong></td><td>آموزش آواشناسی آمریکایی</td><td>بهترین کانال رایگان برای یادگیری گفتار متصل، Flap-T، شوا و آنالیز خط‌به‌خط صحنه‌های فیلم.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>Culips Everyday English</strong></td><td>پادکست مکالمه‌ی طبیعی</td><td>گفتگوهای صمیمی کانادایی و آمریکایی با توضیح دقیق اصطلاحات واقعی و سرعت طبیعی.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>Friends / How I Met Your Mother / The Big Bang Theory</strong></td><td>سریال سیتکام</td><td>با <strong>زیرنویس انگلیسی</strong> ببین و از هر قسمت یک صحنه‌ی ۲ دقیقه‌ای را با «روش ۶مرحله‌ای درس ۲۹» سایه‌گویی و دیکته کن.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>YouGlish.com</strong></td><td>موتور جستجوی تلفظ در یوتیوب</td><td>هر عبارت یا فعل عبارتی را تایپ کن تا ده‌ها بومی‌زبان را ببینی که همان عبارت را در جمله‌ی واقعی تلفظ می‌کنند (قابل فیلتر روی US / UK).</td></tr>\n</tbody></table></div>\n\n<h3>پله‌ی سوم: سطوح B2 تا C1 (فیلم بدون زیرنویس و مکالمه‌ی روان)</h3>\n<div class=\"en-table-wrap\"><table class=\"en-table\">\n<thead><tr><th>منبع</th><th>نوع</th><th>چرا عالی است و چطور کار کنی؟</th></tr></thead>\n<tbody>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>Luke's English Podcast</strong></td><td>پادکست طولانی و کمدی</td><td>یکی از محبوب‌ترین پادکست‌های تاریخ یادگیری انگلیسی (لهجه‌ی بریتانیایی طبیعی، طنز، داستان و تحلیل فیلم).</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>All Ears English</strong></td><td>پادکست آمریکایی</td><td>تمرکز مستقیم روی مکالمات واقعی، ظرافت‌های فرهنگی و اتصال طبیعی جملات به سبک آمریکایی.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>TED-Ed &amp; Kurzgesagt (YouTube)</strong></td><td>ویدیوهای علمی ۵–۱۰ دقیقه‌ای</td><td>واژگان غنی‌تر، روایت شفاف و زیرنویس انگلیسی دقیق؛ عالی برای گسترش دامنه‌ی لغت و فکر کردن به موضوعات جدی.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>Modern Family / Brooklyn Nine-Nine / The Office</strong></td><td>سریال کمدی سریع</td><td>شوخی‌های سریع‌تر و گفتار محاوره‌ای‌تر؛ مناسب برای تمرین دیدن صحنه‌های تکراری <strong>بدون زیرنویس</strong>.</td></tr>\n<tr><td dir=\"ltr\" class=\"en-cell-ltr\"><strong>Sherlock / The Crown / Succession</strong></td><td>سریال پیشرفته (C1)</td><td>لهجه‌های متنوع، سرعت بالا و کنایه‌های ظریف؛ آزمون نهایی گوش بدون زیرنویس.</td></tr>\n</tbody></table></div>\n\n<div class=\"en-tip-box\"><strong>قانون طلایی انتخاب منبع (آزمون ۷۰ تا ۹۰ درصد):</strong> دو دقیقه از یک پادکست یا سریال را بدون زیرنویس گوش بده. اگر کمتر از ۷۰٪ موضوع کلی را فهمیدی، یک پله پایین‌تر بیا. اگر بالای ۹۰٪ را راحت فهمیدی، وقت رفتن به پله‌ی بعدی است. یک سریال را تا آخر دنبال کن؛ عادت کردن گوش به صدای همان ۶ شخصیت نصف مسیر فهمیدن بدون زیرنویس است.</div>",
       "audioUrl": "",
       "videoUrl": "",
       "videos": [
@@ -4001,13 +4001,13 @@
       "id": "khan-1",
       "num": "۱",
       "level": "A0",
-      "title": "خان اول · شکستن طلسم و گوش‌سازی",
+      "title": "خان اول · شکستن طلسم و پرورش شنیداری",
       "subtitle": "آشنایی با نقشه علمی یادگیری، پاک کردن تله‌های فارسی‌زبانان و تنظیم گوش و دهان روی صداهای واقعی آمریکایی",
       "duration": "هفته‌ی ۱ تا ۲",
       "mission": "در این خان قبل از حفظ کردن گرامرهای سنگین، یاد می‌گیری چرا سال‌ها خواندن زبان در مدرسه به حرف زدن نرسیده و دهان و گوشت را روی صداهای اصلی انگلیسی آمریکایی (به‌خصوص خوشه‌های S، صدای TH، تمایز W/V و مصوت شوا) تنظیم می‌کنی.",
       "passCriteria": [
         "تمام ۴ درس این خان را بخوانی و تیک بزنی",
-        "فایل صوتی گوش‌سازی را حداقل ۳ بار با سرعت ۰.۷۵× و ۱× بلند تکرار کنی",
+        "فایل صوتی پرورش شنیداری را حداقل ۳ بار با سرعت ۰.۷۵× و ۱× بلند تکرار کنی",
         "هر ۲ ویدیوی آواشناسی آمریکایی را ببینی و با گوینده هم‌خوانی کنی",
         "در آزمون آب‌بندی خان ۱ حداقل ۳ از ۴ پاسخ درست بگیری"
       ],
@@ -4897,124 +4897,786 @@
   ],
   "placementTest": [
     {
+      "slot": 0,
       "level": "A0",
-      "q": "۱. کدام تلفظ برای کلمه‌ی «school» در انگلیسی آمریکایی درست است؟",
+      "q": "I ___ a student, and my sister ___ a nurse.",
       "options": [
-        "es-kool (با صدای «اِ» در ابتدا)",
-        "skool (شروع مستقیم با صدای س)",
-        "shkool",
-        "sokool"
+        "am / is",
+        "is / are",
+        "are / is",
+        "am / are"
       ],
-      "answer": 1,
-      "explain": "در انگلیسی هیچ مصوت «اِ» پیش از خوشه‌های s وجود ندارد؛ مستقیم از صدای /s/ شروع می‌شود."
+      "answer": 0,
+      "explain": "با I فعل am و با فاعل مفرد (my sister) فعل is می‌آید."
     },
     {
+      "slot": 1,
       "level": "A1",
-      "q": "۲. کدام جمله برای گفتن «من معلم هستم» درست است؟",
+      "q": "My father ___ coffee every morning before work.",
       "options": [
-        "I teacher.",
-        "I am teacher.",
-        "I am a teacher.",
-        "I is a teacher."
+        "drink",
+        "drinks",
+        "drinking",
+        "is drink"
+      ],
+      "answer": 1,
+      "explain": "در حال ساده برای سوم‌شخص مفرد (he/she/it) فعل s می‌گیرد: drinks."
+    },
+    {
+      "slot": 2,
+      "level": "A1+",
+      "q": "Be quiet, please! The baby ___ right now.",
+      "options": [
+        "sleeps",
+        "is sleeping",
+        "slept",
+        "sleep"
+      ],
+      "answer": 1,
+      "explain": "قید right now نشانه‌ی کاری است که همین لحظه در جریان است (حال استمراری: is sleeping)."
+    },
+    {
+      "slot": 3,
+      "level": "A2",
+      "q": "I ___ dinner when the lights suddenly went out.",
+      "options": [
+        "cooked",
+        "was cooking",
+        "am cooking",
+        "have cooked"
+      ],
+      "answer": 1,
+      "explain": "کاری که در گذشته در حال انجام بوده (was cooking) با یک اتفاق کوتاه‌تر (went out) قطع شده است."
+    },
+    {
+      "slot": 4,
+      "level": "A2+",
+      "q": "We have lived in this neighborhood ___ 2019.",
+      "options": [
+        "for",
+        "since",
+        "from",
+        "during"
+      ],
+      "answer": 1,
+      "explain": "برای نقطه‌ی شروع زمان (2019) در حال کامل از since و برای طول مدت از for استفاده می‌کنیم."
+    },
+    {
+      "slot": 5,
+      "level": "B1",
+      "q": "If I ___ more free time, I would learn how to play the cello.",
+      "options": [
+        "have",
+        "had",
+        "will have",
+        "would have"
+      ],
+      "answer": 1,
+      "explain": "در شرطی نوع دوم (موقعیت فرضی در زمان حال)، بخش if با گذشته‌ی ساده (had) می‌آید."
+    },
+    {
+      "slot": 6,
+      "level": "B1+",
+      "q": "By the time we arrived at the gate, the plane ___ already ___.",
+      "options": [
+        "has / taken off",
+        "had / taken off",
+        "was / taking off",
+        "did / take off"
+      ],
+      "answer": 1,
+      "explain": "برای کاری که پیش از یک نقطه‌ی دیگر در گذشته انجام شده، از گذشته‌ی کامل (had taken off) استفاده می‌کنیم."
+    },
+    {
+      "slot": 7,
+      "level": "B2",
+      "q": "If she ___ about the traffic jam earlier, she wouldn't have missed her flight.",
+      "options": [
+        "knew",
+        "would know",
+        "had known",
+        "has known"
       ],
       "answer": 2,
-      "explain": "در انگلیسی برای شغل مفرد همیشه فعل to be و حرف تعریف a/an لازم است: I am a teacher."
+      "explain": "شرطی نوع سوم (حسرت درباره‌ی گذشته): If + had + P.P. ، would have + P.P."
     },
     {
-      "level": "A1",
-      "q": "۳. جمله‌ی «او هر روز قهوه می‌نوشد» کدام است؟",
+      "slot": 8,
+      "level": "B2+",
+      "q": "I wish I ___ so much money on that gadget last month—I barely use it now.",
       "options": [
-        "She drink coffee every day.",
-        "She drinks coffee every day.",
-        "She is drink coffee every day.",
-        "She drinking coffee every day."
-      ],
-      "answer": 1,
-      "explain": "در زمان حال ساده برای سوم‌شخص مفرد (he/she/it) فعل s می‌گیرد."
-    },
-    {
-      "level": "A2",
-      "q": "۴. کدام جمله برای پرسیدن «دیشب کجا رفتی؟» درست است؟",
-      "options": [
-        "Where you went last night?",
-        "Where did you went last night?",
-        "Where did you go last night?",
-        "Where were you go last night?"
+        "didn't spend",
+        "wouldn't spend",
+        "hadn't spent",
+        "haven't spent"
       ],
       "answer": 2,
-      "explain": "وقتی did می‌آید، فعل اصلی به شکل ساده (go) برمی‌گردد."
+      "explain": "برای حسرت نسبت به کاری در گذشته، بعد از I wish از گذشته‌ی کامل (hadn't spent) استفاده می‌کنیم."
     },
     {
-      "level": "A2",
-      "q": "۵. «من تا حالا سه بار رفته‌ام استانبول» به انگلیسی طبیعی:",
-      "options": [
-        "I went to Istanbul three times in my life.",
-        "I have been to Istanbul three times.",
-        "I am going to Istanbul three times.",
-        "I was in Istanbul three times now."
-      ],
-      "answer": 1,
-      "explain": "برای تجربه‌های زندگی بدون زمان دقیق، از حال کامل (have been to) استفاده می‌شود."
-    },
-    {
-      "level": "B1",
-      "q": "۶. در جمله‌ی «I ran into an old friend at the mall»، عبارت ran into یعنی چه؟",
-      "options": [
-        "با او تصادف کردم",
-        "به‌طور اتفاقی او را دیدم",
-        "از دست او فرار کردم",
-        "با او قرار گذاشتم"
-      ],
-      "answer": 1,
-      "explain": "run into someone یعنی «به‌طور اتفاقی به کسی برخوردن»."
-    },
-    {
-      "level": "B1",
-      "q": "۷. کدام جمله شرطی نوع دوم (موقعیت خیالی در حال) درست است؟",
-      "options": [
-        "If I will have more time, I learn Spanish.",
-        "If I had more time, I would learn Spanish.",
-        "If I have more time, I would learn Spanish.",
-        "If I had more time, I will learn Spanish."
-      ],
-      "answer": 1,
-      "explain": "در شرطی نوع دوم: If + گذشته ساده ... would + فعل ساده."
-    },
-    {
-      "level": "B2",
-      "q": "۸. در یک فیلم آمریکایی می‌شنوی: «You shoulda told me!» — شکل کاملش چیست؟",
-      "options": [
-        "You should tell me",
-        "You should have told me",
-        "You should to tell me",
-        "You shall have told me"
-      ],
-      "answer": 1,
-      "explain": "shoulda شکل متصل و سریع should have در گفتار طبیعی آمریکایی است."
-    },
-    {
-      "level": "B2",
-      "q": "۹. وقتی کسی در سریال می‌گوید «Don't jump the gun!»، منظورش چیست؟",
-      "options": [
-        "شلیک نکن!",
-        "عجله نکن و زود تصمیم نگیر!",
-        "ورزش را شروع کن!",
-        "صدایت را پایین بیاور!"
-      ],
-      "answer": 1,
-      "explain": "jump the gun یعنی پیش از موعد و با عجله دست به کار یا قضاوت زدن."
-    },
-    {
+      "slot": 9,
       "level": "C1",
-      "q": "۱۰. کدام جمله تفاوت ظریف «used to» و «be used to» را درست به کار برده است؟",
+      "q": "Not only ___ the deadline, but she also cut the operating budget by 15 percent.",
       "options": [
-        "I am used to wake up early now.",
-        "I used to waking up early.",
-        "I am used to waking up early now.",
-        "I use to waking up early."
+        "she met",
+        "did she meet",
+        "she did meet",
+        "had she met"
+      ],
+      "answer": 1,
+      "explain": "وقتی قید منفی/محدودکننده (Not only) در ابتدای جمله می‌آید، وارونگی (Inversion) رخ می‌دهد: did she meet."
+    }
+  ],
+  "placementBank": [
+    {
+      "slot": 0,
+      "level": "A0",
+      "q": "I ___ a student, and my sister ___ a nurse.",
+      "options": [
+        "am / is",
+        "is / are",
+        "are / is",
+        "am / are"
+      ],
+      "answer": 0,
+      "explain": "با I فعل am و با فاعل مفرد (my sister) فعل is می‌آید."
+    },
+    {
+      "slot": 0,
+      "level": "A0",
+      "q": "She has ___ umbrella and ___ red bag.",
+      "options": [
+        "a / an",
+        "an / a",
+        "the / an",
+        "an / an"
+      ],
+      "answer": 1,
+      "explain": "قبل از صدای مصوت (umbrella) حرف تعریف an و قبل از صدای صامت (red) حرف a می‌آید."
+    },
+    {
+      "slot": 0,
+      "level": "A0",
+      "q": "___ they from Canada? — No, they ___.",
+      "options": [
+        "Is / isn't",
+        "Are / aren't",
+        "Do / don't",
+        "Am / aren't"
+      ],
+      "answer": 1,
+      "explain": "سؤال با فعل to be برای جمع (they) با Are ساخته می‌شود و پاسخ منفی کوتاه aren't است."
+    },
+    {
+      "slot": 0,
+      "level": "A0",
+      "q": "This is my brother. ___ name is Ali.",
+      "options": [
+        "Her",
+        "He",
+        "His",
+        "Him"
       ],
       "answer": 2,
-      "explain": "be used to + verb-ing یعنی «به کاری عادت دارم»؛ در حالی که used to + verb یعنی «قبلاً انجام می‌دادم و الان نه»."
+      "explain": "برای مالکیت مذکر از صفت ملکی His استفاده می‌کنیم."
+    },
+    {
+      "slot": 0,
+      "level": "A0",
+      "q": "There ___ three apples on the kitchen table.",
+      "options": [
+        "is",
+        "am",
+        "be",
+        "are"
+      ],
+      "answer": 3,
+      "explain": "چون three apples جمع است، از There are استفاده می‌کنیم."
+    },
+    {
+      "slot": 1,
+      "level": "A1",
+      "q": "My father ___ coffee every morning before work.",
+      "options": [
+        "drink",
+        "drinks",
+        "drinking",
+        "is drink"
+      ],
+      "answer": 1,
+      "explain": "در حال ساده برای سوم‌شخص مفرد (he/she/it) فعل s می‌گیرد: drinks."
+    },
+    {
+      "slot": 1,
+      "level": "A1",
+      "q": "___ your friend live near the subway station?",
+      "options": [
+        "Do",
+        "Is",
+        "Does",
+        "Are"
+      ],
+      "answer": 2,
+      "explain": "برای سؤال کردن فعل اصلی (live) در حال ساده برای سوم‌شخص مفرد از Does استفاده می‌کنیم."
+    },
+    {
+      "slot": 1,
+      "level": "A1",
+      "q": "We usually have dinner ___ seven o'clock ___ Friday evenings.",
+      "options": [
+        "at / on",
+        "in / at",
+        "on / in",
+        "at / in"
+      ],
+      "answer": 0,
+      "explain": "برای ساعت دقیق at و برای روزهای هفته (Friday evenings) از on استفاده می‌کنیم."
+    },
+    {
+      "slot": 1,
+      "level": "A1",
+      "q": "She ___ like spicy food, so she ordered pasta.",
+      "options": [
+        "don't",
+        "isn't",
+        "doesn't",
+        "not"
+      ],
+      "answer": 2,
+      "explain": "منفی حال ساده برای سوم‌شخص مفرد با doesn't + فعل ساده ساخته می‌شود."
+    },
+    {
+      "slot": 1,
+      "level": "A1",
+      "q": "How ___ sugar do you take in your tea?",
+      "options": [
+        "many",
+        "much",
+        "few",
+        "a lot"
+      ],
+      "answer": 1,
+      "explain": "sugar اسم غیرقابل‌شمارش است؛ بنابراین با How much پرسیده می‌شود."
+    },
+    {
+      "slot": 2,
+      "level": "A1+",
+      "q": "Be quiet, please! The baby ___ right now.",
+      "options": [
+        "sleeps",
+        "is sleeping",
+        "slept",
+        "sleep"
+      ],
+      "answer": 1,
+      "explain": "قید right now نشانه‌ی کاری است که همین لحظه در جریان است (حال استمراری: is sleeping)."
+    },
+    {
+      "slot": 2,
+      "level": "A1+",
+      "q": "Where ___ you go on vacation last summer?",
+      "options": [
+        "do",
+        "were",
+        "did",
+        "have"
+      ],
+      "answer": 2,
+      "explain": "برای پرسش درباره‌ی فعل اصلی در گذشته‌ی ساده (last summer) از did استفاده می‌کنیم."
+    },
+    {
+      "slot": 2,
+      "level": "A1+",
+      "q": "Yesterday I ___ my keys at the office and had to walk back.",
+      "options": [
+        "leave",
+        "leaved",
+        "left",
+        "leaving"
+      ],
+      "answer": 2,
+      "explain": "گذشته‌ی فعل بی‌قاعده‌ی leave برابر با left است."
+    },
+    {
+      "slot": 2,
+      "level": "A1+",
+      "q": "This suitcase is much ___ than the one I used last year.",
+      "options": [
+        "heavy",
+        "heavier",
+        "more heavy",
+        "heaviest"
+      ],
+      "answer": 1,
+      "explain": "صفت تفضیلی heavy به صورت heavier ساخته می‌شود."
+    },
+    {
+      "slot": 2,
+      "level": "A1+",
+      "q": "We didn't ___ the movie because the theater was sold out.",
+      "options": [
+        "saw",
+        "seen",
+        "seeing",
+        "see"
+      ],
+      "answer": 3,
+      "explain": "بعد از didn't همیشه شکل ساده‌ی فعل (see) می‌آید."
+    },
+    {
+      "slot": 3,
+      "level": "A2",
+      "q": "I ___ dinner when the lights suddenly went out.",
+      "options": [
+        "cooked",
+        "was cooking",
+        "am cooking",
+        "have cooked"
+      ],
+      "answer": 1,
+      "explain": "کاری که در گذشته در حال انجام بوده (was cooking) با یک اتفاق کوتاه‌تر (went out) قطع شده است."
+    },
+    {
+      "slot": 3,
+      "level": "A2",
+      "q": "Look at those dark clouds! It ___ rain any minute now.",
+      "options": [
+        "is going to",
+        "will be",
+        "going to",
+        "rains"
+      ],
+      "answer": 0,
+      "explain": "برای پیش‌بینی بر اساس شواهد عینی لحظه‌ای (ابرهای تیره) از be going to استفاده می‌کنیم."
+    },
+    {
+      "slot": 3,
+      "level": "A2",
+      "q": "You ___ wear a seatbelt in the car; it's the law.",
+      "options": [
+        "might",
+        "could",
+        "must",
+        "would"
+      ],
+      "answer": 2,
+      "explain": "برای الزام قانونی از must استفاده می‌شود."
+    },
+    {
+      "slot": 3,
+      "level": "A2",
+      "q": "She speaks English very ___, even though she only started two years ago.",
+      "options": [
+        "good",
+        "well",
+        "better",
+        "best"
+      ],
+      "answer": 1,
+      "explain": "برای توصیف فعل (speaks) به قید نیاز داریم که شکل قیدی good برابر با well است."
+    },
+    {
+      "slot": 3,
+      "level": "A2",
+      "q": "I'm sorry I'm late—there was ___ traffic on the bridge.",
+      "options": [
+        "too many",
+        "so few",
+        "too much",
+        "very many"
+      ],
+      "answer": 2,
+      "explain": "traffic غیرقابل‌شمارش است و با too much می‌آید."
+    },
+    {
+      "slot": 4,
+      "level": "A2+",
+      "q": "We have lived in this neighborhood ___ 2019.",
+      "options": [
+        "for",
+        "since",
+        "from",
+        "during"
+      ],
+      "answer": 1,
+      "explain": "برای نقطه‌ی شروع زمان (2019) در حال کامل از since و برای طول مدت از for استفاده می‌کنیم."
+    },
+    {
+      "slot": 4,
+      "level": "A2+",
+      "q": "___ you ever ___ to Japan? — Yes, I went there in 2022.",
+      "options": [
+        "Did / been",
+        "Have / been",
+        "Have / went",
+        "Are / going"
+      ],
+      "answer": 1,
+      "explain": "برای پرسیدن از تجربه‌ی زندگی بدون زمان مشخص از حال کامل (Have you ever been) استفاده می‌کنیم."
+    },
+    {
+      "slot": 4,
+      "level": "A2+",
+      "q": "I haven't finished reading the report ___.",
+      "options": [
+        "already",
+        "just",
+        "yet",
+        "ever"
+      ],
+      "answer": 2,
+      "explain": "در جمله‌های منفی و سؤالی حال کامل، قید yet در انتهای جمله می‌آید."
+    },
+    {
+      "slot": 4,
+      "level": "A2+",
+      "q": "She ___ her phone twice this week, so she bought a protective case.",
+      "options": [
+        "drops",
+        "has dropped",
+        "was dropping",
+        "had drop"
+      ],
+      "answer": 1,
+      "explain": "چون بازه‌ی زمانی (this week) هنوز تمام نشده، از حال کامل (has dropped) استفاده می‌کنیم."
+    },
+    {
+      "slot": 4,
+      "level": "A2+",
+      "q": "When I was a child, I ___ spend every summer at my grandparents' farm.",
+      "options": [
+        "used to",
+        "use to",
+        "was used to",
+        "am used to"
+      ],
+      "answer": 0,
+      "explain": "برای عادت‌های گذشته که دیگر ادامه ندارند از used to + فعل ساده استفاده می‌کنیم."
+    },
+    {
+      "slot": 5,
+      "level": "B1",
+      "q": "If I ___ more free time, I would learn how to play the cello.",
+      "options": [
+        "have",
+        "had",
+        "will have",
+        "would have"
+      ],
+      "answer": 1,
+      "explain": "در شرطی نوع دوم (موقعیت فرضی در زمان حال)، بخش if با گذشته‌ی ساده (had) می‌آید."
+    },
+    {
+      "slot": 5,
+      "level": "B1",
+      "q": "Would you mind ___ the window? It's getting a bit chilly in here.",
+      "options": [
+        "to close",
+        "close",
+        "closing",
+        "closed"
+      ],
+      "answer": 2,
+      "explain": "بعد از عبارت Would you mind همیشه فعل به صورت gerund (با ing-) می‌آید."
+    },
+    {
+      "slot": 5,
+      "level": "B1",
+      "q": "The architect ___ designed this museum won an international award.",
+      "options": [
+        "which",
+        "whom",
+        "whose",
+        "who"
+      ],
+      "answer": 3,
+      "explain": "برای فاعل انسان در جمله‌ی موصولی از who استفاده می‌کنیم."
+    },
+    {
+      "slot": 5,
+      "level": "B1",
+      "q": "He stopped ___ coffee after 4 p.m. because it was ruining his sleep.",
+      "options": [
+        "to drink",
+        "drinking",
+        "drink",
+        "drank"
+      ],
+      "answer": 1,
+      "explain": "stop + V-ing یعنی «دست کشیدن از انجام کاری» (دیگر قهوه نخوردن)."
+    },
+    {
+      "slot": 5,
+      "level": "B1",
+      "q": "Unless you ___ now, you'll miss the last express train.",
+      "options": [
+        "leave",
+        "don't leave",
+        "will leave",
+        "left"
+      ],
+      "answer": 0,
+      "explain": "Unless یعنی «مگر اینکه» و خودش بار منفی دارد؛ در شرطی نوع اول با حال ساده می‌آید."
+    },
+    {
+      "slot": 6,
+      "level": "B1+",
+      "q": "By the time we arrived at the gate, the plane ___ already ___.",
+      "options": [
+        "has / taken off",
+        "had / taken off",
+        "was / taking off",
+        "did / take off"
+      ],
+      "answer": 1,
+      "explain": "برای کاری که پیش از یک نقطه‌ی دیگر در گذشته انجام شده، از گذشته‌ی کامل (had taken off) استفاده می‌کنیم."
+    },
+    {
+      "slot": 6,
+      "level": "B1+",
+      "q": "The historic bridge ___ in 1898 and has been restored twice since then.",
+      "options": [
+        "built",
+        "was built",
+        "has built",
+        "is building"
+      ],
+      "answer": 1,
+      "explain": "فاعل (پل) مفعول فعل است و زمان در گذشته‌ی مشخص (1898) است؛ پس مجهول گذشته‌ی ساده: was built."
+    },
+    {
+      "slot": 6,
+      "level": "B1+",
+      "q": "We had to ___ the outdoor concert until next Saturday due to the storm.",
+      "options": [
+        "put off",
+        "put up with",
+        "turn down",
+        "give in"
+      ],
+      "answer": 0,
+      "explain": "فعل عبارتی put off به معنای «به تعویق انداختن» است."
+    },
+    {
+      "slot": 6,
+      "level": "B1+",
+      "q": "She told me that she ___ the proposal the following morning.",
+      "options": [
+        "will review",
+        "would review",
+        "reviews",
+        "has reviewed"
+      ],
+      "answer": 1,
+      "explain": "در نقل‌قول غیرمستقیم با فعل گذشته‌ی told، فعل will به would تبدیل می‌شود."
+    },
+    {
+      "slot": 6,
+      "level": "B1+",
+      "q": "I'm still getting ___ to waking up at 5:30 a.m. for my new shift.",
+      "options": [
+        "use",
+        "used",
+        "using",
+        "accustom"
+      ],
+      "answer": 1,
+      "explain": "ساختار get used to + V-ing به معنای «در حال عادت کردن به چیزی بودن» است."
+    },
+    {
+      "slot": 7,
+      "level": "B2",
+      "q": "If she ___ about the traffic jam earlier, she wouldn't have missed her flight.",
+      "options": [
+        "knew",
+        "would know",
+        "had known",
+        "has known"
+      ],
+      "answer": 2,
+      "explain": "شرطی نوع سوم (حسرت درباره‌ی گذشته): If + had + P.P. ، would have + P.P."
+    },
+    {
+      "slot": 7,
+      "level": "B2",
+      "q": "His car isn't in the driveway and all the lights are off—he ___ already left.",
+      "options": [
+        "must have",
+        "should have",
+        "can't have",
+        "might not"
+      ],
+      "answer": 0,
+      "explain": "برای استنتاج بسیار مطمئن درباره‌ی گذشته از must have + P.P. استفاده می‌کنیم."
+    },
+    {
+      "slot": 7,
+      "level": "B2",
+      "q": "In fast American English, 'I should have told you' usually sounds like:",
+      "options": [
+        "I shoulda toldja",
+        "I shall tell you",
+        "I should to told you",
+        "I'd tell you"
+      ],
+      "answer": 0,
+      "explain": "در گفتار طبیعی آمریکایی should have به shoulda و told you به toldja کاهش می‌یابد."
+    },
+    {
+      "slot": 7,
+      "level": "B2",
+      "q": "Despite ___ exhausted after the flight, he insisted on attending the briefing.",
+      "options": [
+        "he was",
+        "of being",
+        "being",
+        "to be"
+      ],
+      "answer": 2,
+      "explain": "بعد از حرف اضافه‌ی Despite مستقیماً اسم یا V-ing (being) می‌آید، نه جمله‌ی کامل و نه of."
+    },
+    {
+      "slot": 7,
+      "level": "B2",
+      "q": "When a manager says 'Let's touch base on Friday,' they mean:",
+      "options": [
+        "Let's cancel the project",
+        "Let's briefly reconnect and check in",
+        "Let's sign the final contract",
+        "Let's visit the factory"
+      ],
+      "answer": 1,
+      "explain": "اصطلاح کاربردی touch base یعنی «دوباره کوتاه با هم در تماس باشیم و آخرین وضعیت را چک کنیم»."
+    },
+    {
+      "slot": 8,
+      "level": "B2+",
+      "q": "I wish I ___ so much money on that gadget last month—I barely use it now.",
+      "options": [
+        "didn't spend",
+        "wouldn't spend",
+        "hadn't spent",
+        "haven't spent"
+      ],
+      "answer": 2,
+      "explain": "برای حسرت نسبت به کاری در گذشته، بعد از I wish از گذشته‌ی کامل (hadn't spent) استفاده می‌کنیم."
+    },
+    {
+      "slot": 8,
+      "level": "B2+",
+      "q": "It is essential that every applicant ___ the form before Friday.",
+      "options": [
+        "submits",
+        "submit",
+        "submitted",
+        "will submit"
+      ],
+      "answer": 1,
+      "explain": "در ساختار التزامی رسمی انگلیسی آمریکایی (It is essential that...) فعل به صورت ساده‌ی بدون s (submit) می‌آید."
+    },
+    {
+      "slot": 8,
+      "level": "B2+",
+      "q": "If I had accepted that offer in Berlin five years ago, I ___ fluent in German today.",
+      "options": [
+        "would have been",
+        "will be",
+        "would be",
+        "am"
+      ],
+      "answer": 2,
+      "explain": "شرطی ترکیبی (Mixed Conditional): علت در گذشته (had accepted) و نتیجه‌ی آن در زمان حال (would be today)."
+    },
+    {
+      "slot": 8,
+      "level": "B2+",
+      "q": "I'd rather you ___ anyone about the merger until the official announcement.",
+      "options": [
+        "don't tell",
+        "didn't tell",
+        "not tell",
+        "won't tell"
+      ],
+      "answer": 1,
+      "explain": "وقتی بعد از would rather فاعل متفاوتی (you) بیاید، برای زمان حال/آینده از گذشته‌ی ساده (didn't tell) استفاده می‌شود."
+    },
+    {
+      "slot": 8,
+      "level": "B2+",
+      "q": "The study was flawed; ___, its conclusions were widely cited in the media.",
+      "options": [
+        "nonetheless",
+        "whereas",
+        "consequently",
+        "provided that"
+      ],
+      "answer": 0,
+      "explain": "nonetheless (با این حال / با وجود این) تضاد بین دو جمله‌ی مستقل را به شکل رسمی نشان می‌دهد."
+    },
+    {
+      "slot": 9,
+      "level": "C1",
+      "q": "Not only ___ the deadline, but she also cut the operating budget by 15 percent.",
+      "options": [
+        "she met",
+        "did she meet",
+        "she did meet",
+        "had she met"
+      ],
+      "answer": 1,
+      "explain": "وقتی قید منفی/محدودکننده (Not only) در ابتدای جمله می‌آید، وارونگی (Inversion) رخ می‌دهد: did she meet."
+    },
+    {
+      "slot": 9,
+      "level": "C1",
+      "q": "Seldom ___ such a nuanced analysis of macroeconomic policy in a general magazine.",
+      "options": [
+        "one encounters",
+        "does one encounter",
+        "is one encountering",
+        "one has encountered"
+      ],
+      "answer": 1,
+      "explain": "آغاز جمله با قید بسامد منفی Seldom موجب وارونگی فعل و فاعل می‌شود: does one encounter."
+    },
+    {
+      "slot": 9,
+      "level": "C1",
+      "q": "Had the committee ___ the warning signs earlier, the crisis might have been averted.",
+      "options": [
+        "heeded",
+        "heed",
+        "been heeding",
+        "to heed"
+      ],
+      "answer": 0,
+      "explain": "در شرطی نوع سوم رسمی بدون If، ساختار Had + subject + P.P. (heeded) به کار می‌رود."
+    },
+    {
+      "slot": 9,
+      "level": "C1",
+      "q": "Her argument sounded persuasive on the surface, yet it rested on a ___ assumption.",
+      "options": [
+        "tenuous",
+        "lucrative",
+        "ubiquitous",
+        "benevolent"
+      ],
+      "answer": 0,
+      "explain": "صفت tenuous به معنای «سست، ضعیف و کم‌بنیان» (برای استدلال یا فرض) است."
+    },
+    {
+      "slot": 9,
+      "level": "C1",
+      "q": "What makes his essays memorable ___ his ability to distill complex theories into vivid stories.",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "being"
+      ],
+      "answer": 1,
+      "explain": "در جمله‌ی شکافته (Wh-cleft)، کل عبارت What makes his essays memorable فاعل مفرد محسوب می‌شود و فعل is می‌گیرد."
     }
   ]
 }
