@@ -878,6 +878,82 @@
       color: var(--text-secondary);
       border: 1px solid var(--border-color);
     }
+    /* v31: Collapsible Text Expanders, Teacher Badges & 100 Graded Stories */
+    .en-text-expander {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 0.95rem;
+      overflow: hidden;
+      transition: border-color 0.16s ease;
+    }
+    .en-text-expander[open] {
+      border-color: var(--accent-teal);
+      background: var(--bg-surface);
+    }
+    .en-text-expander > summary {
+      list-style: none;
+      cursor: pointer;
+      user-select: none;
+      padding: 0.78rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--accent-teal);
+    }
+    .en-text-expander > summary::-webkit-details-marker { display: none; }
+    .en-text-expander > summary .en-exp-chevron {
+      transition: transform 0.2s ease;
+      flex-shrink: 0;
+      width: 1rem;
+      height: 1rem;
+    }
+    .en-text-expander[open] > summary .en-exp-chevron {
+      transform: rotate(180deg);
+    }
+    .en-text-expander-body {
+      padding: 0.9rem 1rem 1rem;
+      border-top: 1px solid var(--border-color);
+    }
+    .en-teacher-ir {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 0.16rem 0.52rem;
+      border-radius: 999px;
+      background: rgba(21, 128, 61, 0.12);
+      color: #15803d;
+      border: 1px solid rgba(21, 128, 61, 0.28);
+    }
+    [data-theme="dark"] .en-teacher-ir {
+      background: rgba(34, 197, 94, 0.16);
+      color: #4ade80;
+      border-color: rgba(34, 197, 94, 0.3);
+    }
+    .en-teacher-native {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 0.16rem 0.52rem;
+      border-radius: 999px;
+      background: var(--bg-accent-soft);
+      color: var(--accent-teal);
+      border: 1px solid var(--accent-badge-border);
+    }
+    .en-story-item {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 1.05rem;
+      padding: 1rem 1.05rem;
+      box-shadow: var(--shadow-card);
+    }
+    .en-story-item.featured {
+      border-inline-start: 4px solid var(--accent-teal);
+    }
     /* Studio Audio & Story & Video Cards */
     .en-studio-player {
       background: var(--bg-subtle);
@@ -1496,6 +1572,7 @@
             <span id="enStreakBadge" class="en-streak-chip">۰ روز پیاپی</span>
           </div>
           <div class="flex flex-wrap items-center gap-1.5">
+            <button id="enOpenStoriesBtn" type="button" class="en-pill-btn">داستانک‌ها (۱۰۰)</button>
             <button id="enOpenSrsBtn" type="button" class="en-pill-btn">مرور امروز (<span id="enSrsDueCount">۰</span>)</button>
             <button id="enOpenPlacementBtn" type="button" class="en-pill-btn">تعیین سطح</button>
             <button id="enOpenRefBtn" type="button" class="en-pill-btn">بانک مرجع</button>
@@ -1666,8 +1743,16 @@
           </div>
           <h2 id="enReaderTitle" class="text-xl sm:text-2xl font-extrabold mb-1" style="color: var(--text-primary);"></h2>
           <p id="enReaderEnTitle" dir="ltr" class="text-xs font-semibold mb-4 text-left" style="color: var(--text-secondary); font-family: 'Plus Jakarta Sans', sans-serif;"></p>
-          <div id="enReaderMediaSlot" class="hidden mb-5"></div>
-          <div id="enReaderBody" class="en-prose"></div>
+          <div id="enReaderMediaSlot" class="hidden mb-5 space-y-4"></div>
+          <details id="enLessonTextExpander" class="en-text-expander">
+            <summary>
+              <span>نمایش متن کامل و آموزش نوشتاری درس</span>
+              <svg class="en-exp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="en-text-expander-body">
+              <div id="enReaderBody" class="en-prose"></div>
+            </div>
+          </details>
           <div class="flex items-center justify-between gap-3 pt-5 mt-6" style="border-top: 1px solid var(--border-strong);">
             <button id="enPrevLessonBtn" type="button" class="en-pill-btn">درس قبلی</button>
             <button id="enNextLessonBtn" type="button" class="en-pill-btn">درس بعدی</button>
@@ -1755,6 +1840,40 @@
           <div id="enRefTableWrap" class="en-table-wrap"></div>
         </div>
       </div>
+
+      <!-- VIEW 8: 100 GRADED SHORT STORIES LIBRARY -->
+      <div id="enStoriesView" class="hidden space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <button id="enStoriesBackBtn" type="button" class="en-pill-btn">→ بازگشت به نقشه‌ی هفت خان</button>
+          <div class="en-audio-toolbar">
+              <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
+                <span class="en-speed-label">سرعت:</span>
+                <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
+                <button type="button" class="en-speed-opt" data-en-rate="0.75">۰.۷۵×</button>
+                <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
+              </div>
+              <select class="en-voice-select" aria-label="انتخاب گوینده‌ی تلفظ کلمات" title="انتخاب گوینده‌ی تلفظ کلمات"></select>
+            </div>
+        </div>
+        <div class="en-card rounded-2xl p-4 sm:p-5 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text-primary);">کتابخانه‌ی ۱۰۰ داستان کوتاه سطح‌بندی‌شده (A0 تا C1)</h2>
+              <p class="text-xs mt-0.5 leading-6" style="color: var(--text-secondary);">ابتدا <strong>بدون باز کردن متن</strong> فقط گوش بده؛ هر زمان نیاز داشتی متن انگلیسی، ترجمه فارسی، واژگان و پرسش‌های درک مطلب را باز کن.</p>
+            </div>
+            <span id="enStoriesCountBadge" class="en-level-pill">۱۰۰ داستان</span>
+          </div>
+          <div id="enStoriesFilterBar" class="en-subtab-bar"></div>
+          <div class="flex flex-wrap items-center gap-2">
+            <input id="enStoriesSearchInput" type="search" placeholder="جستجو در عنوان، موضوع یا متن داستان‌ها…" class="flex-1 min-w-[200px] px-3.5 py-2 rounded-xl text-xs sm:text-sm focus:outline-none" style="background: var(--bg-subtle); border: 1px solid var(--border-strong); color: var(--text-primary);">
+            <button id="enStoriesAudioOnlyBtn" type="button" class="en-pill-btn text-xs">فقط صوت استودیویی (۷)</button>
+          </div>
+        </div>
+        <div id="enStoriesList" class="space-y-3"></div>
+        <div id="enStoriesMoreWrap" class="text-center hidden">
+          <button id="enStoriesShowAllBtn" type="button" class="en-pill-btn active px-5 py-2.5 text-xs">نمایش همه‌ی داستان‌های این فهرست</button>
+        </div>
+      </div>
     </section>
 
   </main>
@@ -1794,7 +1913,9 @@
       let INITIAL_BOOKS = [];
       let INITIAL_ENTRIES = [];
       let INLINE_ENGLISH_COURSE = null;
+      let INLINE_ENGLISH_STORIES = null;
       let englishLoading = false;
+      let englishStoriesLoading = false;
       let dataLoadError = '';
 
       async function fetchJsonData(url) {
@@ -1818,6 +1939,9 @@
           });
           if (!INLINE_ENGLISH_COURSE && !englishLoading) {
             fetchJsonData('data/english_course.json').then(function (d) { if (d) INLINE_ENGLISH_COURSE = d; }).catch(function () {});
+          }
+          if (!INLINE_ENGLISH_STORIES && !englishStoriesLoading) {
+            fetchJsonData('data/english_stories.json').then(function (d) { if (d) INLINE_ENGLISH_STORIES = d; }).catch(function () {});
           }
           INITIAL_BOOKS.forEach(function (b) {
             if (b.dataFile && typeof bookDataCache !== 'undefined' && !bookDataCache[b.id]) {
@@ -3404,6 +3528,10 @@
         refSearch: '',
         quizAnswered: {},
         storyAnswered: {},
+        storiesFilterKhan: 'all',
+        storiesSearch: '',
+        storiesAudioOnly: false,
+        storiesShowAll: false,
         placementAnswered: {},
         placementResult: null,
         doneLessons: [],
@@ -3621,7 +3749,7 @@
         populateEnVoiceSelects();
         syncEnSpeedControls();
 
-        const modes = ['map', 'khan', 'lesson', 'srs', 'placement', 'search', 'ref'];
+        const modes = ['map', 'khan', 'lesson', 'srs', 'placement', 'search', 'ref', 'stories'];
         const ids = {
           map: 'enKhansMapView',
           khan: 'enKhanDetailView',
@@ -3629,7 +3757,8 @@
           srs: 'enSrsView',
           placement: 'enPlacementView',
           search: 'enSearchView',
-          ref: 'enFullRefView'
+          ref: 'enFullRefView',
+          stories: 'enStoriesView'
         };
         modes.forEach(function (m) {
           const el = document.getElementById(ids[m]);
@@ -3643,6 +3772,7 @@
         else if (enState.mode === 'placement') renderEnPlacementView();
         else if (enState.mode === 'search') renderEnSearchResults();
         else if (enState.mode === 'ref') renderEnFullReference();
+        else if (enState.mode === 'stories') renderEnStoriesView();
       }
 
       function renderEnKhansMap() {
@@ -3712,8 +3842,8 @@
                 '<p class="text-xs mt-1.5 leading-6" style="color: var(--text-secondary);">' + escapeHtml(k.subtitle) + '</p>' +
                 '<div class="flex flex-wrap items-center gap-1.5 mt-2.5">' +
                   '<span class="en-meta-chip">' + toFaNum(total) + ' درس</span>' +
-                  '<span class="en-meta-chip">صوت + داستان کوتاه</span>' +
-                  '<span class="en-meta-chip">' + toFaNum((k.videos || []).length) + ' ویدیو یوتیوب</span>' +
+                  '<span class="en-meta-chip">' + toFaNum(k.lessonIds.reduce(function (acc, id) { const l = lessons.find(function (x) { return x.id === id; }); return acc + ((l && l.videos) ? l.videos.length : 0); }, 0)) + ' ویدیو درسی</span>' +
+                  '<span class="en-meta-chip">داستانک سطح‌بندی‌شده</span>' +
                   '<span class="en-meta-chip">آزمون و چالش</span>' +
                   '<span class="en-meta-chip">' + escapeHtml(k.duration) + '</span>' +
                 '</div>' +
@@ -3781,6 +3911,7 @@
                     '<span class="text-xs font-extrabold" style="color: var(--accent-teal);">' + escapeHtml(l.code) + '</span>' +
                     '<span class="text-sm font-bold" style="color: var(--text-primary);">' + escapeHtml(l.title) + '</span>' +
                     (l.audioUrl ? '<span class="en-meta-chip">صوت دوگوینده</span>' : '') +
+                    ((l.videos && l.videos.length) ? '<span class="en-meta-chip">' + toFaNum(l.videos.length) + ' ویدیو</span>' : '') +
                   '</div>' +
                   '<p class="text-xs truncate mt-0.5" style="color: var(--text-secondary);">' + escapeHtml(l.shortDesc) + '</p>' +
                 '</div>' +
@@ -3861,12 +3992,21 @@
             '</div>' +
             '<p class="text-xs leading-6 mb-3" style="color: var(--text-secondary);">بار اول <strong>بدون دیدن متن</strong> فقط به داستان گوش بده و به ۳ سؤال زیر جواب بده؛ بعد متن انگلیسی و ترجمه را باز کن و دوباره بشنو.</p>' +
             '<audio controls preload="metadata" class="w-full rounded-xl mb-3" src="' + escapeHtml(st.audioUrl) + '"></audio>' +
-            '<details class="mb-4 rounded-xl p-3" style="background: var(--bg-surface); border: 1px solid var(--border-color);">' +
-              '<summary class="text-xs font-extrabold cursor-pointer select-none" style="color: var(--accent-teal);">نمایش متن انگلیسی و ترجمه‌ی روان فارسی داستان</summary>' +
-              '<p dir="ltr" class="text-left text-sm leading-7 mt-2.5" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(st.enText) + '</p>' +
-              '<p class="text-xs leading-7 mt-3 pt-3" style="color: var(--text-secondary); border-top: 1px solid var(--border-color);">' + escapeHtml(st.faText) + '</p>' +
-            '</details>' +
+            '<div class="space-y-2 mb-4">' +
+              '<details class="en-text-expander">' +
+                '<summary><span>نمایش متن انگلیسی داستان</span><svg class="en-exp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"></polyline></svg></summary>' +
+                '<div class="en-text-expander-body"><p dir="ltr" class="text-left text-sm leading-7" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(st.enText) + '</p></div>' +
+              '</details>' +
+              '<details class="en-text-expander">' +
+                '<summary><span>نمایش ترجمه‌ی روان فارسی</span><svg class="en-exp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"></polyline></svg></summary>' +
+                '<div class="en-text-expander-body"><p class="text-xs sm:text-sm leading-7" style="color: var(--text-secondary);">' + escapeHtml(st.faText) + '</p></div>' +
+              '</details>' +
+            '</div>' +
             '<div class="space-y-2.5">' + qsHtml + '</div>' +
+            '<div class="mt-4 pt-3 flex flex-wrap items-center justify-between gap-2" style="border-top: 1px solid var(--border-color);">' +
+              '<span class="text-xs font-semibold" style="color: var(--text-secondary);">تمرین شنیداری و خواندنی بیشتر برای همین سطح:</span>' +
+              '<button type="button" class="en-pill-btn active text-xs" data-open-stories-khan="' + escapeHtml(khan.id) + '">مشاهده‌ی همه‌ی داستانک‌های این خان ←</button>' +
+            '</div>' +
           '</div>';
         }
 
@@ -4063,12 +4203,44 @@
             '<audio controls preload="metadata" class="w-full rounded-xl" src="' + escapeHtml(lesson.audioUrl) + '"></audio>' +
           '</div>';
         }
+        if (lesson.videos && lesson.videos.length) {
+          const vidsHtml = lesson.videos.map(function (v) {
+            const thumb = 'https://i.ytimg.com/vi/' + encodeURIComponent(v.videoId) + '/hqdefault.jpg';
+            const ytUrl = 'https://www.youtube.com/watch?v=' + encodeURIComponent(v.videoId);
+            const isIr = v.lang === 'fa' || (v.teacherType || '').includes('ایرانی');
+            const badgeCls = isIr ? 'en-teacher-ir' : 'en-teacher-native';
+            return '<div class="en-video-card">' +
+              '<div class="en-yt-thumb-wrap" data-yt-embed="' + escapeHtml(v.videoId) + '">' +
+                '<img src="' + thumb + '" alt="' + escapeHtml(v.title) + '" loading="lazy">' +
+                '<div class="en-yt-play-btn"><div class="en-yt-play-circle"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg></div></div>' +
+              '</div>' +
+              '<div class="p-3 space-y-1.5">' +
+                '<div class="flex flex-wrap items-center justify-between gap-1.5">' +
+                  '<span class="' + badgeCls + '">' + escapeHtml(v.teacherType || (isIr ? 'مدرس ایرانی' : 'مدرس آمریکایی')) + '</span>' +
+                  '<span class="en-meta-chip">' + escapeHtml(v.channel || 'YouTube') + '</span>' +
+                '</div>' +
+                '<h4 dir="' + (isIr ? 'rtl' : 'ltr') + '" class="' + (isIr ? 'text-right' : 'text-left') + ' text-xs sm:text-sm font-bold leading-snug" style="color: var(--text-primary); font-family: ' + (isIr ? "\'IRANSansX\', sans-serif" : "\'Plus Jakarta Sans\', \'IRANSansX\', sans-serif") + ';">' + escapeHtml(v.title) + '</h4>' +
+                (v.noteFa ? '<p class="text-[11px] leading-5" style="color: var(--text-secondary);">' + escapeHtml(v.noteFa) + '</p>' : '') +
+                '<div class="pt-0.5"><a href="' + ytUrl + '" target="_blank" rel="noopener noreferrer" class="en-pill-btn inline-flex items-center gap-1 text-[11px] py-1 px-2.5">مشاهده در یوتیوب ↗</a></div>' +
+              '</div>' +
+            '</div>';
+          }).join('');
+          mediaHtml += '<div class="space-y-2.5">' +
+            '<div class="flex flex-wrap items-center justify-between gap-2">' +
+              '<h3 class="text-xs sm:text-sm font-extrabold" style="color: var(--text-primary);">ویدیوهای آموزشی این درس (' + toFaNum(lesson.videos.length) + ' مدرس)</h3>' +
+              '<span class="text-[11px]" style="color: var(--text-secondary);">ابتدا ویدیو را ببین؛ هر زمان خواستی متن درس را پایین باز کن</span>' +
+            '</div>' +
+            '<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">' + vidsHtml + '</div>' +
+          '</div>';
+        }
         if (lesson.videoUrl) {
           mediaHtml += '<video controls class="w-full rounded-xl mt-2" src="' + escapeHtml(lesson.videoUrl) + '"></video>';
         }
         mediaSlot.innerHTML = mediaHtml;
         mediaSlot.classList.toggle('hidden', !mediaHtml);
 
+        const expEl = document.getElementById('enLessonTextExpander');
+        if (expEl) expEl.open = false;
         document.getElementById('enReaderBody').innerHTML = lesson.bodyHtml;
         syncEnSpeedControls();
 
@@ -4262,6 +4434,137 @@
         wrap.innerHTML = htmlOut;
       }
 
+      function renderEnStoriesView() {
+        if (!INLINE_ENGLISH_STORIES) {
+          const stList = document.getElementById('enStoriesList');
+          if (!englishStoriesLoading) {
+            englishStoriesLoading = true;
+            if (stList) stList.innerHTML = '<div class="p-8 text-center text-sm" style="color: var(--text-muted);">در حال بارگذاری ۱۰۰ داستان کوتاه سطح‌بندی‌شده…</div>';
+            fetchJsonData('data/english_stories.json').then(function (data) {
+              INLINE_ENGLISH_STORIES = data;
+              englishStoriesLoading = false;
+              if (state.view === 'english' && enState.mode === 'stories') renderEnStoriesView();
+            }).catch(function () {
+              englishStoriesLoading = false;
+              showToast('خطا در دریافت فایل داستان‌های کوتاه.');
+            });
+          }
+          return;
+        }
+        const allStories = (INLINE_ENGLISH_STORIES && Array.isArray(INLINE_ENGLISH_STORIES.stories)) ? INLINE_ENGLISH_STORIES.stories : [];
+        const filterBar = document.getElementById('enStoriesFilterBar');
+        const khansMeta = [
+          { id: 'all', label: 'همه (' + toFaNum(allStories.length) + ')' },
+          { id: 'khan-1', label: 'خان ۱ · A0' },
+          { id: 'khan-2', label: 'خان ۲ · A1' },
+          { id: 'khan-3', label: 'خان ۳ · A1→A2' },
+          { id: 'khan-4', label: 'خان ۴ · A2→B1' },
+          { id: 'khan-5', label: 'خان ۵ · B1' },
+          { id: 'khan-6', label: 'خان ۶ · B1→B2' },
+          { id: 'khan-7', label: 'خان ۷ · B2→C1' }
+        ];
+        if (filterBar) {
+          filterBar.innerHTML = khansMeta.map(function (km) {
+            return '<button type="button" class="en-subtab-btn ' + (enState.storiesFilterKhan === km.id ? 'active' : '') + '" data-story-filter="' + km.id + '">' + km.label + '</button>';
+          }).join('');
+        }
+        const audioOnlyBtn = document.getElementById('enStoriesAudioOnlyBtn');
+        if (audioOnlyBtn) audioOnlyBtn.classList.toggle('active', !!enState.storiesAudioOnly);
+
+        const q = (enState.storiesSearch || '').trim().toLowerCase();
+        const filtered = allStories.filter(function (s) {
+          if (enState.storiesFilterKhan !== 'all' && s.khanId !== enState.storiesFilterKhan) return false;
+          if (enState.storiesAudioOnly && !s.audioUrl) return false;
+          if (q) {
+            const hay = ((s.titleEn || '') + ' ' + (s.titleFa || '') + ' ' + (s.topic || '') + ' ' + (s.level || '') + ' ' + (s.en || '') + ' ' + (s.fa || '')).toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        const badge = document.getElementById('enStoriesCountBadge');
+        if (badge) badge.textContent = toFaNum(filtered.length) + ' داستان';
+
+        const limit = (enState.storiesFilterKhan === 'all' && !q && !enState.storiesShowAll) ? 15 : filtered.length;
+        const shown = filtered.slice(0, limit);
+        const moreWrap = document.getElementById('enStoriesMoreWrap');
+        if (moreWrap) moreWrap.classList.toggle('hidden', shown.length >= filtered.length);
+
+        const listEl = document.getElementById('enStoriesList');
+        if (!shown.length) {
+          listEl.innerHTML = '<div class="en-card rounded-2xl p-6 text-center text-sm" style="color: var(--text-secondary);">داستانی با این فیلتر پیدا نشد.</div>';
+          return;
+        }
+
+        const chev = '<svg class="en-exp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"></polyline></svg>';
+        listEl.innerHTML = shown.map(function (s) {
+          const numStr = toFaNum(Number((s.id || '').replace(/\D+/g, '')) || '');
+          const vocabHtml = (s.vocab || []).map(function (v) {
+            const cid = 'stv-' + s.id + '-' + v.en;
+            return '<div class="flex items-center justify-between gap-2 py-1.5" style="border-bottom: 1px solid var(--border-color);">' +
+              '<div class="flex items-center gap-2 min-w-0">' +
+                '<button type="button" class="en-speak-btn shrink-0" data-speak="' + escapeHtml(v.en) + '" title="تلفظ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button>' +
+                '<span dir="ltr" class="text-xs sm:text-sm font-bold" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(v.en) + '</span>' +
+                '<span class="text-xs" style="color: var(--text-secondary);">— ' + escapeHtml(v.fa) + '</span>' +
+              '</div>' +
+              makeSrsBtn(cid, v.en, v.fa, s.titleEn) +
+            '</div>';
+          }).join('');
+
+          const qsHtml = (s.questions || []).map(function (qu, qIdx) {
+            const qKey = s.id + '-q-' + qIdx;
+            const chosen = enState.storyAnswered[qKey];
+            const answered = typeof chosen === 'number';
+            const correctIdx = typeof qu.ans === 'number' ? qu.ans : qu.answer;
+            const opts = (qu.options || []).map(function (opt, oIdx) {
+              let cls = 'en-quiz-opt';
+              if (answered) {
+                if (oIdx === correctIdx) cls += ' correct';
+                else if (oIdx === chosen) cls += ' wrong';
+              }
+              return '<button type="button" class="' + cls + '" data-libst-key="' + qKey + '" data-libst-oidx="' + oIdx + '" ' + (answered ? 'disabled' : '') + '>' + escapeHtml(opt) + '</button>';
+            }).join('');
+            return '<div class="rounded-xl p-3" style="background: var(--bg-subtle); border: 1px solid var(--border-color);">' +
+              '<div dir="ltr" class="text-left text-xs sm:text-sm font-bold mb-2" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(qu.q) + '</div>' +
+              '<div class="grid grid-cols-1 sm:grid-cols-3 gap-1.5">' + opts + '</div>' +
+            '</div>';
+          }).join('');
+
+          return '<article class="en-story-item ' + (s.audioUrl ? 'featured' : '') + '" data-story-card="' + escapeHtml(s.id) + '">' +
+            '<div class="flex flex-wrap items-start justify-between gap-2 mb-2.5">' +
+              '<div class="min-w-0 flex-1">' +
+                '<div class="flex flex-wrap items-center gap-1.5 mb-1">' +
+                  '<span class="en-meta-chip">#' + numStr + '</span>' +
+                  '<span class="en-level-pill">' + escapeHtml(s.level) + '</span>' +
+                  (s.topic ? '<span class="en-meta-chip">' + escapeHtml(s.topic) + '</span>' : '') +
+                  (s.audioUrl ? '<span class="en-teacher-ir">صوت استودیویی</span>' : '') +
+                '</div>' +
+                '<h3 class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);">' + escapeHtml(s.titleFa) + '</h3>' +
+                '<div dir="ltr" class="text-left text-xs font-semibold" style="color: var(--text-secondary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(s.titleEn) + '</div>' +
+              '</div>' +
+              '<div class="flex items-center gap-1.5 shrink-0">' +
+                '<button type="button" class="px-3 py-1.5 rounded-xl text-xs font-bold text-white cursor-pointer" style="background: #1D4ED8;" data-story-speak="' + escapeHtml(s.id) + '">پخش صوتی (US)</button>' +
+                '<button type="button" class="en-pill-btn text-xs py-1.5 px-2.5" data-story-stop="1">توقف</button>' +
+              '</div>' +
+            '</div>' +
+            (s.audioUrl ? '<audio controls preload="metadata" class="w-full rounded-xl mb-3" src="' + escapeHtml(s.audioUrl) + '"></audio>' : '') +
+            '<div class="space-y-2">' +
+              '<details class="en-text-expander">' +
+                '<summary><span>نمایش متن انگلیسی داستان</span>' + chev + '</summary>' +
+                '<div class="en-text-expander-body"><p dir="ltr" class="text-left text-sm leading-7" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(s.en) + '</p></div>' +
+              '</details>' +
+              '<details class="en-text-expander">' +
+                '<summary><span>نمایش ترجمه‌ی فارسی</span>' + chev + '</summary>' +
+                '<div class="en-text-expander-body"><p class="text-xs sm:text-sm leading-7" style="color: var(--text-secondary);">' + escapeHtml(s.fa) + '</p></div>' +
+              '</details>' +
+              (vocabHtml ? '<details class="en-text-expander"><summary><span>واژگان کلیدی (' + toFaNum((s.vocab || []).length) + ' واژه · افزودن به مرور لایتنر)</span>' + chev + '</summary><div class="en-text-expander-body">' + vocabHtml + '</div></details>' : '') +
+              (qsHtml ? '<details class="en-text-expander"><summary><span>پرسش‌های درک مطلب (' + toFaNum((s.questions || []).length) + ' سؤال)</span>' + chev + '</summary><div class="en-text-expander-body space-y-2">' + qsHtml + '</div></details>' : '') +
+            '</div>' +
+          '</article>';
+        }).join('');
+        syncEnSpeedControls();
+      }
+
       function update432Clock() {
         const m = Math.floor(enState.timerLeft / 60);
         const s = enState.timerLeft % 60;
@@ -4280,6 +4583,11 @@
         const navEn = document.getElementById('navEnglishBtn');
         if (navEn) navEn.addEventListener('click', openEnglishView);
 
+        document.getElementById('enOpenStoriesBtn').addEventListener('click', function () {
+          enState.mode = 'stories';
+          renderEnglishView();
+          window.scrollTo({ top: 0, behavior: 'instant' });
+        });
         document.getElementById('enOpenSrsBtn').addEventListener('click', function () {
           enState.srsFlipped = false;
           enState.mode = 'srs';
@@ -4299,7 +4607,7 @@
           renderEnglishView();
         });
 
-        ['enBackToMapBtn', 'enSrsBackBtn', 'enPlacementBackBtn', 'enSearchBackBtn', 'enRefBackBtn'].forEach(function (bid) {
+        ['enBackToMapBtn', 'enSrsBackBtn', 'enPlacementBackBtn', 'enSearchBackBtn', 'enRefBackBtn', 'enStoriesBackBtn'].forEach(function (bid) {
           const el = document.getElementById(bid);
           if (el) el.addEventListener('click', function () {
             if ('speechSynthesis' in window) window.speechSynthesis.cancel();
@@ -4324,6 +4632,18 @@
         document.getElementById('enRefSearch').addEventListener('input', function () {
           enState.refSearch = this.value;
           renderEnFullReference();
+        });
+        document.getElementById('enStoriesSearchInput').addEventListener('input', function () {
+          enState.storiesSearch = this.value;
+          renderEnStoriesView();
+        });
+        document.getElementById('enStoriesAudioOnlyBtn').addEventListener('click', function () {
+          enState.storiesAudioOnly = !enState.storiesAudioOnly;
+          renderEnStoriesView();
+        });
+        document.getElementById('enStoriesShowAllBtn').addEventListener('click', function () {
+          enState.storiesShowAll = true;
+          renderEnStoriesView();
         });
         document.querySelectorAll('.en-ref-tab').forEach(function (btn) {
           btn.addEventListener('click', function () {
@@ -4435,12 +4755,75 @@
             renderEnPlacementView();
             return;
           }
-          // Mini-story comprehension option
+          // Mini-story comprehension option (Khan station 2)
           const stOpt = e.target.closest('button[data-st-key]');
           if (stOpt) {
             enState.storyAnswered[stOpt.getAttribute('data-st-key')] = Number(stOpt.getAttribute('data-st-oidx'));
             recordEnActivity();
             renderEnKhanDetail();
+            return;
+          }
+          // Jump from Khan station 2 to 100-stories library filtered by Khan
+          const openStKhan = e.target.closest('button[data-open-stories-khan]');
+          if (openStKhan) {
+            enState.storiesFilterKhan = openStKhan.getAttribute('data-open-stories-khan') || 'all';
+            enState.storiesAudioOnly = false;
+            enState.storiesSearch = '';
+            const si = document.getElementById('enStoriesSearchInput');
+            if (si) si.value = '';
+            enState.mode = 'stories';
+            renderEnglishView();
+            window.scrollTo({ top: 0, behavior: 'instant' });
+            return;
+          }
+          // Stories library filter pill
+          const stFilt = e.target.closest('button[data-story-filter]');
+          if (stFilt) {
+            enState.storiesFilterKhan = stFilt.getAttribute('data-story-filter') || 'all';
+            enState.storiesShowAll = false;
+            renderEnStoriesView();
+            return;
+          }
+          // Stories library TTS Play / Stop
+          const stSpk = e.target.closest('button[data-story-speak]');
+          if (stSpk) {
+            const sid = stSpk.getAttribute('data-story-speak');
+            const list = (INLINE_ENGLISH_STORIES && INLINE_ENGLISH_STORIES.stories) || [];
+            const obj = list.find(function (x) { return x.id === sid; });
+            if (obj && obj.en) {
+              recordEnActivity();
+              enSpeak(obj.en);
+            }
+            return;
+          }
+          if (e.target.closest('button[data-story-stop]')) {
+            if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+            return;
+          }
+          // Stories library comprehension option (in-place update so open <details> stay open!)
+          const libStOpt = e.target.closest('button[data-libst-key]');
+          if (libStOpt) {
+            const key = libStOpt.getAttribute('data-libst-key');
+            const chosen = Number(libStOpt.getAttribute('data-libst-oidx'));
+            enState.storyAnswered[key] = chosen;
+            recordEnActivity();
+            const parts = key.split('-q-');
+            const sid = parts[0], qIdx = Number(parts[1]);
+            const list = (INLINE_ENGLISH_STORIES && INLINE_ENGLISH_STORIES.stories) || [];
+            const sObj = list.find(function (x) { return x.id === sid; });
+            const qu = sObj && sObj.questions && sObj.questions[qIdx];
+            if (qu) {
+              const correctIdx = typeof qu.ans === 'number' ? qu.ans : qu.answer;
+              const parent = libStOpt.parentElement;
+              if (parent) {
+                parent.querySelectorAll('button[data-libst-key]').forEach(function (b) {
+                  const oi = Number(b.getAttribute('data-libst-oidx'));
+                  b.disabled = true;
+                  if (oi === correctIdx) b.classList.add('correct');
+                  else if (oi === chosen) b.classList.add('wrong');
+                });
+              }
+            }
             return;
           }
           // Open Khan from map or placement result
