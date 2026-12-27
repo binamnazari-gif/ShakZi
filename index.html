@@ -1949,36 +1949,22 @@
                 <div id="enKhanVocabWrap" class="en-table-wrap"></div>
               </div>
               <div class="pt-3" style="border-top: 1px solid var(--border-color);">
-                <div class="flex items-center justify-between gap-2 mb-3">
+                <div class="flex flex-wrap items-start justify-between gap-2 mb-3">
                   <div>
-                    <h3 class="text-sm sm:text-base font-semibold" style="color: var(--text-primary);">آزمون این خان</h3>
-                    <p class="text-xs mt-1" style="color: var(--text-secondary);">با پاسخ به این ۴ سؤال کلیدی، مطمئن شو تله‌های این خان را کامل رد کرده‌ای.</p>
+                    <h3 class="text-sm sm:text-base font-semibold" style="color: var(--text-primary);">آزمون و چالش عملی این خان</h3>
+                    <p class="text-xs mt-1" style="color: var(--text-secondary);">۱۲ پرسش و پاسخ انگلیسی برای تثبیت گرامر، تلفظ و مکالمه‌ی واقعی این خان.</p>
                   </div>
-                  <span id="enKhanQuizScore" class="text-xs font-medium" style="color: var(--accent-teal);">۰ / ۴</span>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <button id="enQuizFaToggleBtn" type="button" class="en-pill-btn text-xs" aria-pressed="false">ترجمه‌ی فارسی: خاموش</button>
+                    <span id="enKhanQuizScore" class="text-xs font-medium" style="color: var(--accent-teal);">۰ / ۱۲</span>
+                  </div>
                 </div>
                 <div id="enKhanQuizWrap" class="space-y-3"></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 5. Practical Challenge -->
-          <div class="en-khan-acc-item" data-acc-item="challenge">
-            <button type="button" class="en-khan-acc-head" data-khan-tab="challenge" aria-expanded="false">
-              <span>۵. چالش عملی</span>
-              <svg class="en-khan-acc-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </button>
-            <div id="enKhanTabChallenge" class="en-khan-acc-body hidden space-y-4">
-              <div>
-                <div class="flex items-center justify-between gap-2 mb-3">
-                  <div>
-                    <h3 class="text-sm sm:text-base font-semibold" style="color: var(--text-primary);">چالش گفتاری این خان</h3>
-                    <p class="text-xs mt-1" style="color: var(--text-secondary);">هر روز ۲ دقیقه درباره‌ی موضوع روز بلند حرف بزن و تیکش را بزن تا زنجیره‌ی استمرارت ثبت شود.</p>
-                  </div>
-                  <span id="enKhanChallengeBadge" class="text-xs font-medium" style="color: var(--accent-teal);"></span>
+                <div class="mt-3 flex justify-end">
+                  <button id="enQuizResetKhanBtn" type="button" class="en-pill-btn text-xs">شروع مجدد آزمون این خان</button>
                 </div>
-                <div id="enKhanChallengeList" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
               </div>
-              <div id="enKhanExtraTools" class="space-y-4"></div>
+              <div id="enKhanExtraTools" class="hidden pt-3 space-y-3" style="border-top: 1px solid var(--border-color);"></div>
             </div>
           </div>
         </div>
@@ -3799,6 +3785,7 @@
         refTab: 'irregular',
         refSearch: '',
         quizAnswered: {},
+        quizShowFa: false,
         storyAnswered: {},
         storiesFilterKhan: 'all',
         storiesLengthFilter: 'all',
@@ -4200,8 +4187,8 @@
         document.getElementById('enKhanTabLessons').classList.toggle('hidden', enState.khanTab !== 'lessons');
         document.getElementById('enKhanTabAudio').classList.toggle('hidden', enState.khanTab !== 'audio');
         document.getElementById('enKhanTabVideos').classList.toggle('hidden', enState.khanTab !== 'videos');
+        if (enState.khanTab === 'challenge') enState.khanTab = 'practice';
         document.getElementById('enKhanTabPractice').classList.toggle('hidden', enState.khanTab !== 'practice');
-        document.getElementById('enKhanTabChallenge').classList.toggle('hidden', enState.khanTab !== 'challenge');
 
         const prevK = document.getElementById('enPrevKhanBtn');
         const nextK = document.getElementById('enNextKhanBtn');
@@ -4237,8 +4224,6 @@
           renderKhanVideos(khan);
         } else if (enState.khanTab === 'practice') {
           renderKhanVocabAndQuiz(khan);
-        } else if (enState.khanTab === 'challenge') {
-          renderKhanChallenge(khan);
         }
         syncEnSpeedControls();
       }
@@ -4396,20 +4381,30 @@
         tbl += '</tbody></table>';
         document.getElementById('enKhanVocabWrap').innerHTML = tbl;
 
-        // Khan's 4 Mastery Quiz Questions
+        // Khan's 12 English Q&A Mastery + Practical Challenge Questions (v35)
         const allQ = INLINE_ENGLISH_COURSE.quizzes || [];
         const indices = khan.quizIndices || [];
+        const showFa = !!enState.quizShowFa;
+        const faToggleBtn = document.getElementById('enQuizFaToggleBtn');
+        if (faToggleBtn) {
+          faToggleBtn.classList.toggle('active', showFa);
+          faToggleBtn.setAttribute('aria-pressed', showFa ? 'true' : 'false');
+          faToggleBtn.textContent = showFa ? 'ترجمه‌ی فارسی: روشن' : 'ترجمه‌ی فارسی: خاموش';
+        }
         let right = 0;
         indices.forEach(function (qi) {
           if (typeof enState.quizAnswered[qi] === 'number' && allQ[qi] && enState.quizAnswered[qi] === allQ[qi].answer) right++;
         });
         document.getElementById('enKhanQuizScore').textContent = 'امتیاز: ' + toFaNum(right) + ' / ' + toFaNum(indices.length);
 
-        document.getElementById('enKhanQuizWrap').innerHTML = indices.map(function (qi) {
+        document.getElementById('enKhanQuizWrap').innerHTML = indices.map(function (qi, localIdx) {
           const q = allQ[qi];
           if (!q) return '';
           const chosen = enState.quizAnswered[qi];
           const answered = typeof chosen === 'number';
+          const qEnText = q.qEn || q.q || '';
+          const qFaText = q.qFa || '';
+          const expFaText = q.explainFa || q.explain || '';
           const optsHtml = q.options.map(function (opt, oIdx) {
             let cls = 'en-quiz-opt';
             if (answered) {
@@ -4418,72 +4413,64 @@
             }
             return '<button type="button" class="' + cls + '" data-qidx="' + qi + '" data-oidx="' + oIdx + '" ' + (answered ? 'disabled' : '') + '>' + escapeHtml(opt) + '</button>';
           }).join('');
-          const expHtml = answered ? '<div class="text-xs mt-2.5 p-3 rounded-lg leading-6" style="background: var(--bg-surface); border: 1px solid var(--border-strong); color: var(--text-primary);"><strong>توضیح:</strong> ' + escapeHtml(q.explain) + '</div>' : '';
-          return '<div class="rounded-xl p-3.5" style="background: var(--bg-subtle); border: 1px solid var(--border-strong);">' +
-            '<div class="text-sm font-bold leading-6 mb-2.5" style="color: var(--text-primary);">' + escapeHtml(q.q) + '</div>' +
+          const faQHtml = (showFa && qFaText)
+            ? '<div class="text-xs leading-6 mb-2.5 px-2.5 py-1.5 rounded-lg" style="background: var(--bg-surface); border-inline-start: 2px solid var(--accent-teal); color: var(--text-secondary);">' + escapeHtml(qFaText) + '</div>'
+            : '';
+          const expHtml = (answered && showFa && expFaText)
+            ? '<div class="text-xs mt-2.5 p-3 rounded-lg leading-6" style="background: var(--bg-surface); border: 1px solid var(--border-strong); color: var(--text-primary);"><strong>توضیح:</strong> ' + escapeHtml(expFaText) + '</div>'
+            : '';
+          return '<div class="rounded-xl p-3.5" style="background: var(--bg-subtle); border: 1px solid var(--border-color);">' +
+            '<div dir="ltr" class="text-left text-sm font-semibold leading-6 ' + (faQHtml ? 'mb-1.5' : 'mb-2.5') + '" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + (localIdx + 1) + '. ' + escapeHtml(qEnText) + '</div>' +
+            faQHtml +
             '<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">' + optsHtml + '</div>' + expHtml +
           '</div>';
         }).join('');
-      }
 
-      function renderKhanChallenge(khan) {
-        const rm = INLINE_ENGLISH_COURSE.roadmap || {};
-        const allCh = rm.challenge30 || [];
-        const start = khan.challengeSlice[0], end = khan.challengeSlice[1];
-        const slice = allCh.slice(start, end);
-        let doneInKhan = 0;
-        const chHtml = slice.map(function (c, localIdx) {
-          const globalIdx = start + localIdx;
-          const done = enState.doneChallenge.includes(globalIdx);
-          if (done) doneInKhan++;
-          return '<button type="button" class="en-ch-item flex items-center gap-2.5 p-3 rounded-xl text-start text-xs transition cursor-pointer" data-ch-idx="' + globalIdx + '" style="background: var(--bg-subtle); color: var(--text-primary); border: 1px solid ' + (done ? '#15803d' : 'var(--border-strong)') + ';">' +
-            '<span class="en-done-dot ' + (done ? 'done' : '') + '">' + (done ? '✓' : '') + '</span>' +
-            '<span class="leading-5"><strong style="color: var(--accent-teal);">روز ' + escapeHtml(c.day) + ':</strong> ' + escapeHtml(c.topic) + '</span>' +
-          '</button>';
-        }).join('');
-        document.getElementById('enKhanChallengeBadge').textContent = toFaNum(doneInKhan) + ' / ' + toFaNum(slice.length);
-        document.getElementById('enKhanChallengeList').innerHTML = chHtml;
-
+        // Khan 7 optional 4-3-2 fluency timer & checklist tucked cleanly in a collapsed expander
         const extraWrap = document.getElementById('enKhanExtraTools');
-        if (khan.has432Timer) {
-          const chkHtml = (rm.fluencyChecklist || []).map(function (txt, i) {
-            const done = enState.doneChecklist.includes(i);
-            return '<button type="button" class="en-chk-item w-full flex items-center gap-2.5 p-3 rounded-xl text-start text-xs cursor-pointer" data-chk-idx="' + i + '" style="background: var(--bg-subtle); color: var(--text-primary); border: 1px solid ' + (done ? '#15803d' : 'var(--border-strong)') + ';">' +
-              '<span class="en-done-dot ' + (done ? 'done' : '') + '">' + (done ? '✓' : '') + '</span>' +
-              '<span class="leading-5">' + escapeHtml(txt) + '</span>' +
-            '</button>';
-          }).join('');
-          let monthsTbl = '<table class="en-table"><thead><tr><th>ماه</th><th>درس‌ها</th><th>تمرین موازی</th><th>هدف</th></tr></thead><tbody>';
-          (rm.months || []).forEach(function (m) {
-            monthsTbl += '<tr><td><strong>ماه ' + escapeHtml(m.month) + '</strong></td><td>' + escapeHtml(m.lessons) + '</td><td>' + escapeHtml(m.practice) + '</td><td>' + escapeHtml(m.goal) + '</td></tr>';
-          });
-          monthsTbl += '</tbody></table>';
-
-          extraWrap.innerHTML =
-            '<div class="en-card rounded-2xl p-4 sm:p-5">' +
-              '<div class="flex flex-wrap items-center justify-between gap-2 mb-3">' +
-                '<div><h3 class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);">تایمر تمرین ۴-۳-۲ پاول نیشن (موتور روانی گفتار)</h3><p class="text-xs mt-0.5" style="color: var(--text-secondary);">یک موضوع را ۴ دقیقه تعریف کن، بعد همان را در ۳ دقیقه و بار آخر در ۲ دقیقه سریع‌تر بگو.</p></div>' +
-                '<button id="en432PickTopicBtn" type="button" class="en-pill-btn">موضوع تصادفی</button>' +
-              '</div>' +
-              '<div id="en432TopicBox" class="rounded-xl p-3 mb-3 text-sm font-bold" style="background: var(--bg-subtle); color: var(--text-primary); border: 1px solid var(--border-color);">موضوع: یک عادت روزانه که زندگی‌ات را بهتر کرده توضیح بده</div>' +
-              '<div class="flex flex-wrap items-center justify-between gap-3">' +
-                '<div class="flex flex-wrap items-center gap-1.5">' +
-                  '<button type="button" class="en-432-stage en-pill-btn ' + (enState.timerMins === 4 ? 'active' : '') + '" data-mins="4">دور ۱ · ۴ دقیقه</button>' +
-                  '<button type="button" class="en-432-stage en-pill-btn ' + (enState.timerMins === 3 ? 'active' : '') + '" data-mins="3">دور ۲ · ۳ دقیقه</button>' +
-                  '<button type="button" class="en-432-stage en-pill-btn ' + (enState.timerMins === 2 ? 'active' : '') + '" data-mins="2">دور ۳ · ۲ دقیقه</button>' +
+        if (extraWrap) {
+          if (khan.has432Timer) {
+            extraWrap.classList.remove('hidden');
+            const rm = INLINE_ENGLISH_COURSE.roadmap || {};
+            const chkHtml = (rm.fluencyChecklist || []).map(function (txt, i) {
+              const done = enState.doneChecklist.includes(i);
+              return '<button type="button" class="en-chk-item w-full flex items-center gap-2.5 p-3 rounded-xl text-start text-xs cursor-pointer" data-chk-idx="' + i + '" style="background: var(--bg-subtle); color: var(--text-primary); border: 1px solid ' + (done ? '#15803d' : 'var(--border-strong)') + ';">' +
+                '<span class="en-done-dot ' + (done ? 'done' : '') + '">' + (done ? '✓' : '') + '</span>' +
+                '<span class="leading-5">' + escapeHtml(txt) + '</span>' +
+              '</button>';
+            }).join('');
+            const chev = '<svg class="en-exp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>';
+            extraWrap.innerHTML =
+              '<details class="en-text-expander">' +
+                '<summary><span>ابزار تکمیلی روانی گفتار · تایمر ۴-۳-۲ و چک‌لیست پایانی</span>' + chev + '</summary>' +
+                '<div class="en-text-expander-body space-y-4">' +
+                  '<div>' +
+                    '<div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">' +
+                      '<div><h4 class="text-sm font-semibold" style="color: var(--text-primary);">تایمر تمرین ۴-۳-۲ پاول نیشن</h4><p class="text-xs mt-0.5" style="color: var(--text-secondary);">یک موضوع را ۴ دقیقه تعریف کن، سپس در ۳ دقیقه و بار آخر در ۲ دقیقه سریع‌تر بگو.</p></div>' +
+                      '<button id="en432PickTopicBtn" type="button" class="en-pill-btn text-xs">موضوع تصادفی</button>' +
+                    '</div>' +
+                    '<div id="en432TopicBox" class="rounded-lg p-3 mb-3 text-xs sm:text-sm font-medium" style="background: var(--bg-surface); color: var(--text-primary); border: 1px solid var(--border-color);">موضوع: یک عادت روزانه که زندگی‌ات را بهتر کرده توضیح بده</div>' +
+                    '<div class="flex flex-wrap items-center justify-between gap-3">' +
+                      '<div class="flex flex-wrap items-center gap-1.5">' +
+                        '<button type="button" class="en-432-stage en-pill-btn text-xs ' + (enState.timerMins === 4 ? 'active' : '') + '" data-mins="4">دور ۱ · ۴ دقیقه</button>' +
+                        '<button type="button" class="en-432-stage en-pill-btn text-xs ' + (enState.timerMins === 3 ? 'active' : '') + '" data-mins="3">دور ۲ · ۳ دقیقه</button>' +
+                        '<button type="button" class="en-432-stage en-pill-btn text-xs ' + (enState.timerMins === 2 ? 'active' : '') + '" data-mins="2">دور ۳ · ۲ دقیقه</button>' +
+                      '</div>' +
+                      '<div class="flex items-center gap-2">' +
+                        '<span id="en432Clock" dir="ltr" class="text-xl font-semibold tabular-nums px-2" style="color: var(--accent-teal); font-family: \'Plus Jakarta Sans\', monospace;">04:00</span>' +
+                        '<button id="en432StartBtn" type="button" class="en-pill-btn active text-xs">' + (enState.timerRunning ? 'توقف' : 'شروع') + '</button>' +
+                        '<button id="en432ResetBtn" type="button" class="en-pill-btn text-xs">بازنشانی</button>' +
+                      '</div>' +
+                    '</div>' +
+                  '</div>' +
+                  '<div class="pt-3" style="border-top: 1px solid var(--border-color);"><h4 class="text-sm font-semibold mb-2" style="color: var(--text-primary);">چک‌لیست پایانی روان شدن</h4><div class="space-y-2">' + chkHtml + '</div></div>' +
                 '</div>' +
-                '<div class="flex items-center gap-2">' +
-                  '<span id="en432Clock" dir="ltr" class="text-2xl font-extrabold tabular-nums px-2" style="color: var(--accent-teal); font-family: \'Plus Jakarta Sans\', monospace;">04:00</span>' +
-                  '<button id="en432StartBtn" type="button" class="px-4 py-2 rounded-xl text-xs font-bold text-white cursor-pointer" style="background: #1D4ED8;">' + (enState.timerRunning ? 'توقف' : 'شروع') + '</button>' +
-                  '<button id="en432ResetBtn" type="button" class="en-pill-btn">بازنشانی</button>' +
-                '</div>' +
-              '</div>' +
-            '</div>' +
-            '<div class="en-card rounded-2xl p-4 sm:p-5"><h3 class="text-sm sm:text-base font-extrabold mb-2" style="color: var(--text-primary);">چک‌لیست پایانی «روان شدن»</h3><div class="space-y-2">' + chkHtml + '</div></div>' +
-            '<div class="en-card rounded-2xl p-4 sm:p-5"><h3 class="text-sm sm:text-base font-extrabold mb-2" style="color: var(--text-primary);">نقشه‌ی ۱۲ ماهه‌ی مرور و تثبیت</h3><div class="en-table-wrap">' + monthsTbl + '</div></div>';
-          update432Clock();
-        } else {
-          extraWrap.innerHTML = '';
+              '</details>';
+            update432Clock();
+          } else {
+            extraWrap.classList.add('hidden');
+            extraWrap.innerHTML = '';
+          }
         }
       }
 
@@ -5268,11 +5255,28 @@
             renderEnglishView();
             return;
           }
+          if (e.target.closest('#enQuizFaToggleBtn')) {
+            enState.quizShowFa = !enState.quizShowFa;
+            const curK = (INLINE_ENGLISH_COURSE.khans || []).find(function (k) { return k.id === enState.activeKhanId; });
+            if (curK) renderKhanVocabAndQuiz(curK);
+            return;
+          }
+          if (e.target.closest('#enQuizResetKhanBtn')) {
+            const curK = (INLINE_ENGLISH_COURSE.khans || []).find(function (k) { return k.id === enState.activeKhanId; });
+            if (curK) {
+              (curK.quizIndices || []).forEach(function (qi) { delete enState.quizAnswered[qi]; });
+              renderKhanVocabAndQuiz(curK);
+              showToast('آزمون این خان بازنشانی شد');
+            }
+            return;
+          }
           const qOpt = e.target.closest('button[data-qidx]');
           if (qOpt) {
             enState.quizAnswered[Number(qOpt.getAttribute('data-qidx'))] = Number(qOpt.getAttribute('data-oidx'));
             recordEnActivity();
-            renderEnKhanDetail();
+            const curK = (INLINE_ENGLISH_COURSE.khans || []).find(function (k) { return k.id === enState.activeKhanId; });
+            if (curK) renderKhanVocabAndQuiz(curK);
+            else renderEnKhanDetail();
             return;
           }
           const chBtn = e.target.closest('button[data-ch-idx]');
