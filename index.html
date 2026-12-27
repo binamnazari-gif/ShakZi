@@ -661,7 +661,7 @@
       font-weight: 600;
     }
   
-    /* === SHAKZI ENGLISH ACADEMY (v28) === */
+    /* === SHAKZI ENGLISH ACADEMY: SEVEN KHANS (v29) === */
     .en-card {
       background: var(--bg-surface);
       border: 1px solid var(--border-strong);
@@ -672,16 +672,14 @@
       align-items: center;
       gap: 0.4rem;
       overflow-x: auto;
-      padding: 0.75rem 0.1rem 0.15rem;
-      margin-top: 0.85rem;
-      border-top: 1px solid var(--border-color);
+      padding: 0.65rem 0.1rem 0.15rem;
       scrollbar-width: none;
     }
     .en-subtab-bar::-webkit-scrollbar { display: none; }
     .en-subtab-btn {
-      padding: 0.5rem 0.9rem;
+      padding: 0.48rem 0.85rem;
       border-radius: 0.65rem;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 700;
       color: var(--text-secondary);
       background: var(--bg-subtle);
@@ -731,11 +729,17 @@
       border-color: #3B82F6 !important;
       color: #FFFFFF !important;
     }
-    /* Segmented Speed Control (0.5x / 0.75x / 1x) */
+    /* Segmented Speed Control (0.5x / 0.75x / 1x) + Voice Selector */
+    .en-audio-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+    }
     .en-speed-group {
       display: inline-flex;
       align-items: center;
-      gap: 0.25rem;
+      gap: 0.2rem;
       padding: 0.2rem;
       border-radius: 0.7rem;
       background: var(--bg-subtle);
@@ -745,11 +749,11 @@
       font-size: 0.72rem;
       font-weight: 700;
       color: var(--text-secondary);
-      padding: 0 0.45rem;
+      padding: 0 0.4rem;
       white-space: nowrap;
     }
     .en-speed-opt {
-      padding: 0.26rem 0.55rem;
+      padding: 0.25rem 0.52rem;
       border-radius: 0.5rem;
       font-size: 0.74rem;
       font-weight: 700;
@@ -760,9 +764,7 @@
       transition: all 0.15s ease;
       white-space: nowrap;
     }
-    .en-speed-opt:hover {
-      color: var(--text-primary);
-    }
+    .en-speed-opt:hover { color: var(--text-primary); }
     .en-speed-opt.active {
       background: #1D4ED8;
       color: #FFFFFF;
@@ -772,6 +774,17 @@
       background: #2563EB;
       border-color: #3B82F6;
       color: #FFFFFF;
+    }
+    .en-voice-select {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.34rem 0.55rem;
+      border-radius: 0.65rem;
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+      max-width: 11rem;
+      cursor: pointer;
     }
     .en-level-pill {
       display: inline-flex;
@@ -786,51 +799,123 @@
       color: var(--accent-teal);
       border: 1px solid var(--accent-badge-border);
     }
-    /* Module Card & Clear Hierarchy vs Lessons */
-    .en-module-card {
+    /* Seven Khans Journey Map */
+    .en-khan-path {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 0.95rem;
+    }
+    .en-khan-card {
+      position: relative;
       background: var(--bg-surface);
       border: 1px solid var(--border-strong);
-      border-radius: 1rem;
-      overflow: hidden;
+      border-radius: 1.05rem;
+      padding: 1rem 1.05rem;
       box-shadow: var(--shadow-card);
-    }
-    .en-module-head {
+      transition: transform 0.16s ease, border-color 0.16s ease;
+      cursor: pointer;
+      text-align: start;
       width: 100%;
+    }
+    .en-khan-card:hover {
+      border-color: var(--accent-teal);
+      transform: translateY(-1px);
+    }
+    .en-khan-card.current {
+      border-color: var(--accent-teal);
+      box-shadow: 0 0 0 2px var(--accent-ring);
+    }
+    .en-khan-card.completed {
+      border-color: rgba(21, 128, 61, 0.45);
+    }
+    .en-khan-badge {
+      width: 2.35rem;
+      height: 2.35rem;
+      border-radius: 0.8rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      font-weight: 900;
+      flex-shrink: 0;
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      border: 1.5px solid var(--border-strong);
+    }
+    .en-khan-card.current .en-khan-badge {
+      background: #1D4ED8;
+      color: #FFFFFF;
+      border-color: #1D4ED8;
+    }
+    .en-khan-card.completed .en-khan-badge {
+      background: #15803d;
+      color: #FFFFFF;
+      border-color: #15803d;
+    }
+    .en-meta-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.18rem 0.5rem;
+      border-radius: 0.45rem;
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-color);
+    }
+    /* Studio Audio Card & Video Cards */
+    .en-studio-player {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-inline-start: 4px solid var(--accent-teal);
+      border-radius: 0.95rem;
+      padding: 1rem;
+    }
+    .en-video-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 0.95rem;
+      overflow: hidden;
+    }
+    .en-yt-thumb-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #0f172a;
+      cursor: pointer;
+      overflow: hidden;
+    }
+    .en-yt-thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.25s ease;
+    }
+    .en-yt-thumb-wrap:hover img {
+      transform: scale(1.03);
+    }
+    .en-yt-play-btn {
+      position: absolute;
+      inset: 0;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      padding: 0.95rem 1rem;
-      text-align: start;
-      background: var(--bg-subtle);
-      border: none;
-      border-inline-start: 4px solid var(--accent-teal);
-      cursor: pointer;
-      transition: background 0.15s ease;
+      justify-content: center;
+      background: rgba(15, 23, 42, 0.35);
     }
-    .en-module-head:hover {
-      filter: brightness(0.98);
+    .en-yt-play-circle {
+      width: 3.4rem;
+      height: 3.4rem;
+      border-radius: 999px;
+      background: rgba(220, 38, 38, 0.92);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.35);
     }
-    [data-theme="dark"] .en-module-head:hover {
-      filter: brightness(1.08);
-    }
-    .en-mod-chevron {
-      width: 1.15rem;
-      height: 1.15rem;
-      color: var(--text-secondary);
-      transition: transform 0.2s ease;
-      flex-shrink: 0;
-    }
-    .en-module-card.collapsed .en-mod-chevron {
-      transform: rotate(90deg);
-    }
-    .en-module-card.collapsed .en-module-lessons {
-      display: none;
-    }
-    .en-module-lessons {
-      background: var(--bg-surface);
-      border-top: 1px solid var(--border-strong);
-    }
+    /* Lesson Row */
     .en-lesson-row {
       display: flex;
       align-items: center;
@@ -839,26 +924,24 @@
       width: 100%;
       padding: 0.85rem 1rem 0.85rem 0.9rem;
       text-align: start;
-      background: transparent;
-      border: none;
-      border-top: 1px solid var(--border-color);
-      transition: background 0.15s ease;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 0.85rem;
+      transition: background 0.15s ease, border-color 0.15s ease;
       cursor: pointer;
-    }
-    .en-lesson-row:first-child {
-      border-top: none;
     }
     .en-lesson-row:hover {
       background: var(--bg-accent-soft);
+      border-color: var(--accent-teal);
     }
     .en-lesson-num {
-      width: 1.75rem;
-      height: 1.75rem;
+      width: 1.85rem;
+      height: 1.85rem;
       border-radius: 0.55rem;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 0.74rem;
+      font-size: 0.76rem;
       font-weight: 800;
       flex-shrink: 0;
       background: var(--bg-subtle);
@@ -909,11 +992,8 @@
       margin: 1.25rem 0 0.5rem;
       color: var(--accent-teal);
     }
-    .en-prose p {
-      margin: 0.7rem 0;
-      color: var(--text-primary);
-    }
-    .en-prose li {
+    .en-prose p, .en-prose li {
+      margin: 0.65rem 0;
       color: var(--text-primary);
     }
     .en-prose strong {
@@ -955,9 +1035,7 @@
     [data-theme="dark"] .en-table tbody tr:nth-child(even) {
       background: rgba(255, 255, 255, 0.025);
     }
-    .en-table tr:last-child td {
-      border-bottom: none;
-    }
+    .en-table tr:last-child td { border-bottom: none; }
     .en-cell-ltr {
       font-family: 'Plus Jakarta Sans', 'IRANSansX', sans-serif;
       text-align: left !important;
@@ -993,18 +1071,9 @@
       padding: 0.25rem 0;
       border-bottom: 1px dashed var(--border-strong);
     }
-    .en-ex-line:last-child {
-      border-bottom: none;
-    }
-    .en-ex-txt {
-      flex: 1;
-      text-align: left;
-      color: var(--text-primary);
-    }
-    .en-ex-line-fa {
-      font-size: 0.9rem;
-      color: var(--text-secondary);
-    }
+    .en-ex-line:last-child { border-bottom: none; }
+    .en-ex-txt { flex: 1; text-align: left; color: var(--text-primary); }
+    .en-ex-line-fa { font-size: 0.9rem; color: var(--text-secondary); }
     .en-speak-btn {
       width: 1.95rem;
       height: 1.95rem;
@@ -1024,10 +1093,7 @@
       color: #FFFFFF;
       border-color: #1D4ED8;
     }
-    .en-speak-btn svg {
-      width: 0.95rem;
-      height: 0.95rem;
-    }
+    .en-speak-btn svg { width: 0.95rem; height: 0.95rem; }
     .en-tip-box {
       background: rgba(180, 83, 9, 0.09);
       border: 1px solid rgba(180, 83, 9, 0.28);
@@ -1059,13 +1125,8 @@
       color: var(--accent-teal);
       border-bottom: 1px solid var(--border-strong);
     }
-    .en-exercise-body {
-      padding: 0.9rem 1rem;
-      color: var(--text-primary);
-    }
-    .en-answer-wrap {
-      padding: 0 1rem 0.95rem;
-    }
+    .en-exercise-body { padding: 0.9rem 1rem; color: var(--text-primary); }
+    .en-answer-wrap { padding: 0 1rem 0.95rem; }
     .en-reveal-btn {
       font-size: 0.82rem;
       font-weight: 700;
@@ -1077,11 +1138,7 @@
       cursor: pointer;
       transition: all 0.15s ease;
     }
-    .en-reveal-btn:hover {
-      background: #1D4ED8;
-      color: #FFFFFF;
-      border-color: #1D4ED8;
-    }
+    .en-reveal-btn:hover { background: #1D4ED8; color: #FFFFFF; border-color: #1D4ED8; }
     .en-answer-box {
       margin-top: 0.65rem;
       padding: 0.8rem 1rem;
@@ -1121,7 +1178,6 @@
       color: var(--text-primary);
       border: 1px solid var(--border-strong);
       cursor: pointer;
-      transition: all 0.15s ease;
     }
     .en-dl-btn:hover, .en-dl-btn.active {
       background: #1D4ED8;
@@ -1140,37 +1196,13 @@
       font-family: 'Plus Jakarta Sans', 'IRANSansX', sans-serif;
       font-size: 0.95rem;
     }
-    .en-dl-row.role-b {
-      background: var(--bg-accent-soft);
-    }
-    .en-dl-row.dl-active {
-      outline: 2px solid var(--accent-teal);
-    }
-    .en-dl-spk {
-      font-weight: 800;
-      font-size: 0.78rem;
-      color: var(--accent-teal);
-      min-width: 3.2rem;
-    }
-    .en-dl-txt {
-      flex: 1;
-      text-align: left;
-      color: var(--text-primary);
-    }
-    .en-dialogue-card.hide-role-b .en-dl-row.role-b .en-dl-txt {
-      filter: blur(6px);
-      user-select: none;
-      cursor: pointer;
-    }
-    .en-dialogue-card.hide-role-b .en-dl-row.role-b:hover .en-dl-txt {
-      filter: none;
-    }
-    .en-dl-sep {
-      text-align: center;
-      color: var(--text-secondary);
-      font-size: 0.85rem;
-      margin: 0.45rem 0;
-    }
+    .en-dl-row.role-b { background: var(--bg-accent-soft); }
+    .en-dl-row.dl-active { outline: 2px solid var(--accent-teal); }
+    .en-dl-spk { font-weight: 800; font-size: 0.78rem; color: var(--accent-teal); min-width: 3.2rem; }
+    .en-dl-txt { flex: 1; text-align: left; color: var(--text-primary); }
+    .en-dialogue-card.hide-role-b .en-dl-row.role-b .en-dl-txt { filter: blur(6px); user-select: none; cursor: pointer; }
+    .en-dialogue-card.hide-role-b .en-dl-row.role-b:hover .en-dl-txt { filter: none; }
+    .en-dl-sep { text-align: center; color: var(--text-secondary); font-size: 0.85rem; margin: 0.45rem 0; }
     .en-quiz-opt {
       width: 100%;
       text-align: left;
@@ -1186,27 +1218,11 @@
       transition: all 0.15s ease;
       cursor: pointer;
     }
-    .en-quiz-opt:hover:not(:disabled) {
-      border-color: var(--accent-teal);
-      background: var(--bg-accent-soft);
-    }
-    .en-quiz-opt.correct {
-      background: rgba(21, 128, 61, 0.14);
-      border-color: #15803d;
-      color: #15803d;
-      font-weight: 700;
-    }
-    [data-theme="dark"] .en-quiz-opt.correct {
-      color: #4ade80;
-    }
-    .en-quiz-opt.wrong {
-      background: rgba(185, 28, 28, 0.12);
-      border-color: #b91c1c;
-      color: #b91c1c;
-    }
-    [data-theme="dark"] .en-quiz-opt.wrong {
-      color: #f87171;
-    }
+    .en-quiz-opt:hover:not(:disabled) { border-color: var(--accent-teal); background: var(--bg-accent-soft); }
+    .en-quiz-opt.correct { background: rgba(21, 128, 61, 0.14); border-color: #15803d; color: #15803d; font-weight: 700; }
+    [data-theme="dark"] .en-quiz-opt.correct { color: #4ade80; }
+    .en-quiz-opt.wrong { background: rgba(185, 28, 28, 0.12); border-color: #b91c1c; color: #b91c1c; }
+    [data-theme="dark"] .en-quiz-opt.wrong { color: #f87171; }
 
   </style>
 </head>
@@ -1675,54 +1691,162 @@
       </div>
     </section>
 
-    <!-- ENGLISH ACADEMY VIEW -->
+    <!-- ENGLISH ACADEMY VIEW: SEVEN KHANS (v29) -->
     <section id="englishView" class="hidden max-w-4xl mx-auto">
-      <!-- Clean Compact Header -->
+      <!-- Clean Top Header -->
       <div id="englishHeaderCard" class="en-card rounded-2xl p-4 sm:p-5 mb-4">
-        <div class="flex items-center justify-between gap-3 mb-3">
+        <div class="flex flex-wrap items-center justify-between gap-2.5 mb-2.5">
           <div class="flex items-center gap-2.5">
             <h1 class="text-lg sm:text-xl font-extrabold" style="color: var(--text-primary);">زبان انگلیسی</h1>
-            <span class="en-level-pill">A0 → C1</span>
+            <span class="en-level-pill">هفت خان · A0 → C1</span>
           </div>
-          <span id="enProgressPct" class="text-xs font-extrabold px-2.5 py-1 rounded-full" style="background: var(--bg-accent-soft); color: var(--accent-teal);">۰٪</span>
+          <div class="flex items-center gap-1.5">
+            <button id="enOpenSearchBtn" type="button" class="en-pill-btn">جستجو</button>
+            <button id="enOpenRefBtn" type="button" class="en-pill-btn">بانک مرجع</button>
+          </div>
         </div>
-        <!-- Progress Bar -->
         <div class="flex items-center justify-between text-xs mb-1.5" style="color: var(--text-secondary);">
-          <span id="enProgressLabel" class="font-medium">پیشرفت دوره: ۰ از ۴۷ درس</span>
+          <span id="enProgressLabel" class="font-medium">پیشرفت کل مسیر: ۰ از ۴۷ درس</span>
+          <span id="enProgressPct" class="font-extrabold" style="color: var(--accent-teal);">۰٪</span>
         </div>
         <div class="w-full h-2 rounded-full overflow-hidden" style="background: var(--bg-subtle);">
           <div id="enProgressFill" class="h-full rounded-full transition-all duration-300" style="width: 0%; background: var(--accent-teal);"></div>
         </div>
-        <!-- Sub-tabs -->
-        <div class="en-subtab-bar">
-          <button type="button" class="en-subtab-btn active" data-en-subtab="curriculum">مسیر یادگیری</button>
-          <button type="button" class="en-subtab-btn" data-en-subtab="practice">تمرینگاه و شدویینگ</button>
-          <button type="button" class="en-subtab-btn" data-en-subtab="reference">بانک مرجع</button>
-          <button type="button" class="en-subtab-btn" data-en-subtab="roadmap">برنامه و چالش ۳۰ روزه</button>
-        </div>
       </div>
 
-      <!-- SUBTAB 1: CURRICULUM LIST -->
-      <div id="enSubCurriculum">
-        <div class="flex flex-col sm:flex-row gap-2.5 mb-4">
-          <input id="enSearchInput" type="search" placeholder="جستجو در ۴۷ درس، گرامر، گفتگو یا اصطلاح…" class="flex-1 px-3.5 py-2.5 rounded-xl text-sm focus:outline-none" style="background: var(--bg-surface); border: 1px solid var(--border-strong); color: var(--text-primary);">
-          <div class="flex items-center gap-1.5 overflow-x-auto pb-0.5">
-            <button type="button" class="en-filter-pill en-pill-btn active shrink-0" data-en-filter="all">همه</button>
-            <button type="button" class="en-filter-pill en-pill-btn shrink-0" data-en-filter="A0-A1">شروع و پایه</button>
-            <button type="button" class="en-filter-pill en-pill-btn shrink-0" data-en-filter="grammar">گرامر</button>
-            <button type="button" class="en-filter-pill en-pill-btn shrink-0" data-en-filter="dialogue">۱۳ گفتگو</button>
-            <button type="button" class="en-filter-pill en-pill-btn shrink-0" data-en-filter="movies">فیلم و روانی</button>
+      <!-- VIEW 1: SEVEN KHANS MAP -->
+      <div id="enKhansMapView">
+        <div id="enKhansList" class="en-khan-path"></div>
+      </div>
+
+      <!-- VIEW 2: INSIDE A SINGLE KHAN -->
+      <div id="enKhanDetailView" class="hidden space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <button id="enBackToMapBtn" type="button" class="en-pill-btn inline-flex items-center gap-1.5">
+            <span>→</span>
+            <span>بازگشت به نقشه‌ی هفت خان</span>
+          </button>
+          <span id="enKhanDetailProgress" class="en-level-pill"></span>
+        </div>
+
+        <div class="en-card rounded-2xl p-4 sm:p-5">
+          <div class="flex flex-wrap items-center gap-2 mb-1.5">
+            <span id="enKhanDetailLevel" class="en-level-pill"></span>
+            <span id="enKhanDetailDuration" class="en-meta-chip"></span>
+          </div>
+          <h2 id="enKhanDetailTitle" class="text-lg sm:text-xl font-extrabold mb-1" style="color: var(--text-primary);"></h2>
+          <p id="enKhanDetailMission" class="text-xs sm:text-sm leading-7" style="color: var(--text-secondary);"></p>
+
+          <!-- Pass Criteria Collapsible -->
+          <details class="mt-3 rounded-xl p-3" style="background: var(--bg-subtle); border: 1px solid var(--border-color);">
+            <summary class="text-xs font-extrabold cursor-pointer select-none" style="color: var(--accent-teal);">شرایط آب‌بندی و عبور از این خان</summary>
+            <ul id="enKhanCriteriaList" class="mt-2 space-y-1.5 text-xs leading-6 list-disc pr-4" style="color: var(--text-primary);"></ul>
+          </details>
+
+          <!-- 5 Stations Inside This Khan -->
+          <div class="en-subtab-bar mt-3 pt-3" style="border-top: 1px solid var(--border-color);">
+            <button type="button" class="en-subtab-btn active" data-khan-tab="lessons">۱. درس‌ها</button>
+            <button type="button" class="en-subtab-btn" data-khan-tab="audio">۲. صوت و شدویینگ</button>
+            <button type="button" class="en-subtab-btn" data-khan-tab="videos">۳. ویدیوهای آموزشی</button>
+            <button type="button" class="en-subtab-btn" data-khan-tab="practice">۴. واژگان و آزمون</button>
+            <button type="button" class="en-subtab-btn" data-khan-tab="challenge">۵. چالش عملی</button>
           </div>
         </div>
-        <div id="enModulesContainer" class="space-y-4"></div>
+
+        <!-- Station 1: Lessons -->
+        <div id="enKhanTabLessons" class="space-y-2.5"></div>
+
+        <!-- Station 2: Natural Studio Audio + Shadowing -->
+        <div id="enKhanTabAudio" class="hidden space-y-4">
+          <div class="en-card rounded-2xl p-4 sm:p-5 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3" style="border-bottom: 1px solid var(--border-color);">
+              <span class="text-xs font-extrabold" style="color: var(--text-secondary);">تنظیم سرعت پخش و گوینده‌ی آمریکایی:</span>
+              <div class="en-audio-toolbar">
+              <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
+                <span class="en-speed-label">سرعت:</span>
+                <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
+                <button type="button" class="en-speed-opt" data-en-rate="0.75">۰.۷۵×</button>
+                <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
+              </div>
+              <select class="en-voice-select" aria-label="انتخاب گوینده‌ی تلفظ کلمات" title="انتخاب گوینده‌ی تلفظ کلمات"></select>
+            </div>
+            </div>
+            <div id="enKhanAudioStudioWrap"></div>
+          </div>
+          <div class="en-card rounded-2xl p-4 sm:p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div>
+                <h3 class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);">تمرین سایه‌گویی (Shadowing) همین خان</h3>
+                <p class="text-xs mt-0.5" style="color: var(--text-secondary);">جمله‌ی نوشتاری و گفتار طبیعی آمریکایی را بشنو و در مکث ۴ ثانیه‌ای بلند تکرار کن.</p>
+              </div>
+              <button id="enShadowPlayAllBtn" type="button" class="px-3.5 py-2 rounded-xl text-xs font-bold text-white cursor-pointer" style="background: #1D4ED8;">پخش خودکار با مکث</button>
+            </div>
+            <div id="enKhanShadowList" class="space-y-2.5"></div>
+          </div>
+        </div>
+
+        <!-- Station 3: Curated YouTube Videos -->
+        <div id="enKhanTabVideos" class="hidden space-y-4">
+          <div id="enKhanVideosList" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </div>
+
+        <!-- Station 4: Level Vocab + Mastery Quiz -->
+        <div id="enKhanTabPractice" class="hidden space-y-5">
+          <div class="en-card rounded-2xl p-4 sm:p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <h3 id="enKhanVocabTitle" class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);"></h3>
+              <div class="en-audio-toolbar">
+              <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
+                <span class="en-speed-label">سرعت:</span>
+                <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
+                <button type="button" class="en-speed-opt" data-en-rate="0.75">۰.۷۵×</button>
+                <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
+              </div>
+              <select class="en-voice-select" aria-label="انتخاب گوینده‌ی تلفظ کلمات" title="انتخاب گوینده‌ی تلفظ کلمات"></select>
+            </div>
+            </div>
+            <div id="enKhanVocabWrap" class="en-table-wrap"></div>
+          </div>
+          <div class="en-card rounded-2xl p-4 sm:p-5">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <div>
+                <h3 class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);">آزمون آب‌بندی این خان</h3>
+                <p class="text-xs mt-0.5" style="color: var(--text-secondary);">با پاسخ به این ۴ سؤال کلیدی، مطمئن شو تله‌های این خان را کامل رد کرده‌ای.</p>
+              </div>
+              <span id="enKhanQuizScore" class="en-level-pill">۰ / ۴</span>
+            </div>
+            <div id="enKhanQuizWrap" class="space-y-3"></div>
+          </div>
+        </div>
+
+        <!-- Station 5: Practical Challenge (+ 4-3-2 Timer & Final Roadmap in Khan 7) -->
+        <div id="enKhanTabChallenge" class="hidden space-y-4">
+          <div class="en-card rounded-2xl p-4 sm:p-5">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <div>
+                <h3 class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);">چالش گفتاری این خان</h3>
+                <p class="text-xs mt-0.5" style="color: var(--text-secondary);">هر روز ۲ دقیقه درباره‌ی موضوع روز بلند حرف بزن، صدایت را ضبط کن و تیکش را بزن.</p>
+              </div>
+              <span id="enKhanChallengeBadge" class="en-level-pill"></span>
+            </div>
+            <div id="enKhanChallengeList" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+          </div>
+          <div id="enKhanExtraTools" class="space-y-4"></div>
+        </div>
+
+        <!-- Prev / Next Khan Navigation -->
+        <div class="flex items-center justify-between gap-3 pt-2">
+          <button id="enPrevKhanBtn" type="button" class="en-pill-btn">خان قبلی</button>
+          <button id="enNextKhanBtn" type="button" class="en-pill-btn active">رفتن به خان بعدی</button>
+        </div>
       </div>
 
-      <!-- LESSON READER VIEW (Hidden until lesson opened) -->
+      <!-- VIEW 3: LESSON READER -->
       <div id="enLessonReader" class="hidden">
         <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-          <button id="enBackToListBtn" type="button" class="en-pill-btn inline-flex items-center gap-1.5">
+          <button id="enBackToKhanBtn" type="button" class="en-pill-btn inline-flex items-center gap-1.5">
             <span>→</span>
-            <span>بازگشت به فهرست دروس</span>
+            <span id="enBackToKhanText">بازگشت به خان</span>
           </button>
           <button id="enToggleDoneBtn" type="button" class="en-pill-btn">علامت‌گذاری به‌عنوان تکمیل‌شده</button>
         </div>
@@ -1732,19 +1856,20 @@
               <span id="enReaderModuleBadge" class="text-xs font-bold px-2.5 py-1 rounded-lg" style="background: var(--bg-subtle); color: var(--text-secondary);"></span>
               <span id="enReaderLevelBadge" class="en-level-pill"></span>
             </div>
-            <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
-              <span class="en-speed-label">سرعت صدا:</span>
-              <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
-              <button type="button" class="en-speed-opt" data-en-rate="0.75">۰.۷۵×</button>
-              <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
+            <div class="en-audio-toolbar">
+              <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
+                <span class="en-speed-label">سرعت:</span>
+                <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
+                <button type="button" class="en-speed-opt" data-en-rate="0.75">۰.۷۵×</button>
+                <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
+              </div>
+              <select class="en-voice-select" aria-label="انتخاب گوینده‌ی تلفظ کلمات" title="انتخاب گوینده‌ی تلفظ کلمات"></select>
             </div>
           </div>
           <h2 id="enReaderTitle" class="text-xl sm:text-2xl font-extrabold mb-1" style="color: var(--text-primary);"></h2>
           <p id="enReaderEnTitle" dir="ltr" class="text-xs font-semibold mb-4 text-left" style="color: var(--text-secondary); font-family: 'Plus Jakarta Sans', sans-serif;"></p>
-          <!-- Optional Future Audio/Video Slot -->
           <div id="enReaderMediaSlot" class="hidden mb-5"></div>
           <div id="enReaderBody" class="en-prose"></div>
-          <!-- Prev / Next Lesson -->
           <div class="flex items-center justify-between gap-3 pt-5 mt-6" style="border-top: 1px solid var(--border-strong);">
             <button id="enPrevLessonBtn" type="button" class="en-pill-btn">درس قبلی</button>
             <button id="enNextLessonBtn" type="button" class="en-pill-btn">درس بعدی</button>
@@ -1752,75 +1877,22 @@
         </article>
       </div>
 
-      <!-- SUBTAB 2: PRACTICE & SHADOWING STUDIO -->
-      <div id="enSubPractice" class="hidden space-y-5">
-        <!-- Shadowing Studio -->
-        <div class="en-card rounded-2xl p-4 sm:p-5">
-          <div class="flex flex-wrap items-start justify-between gap-3 mb-3">
-            <div>
-              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text-primary);">استودیو سایه‌گویی (Shadowing) و گفتار متصل</h2>
-              <p class="text-xs mt-1 leading-6" style="color: var(--text-secondary);">جمله‌ی نوشتاری و شکل گفتاری واقعی فیلم‌ها را ببین، سرعت دلخواهت را انتخاب کن و با مکث ۴ ثانیه‌ای هم‌زمان تکرار کن.</p>
-            </div>
-            <div class="flex flex-wrap items-center gap-2">
-              <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
-              <span class="en-speed-label">سرعت صدا:</span>
-              <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
-              <button type="button" class="en-speed-opt" data-en-rate="0.75">۰.۷۵×</button>
-              <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
-            </div>
-              <button id="enShadowPlayAllBtn" type="button" class="px-3.5 py-2 rounded-xl text-xs font-bold text-white cursor-pointer" style="background: #1D4ED8;">پخش خودکار با مکث</button>
-            </div>
-          </div>
-          <div id="enShadowTabs" class="flex items-center gap-1.5 overflow-x-auto pb-2 mb-3"></div>
-          <div id="enShadowList" class="space-y-2.5"></div>
+      <!-- VIEW 4: GLOBAL SEARCH -->
+      <div id="enSearchView" class="hidden space-y-4">
+        <div class="flex items-center justify-between gap-2">
+          <button id="enSearchBackBtn" type="button" class="en-pill-btn">→ بازگشت به نقشه‌ی هفت خان</button>
         </div>
-
-        <!-- Nation's 4-3-2 Fluency Timer -->
         <div class="en-card rounded-2xl p-4 sm:p-5">
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-            <div>
-              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text-primary);">تایمر تمرین ۴-۳-۲ پاول نیشن (موتور روانی گفتار)</h2>
-              <p class="text-xs mt-1 leading-6" style="color: var(--text-secondary);">یک موضوع را ۴ دقیقه تعریف کن، سپس همان حرف را در ۳ دقیقه و بار آخر در ۲ دقیقه سریع‌تر بگو.</p>
-            </div>
-            <button id="en432PickTopicBtn" type="button" class="en-pill-btn">موضوع تصادفی جدید</button>
-          </div>
-          <div id="en432TopicBox" class="rounded-xl p-3.5 mb-3 text-sm font-bold" style="background: var(--bg-subtle); color: var(--text-primary); border: 1px solid var(--border-color);">موضوع: خودت و کارهای روزمره‌ات را معرفی کن</div>
-          <div class="flex flex-wrap items-center justify-between gap-3">
-            <div class="flex flex-wrap items-center gap-1.5">
-              <button type="button" class="en-432-stage en-pill-btn active" data-mins="4">دور ۱ · ۴ دقیقه</button>
-              <button type="button" class="en-432-stage en-pill-btn" data-mins="3">دور ۲ · ۳ دقیقه</button>
-              <button type="button" class="en-432-stage en-pill-btn" data-mins="2">دور ۳ · ۲ دقیقه</button>
-            </div>
-            <div class="flex items-center gap-2">
-              <span id="en432Clock" dir="ltr" class="text-2xl font-extrabold tabular-nums px-2" style="color: var(--accent-teal); font-family: 'Plus Jakarta Sans', monospace;">04:00</span>
-              <button id="en432StartBtn" type="button" class="px-4 py-2 rounded-xl text-xs font-bold text-white cursor-pointer" style="background: #1D4ED8;">شروع</button>
-              <button id="en432ResetBtn" type="button" class="en-pill-btn">بازنشانی</button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Interactive Quiz -->
-        <div class="en-card rounded-2xl p-4 sm:p-5">
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-            <div>
-              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text-primary);">آزمون هوشمند تله‌های فارسی‌زبان‌ها</h2>
-              <p class="text-xs mt-1 leading-6" style="color: var(--text-secondary);">۲۸ سؤال کلیدی از پرتکرارترین خطاهای گرامری، آوایی و گفتار متصل با توضیح فوری</p>
-            </div>
-            <span id="enQuizScoreBadge" class="en-level-pill">امتیاز: ۰ / ۰</span>
-          </div>
-          <div id="enQuizFilterBar" class="flex items-center gap-1.5 overflow-x-auto pb-2 mb-3">
-            <button type="button" class="en-qf-btn en-pill-btn active" data-qlevel="all">همه‌ی سطوح</button>
-            <button type="button" class="en-qf-btn en-pill-btn" data-qlevel="A1">A1</button>
-            <button type="button" class="en-qf-btn en-pill-btn" data-qlevel="A2">A2</button>
-            <button type="button" class="en-qf-btn en-pill-btn" data-qlevel="B1">B1</button>
-            <button type="button" class="en-qf-btn en-pill-btn" data-qlevel="B2">B2</button>
-          </div>
-          <div id="enQuizContainer" class="space-y-3"></div>
+          <input id="enSearchInput" type="search" placeholder="جستجو در کل ۴۷ درس، گرامر، گفتگو یا اصطلاح…" class="w-full px-3.5 py-2.5 rounded-xl text-sm focus:outline-none mb-4" style="background: var(--bg-subtle); border: 1px solid var(--border-strong); color: var(--text-primary);">
+          <div id="enSearchResults" class="space-y-2.5"></div>
         </div>
       </div>
 
-      <!-- SUBTAB 3: SEARCHABLE REFERENCE BANK -->
-      <div id="enSubReference" class="hidden">
+      <!-- VIEW 5: FULL REFERENCE BANK -->
+      <div id="enFullRefView" class="hidden space-y-4">
+        <div class="flex items-center justify-between gap-2">
+          <button id="enRefBackBtn" type="button" class="en-pill-btn">→ بازگشت به نقشه‌ی هفت خان</button>
+        </div>
         <div class="en-card rounded-2xl p-4 sm:p-5">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
             <div class="flex items-center gap-1.5 overflow-x-auto">
@@ -1828,43 +1900,18 @@
               <button type="button" class="en-ref-tab en-pill-btn shrink-0" data-ref="phrasal">فعل‌های عبارتی (۴۰)</button>
               <button type="button" class="en-ref-tab en-pill-btn shrink-0" data-ref="idioms">اصطلاحات سریال (۴۷)</button>
             </div>
-            <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
-              <span class="en-speed-label">سرعت صدا:</span>
-              <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
-              <button type="button" class="en-speed-opt" data-en-rate="0.75">۰.۷۵×</button>
-              <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
+            <div class="en-audio-toolbar">
+              <div class="en-speed-group" role="group" aria-label="سرعت پخش صوت">
+                <span class="en-speed-label">سرعت:</span>
+                <button type="button" class="en-speed-opt" data-en-rate="0.5">۰.۵×</button>
+                <button type="button" class="en-speed-opt" data-en-rate="0.75">۰.۷۵×</button>
+                <button type="button" class="en-speed-opt active" data-en-rate="1">۱×</button>
+              </div>
+              <select class="en-voice-select" aria-label="انتخاب گوینده‌ی تلفظ کلمات" title="انتخاب گوینده‌ی تلفظ کلمات"></select>
             </div>
           </div>
-          <div class="mb-3">
-            <input id="enRefSearch" type="search" placeholder="جستجوی فعل، اصطلاح یا معنی فارسی…" class="w-full px-3.5 py-2.5 rounded-xl text-sm focus:outline-none" style="background: var(--bg-subtle); border: 1px solid var(--border-strong); color: var(--text-primary);">
-          </div>
+          <input id="enRefSearch" type="search" placeholder="جستجوی فعل، اصطلاح یا معنی فارسی…" class="w-full px-3.5 py-2.5 rounded-xl text-sm focus:outline-none mb-3" style="background: var(--bg-subtle); border: 1px solid var(--border-strong); color: var(--text-primary);">
           <div id="enRefTableWrap" class="en-table-wrap"></div>
-        </div>
-      </div>
-
-      <!-- SUBTAB 4: 12-MONTH ROADMAP & 30-DAY CHALLENGE -->
-      <div id="enSubRoadmap" class="hidden space-y-5">
-        <div class="en-card rounded-2xl p-4 sm:p-5">
-          <h2 class="text-base sm:text-lg font-extrabold mb-1" style="color: var(--text-primary);">نقشه‌ی ۱۲ ماهه</h2>
-          <p class="text-xs mb-3 leading-6" style="color: var(--text-secondary);">طراحی‌شده برای روزی ۶۰ دقیقه تمرین؛ اگر روزی ۳۰ دقیقه وقت داری، هر ردیف را دو ماه حساب کن.</p>
-          <div id="enRoadmapMonthsWrap" class="en-table-wrap"></div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4" id="enDailyPlansWrap"></div>
-        </div>
-
-        <div class="en-card rounded-2xl p-4 sm:p-5">
-          <div class="flex items-center justify-between gap-2 mb-3">
-            <div>
-              <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--text-primary);">چالش تعاملی ۳۰ روزه‌ی حرف زدن</h2>
-              <p class="text-xs mt-1 leading-6" style="color: var(--text-secondary);">هر روز ۲ دقیقه درباره‌ی موضوع همان روز بلند حرف بزن، صدایت را ضبط کن و تیکش را بزن.</p>
-            </div>
-            <span id="enChallengeCount" class="en-level-pill">۰ / ۳۰</span>
-          </div>
-          <div id="enChallengeList" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
-        </div>
-
-        <div class="en-card rounded-2xl p-4 sm:p-5">
-          <h2 class="text-base sm:text-lg font-extrabold mb-2" style="color: var(--text-primary);">چک‌لیست پایانی «روان شدن»</h2>
-          <div id="enChecklistWrap" class="space-y-2"></div>
         </div>
       </div>
     </section>
@@ -3490,26 +3537,25 @@
 
 
       // =====================================================================
-      // SHAKZI ENGLISH ACADEMY ENGINE (v28)
+      // SHAKZI ENGLISH ACADEMY: SEVEN KHANS ENGINE (v29)
       // =====================================================================
       const STORAGE_EN_DONE = 'shakzi_en_done_v1';
       const STORAGE_EN_CHALLENGE = 'shakzi_en_challenge_v1';
       const STORAGE_EN_CHECKLIST = 'shakzi_en_checklist_v1';
       const STORAGE_EN_RATE = 'shakzi_en_rate_v1';
+      const STORAGE_EN_VOICE = 'shakzi_en_voice_v1';
 
       const enState = {
-        subtab: 'curriculum',
-        filter: 'all',
-        search: '',
+        mode: 'map', // 'map' | 'khan' | 'lesson' | 'search' | 'ref'
+        activeKhanId: 'khan-1',
+        khanTab: 'lessons', // 'lessons' | 'audio' | 'videos' | 'practice' | 'challenge'
         activeLessonId: null,
-        accent: 'en-US',
         rate: 1.0,
-        collapsedMods: {},
-        shadowSetId: 'sh-a1',
-        quizLevel: 'all',
-        quizAnswered: {},
+        voiceName: '',
+        search: '',
         refTab: 'irregular',
         refSearch: '',
+        quizAnswered: {},
         doneLessons: [],
         doneChallenge: [],
         doneChecklist: [],
@@ -3526,6 +3572,7 @@
           enState.doneChecklist = JSON.parse(localStorage.getItem(STORAGE_EN_CHECKLIST) || '[]');
           const savedRate = parseFloat(localStorage.getItem(STORAGE_EN_RATE) || '1');
           if ([0.5, 0.75, 1].includes(savedRate)) enState.rate = savedRate;
+          enState.voiceName = localStorage.getItem(STORAGE_EN_VOICE) || '';
         } catch (e) {}
       }
 
@@ -3535,13 +3582,49 @@
           localStorage.setItem(STORAGE_EN_CHALLENGE, JSON.stringify(enState.doneChallenge));
           localStorage.setItem(STORAGE_EN_CHECKLIST, JSON.stringify(enState.doneChecklist));
           localStorage.setItem(STORAGE_EN_RATE, String(enState.rate));
+          localStorage.setItem(STORAGE_EN_VOICE, enState.voiceName || '');
         } catch (e) {}
+      }
+
+      function getRankedUsVoices() {
+        if (!('speechSynthesis' in window)) return [];
+        const all = window.speechSynthesis.getVoices() || [];
+        const us = all.filter(function (v) { return v.lang && (v.lang.toLowerCase() === 'en-us' || v.lang.toLowerCase() === 'en_us'); });
+        const pool = us.length ? us : all.filter(function (v) { return v.lang && v.lang.toLowerCase().startsWith('en'); });
+        const score = function (v) {
+          const n = (v.name || '').toLowerCase();
+          let s = 0;
+          if (n.includes('natural') || n.includes('neural') || n.includes('online')) s += 50;
+          if (n.includes('enhanced') || n.includes('premium')) s += 40;
+          if (n.includes('andrew') || n.includes('guy') || n.includes('brian') || n.includes('christopher') || n.includes('davis') || n.includes('alex') || n.includes('aaron') || n.includes('evan') || n.includes('matthew') || n.includes('eric')) s += 35;
+          if (n.includes('google us english')) s += 15;
+          if (n.includes('espeak') || n.includes('compact') || n.includes('zira') || n.includes('samantha')) s -= 20;
+          return s;
+        };
+        return pool.slice().sort(function (a, b) { return score(b) - score(a); });
+      }
+
+      function populateEnVoiceSelects() {
+        const voices = getRankedUsVoices();
+        if (!voices.length) return;
+        if (!enState.voiceName || !voices.some(function (v) { return v.name === enState.voiceName; })) {
+          enState.voiceName = voices[0].name;
+        }
+        document.querySelectorAll('.en-voice-select').forEach(function (sel) {
+          sel.innerHTML = voices.slice(0, 12).map(function (v) {
+            const label = v.name.replace(/Microsoft |Google |Online \(Natural\) - |English \(United States\)/gi, '').trim() || v.name;
+            return '<option value="' + escapeHtml(v.name) + '"' + (v.name === enState.voiceName ? ' selected' : '') + '>' + escapeHtml(label) + '</option>';
+          }).join('');
+        });
       }
 
       function syncEnSpeedControls() {
         document.querySelectorAll('.en-speed-opt').forEach(function (btn) {
           const r = parseFloat(btn.getAttribute('data-en-rate'));
           btn.classList.toggle('active', r === enState.rate);
+        });
+        document.querySelectorAll('#englishView audio').forEach(function (au) {
+          try { au.playbackRate = enState.rate; } catch (e) {}
         });
       }
 
@@ -3555,10 +3638,9 @@
         const utt = new SpeechSynthesisUtterance(text);
         utt.lang = 'en-US';
         utt.rate = customRate || enState.rate;
-        const voices = window.speechSynthesis.getVoices() || [];
-        const preferred = voices.find(function (v) { return v.lang === 'en-US'; }) ||
-                          voices.find(function (v) { return v.lang && v.lang.startsWith('en'); });
-        if (preferred) utt.voice = preferred;
+        const voices = getRankedUsVoices();
+        const chosen = voices.find(function (v) { return v.name === enState.voiceName; }) || voices[0];
+        if (chosen) utt.voice = chosen;
         if (typeof onEnd === 'function') utt.onend = onEnd;
         window.speechSynthesis.speak(utt);
       }
@@ -3575,7 +3657,7 @@
         const lbl = document.getElementById('enProgressLabel');
         const pctEl = document.getElementById('enProgressPct');
         const fill = document.getElementById('enProgressFill');
-        if (lbl) lbl.textContent = 'پیشرفت دوره: ' + toFaNum(done) + ' از ' + toFaNum(total) + ' درس';
+        if (lbl) lbl.textContent = 'پیشرفت کل مسیر: ' + toFaNum(done) + ' از ' + toFaNum(total) + ' درس';
         if (pctEl) pctEl.textContent = toFaNum(pct) + '٪';
         if (fill) fill.style.width = pct + '%';
       }
@@ -3588,9 +3670,10 @@
         document.getElementById('topicsView').classList.add('hidden');
         document.getElementById('englishView').classList.remove('hidden');
         syncTopNav();
+        populateEnVoiceSelects();
         syncEnSpeedControls();
         if (!INLINE_ENGLISH_COURSE) {
-          const enWrap = document.getElementById('enModulesContainer');
+          const enWrap = document.getElementById('enKhansList');
           if (!englishLoading) {
             englishLoading = true;
             if (enWrap) enWrap.innerHTML = '<div class="p-8 text-center text-sm" style="color: var(--text-muted);">در حال بارگذاری دوره‌ی انگلیسی…</div>';
@@ -3610,79 +3693,123 @@
       }
 
       function renderEnglishView() {
-        if (!INLINE_ENGLISH_COURSE || !INLINE_ENGLISH_COURSE.lessons) return;
+        if (!INLINE_ENGLISH_COURSE || !INLINE_ENGLISH_COURSE.khans) return;
         updateEnProgressBar();
+        populateEnVoiceSelects();
         syncEnSpeedControls();
-        document.querySelectorAll('.en-subtab-btn').forEach(function (btn) {
-          btn.classList.toggle('active', btn.getAttribute('data-en-subtab') === enState.subtab);
-        });
-        const isReading = !!enState.activeLessonId && enState.subtab === 'curriculum';
-        document.getElementById('enSubCurriculum').classList.toggle('hidden', enState.subtab !== 'curriculum' || isReading);
-        document.getElementById('enLessonReader').classList.toggle('hidden', !isReading);
-        document.getElementById('enSubPractice').classList.toggle('hidden', enState.subtab !== 'practice');
-        document.getElementById('enSubReference').classList.toggle('hidden', enState.subtab !== 'reference');
-        document.getElementById('enSubRoadmap').classList.toggle('hidden', enState.subtab !== 'roadmap');
 
-        if (enState.subtab === 'curriculum') {
-          if (isReading) renderEnLessonReader();
-          else renderEnCurriculum();
-        } else if (enState.subtab === 'practice') {
-          renderEnShadowing();
-          renderEnQuiz();
-        } else if (enState.subtab === 'reference') {
-          renderEnReference();
-        } else if (enState.subtab === 'roadmap') {
-          renderEnRoadmap();
-        }
+        document.getElementById('enKhansMapView').classList.toggle('hidden', enState.mode !== 'map');
+        document.getElementById('enKhanDetailView').classList.toggle('hidden', enState.mode !== 'khan');
+        document.getElementById('enLessonReader').classList.toggle('hidden', enState.mode !== 'lesson');
+        document.getElementById('enSearchView').classList.toggle('hidden', enState.mode !== 'search');
+        document.getElementById('enFullRefView').classList.toggle('hidden', enState.mode !== 'ref');
+
+        if (enState.mode === 'map') renderEnKhansMap();
+        else if (enState.mode === 'khan') renderEnKhanDetail();
+        else if (enState.mode === 'lesson') renderEnLessonReader();
+        else if (enState.mode === 'search') renderEnSearchResults();
+        else if (enState.mode === 'ref') renderEnFullReference();
       }
 
-      function renderEnCurriculum() {
-        const wrap = document.getElementById('enModulesContainer');
-        if (!wrap || !INLINE_ENGLISH_COURSE) return;
-        const q = (enState.search || '').trim().toLowerCase();
-        const flt = enState.filter;
-        const modules = INLINE_ENGLISH_COURSE.modules || [];
-        const lessons = INLINE_ENGLISH_COURSE.lessons || [];
-        let htmlOut = '';
+      function renderEnKhansMap() {
+        const wrap = document.getElementById('enKhansList');
+        if (!wrap) return;
+        const khans = INLINE_ENGLISH_COURSE.khans || [];
+        // Determine first incomplete khan as "current"
+        let currentKhanId = khans[0] ? khans[0].id : 'khan-1';
+        for (let i = 0; i < khans.length; i++) {
+          const k = khans[i];
+          const doneCnt = k.lessonIds.filter(function (id) { return enState.doneLessons.includes(id); }).length;
+          if (doneCnt < k.lessonIds.length) { currentKhanId = k.id; break; }
+        }
 
-        modules.forEach(function (mod) {
-          const modLessons = lessons.filter(function (l) {
-            if (l.moduleId !== mod.id) return false;
-            if (flt === 'A0-A1' && !['guide', 'pronunciation', 'vocab'].includes(l.type) && l.level !== 'A1') return false;
-            if (flt === 'grammar' && l.type !== 'grammar') return false;
-            if (flt === 'dialogue' && l.type !== 'dialogue') return false;
-            if (flt === 'movies' && !['listening', 'fluency', 'resources'].includes(l.type)) return false;
-            if (q) {
-              const hay = (l.title + ' ' + (l.enTitle || '') + ' ' + (l.code || '') + ' ' + (l.shortDesc || '')).toLowerCase();
-              if (!hay.includes(q)) return false;
-            }
-            return true;
-          });
-          if (!modLessons.length) return;
-          const doneInMod = modLessons.filter(function (l) { return enState.doneLessons.includes(l.id); }).length;
-          const isCollapsed = !q && flt === 'all' && !!enState.collapsedMods[mod.id];
+        wrap.innerHTML = khans.map(function (k) {
+          const total = k.lessonIds.length;
+          const done = k.lessonIds.filter(function (id) { return enState.doneLessons.includes(id); }).length;
+          const pct = total ? Math.round((done / total) * 100) : 0;
+          const isCompleted = done >= total && total > 0;
+          const isCurrent = k.id === currentKhanId && !isCompleted;
+          const cls = isCompleted ? 'completed' : (isCurrent ? 'current' : '');
+          const ctaTxt = isCompleted ? 'مرور خان' : (done > 0 ? 'ادامه‌ی خان' : (isCurrent ? 'شروع این خان' : 'ورود به خان'));
 
-          htmlOut += '<div class="en-module-card ' + (isCollapsed ? 'collapsed' : '') + '" data-en-mod-card="' + escapeHtml(mod.id) + '">' +
-            '<button type="button" class="en-module-head" data-en-mod-toggle="' + escapeHtml(mod.id) + '">' +
+          return '<button type="button" class="en-khan-card ' + cls + '" data-open-khan="' + escapeHtml(k.id) + '">' +
+            '<div class="flex items-start gap-3">' +
+              '<span class="en-khan-badge">' + (isCompleted ? '✓' : escapeHtml(k.num)) + '</span>' +
               '<div class="min-w-0 flex-1">' +
-                '<div class="flex items-center gap-2 flex-wrap">' +
-                  '<span class="en-level-pill">' + escapeHtml(mod.level) + '</span>' +
-                  '<h3 class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);">' + escapeHtml(mod.title) + '</h3>' +
+                '<div class="flex flex-wrap items-center justify-between gap-2">' +
+                  '<div class="flex flex-wrap items-center gap-2">' +
+                    '<h2 class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);">' + escapeHtml(k.title) + '</h2>' +
+                    '<span class="en-level-pill">' + escapeHtml(k.level) + '</span>' +
+                  '</div>' +
+                  '<span class="text-xs font-extrabold px-2.5 py-1 rounded-lg ' + (isCurrent ? 'text-white' : '') + '" style="' + (isCurrent ? 'background: #1D4ED8;' : 'background: var(--bg-subtle); color: var(--text-primary); border: 1px solid var(--border-color);') + '">' + ctaTxt + ' ‹</span>' +
                 '</div>' +
-                '<p class="text-xs mt-1 leading-5" style="color: var(--text-secondary);">' + escapeHtml(mod.desc) + '</p>' +
+                '<p class="text-xs mt-1.5 leading-6" style="color: var(--text-secondary);">' + escapeHtml(k.subtitle) + '</p>' +
+                '<div class="flex flex-wrap items-center gap-1.5 mt-2.5">' +
+                  '<span class="en-meta-chip">' + toFaNum(total) + ' درس</span>' +
+                  '<span class="en-meta-chip">صوت طبیعی آمریکایی</span>' +
+                  '<span class="en-meta-chip">' + toFaNum((k.videos || []).length) + ' ویدیو یوتیوب</span>' +
+                  '<span class="en-meta-chip">آزمون و چالش</span>' +
+                  '<span class="en-meta-chip">' + escapeHtml(k.duration) + '</span>' +
+                '</div>' +
+                '<div class="flex items-center gap-2 mt-3">' +
+                  '<div class="flex-1 h-1.5 rounded-full overflow-hidden" style="background: var(--bg-subtle);">' +
+                    '<div class="h-full rounded-full transition-all" style="width: ' + pct + '%; background: ' + (isCompleted ? '#15803d' : 'var(--accent-teal)') + ';"></div>' +
+                  '</div>' +
+                  '<span class="text-[11px] font-bold shrink-0" style="color: var(--text-secondary);">' + toFaNum(done) + ' از ' + toFaNum(total) + ' درس</span>' +
+                '</div>' +
               '</div>' +
-              '<div class="flex items-center gap-2 shrink-0">' +
-                '<span class="text-xs font-bold px-2 py-0.5 rounded-md" style="background: var(--bg-surface); color: var(--text-secondary); border: 1px solid var(--border-color);">' + toFaNum(doneInMod) + ' / ' + toFaNum(modLessons.length) + '</span>' +
-                '<svg class="en-mod-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>' +
-              '</div>' +
-            '</button>' +
-            '<div class="en-module-lessons">';
+            '</div>' +
+          '</button>';
+        }).join('');
+      }
 
-          modLessons.forEach(function (l) {
+      function renderEnKhanDetail() {
+        const khans = INLINE_ENGLISH_COURSE.khans || [];
+        const kIdx = khans.findIndex(function (k) { return k.id === enState.activeKhanId; });
+        const khan = khans[kIdx] || khans[0];
+        if (!khan) return;
+        enState.activeKhanId = khan.id;
+
+        const lessonsMap = {};
+        (INLINE_ENGLISH_COURSE.lessons || []).forEach(function (l) { lessonsMap[l.id] = l; });
+        const kLessons = khan.lessonIds.map(function (id) { return lessonsMap[id]; }).filter(Boolean);
+        const doneCnt = kLessons.filter(function (l) { return enState.doneLessons.includes(l.id); }).length;
+
+        document.getElementById('enKhanDetailLevel').textContent = khan.level;
+        document.getElementById('enKhanDetailDuration').textContent = khan.duration;
+        document.getElementById('enKhanDetailTitle').textContent = khan.title;
+        document.getElementById('enKhanDetailMission').textContent = khan.mission;
+        document.getElementById('enKhanDetailProgress').textContent = 'تکمیل‌شده: ' + toFaNum(doneCnt) + ' از ' + toFaNum(kLessons.length);
+        document.getElementById('enKhanCriteriaList').innerHTML = (khan.passCriteria || []).map(function (c) {
+          return '<li>' + escapeHtml(c) + '</li>';
+        }).join('');
+
+        // Sync 5 station tabs
+        document.querySelectorAll('[data-khan-tab]').forEach(function (btn) {
+          btn.classList.toggle('active', btn.getAttribute('data-khan-tab') === enState.khanTab);
+        });
+        document.getElementById('enKhanTabLessons').classList.toggle('hidden', enState.khanTab !== 'lessons');
+        document.getElementById('enKhanTabAudio').classList.toggle('hidden', enState.khanTab !== 'audio');
+        document.getElementById('enKhanTabVideos').classList.toggle('hidden', enState.khanTab !== 'videos');
+        document.getElementById('enKhanTabPractice').classList.toggle('hidden', enState.khanTab !== 'practice');
+        document.getElementById('enKhanTabChallenge').classList.toggle('hidden', enState.khanTab !== 'challenge');
+
+        // Prev/Next Khan buttons
+        const prevK = document.getElementById('enPrevKhanBtn');
+        const nextK = document.getElementById('enNextKhanBtn');
+        prevK.disabled = kIdx <= 0;
+        prevK.classList.toggle('opacity-40', kIdx <= 0);
+        prevK.setAttribute('data-jump-khan', kIdx > 0 ? khans[kIdx - 1].id : '');
+        nextK.disabled = kIdx >= khans.length - 1;
+        nextK.classList.toggle('opacity-40', kIdx >= khans.length - 1);
+        nextK.setAttribute('data-jump-khan', kIdx < khans.length - 1 ? khans[kIdx + 1].id : '');
+
+        if (enState.khanTab === 'lessons') {
+          document.getElementById('enKhanTabLessons').innerHTML = kLessons.map(function (l) {
             const isDone = enState.doneLessons.includes(l.id);
             const numMatch = (l.code || '').match(/[\d۰-۹]+/);
             const badgeTxt = isDone ? '✓' : (numMatch ? toFaNum(numMatch[0]) : '•');
-            htmlOut += '<button type="button" class="en-lesson-row" data-en-lesson="' + escapeHtml(l.id) + '">' +
+            return '<button type="button" class="en-lesson-row" data-en-lesson="' + escapeHtml(l.id) + '">' +
               '<div class="flex items-center gap-3 min-w-0 flex-1">' +
                 '<span class="en-lesson-num ' + (isDone ? 'done' : '') + '">' + badgeTxt + '</span>' +
                 '<div class="min-w-0 flex-1">' +
@@ -3698,72 +3825,62 @@
                 '<svg class="w-4 h-4 shrink-0" style="color: var(--text-secondary);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>' +
               '</div>' +
             '</button>';
-          });
-          htmlOut += '</div></div>';
-        });
-
-        wrap.innerHTML = htmlOut || '<div class="en-card rounded-2xl p-8 text-center text-sm" style="color: var(--text-secondary);">درسی با این فیلتر یا جستجو پیدا نشد.</div>';
-      }
-
-      function renderEnLessonReader() {
-        const lessons = INLINE_ENGLISH_COURSE.lessons || [];
-        const idx = lessons.findIndex(function (l) { return l.id === enState.activeLessonId; });
-        if (idx === -1) {
-          enState.activeLessonId = null;
-          renderEnglishView();
-          return;
+          }).join('');
+        } else if (enState.khanTab === 'audio') {
+          renderKhanAudioAndShadowing(khan);
+        } else if (enState.khanTab === 'videos') {
+          renderKhanVideos(khan);
+        } else if (enState.khanTab === 'practice') {
+          renderKhanVocabAndQuiz(khan);
+        } else if (enState.khanTab === 'challenge') {
+          renderKhanChallenge(khan);
         }
-        const lesson = lessons[idx];
-        const mod = (INLINE_ENGLISH_COURSE.modules || []).find(function (m) { return m.id === lesson.moduleId; }) || {};
-        document.getElementById('enReaderModuleBadge').textContent = mod.title || '';
-        document.getElementById('enReaderLevelBadge').textContent = lesson.level || '';
-        document.getElementById('enReaderTitle').textContent = lesson.code + ': ' + lesson.title;
-        document.getElementById('enReaderEnTitle').textContent = lesson.enTitle || '';
-
-        const mediaSlot = document.getElementById('enReaderMediaSlot');
-        let mediaHtml = '';
-        if (lesson.audioUrl) {
-          mediaHtml += '<audio controls class="w-full rounded-xl" src="' + escapeHtml(lesson.audioUrl) + '"></audio>';
-        }
-        if (lesson.videoUrl) {
-          mediaHtml += '<video controls class="w-full rounded-xl mt-2" src="' + escapeHtml(lesson.videoUrl) + '"></video>';
-        }
-        mediaSlot.innerHTML = mediaHtml;
-        mediaSlot.classList.toggle('hidden', !mediaHtml);
-
-        document.getElementById('enReaderBody').innerHTML = lesson.bodyHtml;
         syncEnSpeedControls();
-
-        const isDone = enState.doneLessons.includes(lesson.id);
-        const doneBtn = document.getElementById('enToggleDoneBtn');
-        doneBtn.textContent = isDone ? 'تکمیل شده (لغو علامت)' : 'علامت‌گذاری به‌عنوان تکمیل‌شده';
-        doneBtn.style.background = isDone ? '#15803d' : '';
-        doneBtn.style.borderColor = isDone ? '#15803d' : '';
-        doneBtn.style.color = isDone ? '#FFFFFF' : '';
-
-        const prevBtn = document.getElementById('enPrevLessonBtn');
-        const nextBtn = document.getElementById('enNextLessonBtn');
-        prevBtn.disabled = idx === 0;
-        prevBtn.classList.toggle('opacity-40', idx === 0);
-        prevBtn.setAttribute('data-nav-en', idx > 0 ? lessons[idx - 1].id : '');
-        nextBtn.disabled = idx === lessons.length - 1;
-        nextBtn.classList.toggle('opacity-40', idx === lessons.length - 1);
-        nextBtn.setAttribute('data-nav-en', idx < lessons.length - 1 ? lessons[idx + 1].id : '');
-        window.scrollTo({ top: 0, behavior: 'instant' });
       }
 
-      function renderEnShadowing() {
-        const sets = INLINE_ENGLISH_COURSE.shadowingSets || [];
-        const tabsEl = document.getElementById('enShadowTabs');
-        const listEl = document.getElementById('enShadowList');
-        if (!tabsEl || !listEl || !sets.length) return;
-        tabsEl.innerHTML = sets.map(function (s) {
-          const act = s.id === enState.shadowSetId;
-          return '<button type="button" class="en-sh-tab en-pill-btn shrink-0 ' + (act ? 'active' : '') + '" data-sh-id="' + s.id + '">' + escapeHtml(s.level) + ' · ' + escapeHtml(s.title.split('·')[1] || s.title) + '</button>';
-        }).join('');
+      function renderKhanAudioAndShadowing(khan) {
+        const at = khan.audioTrack;
+        const wrap = document.getElementById('enKhanAudioStudioWrap');
+        if (at && wrap) {
+          const transcriptHtml = (at.transcript || []).map(function (row) {
+            return '<div class="p-2.5 rounded-lg" style="background: var(--bg-surface); border: 1px solid var(--border-color);">' +
+              '<div class="flex items-center justify-between gap-2">' +
+                '<div dir="ltr" class="text-left text-xs sm:text-sm font-bold flex-1" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(row.en) + '</div>' +
+                '<button type="button" class="en-speak-btn shrink-0" data-speak="' + escapeHtml(row.en.replace(/→.*/, '')) + '" title="پخش جداگانه این جمله"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button>' +
+              '</div>' +
+              '<div class="text-xs mt-1 leading-5" style="color: var(--text-secondary);">' + escapeHtml(row.fa) + '</div>' +
+            '</div>';
+          }).join('');
 
-        const cur = sets.find(function (s) { return s.id === enState.shadowSetId; }) || sets[0];
-        listEl.innerHTML = cur.items.map(function (it, idx) {
+          wrap.innerHTML = '<div class="en-studio-player">' +
+            '<div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">' +
+              '<h3 class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);">' + escapeHtml(at.title) + '</h3>' +
+              '<span class="en-meta-chip">' + escapeHtml(at.speakerInfo) + '</span>' +
+            '</div>' +
+            '<p class="text-xs leading-6 mb-3" style="color: var(--text-secondary);">' + escapeHtml(at.desc) + '</p>' +
+            '<audio id="enKhanMainAudio" controls preload="metadata" class="w-full rounded-xl" src="' + escapeHtml(at.src) + '"></audio>' +
+            '<div id="enAudioFallbackNotice" class="hidden text-xs mt-2 p-2.5 rounded-lg" style="background: var(--bg-surface); border: 1px solid var(--border-strong); color: var(--text-secondary);">در پیش‌نمایش تک‌فایل کنواس، فایل‌های MP3 جانبی بارگذاری نمی‌شوند؛ پس از آپلود بسته دلتا روی گیت‌هاب، فایل صوتی استودیویی اینجا پخش می‌شود. فعلاً می‌توانی با دکمه‌های صوتی هر خط زیر تمرین کنی.</div>' +
+            '<details class="mt-3" open>' +
+              '<summary class="text-xs font-extrabold cursor-pointer select-none mb-2" style="color: var(--accent-teal);">متن کامل فایل صوتی و ترجمه فارسی</summary>' +
+              '<div class="space-y-2 mt-2">' + transcriptHtml + '</div>' +
+            '</details>' +
+          '</div>';
+
+          const au = document.getElementById('enKhanMainAudio');
+          if (au) {
+            au.playbackRate = enState.rate;
+            au.addEventListener('error', function () {
+              const note = document.getElementById('enAudioFallbackNotice');
+              if (note) note.classList.remove('hidden');
+            });
+          }
+        }
+
+        // Shadowing cards for this Khan
+        const sets = INLINE_ENGLISH_COURSE.shadowingSets || [];
+        const sObj = sets.find(function (s) { return s.id === khan.shadowingSetId; }) || sets[0];
+        const items = sObj ? sObj.items.slice(khan.shadowingSlice[0], khan.shadowingSlice[1]) : [];
+        document.getElementById('enKhanShadowList').innerHTML = items.map(function (it, idx) {
           return '<div class="en-sh-card rounded-xl p-3.5" data-sh-idx="' + idx + '" style="background: var(--bg-subtle); border: 1px solid var(--border-strong);">' +
             '<div class="flex items-start justify-between gap-2.5 mb-1.5">' +
               '<div dir="ltr" class="text-left flex-1" style="font-family: \'Plus Jakarta Sans\', sans-serif;">' +
@@ -3778,24 +3895,74 @@
         }).join('');
       }
 
-      function renderEnQuiz() {
+      function renderKhanVideos(khan) {
+        const list = khan.videos || [];
+        document.getElementById('enKhanVideosList').innerHTML = list.map(function (v) {
+          const thumb = 'https://i.ytimg.com/vi/' + encodeURIComponent(v.videoId) + '/hqdefault.jpg';
+          const ytUrl = 'https://www.youtube.com/watch?v=' + encodeURIComponent(v.videoId);
+          return '<div class="en-video-card">' +
+            '<div class="en-yt-thumb-wrap" data-yt-embed="' + escapeHtml(v.videoId) + '">' +
+              '<img src="' + thumb + '" alt="' + escapeHtml(v.title) + '" loading="lazy">' +
+              '<div class="en-yt-play-btn"><div class="en-yt-play-circle"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg></div></div>' +
+            '</div>' +
+            '<div class="p-3.5 space-y-2">' +
+              '<div class="flex items-center justify-between gap-2">' +
+                '<span class="en-meta-chip">' + escapeHtml(v.channel) + '</span>' +
+                '<span class="en-meta-chip">' + escapeHtml(v.duration) + '</span>' +
+              '</div>' +
+              '<h4 dir="ltr" class="text-left text-sm font-bold leading-snug" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(v.title) + '</h4>' +
+              '<p class="text-xs leading-6" style="color: var(--text-secondary);"><strong>راهنمای تمرین:</strong> ' + escapeHtml(v.faGuide) + '</p>' +
+              '<div class="pt-1">' +
+                '<a href="' + ytUrl + '" target="_blank" rel="noopener noreferrer" class="en-pill-btn inline-flex items-center gap-1.5 text-xs">مشاهده مستقیم در یوتیوب ↗</a>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+        }).join('');
+      }
+
+      function renderKhanVocabAndQuiz(khan) {
+        const ref = INLINE_ENGLISH_COURSE.reference || {};
+        document.getElementById('enKhanVocabTitle').textContent = khan.vocabTitle || 'واژگان کلیدی این خان';
+        let tbl = '<table class="en-table">';
+        if (khan.vocabType === 'irregular') {
+          const rows = (ref.irregularVerbs || []).slice(khan.vocabSlice[0], khan.vocabSlice[1]);
+          tbl += '<thead><tr><th>فعل پایه</th><th>گذشته</th><th>قسمت سوم</th><th>معنی</th></tr></thead><tbody>';
+          rows.forEach(function (r) {
+            const speakTxt = r.base + ', ' + r.past + ', ' + r.pp.replace(/\(.*?\)|\[.*?\]/g, '');
+            tbl += '<tr><td dir="ltr" class="en-cell-ltr"><div class="en-cell-flex"><strong>' + escapeHtml(r.base) + '</strong><button type="button" class="en-speak-btn" data-speak="' + escapeHtml(speakTxt) + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button></div></td><td dir="ltr" class="en-cell-ltr">' + escapeHtml(r.past) + '</td><td dir="ltr" class="en-cell-ltr">' + escapeHtml(r.pp) + '</td><td>' + escapeHtml(r.fa) + '</td></tr>';
+          });
+        } else if (khan.vocabType === 'phrasal') {
+          const rows = (ref.phrasalVerbs || []).slice(khan.vocabSlice[0], khan.vocabSlice[1]);
+          tbl += '<thead><tr><th>فعل عبارتی</th><th>معنی</th><th>مثال</th></tr></thead><tbody>';
+          rows.forEach(function (r) {
+            tbl += '<tr><td dir="ltr" class="en-cell-ltr"><strong>' + escapeHtml(r.verb) + '</strong></td><td>' + escapeHtml(r.fa) + '</td><td dir="ltr" class="en-cell-ltr"><div class="en-cell-flex"><span>' + escapeHtml(r.example) + '</span><button type="button" class="en-speak-btn" data-speak="' + escapeHtml(r.example) + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button></div></td></tr>';
+          });
+        } else {
+          const rows = (ref.movieIdioms || []).slice(khan.vocabSlice[0], khan.vocabSlice[1]);
+          tbl += '<thead><tr><th>عبارت / اصطلاح سریال</th><th>معنی طبیعی فارسی</th></tr></thead><tbody>';
+          rows.forEach(function (r) {
+            tbl += '<tr><td dir="ltr" class="en-cell-ltr"><div class="en-cell-flex"><strong>' + escapeHtml(r.phrase) + '</strong><button type="button" class="en-speak-btn" data-speak="' + escapeHtml(r.phrase.split('/')[0]) + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button></div></td><td>' + escapeHtml(r.fa) + '</td></tr>';
+          });
+        }
+        tbl += '</tbody></table>';
+        document.getElementById('enKhanVocabWrap').innerHTML = tbl;
+
+        // Khan's 4 Mastery Quiz Questions
         const allQ = INLINE_ENGLISH_COURSE.quizzes || [];
-        const wrap = document.getElementById('enQuizContainer');
-        if (!wrap) return;
-        const list = enState.quizLevel === 'all' ? allQ : allQ.filter(function (q) { return q.level === enState.quizLevel; });
-        let rightCnt = 0, totalAns = 0;
-        Object.keys(enState.quizAnswered).forEach(function (k) {
-          const orig = allQ[Number(k)];
-          if (orig) {
-            totalAns++;
-            if (enState.quizAnswered[k] === orig.answer) rightCnt++;
+        const indices = khan.quizIndices || [];
+        let right = 0, answeredCnt = 0;
+        indices.forEach(function (qi) {
+          if (typeof enState.quizAnswered[qi] === 'number') {
+            answeredCnt++;
+            if (allQ[qi] && enState.quizAnswered[qi] === allQ[qi].answer) right++;
           }
         });
-        document.getElementById('enQuizScoreBadge').textContent = 'امتیاز: ' + toFaNum(rightCnt) + ' / ' + toFaNum(totalAns);
+        document.getElementById('enKhanQuizScore').textContent = 'امتیاز: ' + toFaNum(right) + ' / ' + toFaNum(indices.length);
 
-        wrap.innerHTML = list.map(function (q) {
-          const origIdx = allQ.indexOf(q);
-          const chosen = enState.quizAnswered[origIdx];
+        document.getElementById('enKhanQuizWrap').innerHTML = indices.map(function (qi) {
+          const q = allQ[qi];
+          if (!q) return '';
+          const chosen = enState.quizAnswered[qi];
           const answered = typeof chosen === 'number';
           const optsHtml = q.options.map(function (opt, oIdx) {
             let cls = 'en-quiz-opt';
@@ -3803,105 +3970,176 @@
               if (oIdx === q.answer) cls += ' correct';
               else if (oIdx === chosen) cls += ' wrong';
             }
-            return '<button type="button" class="' + cls + '" data-qidx="' + origIdx + '" data-oidx="' + oIdx + '" ' + (answered ? 'disabled' : '') + '>' + escapeHtml(opt) + '</button>';
+            return '<button type="button" class="' + cls + '" data-qidx="' + qi + '" data-oidx="' + oIdx + '" ' + (answered ? 'disabled' : '') + '>' + escapeHtml(opt) + '</button>';
           }).join('');
           const expHtml = answered ? '<div class="text-xs mt-2.5 p-3 rounded-lg leading-6" style="background: var(--bg-surface); border: 1px solid var(--border-strong); color: var(--text-primary);"><strong>توضیح:</strong> ' + escapeHtml(q.explain) + '</div>' : '';
           return '<div class="rounded-xl p-3.5" style="background: var(--bg-subtle); border: 1px solid var(--border-strong);">' +
-            '<div class="flex items-center justify-between gap-2 mb-2.5">' +
-              '<span class="text-sm font-bold leading-6" style="color: var(--text-primary);">' + escapeHtml(q.q) + '</span>' +
-              '<span class="en-level-pill shrink-0">' + escapeHtml(q.level) + '</span>' +
-            '</div>' +
+            '<div class="text-sm font-bold leading-6 mb-2.5" style="color: var(--text-primary);">' + escapeHtml(q.q) + '</div>' +
             '<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">' + optsHtml + '</div>' +
             expHtml +
           '</div>';
         }).join('');
       }
 
-      function renderEnReference() {
-        const ref = INLINE_ENGLISH_COURSE.reference || {};
-        const wrap = document.getElementById('enRefTableWrap');
-        if (!wrap) return;
-        const q = (enState.refSearch || '').trim().toLowerCase();
-        let htmlOut = '<table class="en-table">';
-        if (enState.refTab === 'irregular') {
-          const rows = (ref.irregularVerbs || []).filter(function (r) {
-            return !q || (r.base + ' ' + r.past + ' ' + r.pp + ' ' + r.fa).toLowerCase().includes(q);
-          });
-          htmlOut += '<thead><tr><th>فعل پایه</th><th>گذشته</th><th>قسمت سوم</th><th>معنی فارسی</th></tr></thead><tbody>';
-          rows.forEach(function (r) {
-            const speakTxt = r.base + ', ' + r.past + ', ' + r.pp.replace(/\(.*?\)|\[.*?\]/g, '');
-            htmlOut += '<tr>' +
-              '<td dir="ltr" class="en-cell-ltr"><div class="en-cell-flex"><strong>' + escapeHtml(r.base) + '</strong><button type="button" class="en-speak-btn" data-speak="' + escapeHtml(speakTxt) + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button></div></td>' +
-              '<td dir="ltr" class="en-cell-ltr">' + escapeHtml(r.past) + '</td>' +
-              '<td dir="ltr" class="en-cell-ltr">' + escapeHtml(r.pp) + '</td>' +
-              '<td>' + escapeHtml(r.fa) + '</td></tr>';
-          });
-        } else if (enState.refTab === 'phrasal') {
-          const rows = (ref.phrasalVerbs || []).filter(function (r) {
-            return !q || (r.verb + ' ' + r.fa + ' ' + r.example).toLowerCase().includes(q);
-          });
-          htmlOut += '<thead><tr><th>فعل عبارتی</th><th>معنی</th><th>مثال کاربردی</th></tr></thead><tbody>';
-          rows.forEach(function (r) {
-            htmlOut += '<tr>' +
-              '<td dir="ltr" class="en-cell-ltr"><strong>' + escapeHtml(r.verb) + '</strong></td>' +
-              '<td>' + escapeHtml(r.fa) + '</td>' +
-              '<td dir="ltr" class="en-cell-ltr"><div class="en-cell-flex"><span>' + escapeHtml(r.example) + '</span><button type="button" class="en-speak-btn" data-speak="' + escapeHtml(r.example) + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button></div></td></tr>';
-          });
-        } else {
-          const rows = (ref.movieIdioms || []).filter(function (r) {
-            return !q || (r.phrase + ' ' + r.fa).toLowerCase().includes(q);
-          });
-          htmlOut += '<thead><tr><th>عبارت / اصطلاح سریال</th><th>معنی طبیعی فارسی</th></tr></thead><tbody>';
-          rows.forEach(function (r) {
-            htmlOut += '<tr>' +
-              '<td dir="ltr" class="en-cell-ltr"><div class="en-cell-flex"><strong>' + escapeHtml(r.phrase) + '</strong><button type="button" class="en-speak-btn" data-speak="' + escapeHtml(r.phrase.split('/')[0]) + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button></div></td>' +
-              '<td>' + escapeHtml(r.fa) + '</td></tr>';
-          });
-        }
-        htmlOut += '</tbody></table>';
-        wrap.innerHTML = htmlOut;
-      }
-
-      function renderEnRoadmap() {
+      function renderKhanChallenge(khan) {
         const rm = INLINE_ENGLISH_COURSE.roadmap || {};
-        const monthsWrap = document.getElementById('enRoadmapMonthsWrap');
-        if (monthsWrap && rm.months) {
-          let tbl = '<table class="en-table"><thead><tr><th>ماه</th><th>درس‌های دوره</th><th>تمرین موازی</th><th>هدف پایان ماه</th></tr></thead><tbody>';
-          rm.months.forEach(function (m) {
-            tbl += '<tr><td><strong>ماه ' + escapeHtml(m.month) + '</strong></td><td>' + escapeHtml(m.lessons) + '</td><td>' + escapeHtml(m.practice) + '</td><td>' + escapeHtml(m.goal) + '</td></tr>';
-          });
-          tbl += '</tbody></table>';
-          monthsWrap.innerHTML = tbl;
-        }
-        const dailyWrap = document.getElementById('enDailyPlansWrap');
-        if (dailyWrap) {
-          const d60 = (rm.daily60 || []).map(function (r) { return '<li class="flex justify-between gap-2 text-xs py-1.5 border-b" style="border-color: var(--border-color); color: var(--text-primary);"><span>' + escapeHtml(r.task) + '</span><strong style="color: var(--accent-teal);">' + escapeHtml(r.time) + '</strong></li>'; }).join('');
-          const d30 = (rm.daily30 || []).map(function (r) { return '<li class="flex justify-between gap-2 text-xs py-1.5 border-b" style="border-color: var(--border-color); color: var(--text-primary);"><span>' + escapeHtml(r.task) + '</span><strong style="color: var(--accent-teal);">' + escapeHtml(r.time) + '</strong></li>'; }).join('');
-          dailyWrap.innerHTML =
-            '<div class="rounded-xl p-3.5" style="background: var(--bg-subtle); border: 1px solid var(--border-strong);"><h3 class="text-sm font-extrabold mb-2" style="color: var(--text-primary);">برنامه‌ی روزانه‌ی ۶۰ دقیقه</h3><ul>' + d60 + '</ul></div>' +
-            '<div class="rounded-xl p-3.5" style="background: var(--bg-subtle); border: 1px solid var(--border-strong);"><h3 class="text-sm font-extrabold mb-2" style="color: var(--text-primary);">برنامه‌ی حداقلی ۳۰ دقیقه (روزهای شلوغ)</h3><ul>' + d30 + '</ul></div>';
-        }
-        const chList = document.getElementById('enChallengeList');
-        if (chList && rm.challenge30) {
-          document.getElementById('enChallengeCount').textContent = toFaNum(enState.doneChallenge.length) + ' / ' + toFaNum(rm.challenge30.length);
-          chList.innerHTML = rm.challenge30.map(function (c, i) {
-            const done = enState.doneChallenge.includes(i);
-            return '<button type="button" class="en-ch-item flex items-center gap-2.5 p-3 rounded-xl text-start text-xs transition cursor-pointer" data-ch-idx="' + i + '" style="background: var(--bg-subtle); color: var(--text-primary); border: 1px solid ' + (done ? '#15803d' : 'var(--border-strong)') + ';">' +
-              '<span class="en-done-dot ' + (done ? 'done' : '') + '">' + (done ? '✓' : '') + '</span>' +
-              '<span class="leading-5"><strong style="color: var(--accent-teal);">روز ' + escapeHtml(c.day) + ':</strong> ' + escapeHtml(c.topic) + '</span>' +
-            '</button>';
-          }).join('');
-        }
-        const chkWrap = document.getElementById('enChecklistWrap');
-        if (chkWrap && rm.fluencyChecklist) {
-          chkWrap.innerHTML = rm.fluencyChecklist.map(function (txt, i) {
+        const allCh = rm.challenge30 || [];
+        const start = khan.challengeSlice[0], end = khan.challengeSlice[1];
+        const slice = allCh.slice(start, end);
+        let doneInKhan = 0;
+        const chHtml = slice.map(function (c, localIdx) {
+          const globalIdx = start + localIdx;
+          const done = enState.doneChallenge.includes(globalIdx);
+          if (done) doneInKhan++;
+          return '<button type="button" class="en-ch-item flex items-center gap-2.5 p-3 rounded-xl text-start text-xs transition cursor-pointer" data-ch-idx="' + globalIdx + '" style="background: var(--bg-subtle); color: var(--text-primary); border: 1px solid ' + (done ? '#15803d' : 'var(--border-strong)') + ';">' +
+            '<span class="en-done-dot ' + (done ? 'done' : '') + '">' + (done ? '✓' : '') + '</span>' +
+            '<span class="leading-5"><strong style="color: var(--accent-teal);">روز ' + escapeHtml(c.day) + ':</strong> ' + escapeHtml(c.topic) + '</span>' +
+          '</button>';
+        }).join('');
+        document.getElementById('enKhanChallengeBadge').textContent = toFaNum(doneInKhan) + ' / ' + toFaNum(slice.length);
+        document.getElementById('enKhanChallengeList').innerHTML = chHtml;
+
+        const extraWrap = document.getElementById('enKhanExtraTools');
+        if (khan.has432Timer) {
+          const chkHtml = (rm.fluencyChecklist || []).map(function (txt, i) {
             const done = enState.doneChecklist.includes(i);
             return '<button type="button" class="en-chk-item w-full flex items-center gap-2.5 p-3 rounded-xl text-start text-xs cursor-pointer" data-chk-idx="' + i + '" style="background: var(--bg-subtle); color: var(--text-primary); border: 1px solid ' + (done ? '#15803d' : 'var(--border-strong)') + ';">' +
               '<span class="en-done-dot ' + (done ? 'done' : '') + '">' + (done ? '✓' : '') + '</span>' +
               '<span class="leading-5">' + escapeHtml(txt) + '</span>' +
             '</button>';
           }).join('');
+          let monthsTbl = '<table class="en-table"><thead><tr><th>ماه</th><th>درس‌ها</th><th>تمرین موازی</th><th>هدف</th></tr></thead><tbody>';
+          (rm.months || []).forEach(function (m) {
+            monthsTbl += '<tr><td><strong>ماه ' + escapeHtml(m.month) + '</strong></td><td>' + escapeHtml(m.lessons) + '</td><td>' + escapeHtml(m.practice) + '</td><td>' + escapeHtml(m.goal) + '</td></tr>';
+          });
+          monthsTbl += '</tbody></table>';
+
+          extraWrap.innerHTML =
+            '<div class="en-card rounded-2xl p-4 sm:p-5">' +
+              '<div class="flex flex-wrap items-center justify-between gap-2 mb-3">' +
+                '<div><h3 class="text-sm sm:text-base font-extrabold" style="color: var(--text-primary);">تایمر تمرین ۴-۳-۲ پاول نیشن (موتور روانی گفتار)</h3><p class="text-xs mt-0.5" style="color: var(--text-secondary);">یک موضوع را ۴ دقیقه تعریف کن، بعد همان را در ۳ دقیقه و بار آخر در ۲ دقیقه سریع‌تر بگو.</p></div>' +
+                '<button id="en432PickTopicBtn" type="button" class="en-pill-btn">موضوع تصادفی</button>' +
+              '</div>' +
+              '<div id="en432TopicBox" class="rounded-xl p-3 mb-3 text-sm font-bold" style="background: var(--bg-subtle); color: var(--text-primary); border: 1px solid var(--border-color);">موضوع: یک عادت روزانه که زندگی‌ات را بهتر کرده توضیح بده</div>' +
+              '<div class="flex flex-wrap items-center justify-between gap-3">' +
+                '<div class="flex flex-wrap items-center gap-1.5">' +
+                  '<button type="button" class="en-432-stage en-pill-btn ' + (enState.timerMins === 4 ? 'active' : '') + '" data-mins="4">دور ۱ · ۴ دقیقه</button>' +
+                  '<button type="button" class="en-432-stage en-pill-btn ' + (enState.timerMins === 3 ? 'active' : '') + '" data-mins="3">دور ۲ · ۳ دقیقه</button>' +
+                  '<button type="button" class="en-432-stage en-pill-btn ' + (enState.timerMins === 2 ? 'active' : '') + '" data-mins="2">دور ۳ · ۲ دقیقه</button>' +
+                '</div>' +
+                '<div class="flex items-center gap-2">' +
+                  '<span id="en432Clock" dir="ltr" class="text-2xl font-extrabold tabular-nums px-2" style="color: var(--accent-teal); font-family: \'Plus Jakarta Sans\', monospace;">04:00</span>' +
+                  '<button id="en432StartBtn" type="button" class="px-4 py-2 rounded-xl text-xs font-bold text-white cursor-pointer" style="background: #1D4ED8;">' + (enState.timerRunning ? 'توقف' : 'شروع') + '</button>' +
+                  '<button id="en432ResetBtn" type="button" class="en-pill-btn">بازنشانی</button>' +
+                '</div>' +
+              '</div>' +
+            '</div>' +
+            '<div class="en-card rounded-2xl p-4 sm:p-5"><h3 class="text-sm sm:text-base font-extrabold mb-2" style="color: var(--text-primary);">چک‌لیست پایانی «روان شدن»</h3><div class="space-y-2">' + chkHtml + '</div></div>' +
+            '<div class="en-card rounded-2xl p-4 sm:p-5"><h3 class="text-sm sm:text-base font-extrabold mb-2" style="color: var(--text-primary);">نقشه‌ی ۱۲ ماهه‌ی مرور و تثبیت</h3><div class="en-table-wrap">' + monthsTbl + '</div></div>';
+          update432Clock();
+        } else {
+          extraWrap.innerHTML = '';
         }
+      }
+
+      function renderEnLessonReader() {
+        const lessons = INLINE_ENGLISH_COURSE.lessons || [];
+        const idx = lessons.findIndex(function (l) { return l.id === enState.activeLessonId; });
+        if (idx === -1) { enState.mode = 'khan'; renderEnglishView(); return; }
+        const lesson = lessons[idx];
+        const khan = (INLINE_ENGLISH_COURSE.khans || []).find(function (k) { return k.lessonIds.includes(lesson.id); });
+        if (khan) enState.activeKhanId = khan.id;
+
+        document.getElementById('enBackToKhanText').textContent = khan ? 'بازگشت به ' + khan.title.split('·')[0].trim() : 'بازگشت به خان';
+        document.getElementById('enReaderModuleBadge').textContent = khan ? khan.title : '';
+        document.getElementById('enReaderLevelBadge').textContent = lesson.level || '';
+        document.getElementById('enReaderTitle').textContent = lesson.code + ': ' + lesson.title;
+        document.getElementById('enReaderEnTitle').textContent = lesson.enTitle || '';
+
+        const mediaSlot = document.getElementById('enReaderMediaSlot');
+        let mediaHtml = '';
+        if (lesson.audioUrl) mediaHtml += '<audio controls class="w-full rounded-xl" src="' + escapeHtml(lesson.audioUrl) + '"></audio>';
+        if (lesson.videoUrl) mediaHtml += '<video controls class="w-full rounded-xl mt-2" src="' + escapeHtml(lesson.videoUrl) + '"></video>';
+        mediaSlot.innerHTML = mediaHtml;
+        mediaSlot.classList.toggle('hidden', !mediaHtml);
+
+        document.getElementById('enReaderBody').innerHTML = lesson.bodyHtml;
+        syncEnSpeedControls();
+
+        const isDone = enState.doneLessons.includes(lesson.id);
+        const doneBtn = document.getElementById('enToggleDoneBtn');
+        doneBtn.textContent = isDone ? 'تکمیل شده (لغو علامت)' : 'علامت‌گذاری به‌عنوان تکمیل‌شده';
+        doneBtn.style.background = isDone ? '#15803d' : '';
+        doneBtn.style.borderColor = isDone ? '#15803d' : '';
+        doneBtn.style.color = isDone ? '#FFFFFF' : '';
+
+        // Prev / Next within current Khan
+        const kIds = khan ? khan.lessonIds : lessons.map(function (x) { return x.id; });
+        const kPos = kIds.indexOf(lesson.id);
+        const prevBtn = document.getElementById('enPrevLessonBtn');
+        const nextBtn = document.getElementById('enNextLessonBtn');
+        prevBtn.disabled = kPos <= 0;
+        prevBtn.classList.toggle('opacity-40', kPos <= 0);
+        prevBtn.setAttribute('data-nav-en', kPos > 0 ? kIds[kPos - 1] : '');
+        nextBtn.disabled = kPos >= kIds.length - 1;
+        nextBtn.classList.toggle('opacity-40', kPos >= kIds.length - 1);
+        nextBtn.setAttribute('data-nav-en', kPos < kIds.length - 1 ? kIds[kPos + 1] : '');
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }
+
+      function renderEnSearchResults() {
+        const q = (enState.search || '').trim().toLowerCase();
+        const wrap = document.getElementById('enSearchResults');
+        const lessons = INLINE_ENGLISH_COURSE.lessons || [];
+        const khans = INLINE_ENGLISH_COURSE.khans || [];
+        const matched = lessons.filter(function (l) {
+          if (!q) return true;
+          return (l.title + ' ' + (l.enTitle || '') + ' ' + (l.code || '') + ' ' + (l.shortDesc || '')).toLowerCase().includes(q);
+        });
+        wrap.innerHTML = matched.map(function (l) {
+          const isDone = enState.doneLessons.includes(l.id);
+          const k = khans.find(function (x) { return x.lessonIds.includes(l.id); });
+          return '<button type="button" class="en-lesson-row" data-en-lesson="' + escapeHtml(l.id) + '">' +
+            '<div class="min-w-0 flex-1">' +
+              '<div class="flex items-center gap-2 flex-wrap">' +
+                '<span class="text-xs font-extrabold" style="color: var(--accent-teal);">' + escapeHtml(l.code) + '</span>' +
+                '<span class="text-sm font-bold" style="color: var(--text-primary);">' + escapeHtml(l.title) + '</span>' +
+                (k ? '<span class="en-meta-chip">' + escapeHtml(k.title.split('·')[0].trim()) + '</span>' : '') +
+              '</div>' +
+              '<p class="text-xs truncate mt-0.5" style="color: var(--text-secondary);">' + escapeHtml(l.shortDesc) + '</p>' +
+            '</div>' +
+            '<span class="en-level-pill shrink-0">' + (isDone ? '✓ ' : '') + escapeHtml(l.level) + '</span>' +
+          '</button>';
+        }).join('') || '<div class="p-6 text-center text-sm" style="color: var(--text-secondary);">درسی پیدا نشد.</div>';
+      }
+
+      function renderEnFullReference() {
+        const ref = INLINE_ENGLISH_COURSE.reference || {};
+        const wrap = document.getElementById('enRefTableWrap');
+        const q = (enState.refSearch || '').trim().toLowerCase();
+        let htmlOut = '<table class="en-table">';
+        if (enState.refTab === 'irregular') {
+          const rows = (ref.irregularVerbs || []).filter(function (r) { return !q || (r.base + ' ' + r.past + ' ' + r.pp + ' ' + r.fa).toLowerCase().includes(q); });
+          htmlOut += '<thead><tr><th>فعل پایه</th><th>گذشته</th><th>قسمت سوم</th><th>معنی فارسی</th></tr></thead><tbody>';
+          rows.forEach(function (r) {
+            const speakTxt = r.base + ', ' + r.past + ', ' + r.pp.replace(/\(.*?\)|\[.*?\]/g, '');
+            htmlOut += '<tr><td dir="ltr" class="en-cell-ltr"><div class="en-cell-flex"><strong>' + escapeHtml(r.base) + '</strong><button type="button" class="en-speak-btn" data-speak="' + escapeHtml(speakTxt) + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button></div></td><td dir="ltr" class="en-cell-ltr">' + escapeHtml(r.past) + '</td><td dir="ltr" class="en-cell-ltr">' + escapeHtml(r.pp) + '</td><td>' + escapeHtml(r.fa) + '</td></tr>';
+          });
+        } else if (enState.refTab === 'phrasal') {
+          const rows = (ref.phrasalVerbs || []).filter(function (r) { return !q || (r.verb + ' ' + r.fa + ' ' + r.example).toLowerCase().includes(q); });
+          htmlOut += '<thead><tr><th>فعل عبارتی</th><th>معنی</th><th>مثال کاربردی</th></tr></thead><tbody>';
+          rows.forEach(function (r) {
+            htmlOut += '<tr><td dir="ltr" class="en-cell-ltr"><strong>' + escapeHtml(r.verb) + '</strong></td><td>' + escapeHtml(r.fa) + '</td><td dir="ltr" class="en-cell-ltr"><div class="en-cell-flex"><span>' + escapeHtml(r.example) + '</span><button type="button" class="en-speak-btn" data-speak="' + escapeHtml(r.example) + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button></div></td></tr>';
+          });
+        } else {
+          const rows = (ref.movieIdioms || []).filter(function (r) { return !q || (r.phrase + ' ' + r.fa).toLowerCase().includes(q); });
+          htmlOut += '<thead><tr><th>عبارت / اصطلاح سریال</th><th>معنی طبیعی فارسی</th></tr></thead><tbody>';
+          rows.forEach(function (r) {
+            htmlOut += '<tr><td dir="ltr" class="en-cell-ltr"><div class="en-cell-flex"><strong>' + escapeHtml(r.phrase) + '</strong><button type="button" class="en-speak-btn" data-speak="' + escapeHtml(r.phrase.split('/')[0]) + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button></div></td><td>' + escapeHtml(r.fa) + '</td></tr>';
+          });
+        }
+        htmlOut += '</tbody></table>';
+        wrap.innerHTML = htmlOut;
       }
 
       function update432Clock() {
@@ -3913,37 +4151,97 @@
 
       function initEnglishEvents() {
         loadEnProgress();
+        if ('speechSynthesis' in window) {
+          window.speechSynthesis.onvoiceschanged = populateEnVoiceSelects;
+          populateEnVoiceSelects();
+        }
         syncEnSpeedControls();
+
         const navEn = document.getElementById('navEnglishBtn');
         if (navEn) navEn.addEventListener('click', openEnglishView);
 
-        // Subtabs
-        document.querySelectorAll('.en-subtab-btn').forEach(function (btn) {
+        document.getElementById('enOpenSearchBtn').addEventListener('click', function () {
+          enState.mode = 'search';
+          renderEnglishView();
+          setTimeout(function () { const inp = document.getElementById('enSearchInput'); if (inp) inp.focus(); }, 50);
+        });
+        document.getElementById('enOpenRefBtn').addEventListener('click', function () {
+          enState.mode = 'ref';
+          renderEnglishView();
+        });
+        document.getElementById('enBackToMapBtn').addEventListener('click', function () {
+          if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+          enState.mode = 'map';
+          renderEnglishView();
+        });
+        document.getElementById('enSearchBackBtn').addEventListener('click', function () {
+          enState.mode = 'map';
+          renderEnglishView();
+        });
+        document.getElementById('enRefBackBtn').addEventListener('click', function () {
+          enState.mode = 'map';
+          renderEnglishView();
+        });
+        document.getElementById('enBackToKhanBtn').addEventListener('click', function () {
+          if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+          enState.mode = 'khan';
+          renderEnglishView();
+        });
+        document.getElementById('enSearchInput').addEventListener('input', function () {
+          enState.search = this.value;
+          renderEnSearchResults();
+        });
+        document.getElementById('enRefSearch').addEventListener('input', function () {
+          enState.refSearch = this.value;
+          renderEnFullReference();
+        });
+        document.querySelectorAll('.en-ref-tab').forEach(function (btn) {
           btn.addEventListener('click', function () {
-            if ('speechSynthesis' in window) window.speechSynthesis.cancel();
-            enState.subtab = this.getAttribute('data-en-subtab');
-            if (enState.subtab !== 'curriculum') enState.activeLessonId = null;
-            renderEnglishView();
+            enState.refTab = this.getAttribute('data-ref');
+            document.querySelectorAll('.en-ref-tab').forEach(function (b) { b.classList.toggle('active', b === btn); });
+            renderEnFullReference();
           });
         });
 
-        // Curriculum search & filters
-        document.getElementById('enSearchInput').addEventListener('input', function () {
-          enState.search = this.value;
-          renderEnCurriculum();
-        });
-        document.querySelectorAll('.en-filter-pill').forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            enState.filter = this.getAttribute('data-en-filter');
-            document.querySelectorAll('.en-filter-pill').forEach(function (b) {
-              b.classList.toggle('active', b === btn);
-            });
-            renderEnCurriculum();
-          });
+        // Voice dropdown change
+        document.getElementById('englishView').addEventListener('change', function (e) {
+          if (e.target.classList.contains('en-voice-select')) {
+            enState.voiceName = e.target.value;
+            saveEnProgress();
+            document.querySelectorAll('.en-voice-select').forEach(function (s) { s.value = enState.voiceName; });
+            enSpeak('Hello! Let us practice natural American English.');
+          }
         });
 
         // Delegated clicks inside #englishView
         document.getElementById('englishView').addEventListener('click', function (e) {
+          // Open Khan from map
+          const kBtn = e.target.closest('button[data-open-khan]');
+          if (kBtn) {
+            enState.activeKhanId = kBtn.getAttribute('data-open-khan');
+            enState.khanTab = 'lessons';
+            enState.mode = 'khan';
+            renderEnglishView();
+            window.scrollTo({ top: 0, behavior: 'instant' });
+            return;
+          }
+          // Jump Prev/Next Khan
+          const jBtn = e.target.closest('button[data-jump-khan]');
+          if (jBtn && jBtn.getAttribute('data-jump-khan')) {
+            enState.activeKhanId = jBtn.getAttribute('data-jump-khan');
+            enState.khanTab = 'lessons';
+            renderEnglishView();
+            window.scrollTo({ top: 0, behavior: 'instant' });
+            return;
+          }
+          // Khan inner station tabs
+          const tabBtn = e.target.closest('button[data-khan-tab]');
+          if (tabBtn) {
+            if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+            enState.khanTab = tabBtn.getAttribute('data-khan-tab');
+            renderEnKhanDetail();
+            return;
+          }
           // Speed control (0.5x / 0.75x / 1x)
           const spdBtn = e.target.closest('button[data-en-rate]');
           if (spdBtn) {
@@ -3953,13 +4251,12 @@
             syncEnSpeedControls();
             return;
           }
-          // Module accordion toggle
-          const modBtn = e.target.closest('button[data-en-mod-toggle]');
-          if (modBtn) {
-            const modId = modBtn.getAttribute('data-en-mod-toggle');
-            enState.collapsedMods[modId] = !enState.collapsedMods[modId];
-            const card = modBtn.closest('.en-module-card');
-            if (card) card.classList.toggle('collapsed', !!enState.collapsedMods[modId]);
+          // Lazy YouTube Embed on thumbnail click
+          const ytWrap = e.target.closest('[data-yt-embed]');
+          if (ytWrap) {
+            const vid = ytWrap.getAttribute('data-yt-embed');
+            ytWrap.innerHTML = '<iframe class="w-full h-full" src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(vid) + '?autoplay=1&rel=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+            ytWrap.removeAttribute('data-yt-embed');
             return;
           }
           // Speak button
@@ -3969,7 +4266,7 @@
             enSpeak(spk.getAttribute('data-speak'));
             return;
           }
-          // Play full dialogue with shadowing pauses
+          // Play full dialogue inside lesson
           const dlPlay = e.target.closest('button[data-dl-play]');
           if (dlPlay) {
             const card = dlPlay.closest('.en-dialogue-card');
@@ -3982,9 +4279,7 @@
               row.classList.add('dl-active');
               const txt = row.querySelector('.en-dl-txt') ? row.querySelector('.en-dl-txt').textContent : '';
               i++;
-              enSpeak(txt, enState.rate, function () {
-                setTimeout(playNextLine, 2200);
-              });
+              enSpeak(txt, enState.rate, function () { setTimeout(playNextLine, 2200); });
             }
             playNextLine();
             return;
@@ -3993,14 +4288,8 @@
           const lBtn = e.target.closest('button[data-en-lesson]');
           if (lBtn) {
             enState.activeLessonId = lBtn.getAttribute('data-en-lesson');
+            enState.mode = 'lesson';
             renderEnglishView();
-            return;
-          }
-          // Shadowing tab
-          const shTab = e.target.closest('button[data-sh-id]');
-          if (shTab) {
-            enState.shadowSetId = shTab.getAttribute('data-sh-id');
-            renderEnShadowing();
             return;
           }
           // Quiz option
@@ -4009,10 +4298,10 @@
             const qIdx = Number(qOpt.getAttribute('data-qidx'));
             const oIdx = Number(qOpt.getAttribute('data-oidx'));
             enState.quizAnswered[qIdx] = oIdx;
-            renderEnQuiz();
+            renderEnKhanDetail();
             return;
           }
-          // Challenge 30 checkbox
+          // Challenge checkbox
           const chBtn = e.target.closest('button[data-ch-idx]');
           if (chBtn) {
             const idx = Number(chBtn.getAttribute('data-ch-idx'));
@@ -4020,7 +4309,7 @@
             if (pos === -1) enState.doneChallenge.push(idx);
             else enState.doneChallenge.splice(pos, 1);
             saveEnProgress();
-            renderEnRoadmap();
+            renderEnKhanDetail();
             return;
           }
           // Fluency checklist
@@ -4031,17 +4320,65 @@
             if (pos === -1) enState.doneChecklist.push(idx);
             else enState.doneChecklist.splice(pos, 1);
             saveEnProgress();
-            renderEnRoadmap();
+            renderEnKhanDetail();
+            return;
+          }
+          // 4-3-2 Timer controls (delegated for Khan 7)
+          const stBtn = e.target.closest('button.en-432-stage');
+          if (stBtn) {
+            clearInterval(enState.timerInterval);
+            enState.timerRunning = false;
+            enState.timerMins = Number(stBtn.getAttribute('data-mins'));
+            enState.timerLeft = enState.timerMins * 60;
+            document.querySelectorAll('.en-432-stage').forEach(function (b) { b.classList.toggle('active', b === stBtn); });
+            const sb = document.getElementById('en432StartBtn');
+            if (sb) sb.textContent = 'شروع';
+            update432Clock();
+            return;
+          }
+          if (e.target.id === 'en432StartBtn') {
+            if (enState.timerRunning) {
+              clearInterval(enState.timerInterval);
+              enState.timerRunning = false;
+              e.target.textContent = 'ادامه';
+            } else {
+              enState.timerRunning = true;
+              e.target.textContent = 'توقف';
+              enState.timerInterval = setInterval(function () {
+                if (enState.timerLeft > 0) {
+                  enState.timerLeft--;
+                  update432Clock();
+                } else {
+                  clearInterval(enState.timerInterval);
+                  enState.timerRunning = false;
+                  const sb = document.getElementById('en432StartBtn');
+                  if (sb) sb.textContent = 'شروع';
+                  showToast('زمان این دور تمام شد! حالا دور بعدی را سریع‌تر اجرا کن.');
+                }
+              }, 1000);
+            }
+            return;
+          }
+          if (e.target.id === 'en432ResetBtn') {
+            clearInterval(enState.timerInterval);
+            enState.timerRunning = false;
+            enState.timerLeft = enState.timerMins * 60;
+            const sb = document.getElementById('en432StartBtn');
+            if (sb) sb.textContent = 'شروع';
+            update432Clock();
+            return;
+          }
+          if (e.target.id === 'en432PickTopicBtn') {
+            const list = (INLINE_ENGLISH_COURSE && INLINE_ENGLISH_COURSE.roadmap && INLINE_ENGLISH_COURSE.roadmap.challenge30) || [];
+            if (!list.length) return;
+            const pick = list[Math.floor(Math.random() * list.length)];
+            const tb = document.getElementById('en432TopicBox');
+            if (tb) tb.textContent = 'موضوع: ' + pick.topic;
             return;
           }
         });
 
-        // Reader controls
-        document.getElementById('enBackToListBtn').addEventListener('click', function () {
-          if ('speechSynthesis' in window) window.speechSynthesis.cancel();
-          enState.activeLessonId = null;
-          renderEnglishView();
-        });
+        // Reader done/prev/next
         document.getElementById('enToggleDoneBtn').addEventListener('click', function () {
           if (!enState.activeLessonId) return;
           const pos = enState.doneLessons.indexOf(enState.activeLessonId);
@@ -4066,98 +4403,24 @@
 
         // Shadowing auto-play with 4s pause
         document.getElementById('enShadowPlayAllBtn').addEventListener('click', function () {
+          const khan = (INLINE_ENGLISH_COURSE.khans || []).find(function (k) { return k.id === enState.activeKhanId; });
+          if (!khan) return;
           const sets = INLINE_ENGLISH_COURSE.shadowingSets || [];
-          const cur = sets.find(function (s) { return s.id === enState.shadowSetId; }) || sets[0];
-          if (!cur) return;
+          const sObj = sets.find(function (s) { return s.id === khan.shadowingSetId; }) || sets[0];
+          const items = sObj ? sObj.items.slice(khan.shadowingSlice[0], khan.shadowingSlice[1]) : [];
+          if (!items.length) return;
           let idx = 0;
-          const cards = document.querySelectorAll('.en-sh-card');
+          const cards = document.querySelectorAll('#enKhanShadowList .en-sh-card');
           showToast('پخش شدویینگ شروع شد؛ بعد از هر جمله ۴ ثانیه مکث برای تکرار داری.');
           function step() {
             cards.forEach(function (c) { c.style.outline = ''; });
-            if (idx >= cur.items.length) return;
+            if (idx >= items.length) return;
             if (cards[idx]) cards[idx].style.outline = '2px solid var(--accent-teal)';
-            const txt = cur.items[idx].written;
+            const txt = items[idx].written;
             idx++;
-            enSpeak(txt, enState.rate, function () {
-              setTimeout(step, 4000);
-            });
+            enSpeak(txt, enState.rate, function () { setTimeout(step, 4000); });
           }
           step();
-        });
-
-        // 4-3-2 Fluency Timer
-        document.querySelectorAll('.en-432-stage').forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            clearInterval(enState.timerInterval);
-            enState.timerRunning = false;
-            enState.timerMins = Number(this.getAttribute('data-mins'));
-            enState.timerLeft = enState.timerMins * 60;
-            document.getElementById('en432StartBtn').textContent = 'شروع';
-            document.querySelectorAll('.en-432-stage').forEach(function (b) {
-              b.classList.toggle('active', b === btn);
-            });
-            update432Clock();
-          });
-        });
-        document.getElementById('en432StartBtn').addEventListener('click', function () {
-          if (enState.timerRunning) {
-            clearInterval(enState.timerInterval);
-            enState.timerRunning = false;
-            this.textContent = 'ادامه';
-          } else {
-            enState.timerRunning = true;
-            this.textContent = 'توقف';
-            enState.timerInterval = setInterval(function () {
-              if (enState.timerLeft > 0) {
-                enState.timerLeft--;
-                update432Clock();
-              } else {
-                clearInterval(enState.timerInterval);
-                enState.timerRunning = false;
-                document.getElementById('en432StartBtn').textContent = 'شروع';
-                showToast('زمان این دور تمام شد! حالا دور بعدی را سریع‌تر اجرا کن.');
-              }
-            }, 1000);
-          }
-        });
-        document.getElementById('en432ResetBtn').addEventListener('click', function () {
-          clearInterval(enState.timerInterval);
-          enState.timerRunning = false;
-          enState.timerLeft = enState.timerMins * 60;
-          document.getElementById('en432StartBtn').textContent = 'شروع';
-          update432Clock();
-        });
-        document.getElementById('en432PickTopicBtn').addEventListener('click', function () {
-          const list = (INLINE_ENGLISH_COURSE && INLINE_ENGLISH_COURSE.roadmap && INLINE_ENGLISH_COURSE.roadmap.challenge30) || [];
-          if (!list.length) return;
-          const pick = list[Math.floor(Math.random() * list.length)];
-          document.getElementById('en432TopicBox').textContent = 'موضوع: ' + pick.topic;
-        });
-
-        // Quiz filter buttons
-        document.querySelectorAll('.en-qf-btn').forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            enState.quizLevel = this.getAttribute('data-qlevel');
-            document.querySelectorAll('.en-qf-btn').forEach(function (b) {
-              b.classList.toggle('active', b === btn);
-            });
-            renderEnQuiz();
-          });
-        });
-
-        // Reference tabs & search
-        document.querySelectorAll('.en-ref-tab').forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            enState.refTab = this.getAttribute('data-ref');
-            document.querySelectorAll('.en-ref-tab').forEach(function (b) {
-              b.classList.toggle('active', b === btn);
-            });
-            renderEnReference();
-          });
-        });
-        document.getElementById('enRefSearch').addEventListener('input', function () {
-          enState.refSearch = this.value;
-          renderEnReference();
         });
       }
 
