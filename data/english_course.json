@@ -2874,5 +2874,610 @@
       "خطاهای پایه‌ی فارسی‌زبان‌ها (a/the، s سوم‌شخص، he/she، do/does) خودبه‌خود درست‌اند.",
       "جمله را از فارسی ترجمه نمی‌کنم؛ با قالب‌ها و چانک‌های آماده حرف می‌زنم."
     ]
-  }
+  },
+  "khans": [
+    {
+      "id": "khan-1",
+      "num": "۱",
+      "level": "A0",
+      "title": "خان اول · شکستن طلسم و گوش‌سازی",
+      "subtitle": "آشنایی با نقشه علمی یادگیری، پاک کردن تله‌های فارسی‌زبانان و تنظیم گوش و دهان روی صداهای واقعی آمریکایی",
+      "duration": "هفته‌ی ۱ تا ۲",
+      "mission": "در این خان قبل از حفظ کردن گرامرهای سنگین، یاد می‌گیری چرا سال‌ها خواندن زبان در مدرسه به حرف زدن نرسیده و دهان و گوشت را روی صداهای اصلی انگلیسی آمریکایی (به‌خصوص خوشه‌های S، صدای TH، تمایز W/V و مصوت شوا) تنظیم می‌کنی.",
+      "passCriteria": [
+        "تمام ۴ درس این خان را بخوانی و تیک بزنی",
+        "فایل صوتی گوش‌سازی را حداقل ۳ بار با سرعت ۰.۷۵× و ۱× بلند تکرار کنی",
+        "هر ۲ ویدیوی آواشناسی آمریکایی را ببینی و با گوینده هم‌خوانی کنی",
+        "در آزمون آب‌بندی خان ۱ حداقل ۳ از ۴ پاسخ درست بگیری"
+      ],
+      "lessonIds": [
+        "en-0",
+        "en-1",
+        "en-2",
+        "en-23"
+      ],
+      "audioTrack": {
+        "src": "assets/audio/en/khan1_sounds_shadowing.mp3",
+        "title": "تمرین صوتی استودیویی خان ۱ · آواشناسی و ریتم آمریکایی",
+        "desc": "تلفظ دقیق کلمات پرتله برای فارسی‌زبانان (School, Think, Water, Very) و ریتم طبیعی جمله با مکث برای تکرار بلند.",
+        "speakerInfo": "گوینده‌ی مرد آمریکایی (صدای طبیعی استودیویی)",
+        "transcript": [
+          {
+            "en": "School. Street. Speak. Spring.",
+            "fa": "بدون «اِ» اضافه اول کلمه: اسکول غلط است؛ مستقیم با صدای س شروع کن."
+          },
+          {
+            "en": "Think. Thank you. This. That. Brother.",
+            "fa": "نوک زبان را خیلی نرم بین دندان‌های بالا و پایین بگذار."
+          },
+          {
+            "en": "Water. Very. Wine. Vine. Wait.",
+            "fa": "برای W لب‌ها گرد می‌شود؛ برای V دندان بالا روی لب پایین قرار می‌گیرد."
+          },
+          {
+            "en": "I want a cup of coffee. Where do you live? It is a good day to start.",
+            "fa": "ریتم تکیه‌محور و مصوت نرم شوا در جملات روزمره."
+          }
+        ]
+      },
+      "videos": [
+        {
+          "videoId": "tpN9CPwZ-oE",
+          "title": "How to Pronounce ALL ENGLISH Sounds (American English)",
+          "channel": "Speak English With Vanessa",
+          "duration": "۱۰ دقیقه",
+          "faGuide": "مرور تصویری شکل لب و زبان در همه‌ی صداهای انگلیسی آمریکایی. جلوی آینه با ونسا تکرار کن."
+        },
+        {
+          "videoId": "2BmkUa4Mv60",
+          "title": "How to Make the SCHWA [ə] Vowel",
+          "channel": "Rachel's English",
+          "duration": "۳ دقیقه",
+          "faGuide": "مهم‌ترین مصوت انگلیسی (شوا) که راز طبیعی و روان شنیده شدن لهجه آمریکایی است."
+        }
+      ],
+      "shadowingSetId": "sh-a1",
+      "shadowingSlice": [
+        0,
+        3
+      ],
+      "vocabType": "irregular",
+      "vocabSlice": [
+        0,
+        12
+      ],
+      "vocabTitle": "۱۲ فعل کلیدی اول (شروع پرکاربردترین‌ها)",
+      "quizIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "challengeSlice": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "khan-2",
+      "num": "۲",
+      "level": "A1",
+      "title": "خان دوم · اولین جمله‌ها و معرفی خود",
+      "subtitle": "ساخت جمله‌های واقعی در زمان حال، معرفی خود و خانواده، و اجرای اولین مکالمات روزمره بدون ترس",
+      "duration": "هفته‌ی ۳ تا ۶",
+      "mission": "از اینجا رسماً شروع به جمله‌سازی و حرف زدن می‌کنی. با فعل to be، زمان حال ساده و استمراری و دو مکالمه واقعی (آشنایی اول و کار و سرگرمی) می‌توانی ۲ دقیقه درباره خودت و روزمره‌ات صحبت کنی.",
+      "passCriteria": [
+        "۸ درس و مکالمه‌ی این خان را کامل کنی و کلید تمرین‌ها را چک کنی",
+        "مکالمه‌ی صوتی دوگوینده‌ی کافه را بشنوی و نقش Alex یا Maya را هم‌زمان بازی کنی",
+        "در آزمون آب‌بندی خان ۲ حداقل ۳ از ۴ امتیاز بگیری",
+        "چالش گفتاری روزهای ۵ تا ۸ را با صدای بلند انجام دهی"
+      ],
+      "lessonIds": [
+        "en-3",
+        "en-4",
+        "en-5",
+        "en-6",
+        "en-7",
+        "en-24",
+        "en-d1",
+        "en-d2"
+      ],
+      "audioTrack": {
+        "src": "assets/audio/en/khan2_daily_dialogue.mp3",
+        "title": "مکالمه‌ی طبیعی دوگوینده خان ۲ · آشنایی در کافه محله",
+        "desc": "گفتگوی گرم و واقعی دو همسایه (Alex و Maya) با سرعت مناسب سطح A1 برای شنیدن و نقش‌آفرینی.",
+        "speakerInfo": "دو گوینده‌ی طبیعی آمریکایی (Alex و Maya)",
+        "transcript": [
+          {
+            "en": "Alex: Hi there! Is this seat taken?",
+            "fa": "الکس: سلام! این صندلی خالیه (گرفته شده)؟"
+          },
+          {
+            "en": "Maya: No, not at all. Go right ahead.",
+            "fa": "مایا: نه اصلاً. بفرمایید بشینید."
+          },
+          {
+            "en": "Alex: Thanks! I am Alex, by the way. I just moved to this neighborhood last week.",
+            "fa": "الکس: ممنون! راستی من الکسم. هفته‌ی پیش اومدم این محله."
+          },
+          {
+            "en": "Maya: Nice to meet you, Alex. I am Maya. What do you do for a living?",
+            "fa": "مایا: خوشبختم الکس. من مایا هستم. شغلت چیه؟"
+          },
+          {
+            "en": "Alex: I am a software developer. I usually work at this cafe in the mornings.",
+            "fa": "الکس: برنامه‌نویسم. معمولاً صبح‌ها تو این کافه کار می‌کنم."
+          }
+        ]
+      },
+      "videos": [
+        {
+          "videoId": "0z4boeQahIg",
+          "title": "Everyday English Conversations for Beginners (A1–A2)",
+          "channel": "Speak English Daily USA",
+          "duration": "۶ دقیقه",
+          "faGuide": "مکالمه‌های کوتاه و واضح آمریکایی. بار اول فقط گوش بده، بار دوم بعد از هر جمله مکث کن و تکرار کن."
+        },
+        {
+          "videoId": "MwWx9FE9w9E",
+          "title": "50 Easy American English Conversations (Slow Practice)",
+          "channel": "Fluent with Emma",
+          "duration": "بخش‌بندی‌شده",
+          "faGuide": "هر روز فقط ۵ دقیقه (۲ مکالمه) از این ویدیو را ببین و بلند تکرار کن؛ لازم نیست یک‌جا تماشا کنی."
+        }
+      ],
+      "shadowingSetId": "sh-a1",
+      "shadowingSlice": [
+        3,
+        6
+      ],
+      "vocabType": "irregular",
+      "vocabSlice": [
+        12,
+        30
+      ],
+      "vocabTitle": "۱۸ فعل بی‌قاعده‌ی پرکاربرد سطح A1",
+      "quizIndices": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "challengeSlice": [
+        4,
+        8
+      ]
+    },
+    {
+      "id": "khan-3",
+      "num": "۳",
+      "level": "A1→A2",
+      "title": "خان سوم · روایت گذشته و برنامه‌ی آینده",
+      "subtitle": "تعریف کردن اتفاقات دیروز و سفرها، برنامه‌ریزی برای آینده، و مدیریت موقعیت‌های کافه، رستوران و خرید",
+      "duration": "ماه ۲ تا ۳",
+      "mission": "بیش از ۷۰ درصد مکالمات روزمره درباره «دیروز چه کار کردی؟» و «آخر هفته چه برنامه‌ای داری؟» است. در این خان با تسلط بر گذشته ساده، آینده و داستان‌های صوتی سطح ۱، از حالت مبتدی بیرون می‌آیی.",
+      "passCriteria": [
+        "۸ درس و مکالمه این خان را تکمیل کنی",
+        "مکالمه‌ی دوگوینده‌ی آخر هفته (Daniel و Sarah) را بدون نگاه به متن بفهمی",
+        "حداقل یک داستان کامل از ویدیوهای سطح‌بندی‌شده این خان را گوش بدهی",
+        "چالش گفتاری روزهای ۹ تا ۱۳ را ضبط کنی"
+      ],
+      "lessonIds": [
+        "en-8",
+        "en-9",
+        "en-10",
+        "en-11",
+        "en-12",
+        "en-25",
+        "en-d3",
+        "en-d4"
+      ],
+      "audioTrack": {
+        "src": "assets/audio/en/khan3_past_future_dialogue.mp3",
+        "title": "مکالمه‌ی طبیعی دوگوینده خان ۳ · تعریف آخر هفته و برنامه‌ی آینده",
+        "desc": "کاربرد طبیعی زمان گذشته ساده (drove, stayed, cooked, went) کنار برنامه‌های آینده (going to, will).",
+        "speakerInfo": "دو گوینده‌ی طبیعی آمریکایی (Daniel و Sarah)",
+        "transcript": [
+          {
+            "en": "Daniel: Hey Sarah, how was your weekend? Did you end up going to the mountains?",
+            "fa": "دنیل: سلام سارا، آخر هفته‌ات چطور بود؟ بالاخره رفتید کوه؟"
+          },
+          {
+            "en": "Sarah: Yes, we did! We drove up early Saturday morning and stayed at a small cabin near the lake.",
+            "fa": "سارا: آره رفتیم! صبح زود شنبه رانندگی کردیم رفتیم بالا و تو یه کلبه کوچیک کنار دریاچه موندیم."
+          },
+          {
+            "en": "Daniel: I just stayed home, caught up on sleep, and cleaned my apartment.",
+            "fa": "دنیل: من فقط خونه موندم، کم‌خوابیمو جبران کردم و آپارتمانمو تمیز کردم."
+          },
+          {
+            "en": "Daniel: Next weekend my cousin is visiting, so we are going to check out the new science museum.",
+            "fa": "دنیل: آخر هفته بعد پسرعموم میاد، قراره بریم موزه علم جدید رو ببینیم."
+          }
+        ]
+      },
+      "videos": [
+        {
+          "videoId": "xVOtjsqcElg",
+          "title": "Nothing is Free | Learn English Through Story Level 1",
+          "channel": "English Avenue",
+          "duration": "۱۳ دقیقه",
+          "faGuide": "اولین داستان سطح‌بندی‌شده‌ی واقعی تو! هدف این نیست تک‌تک کلمات را ترجمه کنی؛ کل ماجرا را دنبال کن."
+        },
+        {
+          "videoId": "yKYVBIYhwDw",
+          "title": "Real Story Listening Practice (A1–A2 Podcast)",
+          "channel": "English Unleashed",
+          "duration": "۴۱ دقیقه",
+          "faGuide": "در مسیر رفت‌وآمد یا پیاده‌روی روزی ۱۰ دقیقه گوش بده تا گوشت به ساختار جملات گذشته و آینده عادت کند."
+        }
+      ],
+      "shadowingSetId": "sh-a2",
+      "shadowingSlice": [
+        0,
+        6
+      ],
+      "vocabType": "irregular",
+      "vocabSlice": [
+        30,
+        50
+      ],
+      "vocabTitle": "۲۰ فعل بی‌قاعده‌ی کلیدی برای روایت گذشته",
+      "quizIndices": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "challengeSlice": [
+        8,
+        13
+      ]
+    },
+    {
+      "id": "khan-4",
+      "num": "۴",
+      "level": "A2→B1",
+      "title": "خان چهارم · ربط دادن ایده‌ها و مکالمه واقعی",
+      "subtitle": "تسلط بر حال کامل (Present Perfect)، سؤال‌سازی دقیق، مقایسه و افعال عبارتی پرتکرار زندگی و کار",
+      "duration": "ماه ۴ تا ۵",
+      "mission": "اینجا مرز ورود به سطح متوسط (B1) است. با یادگیری حال کامل، گذشته استمراری و ۲۰ فعل عبارتی ضروری، دیگر جمله‌هایت کوتاه و بریده‌بریده نیست و می‌توانی درباره تجربه کاری، سفر و علایقت مفصل حرف بزنی.",
+      "passCriteria": [
+        "۸ درس و مکالمه‌ی این خان را تکمیل کنی",
+        "در مکالمه‌ی صوتی محیط کار (Ryan و Emma) همه افعال عبارتی (figure out, run into, look up, wrap up) را تشخیص دهی",
+        "ویدیوی افعال عبارتی صبحگاهی را ببینی و ۵ فعلش را در جمله شخصی خودت به کار ببری",
+        "در آزمون آب‌بندی خان ۴ حداقل ۳ از ۴ امتیاز بگیری"
+      ],
+      "lessonIds": [
+        "en-13",
+        "en-14",
+        "en-15",
+        "en-16",
+        "en-26",
+        "en-d5",
+        "en-d6",
+        "en-d7"
+      ],
+      "audioTrack": {
+        "src": "assets/audio/en/khan4_work_phrasal_dialogue.mp3",
+        "title": "مکالمه‌ی طبیعی دوگوینده خان ۴ · همکاری در کار با افعال عبارتی",
+        "desc": "استفاده واقعی از Present Perfect و افعال عبارتی حیاتی (figure out, run into, look over, burn out, wrap up).",
+        "speakerInfo": "دو گوینده‌ی طبیعی آمریکایی (Ryan و Emma)",
+        "transcript": [
+          {
+            "en": "Ryan: Hey Emma, have you figured out how to fix the issue with the client presentation yet?",
+            "fa": "رایان: سلام اما، بالاخره فهمیدی چطور مشکل ارائه مشتری رو حل کنی؟"
+          },
+          {
+            "en": "Emma: Almost! I ran into a weird formatting bug this morning, so I had to look up a workaround online.",
+            "fa": "اما: تقریباً! صبح به یه باگ عجیب فرمت‌بندی خوردم، مجبور شدم آنلاین دنبال راه‌حل بگردم."
+          },
+          {
+            "en": "Emma: I have worked on this deck since Tuesday, and honestly, I am starting to burn out a little.",
+            "fa": "اما: از سه‌شنبه دارم رو این اسلایدها کار می‌کنم و راستش یکم دارم فرسوده می‌شم."
+          },
+          {
+            "en": "Ryan: Take a quick break, and we will go through the final numbers together. Let us wrap this up!",
+            "fa": "رایان: یه استراحت کوتاه بکن، با هم اعداد نهایی رو مرور می‌کنیم. بیا جمعش کنیم!"
+          }
+        ]
+      },
+      "videos": [
+        {
+          "videoId": "KXwxTXzjyyk",
+          "title": "English SPEAKING Practice: 8 Conversations for Daily Life",
+          "channel": "Speak English With Vanessa",
+          "duration": "۱۲ دقیقه",
+          "faGuide": "۸ مکالمه‌ی واقعی زندگی روزمره با لهجه شفاف آمریکایی. بعد از هر موقعیت، جواب خودت را بلند بگو."
+        },
+        {
+          "videoId": "iDqHm8GiDx4",
+          "title": "30 Phrasal Verbs for Your Morning Routine",
+          "channel": "Speak English With Vanessa",
+          "duration": "۱۳ دقیقه",
+          "faGuide": "به‌جای حفظ کردن لیست خشک، ببین چطور آمریکایی‌ها از صبح تا شب از افعال عبارتی استفاده می‌کنند."
+        }
+      ],
+      "shadowingSetId": "sh-b1",
+      "shadowingSlice": [
+        0,
+        3
+      ],
+      "vocabType": "phrasal",
+      "vocabSlice": [
+        0,
+        20
+      ],
+      "vocabTitle": "۲۰ فعل عبارتی حیاتی زندگی روزمره (بخش ۱)",
+      "quizIndices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "challengeSlice": [
+        13,
+        18
+      ]
+    },
+    {
+      "id": "khan-5",
+      "num": "۵",
+      "level": "B1",
+      "title": "خان پنجم · جمله‌های پیچیده و گفتار متصل",
+      "subtitle": "شرطی‌ها، افعال وجهی، مجهول، نقل‌قول و کلید طلایی فهمیدن سرعت واقعی آمریکایی‌ها (wanna / gonna / didja)",
+      "duration": "ماه ۶ تا ۷",
+      "mission": "در این خان هم گرامرهای پیشرفته‌تر (شرطی‌ها، مجهول و افعال وجهی) را می‌بندی و هم وارد دنیای «گفتار متصل» می‌شوی تا بفهمی چرا آمریکایی‌ها What are you going to do را Whaddaya gonna do تلفظ می‌کنند!",
+      "passCriteria": [
+        "۸ درس این خان را بخوانی و تمرین‌های شرطی و مجهول را چک کنی",
+        "فایل صوتی شدویینگ گفتار متصل را ۵ روز متوالی با سرعت ۰.۷۵× و سپس ۱× تکرار کنی",
+        "ویدیوی ۳۰ تمرین گفتار متصل را هم‌زمان با گوینده سایه‌گویی کنی",
+        "در آزمون آب‌بندی خان ۵ حداقل ۳ از ۴ امتیاز بگیری"
+      ],
+      "lessonIds": [
+        "en-17",
+        "en-18",
+        "en-19",
+        "en-20",
+        "en-21",
+        "en-22",
+        "en-d8",
+        "en-d9"
+      ],
+      "audioTrack": {
+        "src": "assets/audio/en/khan5_connected_speech.mp3",
+        "title": "تمرین صوتی استودیویی خان ۵ · شدویینگ گفتار متصل آمریکایی",
+        "desc": "مقایسه مستقیم تلفظ کتابی با تلفظ واقعی و سریع آمریکایی (Whaddaya, wanna, didja, gotta, shoulda, kinda) با مکث برای تکرار.",
+        "speakerInfo": "گوینده‌ی مرد آمریکایی (مربی لهجه و شدویینگ)",
+        "transcript": [
+          {
+            "en": "What are you going to do tonight? → Whaddaya gonna do tonight?",
+            "fa": "امشب می‌خوای چی کار کنی؟"
+          },
+          {
+            "en": "I want to get a cup of water. → I wanna gedda cuppa wader.",
+            "fa": "می‌خوام یه لیوان آب بگیرم."
+          },
+          {
+            "en": "Did you see what happened? → Didja see what happened?",
+            "fa": "دیدی چی شد؟"
+          },
+          {
+            "en": "I have got to go right now. → I gotta go right now.",
+            "fa": "همین الان باید برم."
+          },
+          {
+            "en": "You should have told me earlier. → You shoulda told me earlier.",
+            "fa": "باید زودتر بهم می‌گفتی."
+          }
+        ]
+      },
+      "videos": [
+        {
+          "videoId": "ZhEFJEA4ccw",
+          "title": "Master Fast Connected Speech with 30 Daily Shadowing Drills",
+          "channel": "Puzzled Human",
+          "duration": "۹ دقیقه",
+          "faGuide": "فصل‌بندی دقیق Flap-T، ادغام صداها و کوتاه‌سازی‌ها با مکث اختصاصی برای تکرار بلند."
+        },
+        {
+          "videoId": "mH_F87WbnJQ",
+          "title": "Speak Fast Like a Native American: Connected Speech Shadowing",
+          "channel": "EASY ENGLISH Shadowing",
+          "duration": "۱۱ دقیقه",
+          "faGuide": "تمرین سرعت آهسته و سرعت طبیعی پشت‌سرهم؛ عالی برای از بین بردن لحن رباتیک."
+        }
+      ],
+      "shadowingSetId": "sh-b1",
+      "shadowingSlice": [
+        3,
+        6
+      ],
+      "vocabType": "phrasal",
+      "vocabSlice": [
+        20,
+        40
+      ],
+      "vocabTitle": "۲۰ فعل عبارتی پرکاربرد (بخش ۲ · کامل کردن بسته)",
+      "quizIndices": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "challengeSlice": [
+        18,
+        22
+      ]
+    },
+    {
+      "id": "khan-6",
+      "num": "۶",
+      "level": "B1→B2",
+      "title": "خان ششم · رمزگشایی فیلم، سریال و سفر",
+      "subtitle": "یادگیری روش علمی تماشای سریال با زیرنویس انگلیسی، ۴۷ اصطلاح پرتکرار فیلم‌ها و مدیریت موقعیت‌های واقعی سفر و اضطراری",
+      "duration": "ماه ۸ تا ۱۰",
+      "mission": "وقتش رسیده با زیرنویس فارسی خداحافظی کنی! در این خان تکنیک‌های کار با فیلم و سریال، اصطلاحات واقعی محاوره‌ای و مکالمه‌های کلیدی فرودگاه، پزشک، شکایت مؤدبانه و «نجات مکالمه وقتی متوجه نمی‌شوی» را یاد می‌گیری.",
+      "passCriteria": [
+        "۷ درس و مکالمه‌ی این خان را کامل کنی",
+        "مکالمه‌ی سینمایی Liam و Chloe را بشنوی و هر ۶ اصطلاحش را در ذهن نگه داری",
+        "ویدیوی تحلیل صحنه‌ی سریال Friends از Rachel's English را با دقت ببینی",
+        "در آزمون آب‌بندی خان ۶ حداقل ۳ از ۴ امتیاز بگیری"
+      ],
+      "lessonIds": [
+        "en-27",
+        "en-28",
+        "en-29",
+        "en-d10",
+        "en-d11",
+        "en-d12",
+        "en-d13"
+      ],
+      "audioTrack": {
+        "src": "assets/audio/en/khan6_movie_idioms_dialogue.mp3",
+        "title": "مکالمه‌ی سینمایی دوگوینده خان ۶ · دیالوگ واقعی پر از اصطلاح سریال",
+        "desc": "دیالوگ طبیعی به سبک سریال‌های آمریکایی با اصطلاحات: hear me out, felt off, read between the lines, red flag, jump the gun, it's on me.",
+        "speakerInfo": "دو گوینده‌ی طبیعی آمریکایی (Liam و Chloe)",
+        "transcript": [
+          {
+            "en": "Liam: Wait a second, you turned down that job offer? Are you out of your mind?",
+            "fa": "لیام: یه لحظه صبر کن، اون پیشنهاد شغلی رو رد کردی؟ دیوونه شدی؟"
+          },
+          {
+            "en": "Chloe: Hear me out! On paper it looked amazing, no doubt. But something just felt off.",
+            "fa": "کلوئی: بذار توضیح بدم! رو کاغذ عالی بود شکی نیست، ولی یه چیزی ناجور به نظر می‌اومد."
+          },
+          {
+            "en": "Chloe: I read between the lines and realized I would have zero life outside work.",
+            "fa": "کلوئی: از بین حرف‌هاشون فهمیدم بیرون از کار هیچ زندگی‌ای نخواهم داشت."
+          },
+          {
+            "en": "Liam: Fair enough. That is a huge red flag. Let us grab lunch—it is on me today.",
+            "fa": "لیام: حق با توئه. این یه زنگ خطر بزرگه. بیا بریم ناهار، امروز مهمون من."
+          }
+        ]
+      },
+      "videos": [
+        {
+          "videoId": "N2Jh6RF5clI",
+          "title": "Speaking English with the TV Show Friends! (Scene Analysis)",
+          "channel": "Rachel's English",
+          "duration": "۲۲ دقیقه",
+          "faGuide": "تحلیل موشکافانه یک صحنه واقعی از سریال Friends؛ ببین بازیگران چطور کلمات را به هم می‌چسبانند."
+        },
+        {
+          "videoId": "UoaURnaDcmY",
+          "title": "Learn English Idioms with Friends (S01E01)",
+          "channel": "Learning English with Morteza",
+          "duration": "۲۷ دقیقه",
+          "faGuide": "۲۶ اصطلاح واقعی از قسمت اول فرندز با مثال صحنه به صحنه."
+        }
+      ],
+      "shadowingSetId": "sh-b2",
+      "shadowingSlice": [
+        0,
+        6
+      ],
+      "vocabType": "idioms",
+      "vocabSlice": [
+        0,
+        47
+      ],
+      "vocabTitle": "۴۷ اصطلاح و عبارت طلایی فیلم و سریال‌ها",
+      "quizIndices": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "challengeSlice": [
+        22,
+        26
+      ]
+    },
+    {
+      "id": "khan-7",
+      "num": "۷",
+      "level": "B2→C1",
+      "title": "خان هفتم · روانی کامل و فیلم بدون زیرنویس",
+      "subtitle": "توقف ترجمه در ذهن، تمرین سرعت‌افزای ۴-۳-۲ پاول نیشن، نقشه‌ی ۱۲ ماهه، منابع رایگان سطح بالا و چک‌لیست نهایی تسلط",
+      "duration": "ماه ۱۱ تا ۱۲ و بعد از آن",
+      "mission": "خان آخر یعنی تبدیل دانش به «روانی خودکار». اینجا با تمرین ۴-۳-۲ پاول نیشن، حذف ترجمه ذهنی، چالش پایانی ۳۰ روزه و نردبان پادکست و فیلم بدون زیرنویس، انگلیسی را تبدیل به عادت همیشگی زندگی‌ات می‌کنی.",
+      "passCriteria": [
+        "۴ درس پایانی و نقشه منابع رایگان را کامل مطالعه کنی",
+        "مونولوگ نمونه ۲ دقیقه‌ای را گوش بدهی و ۳ بار تمرین تایمر ۴-۳-۲ را اجرا کنی",
+        "در آزمون پایانی خان ۷ حداقل ۳ از ۴ امتیاز بگیری",
+        "تیک چک‌لیست ۸مرحله‌ای تسلط نهایی را بزنی"
+      ],
+      "lessonIds": [
+        "en-30",
+        "en-31",
+        "en-32",
+        "en-33"
+      ],
+      "audioTrack": {
+        "src": "assets/audio/en/khan7_fluency_monologue.mp3",
+        "title": "مونولوگ الگوی روانی گفتار خان ۷ · تمرین ۴-۳-۲ پاول نیشن",
+        "desc": "یک نمونه‌ی واقعی و گرم از صحبت پیوسته بدون مکث و بدون ترجمه ذهنی، با ریتم طبیعی آمریکایی.",
+        "speakerInfo": "گوینده‌ی مرد آمریکایی (الگوی روانی B2–C1)",
+        "transcript": [
+          {
+            "en": "One habit that completely changed my daily routine is going for a twenty-minute walk right after waking up, before checking my phone.",
+            "fa": "یک عادتی که روتین روزانه‌ام را کاملاً عوض کرد، ۲۰ دقیقه پیاده‌روی درست بعد از بیدار شدن و قبل از چک کردن گوشی است."
+          },
+          {
+            "en": "The first three days felt strange, almost uncomfortable, because my brain was used to instant noise.",
+            "fa": "سه روز اول عجیب و تقریباً ناخوشایند بود، چون مغزم به سر و صدای فوری عادت کرده بود."
+          },
+          {
+            "en": "By the end of the first week, something shifted. My mind felt clearer, and ideas came more easily.",
+            "fa": "تا پایان هفته اول چیزی عوض شد؛ ذهنم شفاف‌تر شد و ایده‌ها راحت‌تر می‌آمدند."
+          },
+          {
+            "en": "Now it is your turn: pick any daily habit, set the timer to four minutes, and just keep talking!",
+            "fa": "حالا نوبت توست: یک عادت روزانه انتخاب کن، تایمر را روی ۴ دقیقه بگذار و فقط به حرف زدن ادامه بده!"
+          }
+        ]
+      },
+      "videos": [
+        {
+          "videoId": "llPX7JMY_zw",
+          "title": "How to Think in English (Stop Translating in Your Head)",
+          "channel": "POC English",
+          "duration": "۱۸ دقیقه",
+          "faGuide": "۵ تکنیک عملی برای قطع کردن ترجمه فارسی-به-انگلیسی در مغز هنگام حرف زدن."
+        },
+        {
+          "videoId": "FUW_FN8uzy0",
+          "title": "9 Ways to Think in English and Stop Translating",
+          "channel": "Go Natural English",
+          "duration": "۱۵ دقیقه",
+          "faGuide": "روش‌های روزمره برای غوطه‌وری کامل در انگلیسی بدون نیاز به مهاجرت."
+        }
+      ],
+      "shadowingSetId": "sh-b2",
+      "shadowingSlice": [
+        0,
+        6
+      ],
+      "vocabType": "irregular",
+      "vocabSlice": [
+        50,
+        68
+      ],
+      "vocabTitle": "۱۸ فعل بی‌قاعده‌ی پایانی (تکمیل کل ۶۸ فعل)",
+      "quizIndices": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "challengeSlice": [
+        26,
+        30
+      ],
+      "has432Timer": true,
+      "hasRoadmapAndChecklist": true
+    }
+  ]
 }
