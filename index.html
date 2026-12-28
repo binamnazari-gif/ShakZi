@@ -4285,6 +4285,10 @@
         enSpriteOnEnd = null;
       }
 
+      function populateEnVoiceSelects() {
+        // 100% studio American male audio sprites — zero browser TTS
+      }
+
       function syncEnSpeedControls() {
         document.querySelectorAll('[data-en-rate]').forEach(function (btn) {
           btn.classList.toggle('active', Number(btn.getAttribute('data-en-rate')) === Number(enState.rate));
