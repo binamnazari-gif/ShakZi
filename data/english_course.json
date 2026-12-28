@@ -5,7 +5,7 @@
     "subtitle": "دوره‌ی جامع و علمی برای فارسی‌زبان‌ها؛ از آواشناسی و گرامر پایه تا گفتار متصل، سایه‌گویی و منابع سطح‌بندی‌شده",
     "lessonCount": 47,
     "moduleCount": 8,
-    "version": "35.0",
+    "version": "36.0",
     "lessonVideoCount": 128,
     "gradedStoryCount": 100
   },
@@ -3596,801 +3596,1432 @@
         "base": "be",
         "past": "was / were",
         "pp": "been",
-        "fa": "بودن"
+        "fa": "بودن",
+        "pattern": "ABC"
       },
       {
         "base": "become",
         "past": "became",
         "pp": "become",
-        "fa": "شدن"
+        "fa": "شدن",
+        "pattern": "ABA"
       },
       {
         "base": "begin",
         "past": "began",
         "pp": "begun",
-        "fa": "شروع کردن"
+        "fa": "شروع کردن",
+        "pattern": "ABC"
       },
       {
         "base": "break",
         "past": "broke",
         "pp": "broken",
-        "fa": "شکستن"
+        "fa": "شکستن",
+        "pattern": "ABC"
       },
       {
         "base": "bring",
         "past": "brought",
         "pp": "brought",
-        "fa": "آوردن"
+        "fa": "آوردن",
+        "pattern": "ABB"
       },
       {
         "base": "build",
         "past": "built",
         "pp": "built",
-        "fa": "ساختن"
+        "fa": "ساختن",
+        "pattern": "ABB"
       },
       {
         "base": "buy",
         "past": "bought",
         "pp": "bought",
-        "fa": "خریدن"
+        "fa": "خریدن",
+        "pattern": "ABB"
       },
       {
         "base": "catch",
         "past": "caught",
         "pp": "caught",
-        "fa": "گرفتن"
+        "fa": "گرفتن",
+        "pattern": "ABB"
       },
       {
         "base": "choose",
         "past": "chose",
         "pp": "chosen",
-        "fa": "انتخاب کردن"
+        "fa": "انتخاب کردن",
+        "pattern": "ABC"
       },
       {
         "base": "come",
         "past": "came",
         "pp": "come",
-        "fa": "آمدن"
+        "fa": "آمدن",
+        "pattern": "ABA"
       },
       {
         "base": "cost",
         "past": "cost",
         "pp": "cost",
-        "fa": "قیمت داشتن"
+        "fa": "قیمت داشتن",
+        "pattern": "AAA"
       },
       {
         "base": "cut",
         "past": "cut",
         "pp": "cut",
-        "fa": "بریدن"
+        "fa": "بریدن",
+        "pattern": "AAA"
       },
       {
         "base": "do",
         "past": "did",
         "pp": "done",
-        "fa": "انجام دادن"
+        "fa": "انجام دادن",
+        "pattern": "ABC"
       },
       {
         "base": "draw",
         "past": "drew",
         "pp": "drawn",
-        "fa": "کشیدن (نقاشی)"
+        "fa": "کشیدن (نقاشی)",
+        "pattern": "ABC"
       },
       {
         "base": "drink",
         "past": "drank",
         "pp": "drunk",
-        "fa": "نوشیدن"
+        "fa": "نوشیدن",
+        "pattern": "ABC"
       },
       {
         "base": "drive",
         "past": "drove",
         "pp": "driven",
-        "fa": "رانندگی کردن"
+        "fa": "رانندگی کردن",
+        "pattern": "ABC"
       },
       {
         "base": "eat",
         "past": "ate",
         "pp": "eaten",
-        "fa": "خوردن"
+        "fa": "خوردن",
+        "pattern": "ABC"
       },
       {
         "base": "fall",
         "past": "fell",
         "pp": "fallen",
-        "fa": "افتادن"
+        "fa": "افتادن",
+        "pattern": "ABC"
       },
       {
         "base": "feel",
         "past": "felt",
         "pp": "felt",
-        "fa": "احساس کردن"
+        "fa": "احساس کردن",
+        "pattern": "ABB"
       },
       {
         "base": "find",
         "past": "found",
         "pp": "found",
-        "fa": "پیدا کردن"
+        "fa": "پیدا کردن",
+        "pattern": "ABB"
       },
       {
         "base": "fly",
         "past": "flew",
         "pp": "flown",
-        "fa": "پرواز کردن"
+        "fa": "پرواز کردن",
+        "pattern": "ABC"
       },
       {
         "base": "forget",
         "past": "forgot",
         "pp": "forgotten",
-        "fa": "فراموش کردن"
+        "fa": "فراموش کردن",
+        "pattern": "ABC"
       },
       {
         "base": "get",
         "past": "got",
         "pp": "got (US: gotten)",
-        "fa": "گرفتن، شدن"
+        "fa": "گرفتن، شدن",
+        "pattern": "ABB"
       },
       {
         "base": "give",
         "past": "gave",
         "pp": "given",
-        "fa": "دادن"
+        "fa": "دادن",
+        "pattern": "ABC"
       },
       {
         "base": "go",
         "past": "went",
         "pp": "gone",
-        "fa": "رفتن"
+        "fa": "رفتن",
+        "pattern": "ABC"
       },
       {
         "base": "grow",
         "past": "grew",
         "pp": "grown",
-        "fa": "رشد کردن"
+        "fa": "رشد کردن",
+        "pattern": "ABC"
       },
       {
         "base": "have",
         "past": "had",
         "pp": "had",
-        "fa": "داشتن"
+        "fa": "داشتن",
+        "pattern": "ABB"
       },
       {
         "base": "hear",
         "past": "heard",
         "pp": "heard",
-        "fa": "شنیدن"
+        "fa": "شنیدن",
+        "pattern": "ABB"
       },
       {
         "base": "hold",
         "past": "held",
         "pp": "held",
-        "fa": "نگه داشتن"
+        "fa": "نگه داشتن",
+        "pattern": "ABB"
       },
       {
         "base": "keep",
         "past": "kept",
         "pp": "kept",
-        "fa": "نگه داشتن، ادامه دادن"
+        "fa": "نگه داشتن، ادامه دادن",
+        "pattern": "ABB"
       },
       {
         "base": "know",
         "past": "knew",
         "pp": "known",
-        "fa": "دانستن، شناختن"
+        "fa": "دانستن، شناختن",
+        "pattern": "ABC"
       },
       {
         "base": "leave",
         "past": "left",
         "pp": "left",
-        "fa": "ترک کردن، رفتن"
+        "fa": "ترک کردن، رفتن",
+        "pattern": "ABB"
       },
       {
         "base": "lend",
         "past": "lent",
         "pp": "lent",
-        "fa": "قرض دادن"
+        "fa": "قرض دادن",
+        "pattern": "ABB"
       },
       {
         "base": "let",
         "past": "let",
         "pp": "let",
-        "fa": "اجازه دادن"
+        "fa": "اجازه دادن",
+        "pattern": "AAA"
       },
       {
         "base": "lose",
         "past": "lost",
         "pp": "lost",
-        "fa": "گم کردن، باختن"
+        "fa": "گم کردن، باختن",
+        "pattern": "ABB"
       },
       {
         "base": "make",
         "past": "made",
         "pp": "made",
-        "fa": "ساختن، درست کردن"
+        "fa": "ساختن، درست کردن",
+        "pattern": "ABB"
       },
       {
         "base": "mean",
         "past": "meant",
         "pp": "meant",
-        "fa": "معنی دادن"
+        "fa": "معنی دادن",
+        "pattern": "ABB"
       },
       {
         "base": "meet",
         "past": "met",
         "pp": "met",
-        "fa": "ملاقات کردن"
+        "fa": "ملاقات کردن",
+        "pattern": "ABB"
       },
       {
         "base": "pay",
         "past": "paid",
         "pp": "paid",
-        "fa": "پرداختن"
+        "fa": "پرداختن",
+        "pattern": "ABB"
       },
       {
         "base": "put",
         "past": "put",
         "pp": "put",
-        "fa": "گذاشتن"
+        "fa": "گذاشتن",
+        "pattern": "AAA"
       },
       {
         "base": "read",
         "past": "read [red]",
         "pp": "read [red]",
-        "fa": "خواندن"
+        "fa": "خواندن",
+        "pattern": "AAA"
       },
       {
         "base": "ride",
         "past": "rode",
         "pp": "ridden",
-        "fa": "سوار شدن"
+        "fa": "سوار شدن",
+        "pattern": "ABC"
       },
       {
         "base": "ring",
         "past": "rang",
         "pp": "rung",
-        "fa": "زنگ زدن"
+        "fa": "زنگ زدن",
+        "pattern": "ABC"
       },
       {
         "base": "run",
         "past": "ran",
         "pp": "run",
-        "fa": "دویدن"
+        "fa": "دویدن",
+        "pattern": "ABA"
       },
       {
         "base": "say",
         "past": "said",
         "pp": "said",
-        "fa": "گفتن"
+        "fa": "گفتن",
+        "pattern": "ABB"
       },
       {
         "base": "see",
         "past": "saw",
         "pp": "seen",
-        "fa": "دیدن"
+        "fa": "دیدن",
+        "pattern": "ABC"
       },
       {
         "base": "sell",
         "past": "sold",
         "pp": "sold",
-        "fa": "فروختن"
+        "fa": "فروختن",
+        "pattern": "ABB"
       },
       {
         "base": "send",
         "past": "sent",
         "pp": "sent",
-        "fa": "فرستادن"
+        "fa": "فرستادن",
+        "pattern": "ABB"
       },
       {
         "base": "set",
         "past": "set",
         "pp": "set",
-        "fa": "تنظیم کردن"
+        "fa": "تنظیم کردن",
+        "pattern": "AAA"
       },
       {
         "base": "shut",
         "past": "shut",
         "pp": "shut",
-        "fa": "بستن"
+        "fa": "بستن",
+        "pattern": "AAA"
       },
       {
         "base": "sing",
         "past": "sang",
         "pp": "sung",
-        "fa": "آواز خواندن"
+        "fa": "آواز خواندن",
+        "pattern": "ABC"
       },
       {
         "base": "sit",
         "past": "sat",
         "pp": "sat",
-        "fa": "نشستن"
+        "fa": "نشستن",
+        "pattern": "ABB"
       },
       {
         "base": "sleep",
         "past": "slept",
         "pp": "slept",
-        "fa": "خوابیدن"
+        "fa": "خوابیدن",
+        "pattern": "ABB"
       },
       {
         "base": "speak",
         "past": "spoke",
         "pp": "spoken",
-        "fa": "صحبت کردن"
+        "fa": "صحبت کردن",
+        "pattern": "ABC"
       },
       {
         "base": "spend",
         "past": "spent",
         "pp": "spent",
-        "fa": "خرج کردن، گذراندن"
+        "fa": "خرج کردن، گذراندن",
+        "pattern": "ABB"
       },
       {
         "base": "stand",
         "past": "stood",
         "pp": "stood",
-        "fa": "ایستادن"
+        "fa": "ایستادن",
+        "pattern": "ABB"
       },
       {
         "base": "steal",
         "past": "stole",
         "pp": "stolen",
-        "fa": "دزدیدن"
+        "fa": "دزدیدن",
+        "pattern": "ABC"
       },
       {
         "base": "swim",
         "past": "swam",
         "pp": "swum",
-        "fa": "شنا کردن"
+        "fa": "شنا کردن",
+        "pattern": "ABC"
       },
       {
         "base": "take",
         "past": "took",
         "pp": "taken",
-        "fa": "برداشتن، بردن"
+        "fa": "برداشتن، بردن",
+        "pattern": "ABC"
       },
       {
         "base": "teach",
         "past": "taught",
         "pp": "taught",
-        "fa": "درس دادن"
+        "fa": "درس دادن",
+        "pattern": "ABB"
       },
       {
         "base": "tell",
         "past": "told",
         "pp": "told",
-        "fa": "گفتن، تعریف کردن"
+        "fa": "گفتن، تعریف کردن",
+        "pattern": "ABB"
       },
       {
         "base": "think",
         "past": "thought",
         "pp": "thought",
-        "fa": "فکر کردن"
+        "fa": "فکر کردن",
+        "pattern": "ABB"
       },
       {
         "base": "throw",
         "past": "threw",
         "pp": "thrown",
-        "fa": "پرتاب کردن"
+        "fa": "پرتاب کردن",
+        "pattern": "ABC"
       },
       {
         "base": "understand",
         "past": "understood",
         "pp": "understood",
-        "fa": "فهمیدن"
+        "fa": "فهمیدن",
+        "pattern": "ABB"
       },
       {
         "base": "wake",
         "past": "woke",
         "pp": "woken",
-        "fa": "بیدار شدن"
+        "fa": "بیدار شدن",
+        "pattern": "ABC"
       },
       {
         "base": "wear",
         "past": "wore",
         "pp": "worn",
-        "fa": "پوشیدن"
+        "fa": "پوشیدن",
+        "pattern": "ABC"
       },
       {
         "base": "win",
         "past": "won",
         "pp": "won",
-        "fa": "بردن (مسابقه)"
+        "fa": "بردن (مسابقه)",
+        "pattern": "ABB"
       },
       {
         "base": "write",
         "past": "wrote",
         "pp": "written",
-        "fa": "نوشتن"
+        "fa": "نوشتن",
+        "pattern": "ABC"
       }
     ],
     "phrasalVerbs": [
       {
-        "verb": "I get up at 6.",
+        "verb": "get up",
         "fa": "از خواب بلند شدن",
-        "example": "get up"
+        "example": "I get up at 6.",
+        "exampleFa": "ساعت ۶ از خواب بلند می‌شوم.",
+        "cat": "daily",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "I woke up late.",
+        "verb": "wake up",
         "fa": "بیدار شدن",
-        "example": "wake up"
+        "example": "I woke up late.",
+        "exampleFa": "دیر از خواب بیدار شدم.",
+        "cat": "daily",
+        "sep": "جداشدنی"
       },
       {
         "verb": "go on",
         "fa": "ادامه دادن؛ اتفاق افتادن",
-        "example": "What's going on?"
+        "example": "What's going on?",
+        "exampleFa": "چه خبر است؟ چه اتفاقی دارد می‌افتد؟",
+        "cat": "daily",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "Come on, let's go!",
+        "verb": "come on",
         "fa": "زود باش / بی‌خیال",
-        "example": "come on"
+        "example": "Come on, let's go!",
+        "exampleFa": "زود باش، بزن بریم!",
+        "cat": "mood",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "When are you coming back?",
+        "verb": "come back",
         "fa": "برگشتن",
-        "example": "come back"
+        "example": "When are you coming back?",
+        "exampleFa": "کی برمی‌گردی؟",
+        "cat": "move",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "Come in, please.",
+        "verb": "come in",
         "fa": "وارد شدن",
-        "example": "come in"
+        "example": "Come in, please.",
+        "exampleFa": "لطفاً بفرمایید داخل.",
+        "cat": "move",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "Let's go out tonight.",
+        "verb": "go out",
         "fa": "بیرون رفتن (تفریح)",
-        "example": "go out"
+        "example": "Let's go out tonight.",
+        "exampleFa": "بیا امشب بریم بیرون.",
+        "cat": "move",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "We hung out at the mall.",
+        "verb": "hang out",
         "fa": "وقت گذراندن با دوستان",
-        "example": "hang out"
+        "example": "We hung out at the mall.",
+        "exampleFa": "توی مرکز خرید با هم وقت گذروندیم.",
+        "cat": "mood",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "I found out the truth.",
+        "verb": "find out",
         "fa": "فهمیدن، کشف کردن",
-        "example": "find out"
+        "example": "I found out the truth.",
+        "exampleFa": "حقیقت را فهمیدم.",
+        "cat": "work",
+        "sep": "جداشدنی"
       },
       {
-        "verb": "I can't figure it out.",
+        "verb": "figure out",
         "fa": "سر در آوردن، حل کردن",
-        "example": "figure out"
+        "example": "I can't figure it out.",
+        "exampleFa": "نمی‌تونم ازش سر در بیارم.",
+        "cat": "work",
+        "sep": "جداشدنی"
       },
       {
-        "verb": "I'm looking for my keys.",
+        "verb": "look for",
         "fa": "دنبال چیزی گشتن",
-        "example": "look for"
+        "example": "I'm looking for my keys.",
+        "exampleFa": "دارم دنبال کلیدهام می‌گردم.",
+        "cat": "daily",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "Can you look after my cat?",
+        "verb": "look after",
         "fa": "مراقبت کردن",
-        "example": "look after"
+        "example": "Can you look after my cat?",
+        "exampleFa": "می‌تونی مراقب گربه‌ام باشی؟",
+        "cat": "daily",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "I'm looking forward to it.",
+        "verb": "look forward to",
         "fa": "مشتاقانه منتظر بودن",
-        "example": "look forward to"
+        "example": "I'm looking forward to it.",
+        "exampleFa": "مشتاقانه منتظرش هستم.",
+        "cat": "mood",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "Look it up online.",
+        "verb": "look up",
         "fa": "در دیکشنری پیدا کردن",
-        "example": "look up"
+        "example": "Look it up online.",
+        "exampleFa": "توی اینترنت جستجوش کن.",
+        "cat": "work",
+        "sep": "جداشدنی"
       },
       {
-        "verb": "I'll pick you up at 7.",
+        "verb": "pick up",
         "fa": "برداشتن؛ دنبال کسی رفتن",
-        "example": "pick up"
+        "example": "I'll pick you up at 7.",
+        "exampleFa": "ساعت ۷ میام دنبالت.",
+        "cat": "move",
+        "sep": "جداشدنی"
       },
       {
-        "verb": "Put on your coat.",
+        "verb": "put on",
         "fa": "پوشیدن",
-        "example": "put on"
+        "example": "Put on your coat.",
+        "exampleFa": "کتت رو بپوش.",
+        "cat": "daily",
+        "sep": "جداشدنی"
       },
       {
-        "verb": "Take off your shoes.",
+        "verb": "take off",
         "fa": "درآوردن؛ بلند شدن هواپیما",
-        "example": "take off"
+        "example": "Take off your shoes.",
+        "exampleFa": "کفش‌هات رو دربیار.",
+        "cat": "daily",
+        "sep": "جداشدنی"
       },
       {
-        "verb": "Turn off the TV.",
+        "verb": "turn on / off",
         "fa": "روشن / خاموش کردن",
-        "example": "turn on / off"
+        "example": "Turn off the TV.",
+        "exampleFa": "تلویزیون رو خاموش کن.",
+        "cat": "daily",
+        "sep": "جداشدنی"
       },
       {
-        "verb": "Turn it down, please.",
+        "verb": "turn up / down",
         "fa": "زیاد / کم کردن صدا",
-        "example": "turn up / down"
+        "example": "Turn it down, please.",
+        "exampleFa": "لطفاً صداش رو کم کن.",
+        "cat": "daily",
+        "sep": "جداشدنی"
       },
       {
-        "verb": "Don't give up!",
+        "verb": "give up",
         "fa": "تسلیم شدن، ترک کردن",
-        "example": "give up"
+        "example": "Don't give up!",
+        "exampleFa": "تسلیم نشو!",
+        "cat": "mood",
+        "sep": "جداشدنی"
       },
       {
-        "verb": "Give it back!",
+        "verb": "give back",
         "fa": "پس دادن",
-        "example": "give back"
+        "example": "Give it back!",
+        "exampleFa": "پسش بده!",
+        "cat": "daily",
+        "sep": "جداشدنی"
       },
       {
-        "verb": "Fill out this form.",
+        "verb": "fill in / out",
         "fa": "فرم پر کردن",
-        "example": "fill in / out"
+        "example": "Fill out this form.",
+        "exampleFa": "این فرم رو پر کن.",
+        "cat": "work",
+        "sep": "جداشدنی"
       },
       {
-        "verb": "He didn't show up.",
+        "verb": "show up",
         "fa": "سر و کله پیدا شدن",
-        "example": "show up"
+        "example": "He didn't show up.",
+        "exampleFa": "اصلاً پیداش نشد.",
+        "cat": "move",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "Calm down, it's OK.",
+        "verb": "calm down",
         "fa": "آرام شدن",
-        "example": "calm down"
+        "example": "Calm down, it's OK.",
+        "exampleFa": "آروم باش، همه‌چیز روبه‌راهه.",
+        "cat": "mood",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "We ran out of milk.",
+        "verb": "run out of",
         "fa": "تمام کردن (چیزی)",
-        "example": "run out of"
+        "example": "We ran out of milk.",
+        "exampleFa": "شیرمون تموم شد.",
+        "cat": "daily",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "I get along with my boss.",
+        "verb": "get along (with)",
         "fa": "کنار آمدن، رابطه‌ی خوب",
-        "example": "get along (with)"
+        "example": "I get along with my boss.",
+        "exampleFa": "با رئیسم رابطه‌ی خوبی دارم.",
+        "cat": "mood",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "She got over it.",
+        "verb": "get over",
         "fa": "فراموش کردن، کنار آمدن با",
-        "example": "get over"
+        "example": "She got over it.",
+        "exampleFa": "بالاخره فراموشش کرد و کنار اومد.",
+        "cat": "mood",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "I just got back from work.",
+        "verb": "get back",
         "fa": "برگشتن",
-        "example": "get back"
+        "example": "I just got back from work.",
+        "exampleFa": "همین الان از سر کار برگشتم.",
+        "cat": "move",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "Let's set up a meeting.",
+        "verb": "set up",
         "fa": "راه‌اندازی کردن",
-        "example": "set up"
+        "example": "Let's set up a meeting.",
+        "exampleFa": "بیا یه جلسه هماهنگ کنیم.",
+        "cat": "work",
+        "sep": "جداشدنی"
       },
       {
-        "verb": "I work out every day. / It worked out.",
+        "verb": "work out",
         "fa": "ورزش کردن؛ درست شدن",
-        "example": "work out"
+        "example": "I work out every day. / It worked out.",
+        "exampleFa": "هر روز ورزش می‌کنم. / همه‌چیز درست شد.",
+        "cat": "work",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "My car broke down.",
+        "verb": "break down",
         "fa": "خراب شدن",
-        "example": "break down"
+        "example": "My car broke down.",
+        "exampleFa": "ماشینم خراب شد.",
+        "cat": "move",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "They broke up last year.",
+        "verb": "break up",
         "fa": "جدا شدن",
-        "example": "break up"
+        "example": "They broke up last year.",
+        "exampleFa": "پارسال از هم جدا شدند.",
+        "cat": "mood",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "Let's catch up soon!",
+        "verb": "catch up",
         "fa": "به روز شدن؛ رسیدن به",
-        "example": "catch up"
+        "example": "Let's catch up soon!",
+        "exampleFa": "بیا به‌زودی همو ببینیم و گپ بزنیم!",
+        "cat": "mood",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "We checked in at 2.",
+        "verb": "check in / out",
         "fa": "پذیرش / تسویه در هتل",
-        "example": "check in / out"
+        "example": "We checked in at 2.",
+        "exampleFa": "ساعت ۲ پذیرش هتل رو انجام دادیم.",
+        "cat": "move",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "Hold on a second.",
+        "verb": "hold on / hang on",
         "fa": "صبر کن (کمی)",
-        "example": "hold on / hang on"
+        "example": "Hold on a second.",
+        "exampleFa": "یه لحظه صبر کن.",
+        "cat": "daily",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "Don't put it off.",
+        "verb": "put off",
         "fa": "عقب انداختن",
-        "example": "put off"
+        "example": "Don't put it off.",
+        "exampleFa": "عقب نندازش.",
+        "cat": "work",
+        "sep": "جداشدنی"
       },
       {
-        "verb": "I'll sort it out.",
+        "verb": "sort out",
         "fa": "حل و فصل کردن",
-        "example": "sort out"
+        "example": "I'll sort it out.",
+        "exampleFa": "حل و فصلش می‌کنم.",
+        "cat": "work",
+        "sep": "جداشدنی"
       },
       {
-        "verb": "Don't freak out!",
+        "verb": "freak out",
         "fa": "به‌شدت ترسیدن یا عصبانی شدن",
-        "example": "freak out"
+        "example": "Don't freak out!",
+        "exampleFa": "وحشت نکن / جوش نیار!",
+        "cat": "mood",
+        "sep": "جدانشدنی"
       },
       {
-        "verb": "I messed up the test.",
+        "verb": "mess up",
         "fa": "خراب کردن، گند زدن",
-        "example": "mess up"
+        "example": "I messed up the test.",
+        "exampleFa": "امتحان رو خراب کردم.",
+        "cat": "work",
+        "sep": "جداشدنی"
       },
       {
-        "verb": "He made up a story.",
+        "verb": "make up",
         "fa": "از خود ساختن؛ آشتی کردن",
-        "example": "make up"
+        "example": "He made up a story.",
+        "exampleFa": "یه داستان از خودش درآورد.",
+        "cat": "mood",
+        "sep": "جداشدنی"
       }
     ],
     "movieIdioms": [
       {
         "phrase": "What's up?",
-        "fa": "چه خبر؟"
+        "fa": "چه خبر؟",
+        "cat": "daily"
       },
       {
         "phrase": "What's going on?",
-        "fa": "چی شده؟ / چه خبره؟"
+        "fa": "چی شده؟ / چه خبره؟",
+        "cat": "daily"
       },
       {
         "phrase": "No way!",
-        "fa": "امکان نداره! / جدی؟!"
+        "fa": "امکان نداره! / جدی؟!",
+        "cat": "reaction"
       },
       {
         "phrase": "Just kidding. / I'm kidding.",
-        "fa": "شوخی کردم"
+        "fa": "شوخی کردم",
+        "cat": "reaction"
       },
       {
         "phrase": "Are you serious? / Seriously?",
-        "fa": "جدی می‌گی؟"
+        "fa": "جدی می‌گی؟",
+        "cat": "reaction"
       },
       {
         "phrase": "Come on!",
-        "fa": "بی‌خیال! / زود باش!"
+        "fa": "بی‌خیال! / زود باش!",
+        "cat": "reaction"
       },
       {
         "phrase": "Never mind.",
-        "fa": "ولش کن، مهم نیست"
+        "fa": "ولش کن، مهم نیست",
+        "cat": "reaction"
       },
       {
         "phrase": "My bad.",
-        "fa": "تقصیر من بود"
+        "fa": "تقصیر من بود",
+        "cat": "reaction"
       },
       {
         "phrase": "No big deal.",
-        "fa": "چیز مهمی نیست"
+        "fa": "چیز مهمی نیست",
+        "cat": "reaction"
       },
       {
         "phrase": "Big deal.",
-        "fa": "(طعنه) خب که چی؟"
+        "fa": "(طعنه) خب که چی؟",
+        "cat": "reaction"
       },
       {
         "phrase": "Take it easy.",
-        "fa": "آروم باش / خدانگهدار (صمیمی)"
+        "fa": "آروم باش / خدانگهدار (صمیمی)",
+        "cat": "daily"
       },
       {
         "phrase": "Hang on. / Hold on.",
-        "fa": "یه لحظه صبر کن"
+        "fa": "یه لحظه صبر کن",
+        "cat": "work"
       },
       {
         "phrase": "I'm in. / Count me in.",
-        "fa": "منم هستم"
+        "fa": "منم هستم",
+        "cat": "daily"
       },
       {
         "phrase": "I'm down.",
-        "fa": "پایه‌ام"
+        "fa": "پایه‌ام",
+        "cat": "daily"
       },
       {
         "phrase": "It's up to you.",
-        "fa": "هر طور تو بخوای"
+        "fa": "هر طور تو بخوای",
+        "cat": "work"
       },
       {
         "phrase": "Whatever.",
-        "fa": "هر چی (بی‌حوصلگی)"
+        "fa": "هر چی (بی‌حوصلگی)",
+        "cat": "reaction"
       },
       {
         "phrase": "Fair enough.",
-        "fa": "منطقیه، قبول"
+        "fa": "منطقیه، قبول",
+        "cat": "reaction"
       },
       {
         "phrase": "That makes sense.",
-        "fa": "منطقیه، فهمیدم"
+        "fa": "منطقیه، فهمیدم",
+        "cat": "reaction"
       },
       {
         "phrase": "Got it. / Gotcha.",
-        "fa": "فهمیدم"
+        "fa": "فهمیدم",
+        "cat": "reaction"
       },
       {
         "phrase": "You got this!",
-        "fa": "از پسش برمیای!"
+        "fa": "از پسش برمیای!",
+        "cat": "reaction"
       },
       {
         "phrase": "That sucks.",
-        "fa": "خیلی بده / حیف شد"
+        "fa": "خیلی بده / حیف شد",
+        "cat": "reaction"
       },
       {
         "phrase": "Cool. / Awesome.",
-        "fa": "عالیه"
+        "fa": "عالیه",
+        "cat": "reaction"
       },
       {
         "phrase": "Gross!",
-        "fa": "چندش!"
+        "fa": "چندش!",
+        "cat": "reaction"
       },
       {
         "phrase": "Chill out.",
-        "fa": "آروم باش"
+        "fa": "آروم باش",
+        "cat": "reaction"
       },
       {
         "phrase": "I'm good.",
-        "fa": "(در جواب تعارف) نه ممنون، کافیه"
+        "fa": "(در جواب تعارف) نه ممنون، کافیه",
+        "cat": "daily"
       },
       {
         "phrase": "Sounds good.",
-        "fa": "خوبه، موافقم"
+        "fa": "خوبه، موافقم",
+        "cat": "work"
       },
       {
         "phrase": "Fine by me.",
-        "fa": "از نظر من اشکالی نداره"
+        "fa": "از نظر من اشکالی نداره",
+        "cat": "work"
       },
       {
         "phrase": "My treat.",
-        "fa": "مهمون من"
+        "fa": "مهمون من",
+        "cat": "daily"
       },
       {
         "phrase": "Rain check?",
-        "fa": "بذاریم برای یه وقت دیگه؟"
+        "fa": "بذاریم برای یه وقت دیگه؟",
+        "cat": "work"
       },
       {
         "phrase": "Piece of cake.",
-        "fa": "مثل آب خوردن"
+        "fa": "مثل آب خوردن",
+        "cat": "work"
       },
       {
         "phrase": "Break a leg!",
-        "fa": "موفق باشی (قبل از اجرا)"
+        "fa": "موفق باشی (قبل از اجرا)",
+        "cat": "daily"
       },
       {
         "phrase": "Call it a day.",
-        "fa": "برای امروز کافیه"
+        "fa": "برای امروز کافیه",
+        "cat": "work"
       },
       {
         "phrase": "Under the weather",
-        "fa": "کمی ناخوش"
+        "fa": "کمی ناخوش",
+        "cat": "daily"
       },
       {
         "phrase": "On the same page",
-        "fa": "هم‌نظر، در جریان"
+        "fa": "هم‌نظر، در جریان",
+        "cat": "work"
       },
       {
         "phrase": "Long story short",
-        "fa": "خلاصه‌اش اینکه"
+        "fa": "خلاصه‌اش اینکه",
+        "cat": "work"
       },
       {
         "phrase": "Out of the blue",
-        "fa": "یهویی"
+        "fa": "یهویی",
+        "cat": "daily"
       },
       {
         "phrase": "Speak of the devil!",
-        "fa": "حلال‌زاده است!"
+        "fa": "حلال‌زاده است!",
+        "cat": "daily"
       },
       {
         "phrase": "Give me a break.",
-        "fa": "بس کن دیگه / بی‌خیال"
+        "fa": "بس کن دیگه / بی‌خیال",
+        "cat": "reaction"
       },
       {
         "phrase": "Cut it out. / Knock it off.",
-        "fa": "بسه دیگه، تمومش کن"
+        "fa": "بسه دیگه، تمومش کن",
+        "cat": "reaction"
       },
       {
         "phrase": "I'm not a big fan of ...",
-        "fa": "زیاد از … خوشم نمیاد"
+        "fa": "زیاد از … خوشم نمیاد",
+        "cat": "work"
       },
       {
         "phrase": "It's not my thing.",
-        "fa": "اهلش نیستم"
+        "fa": "اهلش نیستم",
+        "cat": "work"
       },
       {
         "phrase": "Hit the road",
-        "fa": "راه افتادن"
+        "fa": "راه افتادن",
+        "cat": "daily"
       },
       {
         "phrase": "Mind your own business.",
-        "fa": "به تو ربطی نداره"
+        "fa": "به تو ربطی نداره",
+        "cat": "reaction"
       },
       {
         "phrase": "Shut up!",
-        "fa": "ساکت شو! / (دوستانه) نه بابا، جدی؟!"
+        "fa": "ساکت شو! / (دوستانه) نه بابا، جدی؟!",
+        "cat": "reaction"
       },
       {
         "phrase": "Dude / Man / Guys",
-        "fa": "رفیق / بچه‌ها (خطاب صمیمی)"
+        "fa": "رفیق / بچه‌ها (خطاب صمیمی)",
+        "cat": "daily"
       },
       {
         "phrase": "Cheers! (UK)",
-        "fa": "ممنون / به سلامتی"
+        "fa": "ممنون / به سلامتی",
+        "cat": "daily"
       },
       {
         "phrase": "Mate (UK, Australia)",
-        "fa": "رفیق"
+        "fa": "رفیق",
+        "cat": "daily"
+      }
+    ],
+    "reductions": [
+      {
+        "spoken": "wanna",
+        "formal": "want to / want a",
+        "fa": "خواستن (گفتاری)",
+        "example": "I wanna grab a quick coffee.",
+        "exampleFa": "می‌خوام سریع یه قهوه بگیرم.",
+        "speak": "Wanna. I wanna grab a quick coffee."
+      },
+      {
+        "spoken": "gonna",
+        "formal": "going to",
+        "fa": "قرار است / می‌خواهم",
+        "example": "I'm gonna call you tonight.",
+        "exampleFa": "امشب بهت زنگ می‌زنم.",
+        "speak": "Gonna. I'm gonna call you tonight."
+      },
+      {
+        "spoken": "gotta",
+        "formal": "got to / have to",
+        "fa": "باید (اجبار روزمره)",
+        "example": "I gotta run, I'm late.",
+        "exampleFa": "باید برم، دیرم شده.",
+        "speak": "Gotta. I gotta run, I'm late."
+      },
+      {
+        "spoken": "kinda",
+        "formal": "kind of",
+        "fa": "یه جورایی / کمی",
+        "example": "It's kinda cold outside today.",
+        "exampleFa": "امروز بیرون یه کم سرده.",
+        "speak": "Kinda. It's kinda cold outside today."
+      },
+      {
+        "spoken": "sorta",
+        "formal": "sort of",
+        "fa": "تا حدی / یه جورایی",
+        "example": "I sorta understand what you mean.",
+        "exampleFa": "یه جورایی می‌فهمم منظورت چیه.",
+        "speak": "Sorta. I sorta understand what you mean."
+      },
+      {
+        "spoken": "dunno",
+        "formal": "don't know",
+        "fa": "نمی‌دونم",
+        "example": "I dunno where I left my keys.",
+        "exampleFa": "نمی‌دونم کلیدامو کجا گذاشتم.",
+        "speak": "Dunno. I dunno where I left my keys."
+      },
+      {
+        "spoken": "lemme",
+        "formal": "let me",
+        "fa": "بذار من...",
+        "example": "Lemme check my calendar real quick.",
+        "exampleFa": "بذار سریع تقویمم رو چک کنم.",
+        "speak": "Lemme. Lemme check my calendar real quick."
+      },
+      {
+        "spoken": "gimme",
+        "formal": "give me",
+        "fa": "بهم بده",
+        "example": "Can you gimme a second?",
+        "exampleFa": "میشه یه لحظه بهم فرصت بدی؟",
+        "speak": "Gimme. Can you gimme a second?"
+      },
+      {
+        "spoken": "whatcha",
+        "formal": "what are you / what have you",
+        "fa": "داری چیکار می‌کنی؟",
+        "example": "Whatcha doing this weekend?",
+        "exampleFa": "آخر هفته چه برنامه‌ای داری؟",
+        "speak": "Whatcha. Whatcha doing this weekend?"
+      },
+      {
+        "spoken": "didja",
+        "formal": "did you",
+        "fa": "آیا تو... (گذشته)",
+        "example": "Didja see that new movie?",
+        "exampleFa": "اون فیلم جدیده رو دیدی؟",
+        "speak": "Didja. Didja see that new movie?"
+      },
+      {
+        "spoken": "coulda",
+        "formal": "could have",
+        "fa": "می‌تونستی...",
+        "example": "You coulda told me earlier.",
+        "exampleFa": "می‌تونستی زودتر بهم بگی.",
+        "speak": "Coulda. You coulda told me earlier."
+      },
+      {
+        "spoken": "shoulda",
+        "formal": "should have",
+        "fa": "باید ... (حسرت گذشته)",
+        "example": "We shoulda left ten minutes ago.",
+        "exampleFa": "باید ده دقیقه پیش راه می‌افتادیم.",
+        "speak": "Shoulda. We shoulda left ten minutes ago."
+      },
+      {
+        "spoken": "woulda",
+        "formal": "would have",
+        "fa": "انجام می‌دادم (شرطی گذشته)",
+        "example": "I woulda helped if you had asked.",
+        "exampleFa": "اگه می‌گفتی کمکت می‌کردم.",
+        "speak": "Woulda. I woulda helped if you had asked."
+      },
+      {
+        "spoken": "outta",
+        "formal": "out of",
+        "fa": "تمام شده / بیرون از",
+        "example": "We're outta milk again.",
+        "exampleFa": "باز هم شیرمون تموم شده.",
+        "speak": "Outta. We're outta milk again."
+      },
+      {
+        "spoken": "hafta",
+        "formal": "have to",
+        "fa": "باید",
+        "example": "You hafta try this place.",
+        "exampleFa": "حتماً باید این جا رو امتحان کنی.",
+        "speak": "Hafta. You hafta try this place."
+      },
+      {
+        "spoken": "usta",
+        "formal": "used to",
+        "fa": "قبلاً عادت داشتم...",
+        "example": "I usta live near the beach.",
+        "exampleFa": "قبلاً نزدیک ساحل زندگی می‌کردم.",
+        "speak": "Usta. I usta live near the beach."
+      },
+      {
+        "spoken": "lotta",
+        "formal": "lot of",
+        "fa": "خیلی / مقدار زیادی",
+        "example": "That takes a lotta patience.",
+        "exampleFa": "این کار حوصله‌ی خیلی زیادی می‌خواد.",
+        "speak": "Lotta. That takes a lotta patience."
+      },
+      {
+        "spoken": "gotcha",
+        "formal": "got you",
+        "fa": "گرفتم / فهمیدم / مچتو گرفتم",
+        "example": "Oh, gotcha! That makes total sense.",
+        "exampleFa": "آهان، گرفتم! کاملاً منطقیه.",
+        "speak": "Gotcha. Oh, gotcha! That makes total sense."
+      },
+      {
+        "spoken": "betcha",
+        "formal": "bet you",
+        "fa": "شرط می‌بندم",
+        "example": "I betcha he forgot the address.",
+        "exampleFa": "شرط می‌بندم آدرس رو یادش رفته.",
+        "speak": "Betcha. I betcha he forgot the address."
+      },
+      {
+        "spoken": "jeet yet?",
+        "formal": "Did you eat yet?",
+        "fa": "غذا خوردی؟ (بسیار رایج در آمریکا)",
+        "example": "Hey, jeet yet? Let's grab lunch.",
+        "exampleFa": "هی، غذا خوردی؟ بریم یه ناهار بزنیم.",
+        "speak": "Jeet yet. Hey, jeet yet? Let's grab lunch."
+      },
+      {
+        "spoken": "cuz",
+        "formal": "because",
+        "fa": "چون / به خاطر اینکه",
+        "example": "I stayed home cuz it was pouring.",
+        "exampleFa": "خونه موندم چون شدید بارون می‌اومد.",
+        "speak": "Cuz. I stayed home cuz it was pouring."
+      },
+      {
+        "spoken": "ya",
+        "formal": "you",
+        "fa": "تو / شما (صمیمی)",
+        "example": "See ya tomorrow morning!",
+        "exampleFa": "فردا صبح می‌بینمت!",
+        "speak": "Ya. See ya tomorrow morning!"
+      },
+      {
+        "spoken": "tell 'em",
+        "formal": "tell them",
+        "fa": "بهشون بگو",
+        "example": "Go tell 'em we're ready.",
+        "exampleFa": "برو بهشون بگو آماده‌ایم.",
+        "speak": "Tell em. Go tell em we're ready."
+      },
+      {
+        "spoken": "ain't",
+        "formal": "am/is/are not (or have not)",
+        "fa": "نیست / نیستم (محاوره‌ی خیلی خودمانی)",
+        "example": "That ain't gonna work for us.",
+        "exampleFa": "این کار به درد ما نمی‌خوره.",
+        "speak": "Ain't. That ain't gonna work for us."
+      }
+    ],
+    "confusables": [
+      {
+        "pair": "say vs. tell",
+        "a": "say",
+        "b": "tell",
+        "ruleFa": "بعد از tell همیشه شخص می‌آید (tell me)؛ بعد از say مستقیم حرف یا to می‌آید (say to me).",
+        "ex1": "She said she was tired.",
+        "ex1Fa": "گفت که خسته است.",
+        "ex2": "She told me she was tired.",
+        "ex2Fa": "به من گفت که خسته است."
+      },
+      {
+        "pair": "make vs. do",
+        "a": "make",
+        "b": "do",
+        "ruleFa": "make برای ساختن/خلق کردن و تصمیم‌گیری (make coffee, make a mistake)؛ do برای انجام کار و وظیفه (do homework, do business).",
+        "ex1": "I made a quick decision.",
+        "ex1Fa": "تصمیم سریعی گرفتم.",
+        "ex2": "I need to do my laundry.",
+        "ex2Fa": "باید لباس‌هامو بشورم."
+      },
+      {
+        "pair": "borrow vs. lend",
+        "a": "borrow",
+        "b": "lend",
+        "ruleFa": "borrow یعنی قرض گرفتن (از کسی)؛ lend یعنی قرض دادن (به کسی).",
+        "ex1": "Can I borrow your charger?",
+        "ex1Fa": "می‌تونم شارژرت رو قرض بگیرم؟",
+        "ex2": "Can you lend me twenty bucks?",
+        "ex2Fa": "می‌تونی بیست دلار بهم قرض بدی؟"
+      },
+      {
+        "pair": "listen vs. hear",
+        "a": "listen",
+        "b": "hear",
+        "ruleFa": "hear شنیدنِ ناخودآگاه است؛ listen گوش دادنِ با دقت و اراده (همیشه با to).",
+        "ex1": "Did you hear that noise?",
+        "ex1Fa": "اون صدا رو شنیدی؟",
+        "ex2": "I listen to podcasts every morning.",
+        "ex2Fa": "هر صبح به پادکست گوش میدم."
+      },
+      {
+        "pair": "see / look / watch",
+        "a": "look / see",
+        "b": "watch",
+        "ruleFa": "see دیدن طبیعی؛ look نگاه کردن به چیز ثابت (با at)؛ watch تماشای چیزِ در حال حرکت (فیلم، مسابقه).",
+        "ex1": "Look at that sunset!",
+        "ex1Fa": "اون غروب رو نگاه کن!",
+        "ex2": "We watched a great movie last night.",
+        "ex2Fa": "دیشب فیلم عالی‌ای تماشا کردیم."
+      },
+      {
+        "pair": "remember vs. remind",
+        "a": "remember",
+        "b": "remind",
+        "ruleFa": "remember یعنی خودت یادت بیاید؛ remind یعنی کسی یا چیزی یادآوری کند.",
+        "ex1": "I remember his name now.",
+        "ex1Fa": "الان اسمش یادم اومد.",
+        "ex2": "Remind me to call Mom.",
+        "ex2Fa": "یادم بنداز به مامان زنگ بزنم."
+      },
+      {
+        "pair": "fun vs. funny",
+        "a": "fun",
+        "b": "funny",
+        "ruleFa": "fun یعنی خوش‌گذرانی و لذت‌بخش؛ funny یعنی خنده‌دار یا عجیب.",
+        "ex1": "The road trip was so much fun.",
+        "ex1Fa": "سفر جاده‌ای خیلی خوش گذشت.",
+        "ex2": "That comedian is hilarious—so funny!",
+        "ex2Fa": "اون کمدین فوق‌العاده خنده‌داره!"
+      },
+      {
+        "pair": "bring vs. take",
+        "a": "bring",
+        "b": "take",
+        "ruleFa": "bring آوردن به سمتِ گوینده (اینجا)؛ take بردن به سمتِ جای دیگر (آنجا).",
+        "ex1": "Bring your laptop here.",
+        "ex1Fa": "لپ‌تاپت رو بیار اینجا.",
+        "ex2": "Take an umbrella with you.",
+        "ex2Fa": "یه چتر با خودت ببر."
+      },
+      {
+        "pair": "speak vs. talk",
+        "a": "speak",
+        "b": "talk",
+        "ruleFa": "speak کمی رسمی‌تر است و برای زبان‌ها به کار می‌رود (speak English)؛ talk برای گپ و گفتگوی روزمره.",
+        "ex1": "Do you speak Spanish?",
+        "ex1Fa": "اسپانیایی بلدی حرف بزنی؟",
+        "ex2": "We talked for two hours.",
+        "ex2Fa": "دو ساعت با هم گپ زدیم."
+      },
+      {
+        "pair": "advice vs. advise",
+        "a": "advice (اسم)",
+        "b": "advise (فعل)",
+        "ruleFa": "advice اسم غیرقابل‌شمارش است (تلفظ s)؛ advise فعلِ نصیحت کردن است (تلفظ z).",
+        "ex1": "Thanks for the great advice.",
+        "ex1Fa": "ممنون بابت راهنمایی عالی‌ات.",
+        "ex2": "I advise you to book early.",
+        "ex2Fa": "توصیه می‌کنم زود رزرو کنی."
+      },
+      {
+        "pair": "affect vs. effect",
+        "a": "affect (فعل)",
+        "b": "effect (اسم)",
+        "ruleFa": "affect تقریباً همیشه فعلِ «تأثیر گذاشتن» است؛ effect اسمِ «تأثیر/نتیجه».",
+        "ex1": "Sleep affects your focus.",
+        "ex1Fa": "خواب روی تمرکزت اثر می‌ذاره.",
+        "ex2": "The medicine had an instant effect.",
+        "ex2Fa": "دارو اثر فوری داشت."
+      },
+      {
+        "pair": "lose vs. loose",
+        "a": "lose",
+        "b": "loose",
+        "ruleFa": "lose فعلِ گم کردن یا باختن (تلفظ z)؛ loose صفتِ گشاد یا شُل (تلفظ s).",
+        "ex1": "Don't lose your boarding pass.",
+        "ex1Fa": "کارت پروازت رو گم نکن.",
+        "ex2": "This jacket feels a bit loose.",
+        "ex2Fa": "این ژاکت یه کم گشاده."
+      },
+      {
+        "pair": "quiet vs. quite",
+        "a": "quiet",
+        "b": "quite",
+        "ruleFa": "quiet یعنی ساکت و آرام (دو هجایی)؛ quite یعنی کاملاً یا نسبتاً (تک‌هجایی).",
+        "ex1": "The library is super quiet.",
+        "ex1Fa": "کتابخانه خیلی ساکت است.",
+        "ex2": "That exam was quite tough.",
+        "ex2Fa": "اون امتحان نسبتاً سخت بود."
+      },
+      {
+        "pair": "bored vs. boring",
+        "a": "bored",
+        "b": "boring",
+        "ruleFa": "صفت‌های -ed احساسِ شخص را می‌گویند (حوصله‌ام سر رفت)؛ صفت‌های -ing ویژگیِ آن چیز را (کسل‌کننده است).",
+        "ex1": "I'm bored—let's go out.",
+        "ex1Fa": "حوصله‌ام سر رفته، بیا بریم بیرون.",
+        "ex2": "That lecture was really boring.",
+        "ex2Fa": "اون سخنرانی واقعاً کسل‌کننده بود."
+      },
+      {
+        "pair": "hard vs. hardly",
+        "a": "hard",
+        "b": "hardly",
+        "ruleFa": "hard یعنی سخت و با تلاش زیاد؛ hardly معنی منفی دارد یعنی «به‌سختی / تقریباً اصلاً»!",
+        "ex1": "She works really hard.",
+        "ex1Fa": "واقعاً سخت کار می‌کنه.",
+        "ex2": "I can hardly hear you.",
+        "ex2Fa": "تقریباً اصلاً صدات رو نمی‌شنوم."
+      },
+      {
+        "pair": "sensible vs. sensitive",
+        "a": "sensible",
+        "b": "sensitive",
+        "ruleFa": "sensible یعنی عاقل و منطقی (نه حساس!)؛ sensitive یعنی حساس و زودرنـج.",
+        "ex1": "That's a very sensible plan.",
+        "ex1Fa": "این خیلی نقشه‌ی منطقی‌ای هست.",
+        "ex2": "My teeth are sensitive to cold.",
+        "ex2Fa": "دندون‌هام به سرما حساسن."
+      },
+      {
+        "pair": "used to vs. be used to",
+        "a": "used to + فعل",
+        "b": "be used to + ing",
+        "ruleFa": "used to یعنی «قبلاً انجام می‌دادم (الان نه)»؛ be used to یعنی «الان بهش عادت دارم».",
+        "ex1": "I used to drink five coffees a day.",
+        "ex1Fa": "قبلاً روزی پنج تا قهوه می‌خوردم.",
+        "ex2": "I'm used to waking up early.",
+        "ex2Fa": "به زود بیدار شدن عادت دارم."
+      },
+      {
+        "pair": "other vs. another",
+        "a": "another",
+        "b": "other",
+        "ruleFa": "another همیشه با اسم مفرد (یکی دیگر)؛ other با اسم جمع یا غیرقابل‌شمارش.",
+        "ex1": "Can I have another cup?",
+        "ex1Fa": "میشه یه فنجون دیگه داشته باشم؟",
+        "ex2": "Do you have other colors?",
+        "ex2Fa": "رنگ‌های دیگه‌ای هم دارید؟"
+      },
+      {
+        "pair": "still vs. yet",
+        "a": "still",
+        "b": "yet",
+        "ruleFa": "still وسط جمله یعنی «هنوز هم ادامه دارد»؛ yet آخر جمله‌ی منفی/سؤالی یعنی «هنوز انجام نشده».",
+        "ex1": "It's still raining outside.",
+        "ex1Fa": "هنوز بیرون داره بارون میاد.",
+        "ex2": "I haven't finished it yet.",
+        "ex2Fa": "هنوز تمومش نکردم."
+      },
+      {
+        "pair": "economic vs. economical",
+        "a": "economic",
+        "b": "economical",
+        "ruleFa": "economic مربوط به اقتصادِ کشور/بازار؛ economical یعنی به‌صرفه و کم‌مصرف.",
+        "ex1": "Economic growth slowed down.",
+        "ex1Fa": "رشد اقتصادی کند شد.",
+        "ex2": "A hybrid car is very economical.",
+        "ex2Fa": "ماشین هیبریدی خیلی کم‌مصرف و به‌صرفه است."
       }
     ]
   },
@@ -6411,1266 +7042,6957 @@
     "files": [
       "assets/audio/en/sprite_irregular.mp3",
       "assets/audio/en/sprite_phrasal.mp3",
+      "assets/audio/en/sprite_phrasal_ex.mp3",
       "assets/audio/en/sprite_idioms.mp3",
       "assets/audio/en/sprite_shadowing.mp3",
       "assets/audio/en/sprite_story_vocab.mp3",
-      "assets/audio/en/sprite_transcripts.mp3"
+      "assets/audio/en/sprite_transcripts.mp3",
+      "assets/audio/en/sprite_lessons_p1.mp3",
+      "assets/audio/en/sprite_lessons_p2.mp3",
+      "assets/audio/en/sprite_lessons_p3.mp3",
+      "assets/audio/en/sprite_lessons_p4.mp3",
+      "assets/audio/en/sprite_reductions.mp3"
     ],
     "map": {
       "be was were been": [
         0,
-        0.0,
-        2.97
+        0.05,
+        2.409
       ],
       "become became become": [
         0,
-        5.76,
-        8.21
+        2.659,
+        4.615
       ],
       "begin began begun": [
         0,
-        10.85,
-        13.07
+        4.865,
+        6.518
       ],
       "break broke broken": [
         0,
-        15.47,
-        17.55
+        6.768,
+        8.139
       ],
       "bring brought brought": [
         0,
-        19.83,
-        21.69
+        8.389,
+        9.884
       ],
       "build built built": [
         0,
-        24.01,
-        25.93
+        10.134,
+        11.666
       ],
       "buy bought bought": [
         0,
-        28.3,
-        30.11
+        11.916,
+        13.299
       ],
       "catch caught caught": [
         0,
-        32.45,
-        34.32
+        13.549,
+        14.966
       ],
       "choose chose chosen": [
         0,
-        36.59,
-        38.66
+        15.216,
+        16.959
       ],
       "come came come": [
         0,
-        41.1,
-        43.07
+        17.209,
+        18.699
       ],
       "cost cost cost": [
         0,
-        45.17,
-        47.28
+        18.949,
+        20.436
       ],
       "cut cut cut": [
         0,
-        49.23,
-        50.36
+        20.686,
+        22.041
       ],
       "do did done": [
         0,
-        50.96,
-        51.22
+        22.291,
+        23.803
       ],
       "draw drew drawn": [
         0,
-        53.67,
-        55.62
+        24.053,
+        25.559
       ],
       "drink drank drunk": [
         0,
-        57.86,
-        59.98
+        25.809,
+        27.196
       ],
       "drive drove driven": [
         0,
-        61.99,
-        63.92
+        27.446,
+        29.016
       ],
       "eat ate eaten": [
         0,
-        65.91,
-        67.78
+        29.266,
+        30.746
       ],
       "fall fell fallen": [
         0,
-        70.11,
-        71.9
+        30.996,
+        32.463
       ],
       "feel felt felt": [
         0,
-        73.93,
-        76.01
+        32.713,
+        34.093
       ],
       "find found found": [
         0,
-        78.02,
-        79.89
+        34.343,
+        35.96
       ],
       "fly flew flown": [
         0,
-        81.91,
-        83.91
+        36.21,
+        37.771
       ],
       "forget forgot forgotten": [
         0,
-        85.71,
-        87.85
+        38.021,
+        39.651
       ],
       "get got got": [
         0,
-        89.63,
-        91.85
+        39.901,
+        41.321
       ],
       "give gave given": [
         0,
-        93.82,
-        95.64
+        41.571,
+        43.078
       ],
       "go went gone": [
         0,
-        97.59,
-        99.47
+        43.328,
+        44.813
       ],
       "grow grew grown": [
         0,
-        101.58,
-        103.57
+        45.063,
+        46.654
       ],
       "have had had": [
         0,
-        105.43,
-        107.52
+        46.904,
+        48.473
       ],
       "hear heard heard": [
         0,
-        109.12,
-        111.19
+        48.723,
+        50.144
       ],
       "hold held held": [
         0,
-        112.93,
-        115.16
+        50.394,
+        51.828
       ],
       "keep kept kept": [
         0,
-        116.85,
-        118.93
+        52.078,
+        53.448
       ],
       "know knew known": [
         0,
-        120.62,
-        122.7
+        53.698,
+        55.287
       ],
       "leave left left": [
         0,
-        124.39,
-        126.63
+        55.537,
+        56.947
       ],
       "lend lent lent": [
         0,
-        128.45,
-        130.52
+        57.197,
+        58.69
       ],
       "let let let": [
         0,
-        132.36,
-        134.47
+        58.94,
+        60.331
       ],
       "lose lost lost": [
         0,
-        136.19,
-        138.36
+        60.581,
+        62.757
       ],
       "make made made": [
         0,
-        140.01,
-        142.18
+        63.007,
+        64.897
       ],
       "mean meant meant": [
         0,
-        143.75,
-        145.88
+        65.147,
+        67.172
       ],
       "meet met met": [
         0,
-        147.48,
-        149.4
+        67.422,
+        69.244
       ],
       "pay paid paid": [
         0,
-        151.06,
-        153.03
+        69.494,
+        71.482
       ],
       "put put put": [
         0,
-        154.72,
-        156.74
+        71.732,
+        73.548
       ],
       "read read read": [
         0,
-        158.27,
-        160.18
+        73.798,
+        75.625
       ],
       "ride rode ridden": [
         0,
-        161.73,
-        163.7
+        75.875,
+        77.796
       ],
       "ring rang rung": [
         0,
-        165.1,
-        167.17
+        78.046,
+        79.963
       ],
       "run ran run": [
         0,
-        168.73,
-        170.7
+        80.213,
+        81.998
       ],
       "say said said": [
         0,
-        172.31,
-        174.31
+        82.248,
+        84.064
       ],
       "see saw seen": [
         0,
-        175.91,
-        177.97
+        84.314,
+        86.21
       ],
       "sell sold sold": [
         0,
-        179.38,
-        181.45
+        86.46,
+        88.363
       ],
       "send sent sent": [
         0,
-        182.91,
-        185.13
+        88.613,
+        90.471
       ],
       "set set set": [
         0,
-        186.66,
-        188.85
+        90.721,
+        92.495
       ],
       "shut shut shut": [
         0,
-        190.32,
-        192.49
+        92.745,
+        94.453
       ],
       "sing sang sung": [
         0,
-        194.11,
-        196.23
+        94.703,
+        96.632
       ],
       "sit sat sat": [
         0,
-        198.01,
-        200.21
+        96.882,
+        98.602
       ],
       "sleep slept slept": [
         0,
-        201.8,
-        203.81
+        98.852,
+        100.691
       ],
       "speak spoke spoken": [
         0,
-        205.54,
-        207.66
+        100.941,
+        102.947
       ],
       "spend spent spent": [
         0,
-        209.11,
-        211.32
+        103.197,
+        105.048
       ],
       "stand stood stood": [
         0,
-        212.94,
-        215.11
+        105.298,
+        107.174
       ],
       "steal stole stolen": [
         0,
-        216.56,
-        218.79
+        107.424,
+        109.445
       ],
       "swim swam swum": [
         0,
-        220.39,
-        222.73
+        109.695,
+        111.749
       ],
       "take took taken": [
         0,
-        224.13,
-        226.46
+        111.999,
+        113.836
       ],
       "teach taught taught": [
         0,
-        228.07,
-        230.06
+        114.086,
+        115.812
       ],
       "tell told told": [
         0,
-        231.6,
-        233.5
+        116.062,
+        117.925
       ],
       "think thought thought": [
         0,
-        234.91,
-        236.96
+        118.175,
+        119.866
       ],
       "throw threw thrown": [
         0,
-        238.26,
-        240.1
+        120.116,
+        121.945
       ],
       "understand understood understood": [
         0,
-        241.51,
-        246.77
+        122.195,
+        124.547
       ],
       "wake woke woken": [
         0,
-        248.7,
-        251.06
+        124.797,
+        126.483
       ],
       "wear wore worn": [
         0,
-        253.08,
-        255.42
+        126.733,
+        128.654
       ],
       "win won won": [
         0,
-        257.66,
-        259.96
+        128.904,
+        130.755
       ],
       "write wrote written": [
         0,
-        262.1,
-        264.34
+        131.005,
+        132.739
       ],
       "get up": [
         1,
-        0.0,
-        0.4
+        0.05,
+        0.411
       ],
       "wake up": [
         1,
-        1.44,
-        2.06
+        0.661,
+        1.133
       ],
       "what s going on": [
         1,
-        2.98,
-        3.71
+        1.383,
+        2.052
       ],
       "come on": [
         1,
-        4.66,
-        5.1
+        2.302,
+        2.684
       ],
       "come back": [
         1,
-        6.03,
-        6.61
+        2.934,
+        3.462
       ],
       "come in": [
         1,
-        7.6,
-        8.09
+        3.712,
+        4.143
       ],
       "go out": [
         1,
-        9.13,
-        9.63
+        4.393,
+        4.836
       ],
       "hang out": [
         1,
-        10.6,
-        11.13
+        5.086,
+        5.536
       ],
       "find out": [
         1,
-        12.06,
-        12.73
+        5.786,
+        6.382
       ],
       "figure out": [
         1,
-        13.66,
-        14.26
+        6.632,
+        7.161
       ],
       "look for": [
         1,
-        15.09,
-        15.73
+        7.411,
+        7.974
       ],
       "look after": [
         1,
-        16.64,
-        17.3
+        8.224,
+        8.821
       ],
       "look forward to": [
         1,
-        18.25,
-        19.13
+        9.071,
+        9.892
       ],
       "look up": [
         1,
-        20.0,
-        20.52
+        10.142,
+        10.531
       ],
       "pick up": [
         1,
-        21.39,
-        21.88
+        10.781,
+        11.162
       ],
       "put on": [
         1,
-        22.75,
-        23.29
+        11.412,
+        11.885
       ],
       "take off": [
         1,
-        23.92,
-        24.69
+        12.135,
+        12.664
       ],
       "turn on off": [
         1,
-        25.67,
-        27.02
+        12.914,
+        14.195
       ],
       "turn up down": [
         1,
-        27.77,
-        29.08
+        14.445,
+        15.621
       ],
       "give up": [
         1,
-        29.8,
-        30.42
+        15.871,
+        16.251
       ],
       "give back": [
         1,
-        31.24,
-        31.85
+        16.501,
+        16.998
       ],
       "fill in out": [
         1,
-        32.73,
-        34.01
+        17.248,
+        18.456
       ],
       "show up": [
         1,
-        34.84,
-        35.41
+        18.706,
+        19.157
       ],
       "calm down": [
         1,
-        36.23,
-        37.0
+        19.407,
+        20.104
       ],
       "run out of": [
         1,
-        37.81,
-        38.56
+        20.354,
+        21.028
       ],
       "get along": [
         1,
-        39.41,
-        40.13
+        21.278,
+        21.942
       ],
       "get over": [
         1,
-        41.04,
-        41.6
+        22.192,
+        22.685
       ],
       "get back": [
         1,
-        42.45,
-        43.09
+        22.935,
+        23.51
       ],
       "set up": [
         1,
-        43.94,
-        44.5
+        23.76,
+        24.204
       ],
       "work out": [
         1,
-        45.36,
-        45.9
+        24.454,
+        24.924
       ],
       "break down": [
         1,
-        46.82,
-        47.49
+        25.174,
+        25.773
       ],
       "break up": [
         1,
-        48.35,
-        48.88
+        26.023,
+        26.437
       ],
       "catch up": [
         1,
-        49.85,
-        50.45
+        26.687,
+        27.226
       ],
       "check in out": [
         1,
-        51.38,
-        52.61
+        27.476,
+        28.651
       ],
       "hold on hang on": [
         1,
-        53.5,
-        54.83
+        28.901,
+        30.154
       ],
       "put off": [
         1,
-        55.71,
-        56.27
+        30.404,
+        30.89
       ],
       "sort out": [
         1,
-        57.09,
-        57.68
+        31.14,
+        31.679
       ],
       "freak out": [
         1,
-        58.54,
-        59.1
+        31.929,
+        32.421
       ],
       "mess up": [
         1,
-        60.02,
-        60.58
+        32.671,
+        33.168
       ],
       "make up": [
         1,
-        61.42,
-        61.91
+        33.418,
+        33.89
+      ],
+      "i get up at 6": [
+        2,
+        0.05,
+        1.007
+      ],
+      "i woke up late": [
+        2,
+        1.257,
+        1.927
+      ],
+      "go on": [
+        2,
+        2.177,
+        2.532
+      ],
+      "come on let s go": [
+        2,
+        2.782,
+        3.709
+      ],
+      "when are you coming back": [
+        2,
+        3.959,
+        4.703
+      ],
+      "come in please": [
+        2,
+        4.953,
+        5.648
+      ],
+      "let s go out tonight": [
+        2,
+        5.898,
+        6.625
+      ],
+      "we hung out at the mall": [
+        2,
+        6.875,
+        7.766
+      ],
+      "i found out the truth": [
+        2,
+        8.016,
+        8.822
+      ],
+      "i can t figure it out": [
+        2,
+        9.072,
+        10.149
+      ],
+      "i m looking for my keys": [
+        2,
+        10.399,
+        11.43
+      ],
+      "can you look after my cat": [
+        2,
+        11.68,
+        12.642
+      ],
+      "i m looking forward to it": [
+        2,
+        12.892,
+        13.881
+      ],
+      "look it up online": [
+        2,
+        14.131,
+        14.918
+      ],
+      "i ll pick you up at 7": [
+        2,
+        15.168,
+        16.013
+      ],
+      "put on your coat": [
+        2,
+        16.263,
+        16.837
+      ],
+      "take off your shoes": [
+        2,
+        17.087,
+        17.815
+      ],
+      "turn off the tv": [
+        2,
+        18.065,
+        18.817
+      ],
+      "turn it down please": [
+        2,
+        19.067,
+        19.783
+      ],
+      "don t give up": [
+        2,
+        20.033,
+        20.612
+      ],
+      "give it back": [
+        2,
+        20.862,
+        21.278
+      ],
+      "fill out this form": [
+        2,
+        21.528,
+        22.182
+      ],
+      "he didn t show up": [
+        2,
+        22.432,
+        23.02
+      ],
+      "calm down it s ok": [
+        2,
+        23.27,
+        24.985
+      ],
+      "we ran out of milk": [
+        2,
+        25.235,
+        26.097
+      ],
+      "i get along with my boss": [
+        2,
+        26.347,
+        27.381
+      ],
+      "she got over it": [
+        2,
+        27.631,
+        28.231
+      ],
+      "i just got back from work": [
+        2,
+        28.481,
+        29.316
+      ],
+      "let s set up a meeting": [
+        2,
+        29.566,
+        30.384
+      ],
+      "i work out every day it worked out": [
+        2,
+        30.634,
+        32.708
+      ],
+      "my car broke down": [
+        2,
+        32.958,
+        33.819
+      ],
+      "they broke up last year": [
+        2,
+        34.069,
+        35.018
+      ],
+      "let s catch up soon": [
+        2,
+        35.268,
+        36.03
+      ],
+      "we checked in at 2": [
+        2,
+        36.28,
+        37.103
+      ],
+      "hold on a second": [
+        2,
+        37.353,
+        37.852
+      ],
+      "don t put it off": [
+        2,
+        38.102,
+        38.732
+      ],
+      "i ll sort it out": [
+        2,
+        38.982,
+        39.556
+      ],
+      "don t freak out": [
+        2,
+        39.806,
+        40.429
+      ],
+      "i messed up the test": [
+        2,
+        40.679,
+        41.659
+      ],
+      "he made up a story": [
+        2,
+        41.909,
+        42.716
       ],
       "what s up": [
-        2,
-        0.0,
-        0.4
+        3,
+        0.05,
+        0.405
       ],
       "no way": [
-        2,
-        2.39,
-        3.89
+        3,
+        1.496,
+        2.878
       ],
       "just kidding": [
-        2,
-        4.78,
-        5.39
+        3,
+        3.128,
+        3.657
       ],
       "are you serious": [
-        2,
-        6.28,
-        7.36
+        3,
+        3.907,
+        4.907
       ],
       "never mind": [
-        2,
-        10.02,
-        10.58
+        3,
+        6.501,
+        6.996
       ],
       "my bad": [
-        2,
-        11.34,
-        11.81
+        3,
+        7.246,
+        7.643
       ],
       "no big deal": [
-        2,
-        12.49,
-        13.08
+        3,
+        7.893,
+        8.378
       ],
       "big deal": [
-        2,
-        13.93,
-        14.5
+        3,
+        8.628,
+        9.129
       ],
       "take it easy": [
-        2,
-        15.43,
-        16.07
+        3,
+        9.379,
+        9.952
       ],
       "hang on": [
-        2,
-        16.84,
-        17.4
+        3,
+        10.202,
+        10.64
       ],
       "i m in": [
-        2,
-        18.17,
-        18.69
+        3,
+        10.89,
+        11.269
       ],
       "i m down": [
-        2,
-        19.5,
-        20.01
+        3,
+        11.519,
+        11.96
       ],
       "it s up to you": [
-        2,
-        20.94,
-        21.54
+        3,
+        12.21,
+        12.746
       ],
       "whatever": [
-        2,
-        22.59,
-        23.39
+        3,
+        12.996,
+        13.706
       ],
       "fair enough": [
-        2,
-        24.25,
-        24.79
+        3,
+        13.956,
+        14.392
       ],
       "that makes sense": [
-        2,
-        25.63,
-        26.34
+        3,
+        14.642,
+        15.247
       ],
       "got it": [
-        2,
-        27.1,
-        27.45
+        3,
+        15.497,
+        15.788
       ],
       "you got this": [
-        2,
-        28.17,
-        29.28
-      ],
-      "that sucks": [
-        2,
-        30.07,
-        31.43
-      ],
-      "cool": [
-        2,
-        32.14,
-        32.49
-      ],
-      "gross": [
-        2,
-        33.41,
-        34.33
-      ],
-      "chill out": [
-        2,
-        34.86,
-        35.89
-      ],
-      "i m good": [
-        2,
-        36.64,
-        37.08
-      ],
-      "sounds good": [
-        2,
-        37.81,
-        38.33
-      ],
-      "fine by me": [
-        2,
-        39.25,
-        39.85
-      ],
-      "my treat": [
-        2,
-        40.81,
-        41.27
-      ],
-      "rain check": [
-        2,
-        42.27,
-        42.81
-      ],
-      "piece of cake": [
-        2,
-        43.71,
-        44.31
-      ],
-      "break a leg": [
-        2,
-        45.33,
-        46.1
-      ],
-      "call it a day": [
-        2,
-        46.96,
-        47.66
-      ],
-      "under the weather": [
-        2,
-        48.47,
-        49.41
-      ],
-      "on the same page": [
-        2,
-        50.22,
-        51.06
-      ],
-      "long story short": [
-        2,
-        51.84,
-        52.87
-      ],
-      "out of the blue": [
-        2,
-        53.63,
-        54.75
-      ],
-      "speak of the devil": [
-        2,
-        55.61,
-        56.58
-      ],
-      "give me a break": [
-        2,
-        57.38,
-        58.6
-      ],
-      "cut it out": [
-        2,
-        59.42,
-        60.28
-      ],
-      "i m not a big fan of": [
-        2,
-        61.04,
-        62.27
-      ],
-      "it s not my thing": [
-        2,
-        63.02,
-        63.92
-      ],
-      "hit the road": [
-        2,
-        64.72,
-        65.28
-      ],
-      "mind your own business": [
-        2,
-        66.11,
-        67.66
-      ],
-      "shut up": [
-        2,
-        68.35,
-        69.4
-      ],
-      "dude": [
-        2,
-        70.26,
-        70.75
-      ],
-      "cheers": [
-        2,
-        71.45,
-        71.97
-      ],
-      "mate": [
-        2,
-        72.79,
-        73.08
-      ],
-      "i usually get up at seven and make a cup of tea": [
         3,
-        0.01,
-        2.71
-      ],
-      "she works in a hospital and she really enjoys her job": [
-        3,
-        4.68,
-        7.19
-      ],
-      "excuse me is there a pharmacy near here": [
-        3,
-        9.08,
-        11.17
-      ],
-      "i didn t have enough time to finish the book yesterday": [
-        3,
-        12.88,
-        15.19
-      ],
-      "could you speak a bit more slowly please": [
-        3,
-        17.03,
-        19.11
-      ],
-      "there are two parks near my apartment and it s very quiet": [
-        3,
-        20.96,
-        23.7
-      ],
-      "could i have a medium cappuccino and a piece of cake please": [
-        3,
-        25.75,
-        28.37
-      ],
-      "i m so sorry something came up could we make it six instead": [
-        3,
-        29.85,
-        33.36
-      ],
-      "i ve been learning english for about six months now": [
-        3,
-        35.1,
-        37.14
-      ],
-      "go straight ahead for two blocks then turn left at the lights": [
-        3,
-        38.66,
-        42.04
-      ],
-      "i used to live in a small town so i m still getting used to the traffic": [
-        3,
-        43.42,
-        46.76
-      ],
-      "do you mind if i open the window it s a bit warm in here": [
-        3,
-        48.37,
-        50.84
-      ],
-      "what are you going to do this weekend": [
-        3,
-        52.34,
-        53.44
-      ],
-      "i don t know what you want to eat it s up to you": [
-        3,
-        55.15,
-        56.79
-      ],
-      "you should have told me earlier i would have helped you": [
-        3,
-        57.53,
-        60.37
-      ],
-      "give me a second let me check if he s still in his office": [
-        3,
-        61.51,
-        64.3
-      ],
-      "did you see that movie last night it was kind of weird": [
-        3,
-        65.98,
-        68.62
-      ],
-      "i ve got to get out of here before the traffic gets worse": [
-        3,
-        69.96,
-        71.95
-      ],
-      "can i get a bottle of water it s getting a lot hotter": [
-        3,
-        73.34,
-        75.68
-      ],
-      "long story short we ran out of time and had to call it a day": [
-        3,
-        76.88,
-        79.83
-      ],
-      "honestly i see what you mean but i m not sure it ll work out": [
-        3,
-        80.67,
-        84.44
-      ],
-      "he showed up out of the blue and acted like it was no big deal": [
-        3,
-        85.29,
-        88.62
-      ],
-      "don t freak out take a deep breath and we ll figure it out together": [
-        3,
-        90.01,
-        92.91
-      ],
-      "fair enough let s catch up next week when things calm down a bit": [
-        3,
-        94.17,
-        96.77
-      ],
-      "featured story": [
-        4,
-        0.04,
-        0.97
-      ],
-      "listen first": [
-        4,
-        2.19,
-        3.13
-      ],
-      "neighborhood": [
-        4,
-        4.26,
-        5.0
-      ],
-      "corner bakery": [
-        4,
-        6.14,
-        7.1
-      ],
-      "wooden bench": [
-        4,
-        8.16,
-        9.1
-      ],
-      "crumb": [
-        4,
-        10.24,
-        10.76
-      ],
-      "local library": [
-        4,
-        12.01,
-        12.98
-      ],
-      "comfortable shoes": [
-        4,
-        14.16,
-        15.35
-      ],
-      "in a hurry": [
-        4,
-        16.4,
+        16.038,
         17.08
       ],
-      "freeze": [
+      "that sucks": [
+        3,
+        17.33,
+        18.521
+      ],
+      "cool": [
+        3,
+        18.771,
+        19.063
+      ],
+      "gross": [
+        3,
+        19.313,
+        20.167
+      ],
+      "chill out": [
+        3,
+        20.417,
+        21.361
+      ],
+      "i m good": [
+        3,
+        21.611,
+        21.991
+      ],
+      "sounds good": [
+        3,
+        22.241,
+        22.649
+      ],
+      "fine by me": [
+        3,
+        22.899,
+        23.428
+      ],
+      "my treat": [
+        3,
+        23.678,
+        24.068
+      ],
+      "rain check": [
+        3,
+        24.318,
+        24.795
+      ],
+      "piece of cake": [
+        3,
+        25.045,
+        25.593
+      ],
+      "break a leg": [
+        3,
+        25.843,
+        26.556
+      ],
+      "call it a day": [
+        3,
+        26.806,
+        27.447
+      ],
+      "under the weather": [
+        3,
+        27.697,
+        28.522
+      ],
+      "on the same page": [
+        3,
+        28.772,
+        29.534
+      ],
+      "long story short": [
+        3,
+        29.784,
+        30.659
+      ],
+      "out of the blue": [
+        3,
+        30.909,
+        31.882
+      ],
+      "speak of the devil": [
+        3,
+        32.132,
+        33.025
+      ],
+      "give me a break": [
+        3,
+        33.275,
+        34.402
+      ],
+      "cut it out": [
+        3,
+        34.652,
+        35.431
+      ],
+      "i m not a big fan of": [
+        3,
+        35.681,
+        36.799
+      ],
+      "it s not my thing": [
+        3,
+        37.049,
+        37.881
+      ],
+      "hit the road": [
+        3,
+        38.131,
+        38.604
+      ],
+      "mind your own business": [
+        3,
+        38.854,
+        40.321
+      ],
+      "shut up": [
+        3,
+        40.571,
+        41.467
+      ],
+      "dude": [
+        3,
+        41.717,
+        42.128
+      ],
+      "cheers": [
+        3,
+        42.378,
+        42.804
+      ],
+      "mate": [
+        3,
+        43.054,
+        43.253
+      ],
+      "i usually get up at seven and make a cup of tea": [
         4,
-        18.17,
-        18.93
+        0.05,
+        2.695
+      ],
+      "she works in a hospital and she really enjoys her job": [
+        4,
+        2.945,
+        5.395
+      ],
+      "excuse me is there a pharmacy near here": [
+        4,
+        5.645,
+        7.675
+      ],
+      "i didn t have enough time to finish the book yesterday": [
+        4,
+        7.925,
+        10.15
+      ],
+      "could you speak a bit more slowly please": [
+        4,
+        10.4,
+        12.408
+      ],
+      "there are two parks near my apartment and it s very quiet": [
+        4,
+        12.658,
+        15.308
+      ],
+      "could i have a medium cappuccino and a piece of cake please": [
+        4,
+        15.558,
+        18.05
+      ],
+      "i m so sorry something came up could we make it six instead": [
+        4,
+        18.3,
+        21.763
+      ],
+      "i ve been learning english for about six months now": [
+        4,
+        22.013,
+        23.971
+      ],
+      "go straight ahead for two blocks then turn left at the lights": [
+        4,
+        24.221,
+        27.545
+      ],
+      "i used to live in a small town so i m still getting used to the traffic": [
+        4,
+        27.795,
+        30.975
+      ],
+      "do you mind if i open the window it s a bit warm in here": [
+        4,
+        31.225,
+        33.594
+      ],
+      "what are you going to do this weekend": [
+        4,
+        33.844,
+        34.893
+      ],
+      "i don t know what you want to eat it s up to you": [
+        4,
+        35.143,
+        36.692
+      ],
+      "you should have told me earlier i would have helped you": [
+        4,
+        36.942,
+        38.893
+      ],
+      "give me a second let me check if he s still in his office": [
+        4,
+        39.143,
+        41.309
+      ],
+      "did you see that movie last night it was kind of weird": [
+        4,
+        41.559,
+        44.099
+      ],
+      "i ve got to get out of here before the traffic gets worse": [
+        4,
+        44.349,
+        46.261
+      ],
+      "can i get a bottle of water it s getting a lot hotter": [
+        4,
+        46.511,
+        48.775
+      ],
+      "long story short we ran out of time and had to call it a day": [
+        4,
+        49.025,
+        51.874
+      ],
+      "honestly i see what you mean but i m not sure it ll work out": [
+        4,
+        52.124,
+        55.844
+      ],
+      "he showed up out of the blue and acted like it was no big deal": [
+        4,
+        56.094,
+        58.719
+      ],
+      "don t freak out take a deep breath and we ll figure it out together": [
+        4,
+        58.969,
+        61.812
+      ],
+      "fair enough let s catch up next week when things calm down a bit": [
+        4,
+        62.062,
+        64.44
+      ],
+      "featured story": [
+        5,
+        0.05,
+        0.872
+      ],
+      "listen first": [
+        5,
+        1.122,
+        1.988
+      ],
+      "neighborhood": [
+        5,
+        2.238,
+        2.887
+      ],
+      "corner bakery": [
+        5,
+        3.137,
+        4.029
+      ],
+      "wooden bench": [
+        5,
+        4.279,
+        5.159
+      ],
+      "crumb": [
+        5,
+        5.409,
+        5.865
+      ],
+      "local library": [
+        5,
+        6.115,
+        7.021
+      ],
+      "comfortable shoes": [
+        5,
+        7.271,
+        8.399
+      ],
+      "in a hurry": [
+        5,
+        8.649,
+        9.249
+      ],
+      "freeze": [
+        5,
+        9.499,
+        10.165
       ],
       "roasted coffee": [
-        4,
-        19.95,
-        21.0
+        5,
+        10.415,
+        11.379
       ],
       "clipped to the cover": [
-        4,
-        22.2,
-        23.12
+        5,
+        11.629,
+        12.494
       ],
       "huge relief": [
-        4,
-        24.46,
-        25.34
+        5,
+        12.744,
+        13.536
       ],
       "take a sip": [
-        4,
-        26.4,
-        27.1
+        5,
+        13.786,
+        14.291
       ],
       "stuck in heavy traffic": [
-        4,
-        28.33,
-        29.69
+        5,
+        14.541,
+        15.835
       ],
       "track maintenance": [
-        4,
-        30.82,
-        31.74
+        5,
+        16.085,
+        16.949
       ],
       "elderly photographer": [
-        4,
-        32.83,
-        33.99
+        5,
+        17.199,
+        18.301
       ],
       "skyline": [
-        4,
-        35.03,
-        35.8
+        5,
+        18.551,
+        19.237
       ],
       "mist": [
-        4,
-        36.79,
-        37.32
+        5,
+        19.487,
+        19.956
       ],
       "the real highlight": [
-        4,
-        38.25,
-        39.21
+        5,
+        20.206,
+        21.098
       ],
       "layoffs": [
-        4,
-        40.16,
-        40.9
+        5,
+        21.348,
+        22.03
       ],
       "disoriented": [
-        4,
-        41.86,
-        42.8
+        5,
+        22.28,
+        23.14
       ],
       "on your feet": [
-        4,
-        43.78,
-        44.5
+        5,
+        23.39,
+        24.042
       ],
       "financial forecasting": [
-        4,
-        45.5,
-        46.79
+        5,
+        24.292,
+        25.48
       ],
       "drop by": [
-        4,
-        47.71,
-        48.35
+        5,
+        25.73,
+        26.301
       ],
       "unexpected detour": [
-        4,
-        49.17,
-        50.32
+        5,
+        26.551,
+        27.65
       ],
       "creaky stairs": [
-        4,
-        51.12,
-        52.14
+        5,
+        27.9,
+        28.788
       ],
       "out of sheer curiosity": [
-        4,
-        52.97,
-        54.36
+        5,
+        29.038,
+        30.359
       ],
       "pry open": [
-        4,
-        55.18,
-        56.01
+        5,
+        30.609,
+        31.296
       ],
       "tuck beside": [
-        4,
-        57.04,
-        57.88
+        5,
+        31.546,
+        32.316
       ],
       "newspaper archives": [
-        4,
-        58.75,
-        60.09
+        5,
+        32.566,
+        33.849
       ],
       "evidently": [
-        4,
-        61.06,
-        61.69
+        5,
+        34.099,
+        34.659
       ],
       "go broke": [
-        4,
-        62.58,
-        63.28
+        5,
+        34.909,
+        35.546
       ],
       "keep afloat": [
-        4,
-        64.23,
-        64.94
+        5,
+        35.796,
+        36.444
       ],
       "caught off guard": [
-        4,
-        65.9,
-        66.72
+        5,
+        36.694,
+        37.449
       ],
       "wait out the storm": [
-        4,
-        67.57,
-        68.53
+        5,
+        37.699,
+        38.585
       ],
       "impromptu": [
-        4,
-        69.53,
-        70.24
+        5,
+        38.835,
+        39.485
       ],
       "have the room in stitches": [
-        4,
-        71.25,
-        72.61
+        5,
+        39.735,
+        41.017
       ],
       "write off as obsolete": [
-        4,
-        73.52,
-        74.86
+        5,
+        41.267,
+        42.558
       ],
       "peer through": [
-        4,
-        75.73,
-        76.44
+        5,
+        42.808,
+        43.451
       ],
       "tarnished": [
-        4,
-        77.39,
-        77.97
+        5,
+        43.701,
+        44.181
       ],
       "imperceptible": [
-        4,
-        79.0,
-        79.78
+        5,
+        44.431,
+        45.15
       ],
       "tactile reminder": [
-        4,
-        80.83,
-        81.91
+        5,
+        45.4,
+        46.417
       ],
       "ruthless accuracy": [
-        4,
-        82.96,
-        84.19
+        5,
+        46.667,
+        47.858
       ],
       "school street speak spring": [
-        5,
-        0.0,
-        0.49
+        6,
+        0.05,
+        3.911
       ],
       "think thank you this that brother": [
-        5,
-        1.18,
-        1.64
+        6,
+        4.161,
+        8.025
       ],
       "water very wine vine wait": [
-        5,
-        2.34,
-        5.06
+        6,
+        8.275,
+        12.494
       ],
       "i want a cup of coffee where do you live it is a good day to start": [
-        5,
-        5.78,
-        6.22
+        6,
+        12.744,
+        17.299
       ],
       "hi there is this seat taken": [
-        5,
-        6.95,
-        7.51
+        6,
+        17.549,
+        18.964
       ],
       "no not at all go right ahead": [
-        5,
-        8.22,
-        8.67
+        6,
+        19.214,
+        20.745
       ],
       "thanks i am alex by the way i just moved to this neighborhood last week": [
-        5,
-        9.36,
-        9.71
+        6,
+        20.995,
+        24.441
       ],
       "nice to meet you alex i am maya what do you do for a living": [
-        5,
-        10.45,
-        25.01
+        6,
+        24.691,
+        27.615
       ],
       "i am a software developer i usually work at this cafe in the mornings": [
-        5,
-        25.76,
-        29.78
+        6,
+        27.865,
+        30.992
       ],
       "hey sarah how was your weekend did you end up going to the mountains": [
-        5,
-        30.58,
-        33.54
+        6,
+        31.242,
+        34.521
       ],
       "yes we did we drove up early saturday morning and stayed at a small cabin near the lake": [
-        5,
-        34.26,
-        37.77
+        6,
+        34.771,
+        39.26
       ],
       "i just stayed home caught up on sleep and cleaned my apartment": [
-        5,
-        38.55,
-        41.7
+        6,
+        39.51,
+        42.692
       ],
       "next weekend my cousin is visiting so we are going to check out the new science museum": [
-        5,
-        42.39,
-        50.21
+        6,
+        42.942,
+        47.075
       ],
       "hey emma have you figured out how to fix the issue with the client presentation yet": [
-        5,
-        50.93,
-        54.36
+        6,
+        47.325,
+        50.62
       ],
       "almost i ran into a weird formatting bug this morning so i had to look up a workaround online": [
-        5,
-        55.22,
-        58.64
+        6,
+        50.87,
+        55.948
       ],
       "i have worked on this deck since tuesday and honestly i am starting to burn out a little": [
-        5,
-        59.38,
-        63.99
+        6,
+        56.198,
+        61.036
       ],
       "take a quick break and we will go through the final numbers together let us wrap this up": [
-        5,
-        64.77,
-        68.98
+        6,
+        61.286,
+        65.025
       ],
       "what are you going to do tonight": [
-        5,
-        69.76,
-        73.44
+        6,
+        65.275,
+        66.24
       ],
       "i want to get a cup of water": [
-        5,
-        74.21,
-        75.07
+        6,
+        66.49,
+        68.093
       ],
       "did you see what happened": [
-        5,
-        75.8,
-        76.84
+        6,
+        68.343,
+        69.528
       ],
       "i have got to go right now": [
-        5,
-        77.58,
-        78.57
+        6,
+        69.778,
+        71.349
       ],
       "you should have told me earlier": [
-        5,
-        79.34,
-        80.47
+        6,
+        71.599,
+        72.655
       ],
       "wait a second you turned down that job offer are you out of your mind": [
-        5,
-        81.26,
-        82.41
+        6,
+        72.905,
+        76.93
       ],
       "hear me out on paper it looked amazing no doubt but something just felt off": [
-        5,
-        83.17,
-        87.06
+        6,
+        77.18,
+        81.18
       ],
       "i read between the lines and realized i would have zero life outside work": [
-        5,
-        87.85,
-        91.2
+        6,
+        81.43,
+        84.845
       ],
       "fair enough that is a huge red flag let us grab lunch it is on me today": [
-        5,
-        91.94,
-        97.12
+        6,
+        85.095,
+        89.198
       ],
       "one habit that completely changed my daily routine is going for a twenty minute walk right after waking up before checking my phone": [
-        5,
-        97.9,
-        110.22
+        6,
+        89.448,
+        96.07
       ],
       "the first three days felt strange almost uncomfortable because my brain was used to instant noise": [
-        5,
-        111.46,
-        117.6
+        6,
+        96.32,
+        101.462
       ],
       "by the end of the first week something shifted my mind felt clearer and ideas came more easily": [
-        5,
-        118.31,
-        124.3
+        6,
+        101.712,
+        107.009
       ],
       "now it is your turn pick any daily habit set the timer to four minutes and just keep talking": [
-        5,
-        125.02,
-        130.81
+        6,
+        107.259,
+        112.216
+      ],
+      "how do you spell that": [
+        7,
+        0.05,
+        0.788
+      ],
+      "could you spell your name please": [
+        7,
+        1.038,
+        2.061
+      ],
+      "k a r i m i karimi": [
+        7,
+        2.311,
+        4.946
+      ],
+      "that s double l": [
+        7,
+        5.196,
+        6.129
+      ],
+      "my email is sara dot karimi at gmail dot com": [
+        7,
+        6.379,
+        9.609
+      ],
+      "see eat sheep": [
+        7,
+        9.859,
+        11.786
+      ],
+      "sit ship it": [
+        7,
+        12.036,
+        14.099
+      ],
+      "bed ten red": [
+        7,
+        14.349,
+        16.599
+      ],
+      "cat bad man": [
+        7,
+        16.849,
+        18.975
+      ],
+      "cup bus love": [
+        7,
+        19.225,
+        21.171
+      ],
+      "car father": [
+        7,
+        21.421,
+        22.74
+      ],
+      "hot dog": [
+        7,
+        22.99,
+        24.107
+      ],
+      "door law talk": [
+        7,
+        24.357,
+        26.617
+      ],
+      "book good put": [
+        7,
+        26.867,
+        28.864
+      ],
+      "food blue you": [
+        7,
+        29.114,
+        31.153
+      ],
+      "bird work girl": [
+        7,
+        31.403,
+        33.587
+      ],
+      "about banana": [
+        7,
+        33.837,
+        35.202
+      ],
+      "day name rain": [
+        7,
+        35.452,
+        37.76
+      ],
+      "my time buy": [
+        7,
+        38.01,
+        40.218
+      ],
+      "boy toy": [
+        7,
+        40.468,
+        41.729
+      ],
+      "now house": [
+        7,
+        41.979,
+        43.295
+      ],
+      "go home no": [
+        7,
+        43.545,
+        45.488
+      ],
+      "voiceless think three thanks month bath": [
+        7,
+        45.738,
+        51.272
+      ],
+      "voiced this that they mother brother": [
+        7,
+        51.522,
+        56.662
+      ],
+      "think sink tink": [
+        7,
+        56.912,
+        58.845
+      ],
+      "three tree": [
+        7,
+        59.095,
+        60.144
+      ],
+      "they day": [
+        7,
+        60.394,
+        61.646
+      ],
+      "mouth mouse": [
+        7,
+        61.896,
+        63.09
+      ],
+      "wine vine": [
+        7,
+        63.34,
+        64.599
+      ],
+      "west vest": [
+        7,
+        64.849,
+        65.939
+      ],
+      "wet vet": [
+        7,
+        66.189,
+        67.195
+      ],
+      "we went to work on wednesday": [
+        7,
+        67.445,
+        68.829
+      ],
+      "without a clear g": [
+        7,
+        69.079,
+        70.051
+      ],
+      "thing going morning long": [
+        7,
+        70.301,
+        73.247
+      ],
+      "pen park time ten key cold": [
+        7,
+        73.497,
+        78.55
+      ],
+      "know knife": [
+        7,
+        78.8,
+        80.006
+      ],
+      "write wrong": [
+        7,
+        80.256,
+        81.423
+      ],
+      "listen castle": [
+        7,
+        81.673,
+        82.978
+      ],
+      "hour honest": [
+        7,
+        83.228,
+        84.45
+      ],
+      "walk talk half": [
+        7,
+        84.7,
+        86.357
+      ],
+      "could would should": [
+        7,
+        86.607,
+        88.033
+      ],
+      "island": [
+        7,
+        88.283,
+        88.714
+      ],
+      "wednesday": [
+        7,
+        88.964,
+        89.443
+      ],
+      "school street sport stop study": [
+        7,
+        89.693,
+        92.832
+      ],
+      "spring strong smile small snow": [
+        7,
+        93.082,
+        96.073
+      ],
+      "steve speaks spanish in spain": [
+        7,
+        96.323,
+        98.007
+      ],
+      "ship sheep live leave full fool": [
+        7,
+        98.257,
+        102.257
+      ],
+      "think sink three tree they day": [
+        7,
+        102.507,
+        106.446
+      ],
+      "west vest wine vine cat cut": [
+        7,
+        106.696,
+        110.55
+      ],
+      "bed bad hot hat work walk": [
+        7,
+        110.8,
+        114.397
+      ],
+      "ship sheep": [
+        7,
+        114.647,
+        115.496
+      ],
+      "fill feel": [
+        7,
+        115.746,
+        116.757
+      ],
+      "it eat": [
+        7,
+        117.007,
+        117.903
+      ],
+      "leave live": [
+        7,
+        118.153,
+        119.147
+      ],
+      "sit seat": [
+        7,
+        119.397,
+        120.357
+      ],
+      "bit beat": [
+        7,
+        120.607,
+        121.423
+      ],
+      "know 2 write 3 listen 4 hour": [
+        7,
+        121.673,
+        124.353
+      ],
+      "walk 6 island 7 could 8 wednesday": [
+        7,
+        124.603,
+        127.069
+      ],
+      "think this three mother bath they month brother thanks there": [
+        7,
+        127.319,
+        133.859
+      ],
+      "tehran 2 ali 3 hello 4 wednesday": [
+        7,
+        134.109,
+        136.672
+      ],
+      "teacher happy mother water": [
+        7,
+        136.922,
+        139.47
+      ],
+      "today about begin hotel": [
+        7,
+        139.72,
+        142.33
+      ],
+      "computer banana important tomorrow": [
+        7,
+        142.58,
+        145.336
+      ],
+      "photograph photography photographic": [
+        7,
+        145.586,
+        147.92
+      ],
+      "vej t b l": [
+        7,
+        148.17,
+        148.72
+      ],
+      "kumf t b l": [
+        7,
+        148.97,
+        149.378
+      ],
+      "chok l t": [
+        7,
+        149.628,
+        149.986
+      ],
+      "in tr sting": [
+        7,
+        150.236,
+        150.69
+      ],
+      "ev ree": [
+        7,
+        150.94,
+        151.252
+      ],
+      "a record to record": [
+        7,
+        151.502,
+        152.834
+      ],
+      "a present to present": [
+        7,
+        153.084,
+        154.566
+      ],
+      "an object to object": [
+        7,
+        154.816,
+        155.307
+      ],
+      "i want to go to the store": [
+        7,
+        155.557,
+        157.863
+      ],
+      "she s going to buy a new car": [
+        7,
+        158.113,
+        159.155
+      ],
+      "where did you put my keys": [
+        7,
+        159.405,
+        160.553
+      ],
+      "this is for you": [
+        7,
+        160.803,
+        161.446
+      ],
+      "bread and butter": [
+        7,
+        161.696,
+        162.351
+      ],
+      "a cup of tea": [
+        7,
+        162.601,
+        163.194
+      ],
+      "i can swim": [
+        7,
+        163.444,
+        164.002
+      ],
+      "i can t swim": [
+        7,
+        164.252,
+        164.948
+      ],
+      "i live in tehran": [
+        7,
+        165.198,
+        165.991
+      ],
+      "where do you live": [
+        7,
+        166.241,
+        166.765
+      ],
+      "do you live in tehran": [
+        7,
+        167.015,
+        167.956
+      ],
+      "i like tea coffee and juice": [
+        7,
+        168.206,
+        170.283
+      ],
+      "teacher 2 hotel 3 banana 4 computer": [
+        7,
+        170.533,
+        174.066
+      ],
+      "important 6 photograph 7 photography 8 japan": [
+        7,
+        174.316,
+        178.463
+      ],
+      "comfortable 10 understand": [
+        7,
+        178.713,
+        180.242
+      ],
+      "wednesday 2 vegetable 3 chocolate": [
+        7,
+        180.492,
+        182.911
+      ],
+      "comfortable 5 interesting 6 every": [
+        7,
+        183.161,
+        185.598
+      ],
+      "i want to buy a new car": [
+        7,
+        185.848,
+        186.849
+      ],
+      "she is going to the bank": [
+        7,
+        187.099,
+        188.014
+      ],
+      "can you help me with this": [
+        7,
+        188.264,
+        189.127
+      ],
+      "we had a great time at the party": [
+        7,
+        189.377,
+        190.616
+      ],
+      "what s your name": [
+        7,
+        190.866,
+        191.416
+      ],
+      "are you tired": [
+        7,
+        191.666,
+        192.318
+      ],
+      "i need eggs milk and bread": [
+        7,
+        192.568,
+        194.431
+      ],
+      "i am": [
+        7,
+        194.681,
+        195.075
+      ],
+      "you re": [
+        7,
+        195.325,
+        195.662
+      ],
+      "he is": [
+        7,
+        195.912,
+        196.311
+      ],
+      "she is": [
+        7,
+        196.561,
+        197.082
+      ],
+      "it is": [
+        7,
+        197.332,
+        197.751
+      ],
+      "we are": [
+        7,
+        198.001,
+        198.357
+      ],
+      "they re": [
+        7,
+        198.607,
+        198.966
+      ],
+      "i m a teacher": [
+        7,
+        199.216,
+        199.726
+      ],
+      "she s from isfahan": [
+        7,
+        199.976,
+        200.84
+      ],
+      "we re tired": [
+        7,
+        201.09,
+        201.593
+      ],
+      "they re my friends": [
+        7,
+        201.843,
+        202.494
+      ],
+      "it s cold": [
+        7,
+        202.744,
+        203.247
+      ],
+      "it s five o clock": [
+        7,
+        203.497,
+        204.145
+      ],
+      "it s monday": [
+        7,
+        204.395,
+        204.861
+      ],
+      "it s far from here": [
+        7,
+        205.111,
+        205.861
+      ],
+      "it s expensive": [
+        7,
+        206.111,
+        206.744
+      ],
+      "i m not tired": [
+        7,
+        206.994,
+        207.63
+      ],
+      "you aren t late": [
+        7,
+        207.88,
+        208.548
+      ],
+      "he isn t at home": [
+        7,
+        208.798,
+        209.825
+      ],
+      "it isn t expensive": [
+        7,
+        210.075,
+        211.07
+      ],
+      "they aren t here": [
+        7,
+        211.32,
+        212.121
+      ],
+      "are you a teacher": [
+        7,
+        212.371,
+        213.034
+      ],
+      "is she married": [
+        7,
+        213.284,
+        213.918
+      ],
+      "are you tired yes i am no i m not": [
+        7,
+        214.168,
+        217.082
+      ],
+      "is he busy yes he is no he isn t": [
+        7,
+        217.332,
+        220.375
+      ],
+      "are they here yes they are no they aren t": [
+        7,
+        220.625,
+        223.671
+      ],
+      "i am hungry": [
+        7,
+        223.921,
+        224.721
+      ],
+      "he is at home": [
+        7,
+        224.971,
+        225.673
+      ],
+      "they are students": [
+        7,
+        225.923,
+        226.882
+      ],
+      "it is expensive": [
+        7,
+        227.132,
+        227.984
+      ],
+      "we are ready": [
+        7,
+        228.234,
+        228.911
+      ],
+      "you a teacher": [
+        7,
+        229.161,
+        230.108
+      ],
+      "she married": [
+        7,
+        230.358,
+        231.384
+      ],
+      "they from iran": [
+        7,
+        231.634,
+        232.691
+      ],
+      "it cold": [
+        7,
+        232.941,
+        233.728
+      ],
+      "he your brother": [
+        7,
+        233.978,
+        234.782
+      ],
+      "books car": [
+        7,
+        235.032,
+        236.409
+      ],
+      "s x ch sh es": [
+        7,
+        236.659,
+        241.212
+      ],
+      "buses box": [
+        7,
+        241.462,
+        242.994
+      ],
+      "cities baby": [
+        7,
+        243.244,
+        244.468
+      ],
+      "days boy": [
+        7,
+        244.718,
+        245.857
+      ],
+      "f fe": [
+        7,
+        246.107,
+        247.367
+      ],
+      "knives wife": [
+        7,
+        247.617,
+        248.869
+      ],
+      "men woman": [
+        7,
+        249.119,
+        250.312
+      ],
+      "water money bread rice milk time": [
+        7,
+        250.562,
+        255.226
+      ],
+      "information advice news homework furniture music": [
+        7,
+        255.476,
+        260.706
+      ],
+      "i need some advice": [
+        7,
+        260.956,
+        262.023
+      ],
+      "two loaves of bread": [
+        7,
+        262.273,
+        263.286
+      ],
+      "the news is good": [
+        7,
+        263.536,
+        264.423
+      ],
+      "a car a book a house": [
+        7,
+        264.673,
+        267.046
+      ],
+      "an apple an egg an idea an umbrella": [
+        7,
+        267.296,
+        270.794
+      ],
+      "an hour": [
+        7,
+        271.044,
+        271.576
+      ],
+      "a university": [
+        7,
+        271.826,
+        272.601
+      ],
+      "an honest man": [
+        7,
+        272.851,
+        273.755
+      ],
+      "the sun the moon the internet": [
+        7,
+        274.005,
+        276.496
+      ],
+      "i have a brother and a sister my brother is an engineer": [
+        7,
+        276.746,
+        279.968
+      ],
+      "the weather is nice today": [
+        7,
+        280.218,
+        281.434
+      ],
+      "i love music": [
+        7,
+        281.684,
+        283.104
+      ],
+      "children need love": [
+        7,
+        283.354,
+        284.57
+      ],
+      "she s an engineer": [
+        7,
+        284.82,
+        285.619
+      ],
+      "this is my phone": [
+        7,
+        285.869,
+        286.701
+      ],
+      "that car is expensive": [
+        7,
+        286.951,
+        288.135
+      ],
+      "these shoes are new": [
+        7,
+        288.385,
+        289.365
+      ],
+      "who are those people": [
+        7,
+        289.615,
+        290.41
+      ],
+      "book 2 box 3 city 4 day": [
+        7,
+        290.66,
+        293.744
+      ],
+      "child 6 man 7 person 8 watch": [
+        7,
+        293.994,
+        297.303
+      ],
+      "tooth 10 knife 11 baby 12 woman": [
+        7,
+        297.553,
+        300.557
+      ],
+      "their": [
+        7,
+        300.807,
+        301.159
+      ],
+      "my name is ali": [
+        7,
+        301.409,
+        302.354
+      ],
+      "his car is black her car is red": [
+        7,
+        302.604,
+        304.835
+      ],
+      "our house is small": [
+        7,
+        305.085,
+        306.181
+      ],
+      "their children are at school": [
+        7,
+        306.431,
+        307.665
+      ],
+      "his her ali s wife his wife sara s husband her husband": [
+        7,
+        307.915,
+        312.144
+      ],
+      "ali s book": [
+        7,
+        312.394,
+        313.012
+      ],
+      "my father s car": [
+        7,
+        313.262,
+        314.205
+      ],
+      "my parents house": [
+        7,
+        314.455,
+        315.332
+      ],
+      "the children s room": [
+        7,
+        315.582,
+        316.465
+      ],
+      "this book is mine yours his hers ours theirs": [
+        7,
+        316.715,
+        322.428
+      ],
+      "whose phone is this it s mine": [
+        7,
+        322.678,
+        324.625
+      ],
+      "i have you have we have they have": [
+        7,
+        324.875,
+        328.343
+      ],
+      "he has she has it has": [
+        7,
+        328.593,
+        331.096
+      ],
+      "i have two children": [
+        7,
+        331.346,
+        332.276
+      ],
+      "she has a new job": [
+        7,
+        332.526,
+        333.478
+      ],
+      "do you have a car yes i do no i don t": [
+        7,
+        333.728,
+        336.642
+      ],
+      "does he have a phone yes he does no he doesn t": [
+        7,
+        336.892,
+        340.301
+      ],
+      "i don t have time": [
+        7,
+        340.551,
+        341.43
+      ],
+      "the car of my brother": [
+        7,
+        341.68,
+        342.618
+      ],
+      "the room of the children": [
+        7,
+        342.868,
+        343.921
+      ],
+      "the house of my parents": [
+        7,
+        344.171,
+        345.296
+      ],
+      "the phone of sara": [
+        7,
+        345.546,
+        346.404
+      ],
+      "i work in a school": [
+        7,
+        346.654,
+        347.427
+      ],
+      "she drinks tea every morning": [
+        7,
+        347.677,
+        349.227
+      ],
+      "the sun rises in the east": [
+        7,
+        349.477,
+        350.711
+      ],
+      "the train leaves at 7": [
+        7,
+        350.961,
+        352.154
+      ],
+      "works live": [
+        7,
+        352.404,
+        353.781
+      ],
+      "s sh ch x o es": [
+        7,
+        354.031,
+        358.779
+      ],
+      "watches go": [
+        7,
+        359.029,
+        360.219
+      ],
+      "studies try": [
+        7,
+        360.469,
+        361.904
+      ],
+      "have": [
+        7,
+        362.154,
+        362.467
+      ],
+      "don t verb": [
+        7,
+        362.717,
+        363.495
+      ],
+      "doesn t verb": [
+        7,
+        363.745,
+        364.479
+      ],
+      "i don t like coffee": [
+        7,
+        364.729,
+        365.508
+      ],
+      "she doesn t work on fridays": [
+        7,
+        365.758,
+        366.866
+      ],
+      "do you speak english yes i do no i don t": [
+        7,
+        367.116,
+        369.766
+      ],
+      "does he live here yes he does no he doesn t": [
+        7,
+        370.016,
+        372.687
+      ],
+      "where do you work": [
+        7,
+        372.937,
+        373.463
+      ],
+      "what time does she get up": [
+        7,
+        373.713,
+        374.575
+      ],
+      "she doesn t work": [
+        7,
+        374.825,
+        375.35
+      ],
+      "always": [
+        7,
+        375.6,
+        376.088
+      ],
+      "usually": [
+        7,
+        376.338,
+        376.872
+      ],
+      "often": [
+        7,
+        377.122,
+        377.457
+      ],
+      "sometimes": [
+        7,
+        377.707,
+        378.196
+      ],
+      "rarely": [
+        7,
+        378.446,
+        378.882
+      ],
+      "never": [
+        7,
+        379.132,
+        379.489
+      ],
+      "i always drink tea in the morning": [
+        7,
+        379.739,
+        381.063
+      ],
+      "she never eats meat": [
+        7,
+        381.313,
+        382.104
+      ],
+      "he is always late": [
+        7,
+        382.354,
+        383.077
+      ],
+      "we are usually busy on mondays": [
+        7,
+        383.327,
+        384.772
+      ],
+      "every day every week on mondays twice a week once a month": [
+        7,
+        385.022,
+        389.281
+      ],
+      "i go swimming twice a week": [
+        7,
+        389.531,
+        390.64
+      ],
+      "i like fish": [
+        7,
+        390.89,
+        391.39
+      ],
+      "he drives to work": [
+        7,
+        391.64,
+        392.308
+      ],
+      "they live in tabriz": [
+        7,
+        392.558,
+        393.457
+      ],
+      "my mother watches tv": [
+        7,
+        393.707,
+        394.738
+      ],
+      "you like tea": [
+        7,
+        394.988,
+        396.074
+      ],
+      "she speak french": [
+        7,
+        396.324,
+        397.516
+      ],
+      "where you live": [
+        7,
+        397.766,
+        399.033
+      ],
+      "what time he get up": [
+        7,
+        399.283,
+        400.625
+      ],
+      "how often they go to the gym": [
+        7,
+        400.875,
+        402.686
+      ],
+      "i drink coffee at night": [
+        7,
+        402.936,
+        403.787
+      ],
+      "she is happy": [
+        7,
+        404.037,
+        404.565
+      ],
+      "we eat out on fridays": [
+        7,
+        404.815,
+        405.909
+      ],
+      "he is late for work": [
+        7,
+        406.159,
+        407.293
+      ],
+      "i m reading": [
+        7,
+        407.543,
+        408.078
+      ],
+      "she s talking on the phone": [
+        7,
+        408.328,
+        409.566
+      ],
+      "we re watching a movie": [
+        7,
+        409.816,
+        410.666
+      ],
+      "are you working now yes i am no i m not": [
+        7,
+        410.916,
+        413.912
+      ],
+      "what are you doing": [
+        7,
+        414.162,
+        414.736
+      ],
+      "he isn t listening": [
+        7,
+        414.986,
+        415.81
+      ],
+      "working read": [
+        7,
+        416.06,
+        417.271
+      ],
+      "making write": [
+        7,
+        417.521,
+        418.641
+      ],
+      "sitting run": [
+        7,
+        418.891,
+        420.168
+      ],
+      "ie": [
+        7,
+        420.418,
+        420.995
+      ],
+      "lying die": [
+        7,
+        421.245,
+        422.7
+      ],
+      "i m learning english these days": [
+        7,
+        422.95,
+        424.27
+      ],
+      "i m working from home today": [
+        7,
+        424.52,
+        425.717
+      ],
+      "she drinks tea": [
+        7,
+        425.967,
+        426.768
+      ],
+      "she s drinking tea now": [
+        7,
+        427.018,
+        428.16
+      ],
+      "know understand believe think": [
+        7,
+        428.41,
+        432.196
+      ],
+      "like love hate want need prefer": [
+        7,
+        432.446,
+        438.342
+      ],
+      "have own belong": [
+        7,
+        438.592,
+        441.256
+      ],
+      "seem mean remember": [
+        7,
+        441.506,
+        444.277
+      ],
+      "i know him": [
+        7,
+        444.527,
+        444.978
+      ],
+      "i want a coffee": [
+        7,
+        445.228,
+        445.843
+      ],
+      "do you understand": [
+        7,
+        446.093,
+        446.704
+      ],
+      "make 2 sit 3 read 4 swim": [
+        7,
+        446.954,
+        450.325
+      ],
+      "write 6 lie 7 play 8 run": [
+        7,
+        450.575,
+        454.161
+      ],
+      "i am knowing the answer": [
+        7,
+        454.411,
+        455.567
+      ],
+      "she is wanting a new phone": [
+        7,
+        455.817,
+        457.084
+      ],
+      "are you liking this song": [
+        7,
+        457.334,
+        458.322
+      ],
+      "he is having a big house": [
+        7,
+        458.572,
+        459.811
+      ],
+      "there s a bank near my house": [
+        7,
+        460.061,
+        461.335
+      ],
+      "there are two parks in our street": [
+        7,
+        461.585,
+        463.013
+      ],
+      "there isn t any milk in the fridge": [
+        7,
+        463.263,
+        464.651
+      ],
+      "is there a pharmacy near here yes there is no there isn t": [
+        7,
+        464.901,
+        468.727
+      ],
+      "how many people are there in your family": [
+        7,
+        468.977,
+        470.451
+      ],
+      "is there a bank near here": [
+        7,
+        470.701,
+        471.706
+      ],
+      "under": [
+        7,
+        471.956,
+        472.272
+      ],
+      "next to": [
+        7,
+        472.522,
+        472.986
+      ],
+      "between": [
+        7,
+        473.236,
+        473.807
+      ],
+      "behind": [
+        8,
+        0.05,
+        0.74
+      ],
+      "in front of": [
+        8,
+        0.99,
+        1.642
+      ],
+      "opposite": [
+        8,
+        1.892,
+        2.342
+      ],
+      "above": [
+        8,
+        2.592,
+        2.989
+      ],
+      "the keys are on the table": [
+        8,
+        3.239,
+        4.594
+      ],
+      "the cat is under the bed": [
+        8,
+        4.844,
+        6.042
+      ],
+      "the bank is between the bakery and the pharmacy": [
+        8,
+        6.292,
+        8.512
+      ],
+      "i live opposite a school": [
+        8,
+        8.762,
+        9.983
+      ],
+      "clock times at 7 o clock at noon at night": [
+        8,
+        10.233,
+        14.091
+      ],
+      "days dates on monday on may 5th on my birthday": [
+        8,
+        14.341,
+        19.251
+      ],
+      "months years seasons parts of day": [
+        8,
+        19.501,
+        22.56
+      ],
+      "in july in 2020 in summer in the morning": [
+        8,
+        22.81,
+        26.576
+      ],
+      "i have some friends in canada": [
+        8,
+        26.826,
+        28.061
+      ],
+      "i don t have any money": [
+        8,
+        28.311,
+        29.1
+      ],
+      "do you have any questions": [
+        8,
+        29.35,
+        30.344
+      ],
+      "would you like some tea": [
+        8,
+        30.594,
+        31.368
+      ],
+      "can i have some water please": [
+        8,
+        31.618,
+        32.615
+      ],
+      "many countable plural how many books not many books": [
+        8,
+        32.865,
+        36.884
+      ],
+      "much uncountable how much money not much time": [
+        8,
+        37.134,
+        40.661
+      ],
+      "a lot of both a lot of books a lot of time": [
+        8,
+        40.911,
+        44.584
+      ],
+      "a few countable a few friends": [
+        8,
+        44.834,
+        47.26
+      ],
+      "a little uncountable a little sugar": [
+        8,
+        47.51,
+        50.143
+      ],
+      "i can swim she can t drive": [
+        8,
+        50.393,
+        52.3
+      ],
+      "can i sit here you can t smoke here": [
+        8,
+        52.55,
+        54.479
+      ],
+      "can you help me": [
+        8,
+        54.729,
+        55.25
+      ],
+      "could you help me please": [
+        8,
+        55.5,
+        56.292
+      ],
+      "she can speak english": [
+        8,
+        56.542,
+        57.456
+      ],
+      "i can come": [
+        8,
+        57.706,
+        58.183
+      ],
+      "i could swim when i was six": [
+        8,
+        58.433,
+        59.719
+      ],
+      "i wasn t able to sleep last night": [
+        8,
+        59.969,
+        61.303
+      ],
+      "sit down please": [
+        8,
+        61.553,
+        62.215
+      ],
+      "open the window": [
+        8,
+        62.465,
+        63.123
+      ],
+      "don t worry": [
+        8,
+        63.373,
+        63.836
+      ],
+      "don t be late": [
+        8,
+        64.086,
+        64.58
+      ],
+      "take care": [
+        8,
+        64.83,
+        65.203
+      ],
+      "let s go": [
+        8,
+        65.453,
+        65.856
+      ],
+      "let s have lunch": [
+        8,
+        66.106,
+        66.677
+      ],
+      "let s not argue": [
+        8,
+        66.927,
+        67.781
+      ],
+      "let s talk about it tomorrow": [
+        8,
+        68.031,
+        69.185
+      ],
+      "he can speaks three languages": [
+        8,
+        69.435,
+        70.963
+      ],
+      "can you to help me": [
+        8,
+        71.213,
+        72.316
+      ],
+      "i can t come tomorrow": [
+        8,
+        72.566,
+        73.391
+      ],
+      "she cans cook very well": [
+        8,
+        73.641,
+        75.135
+      ],
+      "could you open the door please": [
+        8,
+        75.385,
+        76.604
+      ],
+      "i he she it": [
+        8,
+        76.854,
+        78.794
+      ],
+      "you we they": [
+        8,
+        79.044,
+        80.456
+      ],
+      "i was tired yesterday": [
+        8,
+        80.706,
+        81.868
+      ],
+      "they were at home last night": [
+        8,
+        82.118,
+        83.27
+      ],
+      "she wasn t at work": [
+        8,
+        83.52,
+        84.214
+      ],
+      "we weren t late": [
+        8,
+        84.464,
+        85.044
+      ],
+      "were you busy yes i was no i wasn t": [
+        8,
+        85.294,
+        88.433
+      ],
+      "where were you": [
+        8,
+        88.683,
+        89.293
+      ],
+      "i was born in 1985": [
+        8,
+        89.543,
+        91.007
+      ],
+      "i was born in mashhad": [
+        8,
+        91.257,
+        92.245
+      ],
+      "there was a problem": [
+        8,
+        92.495,
+        93.271
+      ],
+      "there were many people at the wedding": [
+        8,
+        93.521,
+        94.958
+      ],
+      "it was great": [
+        8,
+        95.208,
+        95.738
+      ],
+      "how was your weekend it was really nice": [
+        8,
+        95.988,
+        98.228
+      ],
+      "where were you born": [
+        8,
+        98.478,
+        99.308
+      ],
+      "when were you born": [
+        8,
+        99.558,
+        100.395
+      ],
+      "how was your day yesterday": [
+        8,
+        100.645,
+        101.72
+      ],
+      "who was your best friend at school": [
+        8,
+        101.97,
+        103.178
+      ],
+      "worked play": [
+        8,
+        103.428,
+        104.545
+      ],
+      "lived": [
+        8,
+        104.795,
+        105.13
+      ],
+      "studied": [
+        8,
+        105.38,
+        105.851
+      ],
+      "stopped": [
+        8,
+        106.101,
+        106.413
+      ],
+      "p k s sh ch f": [
+        8,
+        106.663,
+        110.416
+      ],
+      "worked watched stopped washed": [
+        8,
+        110.666,
+        113.423
+      ],
+      "played lived called opened": [
+        8,
+        113.673,
+        116.397
+      ],
+      "wanted needed started decided": [
+        8,
+        116.647,
+        119.653
+      ],
+      "was were go": [
+        8,
+        119.903,
+        121.846
+      ],
+      "did make": [
+        8,
+        122.096,
+        123.051
+      ],
+      "said see": [
+        8,
+        123.301,
+        124.283
+      ],
+      "took give": [
+        8,
+        124.533,
+        125.547
+      ],
+      "thought tell": [
+        8,
+        125.797,
+        126.879
+      ],
+      "left feel": [
+        8,
+        127.129,
+        128.24
+      ],
+      "ate drink": [
+        8,
+        128.49,
+        130.02
+      ],
+      "read sleep": [
+        8,
+        130.27,
+        131.834
+      ],
+      "i didn t go to work yesterday": [
+        8,
+        132.084,
+        133.332
+      ],
+      "she didn t call me": [
+        8,
+        133.582,
+        134.306
+      ],
+      "did you see the game yes i did no i didn t": [
+        8,
+        134.556,
+        138.163
+      ],
+      "what did you do last weekend": [
+        8,
+        138.413,
+        139.54
+      ],
+      "where did you go": [
+        8,
+        139.79,
+        140.351
+      ],
+      "i didn t go": [
+        8,
+        140.601,
+        141.102
+      ],
+      "did you see it": [
+        8,
+        141.352,
+        141.875
+      ],
+      "yesterday last night last week last year": [
+        8,
+        142.125,
+        146.448
+      ],
+      "two days ago a long time ago": [
+        8,
+        146.698,
+        148.866
+      ],
+      "in 2010 when i was a child": [
+        8,
+        149.116,
+        151.602
+      ],
+      "worked 2 played 3 wanted 4 watched": [
+        8,
+        151.852,
+        155.827
+      ],
+      "lived 6 needed 7 stopped 8 called": [
+        8,
+        156.077,
+        160.351
+      ],
+      "started 10 washed 11 opened 12 decided": [
+        8,
+        160.601,
+        164.72
+      ],
+      "go 2 see 3 buy 4 eat": [
+        8,
+        164.97,
+        168.73
+      ],
+      "take 6 write 7 think 8 meet": [
+        8,
+        168.98,
+        172.799
+      ],
+      "study 10 stop 11 feel 12 tell": [
+        8,
+        173.049,
+        176.963
+      ],
+      "she went to the cinema": [
+        8,
+        177.213,
+        178.015
+      ],
+      "they bought a new car": [
+        8,
+        178.265,
+        178.965
+      ],
+      "he called his mother": [
+        8,
+        179.215,
+        179.885
+      ],
+      "be going to": [
+        8,
+        180.135,
+        180.781
+      ],
+      "i m going to visit my sister": [
+        8,
+        181.031,
+        182.093
+      ],
+      "i ll help you": [
+        8,
+        182.343,
+        182.803
+      ],
+      "i m meeting sara at 6": [
+        8,
+        183.053,
+        184.184
+      ],
+      "going to": [
+        8,
+        184.434,
+        184.912
+      ],
+      "i m going to start a new course next month": [
+        8,
+        185.162,
+        186.491
+      ],
+      "look at those clouds it s going to rain": [
+        8,
+        186.741,
+        188.509
+      ],
+      "the phone is ringing i ll get it": [
+        8,
+        188.759,
+        190.073
+      ],
+      "don t worry i ll call you tonight": [
+        8,
+        190.323,
+        192.245
+      ],
+      "i think it will be a good year": [
+        8,
+        192.495,
+        193.208
+      ],
+      "i won t tell anyone": [
+        8,
+        193.458,
+        194.216
+      ],
+      "present continuous": [
+        8,
+        194.466,
+        195.32
+      ],
+      "i m seeing the dentist on tuesday": [
+        8,
+        195.57,
+        196.799
+      ],
+      "we re flying to istanbul next week": [
+        8,
+        197.049,
+        198.374
+      ],
+      "i m gonna call you later": [
+        8,
+        198.624,
+        199.447
+      ],
+      "i ll be there in ten minutes": [
+        8,
+        199.697,
+        200.754
+      ],
+      "tomorrow i go to shiraz": [
+        8,
+        201.004,
+        202.128
+      ],
+      "i will to call you": [
+        8,
+        202.378,
+        203.112
+      ],
+      "she going to study tonight": [
+        8,
+        203.362,
+        204.384
+      ],
+      "next week we visit my uncle": [
+        8,
+        204.634,
+        205.934
+      ],
+      "where": [
+        8,
+        206.184,
+        206.45
+      ],
+      "which": [
+        8,
+        206.7,
+        207.055
+      ],
+      "whose": [
+        8,
+        207.305,
+        207.604
+      ],
+      "how much": [
+        8,
+        207.854,
+        208.271
+      ],
+      "how many": [
+        8,
+        208.521,
+        208.865
+      ],
+      "how long": [
+        8,
+        209.115,
+        209.479
+      ],
+      "how often": [
+        8,
+        209.729,
+        210.189
+      ],
+      "how old": [
+        8,
+        210.439,
+        210.808
+      ],
+      "how far": [
+        8,
+        211.058,
+        211.41
+      ],
+      "question word auxiliary subject main verb": [
+        8,
+        211.66,
+        214.891
+      ],
+      "what did she say": [
+        8,
+        215.141,
+        215.754
+      ],
+      "when are you leaving": [
+        8,
+        216.004,
+        216.645
+      ],
+      "how long have you been here": [
+        8,
+        216.895,
+        217.741
+      ],
+      "why can t he come": [
+        8,
+        217.991,
+        218.652
+      ],
+      "who called you": [
+        8,
+        218.902,
+        219.405
+      ],
+      "what happened": [
+        8,
+        219.655,
+        220.117
+      ],
+      "who lives here": [
+        8,
+        220.367,
+        220.877
+      ],
+      "where is the station": [
+        8,
+        221.127,
+        221.916
+      ],
+      "can you tell me where the station is": [
+        8,
+        222.166,
+        223.425
+      ],
+      "what time does the shop open": [
+        8,
+        223.675,
+        224.735
+      ],
+      "do you know what time the shop opens": [
+        8,
+        224.985,
+        226.264
+      ],
+      "it s a nice day isn t it": [
+        8,
+        226.514,
+        227.441
+      ],
+      "you re a teacher aren t you": [
+        8,
+        227.691,
+        228.587
+      ],
+      "she doesn t eat meat does she": [
+        8,
+        228.837,
+        229.992
+      ],
+      "you didn t call me did you": [
+        8,
+        230.242,
+        231.339
+      ],
+      "i live in isfahan": [
+        8,
+        231.589,
+        232.535
+      ],
+      "she gets up at 6": [
+        8,
+        232.785,
+        233.762
+      ],
+      "this bag costs 50 dollars": [
+        8,
+        234.012,
+        235.456
+      ],
+      "i ve been a teacher for five years": [
+        8,
+        235.706,
+        237.176
+      ],
+      "he went to mashhad": [
+        8,
+        237.426,
+        238.24
+      ],
+      "i go to the gym twice a week": [
+        8,
+        238.49,
+        239.814
+      ],
+      "reza broke the window": [
+        8,
+        240.064,
+        241.032
+      ],
+      "where is the bank can you tell me": [
+        8,
+        241.282,
+        242.993
+      ],
+      "what time is it do you know": [
+        8,
+        243.243,
+        244.868
+      ],
+      "how much does it cost could you tell me": [
+        8,
+        245.118,
+        247.207
+      ],
+      "cheaper": [
+        8,
+        247.457,
+        247.885
+      ],
+      "the cheapest": [
+        8,
+        248.135,
+        249.052
+      ],
+      "nicer": [
+        8,
+        249.302,
+        249.789
+      ],
+      "the nicest": [
+        8,
+        250.039,
+        250.93
+      ],
+      "bigger hot": [
+        8,
+        251.18,
+        252.562
+      ],
+      "the biggest": [
+        8,
+        252.812,
+        253.497
+      ],
+      "easier happy": [
+        8,
+        253.747,
+        255.332
+      ],
+      "the easiest": [
+        8,
+        255.582,
+        256.375
+      ],
+      "more expensive": [
+        8,
+        256.625,
+        257.708
+      ],
+      "the most expensive": [
+        8,
+        257.958,
+        259.085
+      ],
+      "better bad": [
+        8,
+        259.335,
+        260.585
+      ],
+      "the best the worst the farthest": [
+        8,
+        260.835,
+        263.79
+      ],
+      "tehran is bigger than shiraz": [
+        8,
+        264.04,
+        265.962
+      ],
+      "my brother is older than me": [
+        8,
+        266.212,
+        267.731
+      ],
+      "this phone is more expensive than that one": [
+        8,
+        267.981,
+        269.76
+      ],
+      "better": [
+        8,
+        270.01,
+        270.316
+      ],
+      "she is as tall as her mother": [
+        8,
+        270.566,
+        271.87
+      ],
+      "this book isn t as good as the movie": [
+        8,
+        272.12,
+        273.765
+      ],
+      "cheap 2 big 3 happy 4 beautiful": [
+        8,
+        274.015,
+        276.944
+      ],
+      "good 6 bad 7 hot 8 interesting": [
+        8,
+        277.194,
+        279.996
+      ],
+      "easy 10 far": [
+        8,
+        280.246,
+        281.523
+      ],
+      "have has": [
+        8,
+        281.773,
+        282.995
+      ],
+      "i ve seen": [
+        8,
+        283.245,
+        283.834
+      ],
+      "she s gone": [
+        8,
+        284.084,
+        284.673
+      ],
+      "i haven t finished": [
+        8,
+        284.923,
+        285.731
+      ],
+      "have you eaten yes i have no i haven t": [
+        8,
+        285.981,
+        288.71
+      ],
+      "have you ever been to turkey": [
+        8,
+        288.96,
+        290.094
+      ],
+      "i ve never eaten sushi": [
+        8,
+        290.344,
+        291.41
+      ],
+      "she s read this book three times": [
+        8,
+        291.66,
+        293.323
+      ],
+      "i ve lived here for ten years": [
+        8,
+        293.573,
+        295.05
+      ],
+      "i ve lived here since 2015": [
+        8,
+        295.3,
+        296.859
+      ],
+      "how long have you known him": [
+        8,
+        297.109,
+        297.956
+      ],
+      "i ve lost my keys": [
+        8,
+        298.206,
+        299.089
+      ],
+      "she s just left": [
+        8,
+        299.339,
+        300.06
+      ],
+      "i ve already eaten": [
+        8,
+        300.31,
+        301.073
+      ],
+      "have you finished yet": [
+        8,
+        301.323,
+        302.068
+      ],
+      "i haven t seen it yet": [
+        8,
+        302.318,
+        303.125
+      ],
+      "i ve been to istanbul": [
+        8,
+        303.375,
+        304.431
+      ],
+      "i went to istanbul in 2019": [
+        8,
+        304.681,
+        306.534
+      ],
+      "i have seen him yesterday": [
+        8,
+        306.784,
+        307.901
+      ],
+      "i saw him yesterday": [
+        8,
+        308.151,
+        309.077
+      ],
+      "she s gone to shiraz": [
+        8,
+        309.327,
+        310.522
+      ],
+      "she s been to shiraz": [
+        8,
+        310.772,
+        311.846
+      ],
+      "i ve been learning english for three months": [
+        8,
+        312.096,
+        313.745
+      ],
+      "how long have you been waiting": [
+        8,
+        313.995,
+        314.911
+      ],
+      "see 2 go 3 eat 4 write 5 be": [
+        8,
+        315.161,
+        318.819
+      ],
+      "do 7 take 8 buy 9 meet 10 read": [
+        8,
+        319.069,
+        322.687
+      ],
+      "have you ever been to another country": [
+        8,
+        322.937,
+        324.189
+      ],
+      "how long have you lived in your city": [
+        8,
+        324.439,
+        325.64
+      ],
+      "have you ever seen a famous person": [
+        8,
+        325.89,
+        327.127
+      ],
+      "what s the best movie you ve ever seen": [
+        8,
+        327.377,
+        328.734
+      ],
+      "at 8 last night i was watching tv": [
+        8,
+        328.984,
+        330.643
+      ],
+      "what were you doing when i called": [
+        8,
+        330.893,
+        331.884
+      ],
+      "they weren t listening": [
+        8,
+        332.134,
+        332.842
+      ],
+      "i was cooking when the phone rang": [
+        8,
+        333.092,
+        334.234
+      ],
+      "while i was walking home i met an old friend": [
+        8,
+        334.484,
+        336.358
+      ],
+      "i used to smoke but i quit": [
+        8,
+        336.608,
+        337.829
+      ],
+      "she used to live in ahvaz": [
+        8,
+        338.079,
+        339.175
+      ],
+      "i didn t use to like coffee": [
+        8,
+        339.425,
+        340.512
+      ],
+      "did you use to play football": [
+        8,
+        340.762,
+        341.767
+      ],
+      "should": [
+        8,
+        342.017,
+        342.338
+      ],
+      "you should see a doctor": [
+        8,
+        342.588,
+        343.501
+      ],
+      "i must finish this today he must be tired": [
+        8,
+        343.751,
+        346.712
+      ],
+      "have to": [
+        8,
+        346.962,
+        347.388
+      ],
+      "i have to wear a uniform at work": [
+        8,
+        347.638,
+        348.916
+      ],
+      "don t have to": [
+        8,
+        349.166,
+        349.77
+      ],
+      "you don t have to come": [
+        8,
+        350.02,
+        350.733
+      ],
+      "mustn t": [
+        8,
+        350.983,
+        351.385
+      ],
+      "you mustn t smoke here": [
+        8,
+        351.635,
+        352.43
+      ],
+      "might may": [
+        8,
+        352.68,
+        353.731
+      ],
+      "it might rain i may be late": [
+        8,
+        353.981,
+        356.05
+      ],
+      "could": [
+        8,
+        356.3,
+        356.596
+      ],
+      "could you help me we could go tomorrow": [
+        8,
+        356.846,
+        358.926
+      ],
+      "would": [
+        8,
+        359.176,
+        359.435
+      ],
+      "would you like some tea i d love to": [
+        8,
+        359.685,
+        361.684
+      ],
+      "you don t have to pay": [
+        8,
+        361.934,
+        362.661
+      ],
+      "you mustn t pay": [
+        8,
+        362.911,
+        363.739
+      ],
+      "would you like a coffee yes i d love one no thanks": [
+        8,
+        363.989,
+        367.654
+      ],
+      "i d like a table for two please": [
+        8,
+        367.904,
+        369.299
+      ],
+      "would you mind waiting a moment": [
+        8,
+        369.549,
+        370.626
+      ],
+      "i d rather stay home tonight": [
+        8,
+        370.876,
+        372.0
+      ],
+      "what would you do": [
+        8,
+        372.25,
+        372.903
+      ],
+      "you should have told me": [
+        8,
+        373.153,
+        374.021
+      ],
+      "i shouldn t have said that": [
+        8,
+        374.271,
+        375.192
+      ],
+      "i have a headache": [
+        8,
+        375.442,
+        376.042
+      ],
+      "i can t sleep at night": [
+        8,
+        376.292,
+        377.2
+      ],
+      "my english is not improving": [
+        8,
+        377.45,
+        378.877
+      ],
+      "i m always late for work": [
+        8,
+        379.127,
+        380.359
+      ],
+      "if you heat water to 100 degrees it boils": [
+        8,
+        380.609,
+        382.847
+      ],
+      "if i drink coffee at night i can t sleep": [
+        8,
+        383.097,
+        384.897
+      ],
+      "if it rains i ll stay home": [
+        8,
+        385.147,
+        386.462
+      ],
+      "if you study you ll pass": [
+        8,
+        386.712,
+        387.988
+      ],
+      "i ll call you if i have time": [
+        8,
+        388.238,
+        389.347
+      ],
+      "if i had more time i would learn spanish": [
+        8,
+        389.597,
+        391.38
+      ],
+      "if i won the lottery i d buy a house": [
+        8,
+        391.63,
+        393.679
+      ],
+      "if i were you i d talk to him": [
+        8,
+        393.929,
+        395.484
+      ],
+      "if i had known i would have come": [
+        8,
+        395.734,
+        397.305
+      ],
+      "if she had studied she would have passed": [
+        8,
+        397.555,
+        399.193
+      ],
+      "i won t go unless you come with me": [
+        8,
+        399.443,
+        400.816
+      ],
+      "want need decide hope plan learn promise": [
+        8,
+        401.066,
+        406.284
+      ],
+      "forget agree try would like seem afford": [
+        8,
+        406.534,
+        411.197
+      ],
+      "i want to learn english": [
+        8,
+        411.447,
+        412.643
+      ],
+      "she decided to quit her job": [
+        8,
+        412.893,
+        414.144
+      ],
+      "i d like to ask a question": [
+        8,
+        414.394,
+        415.397
+      ],
+      "don t forget to call me": [
+        8,
+        415.647,
+        416.389
+      ],
+      "enjoy finish mind avoid keep practice": [
+        8,
+        416.639,
+        421.551
+      ],
+      "suggest miss give up can t stand imagine": [
+        8,
+        421.801,
+        426.142
+      ],
+      "i enjoy drawing": [
+        8,
+        426.392,
+        427.308
+      ],
+      "do you mind opening the window": [
+        8,
+        427.558,
+        428.698
+      ],
+      "keep practicing": [
+        8,
+        428.948,
+        429.657
+      ],
+      "he gave up smoking": [
+        8,
+        429.907,
+        430.807
+      ],
+      "like love hate start begin prefer": [
+        8,
+        431.057,
+        435.358
+      ],
+      "i like reading i like to read": [
+        8,
+        435.608,
+        437.373
+      ],
+      "it started raining it started to rain": [
+        8,
+        437.623,
+        439.782
+      ],
+      "i stopped smoking": [
+        8,
+        440.032,
+        440.988
+      ],
+      "i stopped to buy some water": [
+        8,
+        441.238,
+        442.482
+      ],
+      "i m interested in learning languages": [
+        8,
+        442.732,
+        444.317
+      ],
+      "she s good at drawing": [
+        8,
+        444.567,
+        445.322
+      ],
+      "thank you for coming": [
+        8,
+        445.572,
+        446.239
+      ],
+      "i m looking forward to seeing you": [
+        8,
+        446.489,
+        447.605
+      ],
+      "how about going out tonight": [
+        8,
+        447.855,
+        448.884
+      ],
+      "i went to the shop for buy bread": [
+        8,
+        449.134,
+        450.688
+      ],
+      "i went to the shop to buy bread": [
+        8,
+        450.938,
+        452.302
+      ],
+      "i m learning english to talk to people from other countries": [
+        8,
+        452.552,
+        454.726
+      ],
+      "i want learning english": [
+        8,
+        454.976,
+        456.336
+      ],
+      "she enjoys to swim": [
+        8,
+        456.586,
+        457.577
+      ],
+      "i came here for see you": [
+        8,
+        457.827,
+        459.001
+      ],
+      "thank you for help me": [
+        8,
+        459.251,
+        459.969
+      ],
+      "someone stole my bike": [
+        8,
+        460.219,
+        461.22
+      ],
+      "my bike was stolen": [
+        8,
+        461.47,
+        462.442
+      ],
+      "they make these phones in china": [
+        8,
+        462.692,
+        463.96
+      ],
+      "these phones are made in china": [
+        8,
+        464.21,
+        465.445
+      ],
+      "am is are p p": [
+        8,
+        465.695,
+        468.455
+      ],
+      "english is spoken all over the world": [
+        8,
+        468.705,
+        470.227
+      ],
+      "was were p p": [
+        8,
+        470.477,
+        472.635
+      ],
+      "this house was built in 1950": [
+        8,
+        472.885,
+        474.455
+      ],
+      "has have been p p": [
+        8,
+        474.705,
+        477.154
+      ],
+      "the meeting has been cancelled": [
+        8,
+        477.404,
+        478.399
+      ],
+      "will be p p": [
+        8,
+        478.649,
+        480.176
+      ],
+      "you will be contacted soon": [
+        8,
+        480.426,
+        481.503
+      ],
+      "can must be p p": [
+        8,
+        481.753,
+        484.112
+      ],
+      "this can be done online": [
+        8,
+        484.362,
+        485.365
+      ],
+      "this book was written by george orwell": [
+        8,
+        485.615,
+        487.041
+      ],
+      "the mona lisa was painted by leonardo da vinci": [
+        8,
+        487.291,
+        489.393
+      ],
+      "people speak english in canada": [
+        8,
+        489.643,
+        490.938
+      ],
+      "someone cleaned the room yesterday": [
+        8,
+        491.188,
+        492.482
+      ],
+      "they will finish the bridge next year": [
+        8,
+        492.732,
+        493.998
+      ],
+      "somebody has stolen my wallet": [
+        8,
+        494.248,
+        495.371
+      ],
+      "they built this mosque 400 years ago": [
+        8,
+        495.621,
+        497.29
+      ],
+      "the man who lives next door is a doctor": [
+        8,
+        497.54,
+        499.131
+      ],
+      "the book which i bought is great": [
+        8,
+        499.381,
+        500.643
+      ],
+      "people or things the car that i want is expensive": [
+        8,
+        500.893,
+        503.776
+      ],
+      "this is the caf where we first met": [
+        9,
+        0.05,
+        1.814
+      ],
+      "i have a friend whose father is a pilot": [
+        9,
+        2.064,
+        3.795
+      ],
+      "the movie we watched was boring": [
+        9,
+        4.045,
+        5.562
+      ],
+      "the woman i met yesterday is a writer": [
+        9,
+        5.812,
+        7.274
+      ],
+      "he said he was tired": [
+        9,
+        7.524,
+        8.55
+      ],
+      "she said she liked it": [
+        9,
+        8.8,
+        9.604
+      ],
+      "he said he would call me": [
+        9,
+        9.854,
+        10.669
+      ],
+      "she said she had finished": [
+        9,
+        10.919,
+        11.868
+      ],
+      "he said he was busy": [
+        9,
+        12.118,
+        12.92
+      ],
+      "he told me he was busy": [
+        9,
+        13.17,
+        14.11
+      ],
+      "he said me": [
+        9,
+        14.36,
+        14.816
+      ],
+      "she asked me where i lived": [
+        9,
+        15.066,
+        16.003
+      ],
+      "he asked me if i was married": [
+        9,
+        16.253,
+        17.28
+      ],
+      "i am happy": [
+        9,
+        17.53,
+        18.076
+      ],
+      "i will help you": [
+        9,
+        18.326,
+        18.843
+      ],
+      "my boss you are late": [
+        9,
+        19.093,
+        20.553
+      ],
+      "he asked do you like tea": [
+        9,
+        20.803,
+        22.096
+      ],
+      "she asked where is the station": [
+        9,
+        22.346,
+        23.926
+      ],
+      "turn off the light turn the light off": [
+        9,
+        24.176,
+        26.303
+      ],
+      "turn it off": [
+        9,
+        26.553,
+        26.974
+      ],
+      "pick me up at 7": [
+        9,
+        27.224,
+        28.027
+      ],
+      "look for give up find out turn down pick up": [
+        9,
+        28.277,
+        31.693
+      ],
+      "run out of show up calm down hang out figure out": [
+        9,
+        31.943,
+        35.572
+      ],
+      "1 one 2 two 3 three 4 four 5 five": [
+        9,
+        35.822,
+        38.234
+      ],
+      "6 six 7 seven 8 eight 9 nine 10 ten": [
+        9,
+        38.484,
+        41.006
+      ],
+      "11 eleven 12 twelve 13 thirteen 14 fourteen 15 fifteen": [
+        9,
+        41.256,
+        44.274
+      ],
+      "16 sixteen 17 seventeen 18 eighteen 19 nineteen 20 twenty": [
+        9,
+        44.524,
+        47.735
+      ],
+      "30 thirty 40 forty 50 fifty 60 sixty 70 seventy": [
+        9,
+        47.985,
+        50.939
+      ],
+      "80 eighty 90 ninety 100 a hundred 1 000 a thousand": [
+        9,
+        51.189,
+        53.596
+      ],
+      "1 000 000 a million": [
+        9,
+        53.846,
+        54.257
+      ],
+      "245 two hundred and forty five": [
+        9,
+        54.507,
+        55.552
+      ],
+      "1 500 one thousand five hundred": [
+        9,
+        55.802,
+        56.747
+      ],
+      "5 three point five": [
+        9,
+        56.997,
+        57.614
+      ],
+      "50 fifty percent": [
+        9,
+        57.864,
+        58.406
+      ],
+      "1985 nineteen eighty five": [
+        9,
+        58.656,
+        59.462
+      ],
+      "2000 two thousand": [
+        9,
+        59.712,
+        60.178
+      ],
+      "2009 two thousand and nine": [
+        9,
+        60.428,
+        61.197
+      ],
+      "2026 twenty twenty six": [
+        9,
+        61.447,
+        62.358
+      ],
+      "1st first 2nd second 3rd third 4th fourth 5th fifth": [
+        9,
+        62.608,
+        67.208
+      ],
+      "8th eighth 9th ninth 12th twelfth 20th twentieth 21st twenty first": [
+        9,
+        67.458,
+        72.307
+      ],
+      "my birthday is on may 5th": [
+        9,
+        72.557,
+        74.257
+      ],
+      "monday tuesday wednesday thursday friday saturday sunday": [
+        9,
+        74.507,
+        81.355
+      ],
+      "january february march april may june july": [
+        9,
+        81.605,
+        87.759
+      ],
+      "august september october november december": [
+        9,
+        88.009,
+        92.553
+      ],
+      "spring summer autumn fall winter": [
+        9,
+        92.803,
+        97.002
+      ],
+      "what time is it do you have the time": [
+        9,
+        97.252,
+        99.07
+      ],
+      "7 00 it s seven": [
+        9,
+        99.32,
+        99.904
+      ],
+      "7 05 it s five past seven seven oh five": [
+        9,
+        100.154,
+        102.611
+      ],
+      "7 15 it s quarter past seven seven fifteen": [
+        9,
+        102.861,
+        105.076
+      ],
+      "7 30 it s half past seven seven thirty": [
+        9,
+        105.326,
+        107.582
+      ],
+      "7 45 it s quarter to eight seven forty five": [
+        9,
+        107.832,
+        110.278
+      ],
+      "7 50 it s ten to eight seven fifty": [
+        9,
+        110.528,
+        112.561
+      ],
+      "a m morning p m after noon": [
+        9,
+        112.811,
+        115.578
+      ],
+      "father dad": [
+        9,
+        115.828,
+        116.867
+      ],
+      "mother mom mum": [
+        9,
+        117.117,
+        119.019
+      ],
+      "parents": [
+        9,
+        119.269,
+        119.825
+      ],
+      "children kids": [
+        9,
+        120.075,
+        121.253
+      ],
+      "daughter": [
+        9,
+        121.503,
+        121.812
+      ],
+      "brother": [
+        9,
+        122.062,
+        122.377
+      ],
+      "sister": [
+        9,
+        122.627,
+        122.988
+      ],
+      "husband": [
+        9,
+        123.238,
+        123.589
+      ],
+      "grandfather": [
+        9,
+        123.839,
+        124.47
+      ],
+      "grandmother": [
+        9,
+        124.72,
+        125.215
+      ],
+      "uncle": [
+        9,
+        125.465,
+        125.734
+      ],
+      "cousin": [
+        9,
+        125.984,
+        126.385
+      ],
+      "nephew niece": [
+        9,
+        126.635,
+        127.88
+      ],
+      "father in law": [
+        9,
+        128.13,
+        128.795
+      ],
+      "relatives": [
+        9,
+        129.045,
+        129.664
+      ],
+      "i m married with two kids": [
+        9,
+        129.914,
+        131.117
+      ],
+      "i have one brother and two sisters": [
+        9,
+        131.367,
+        133.211
+      ],
+      "i m the oldest the youngest the middle child": [
+        9,
+        133.461,
+        136.476
+      ],
+      "we re a close family": [
+        9,
+        136.726,
+        137.779
+      ],
+      "tall short slim overweight young old": [
+        9,
+        138.029,
+        142.824
+      ],
+      "good looking bald with dark hair with glasses": [
+        9,
+        143.074,
+        146.619
+      ],
+      "kind friendly funny shy patient lazy": [
+        9,
+        146.869,
+        151.802
+      ],
+      "hard working smart calm honest creative": [
+        9,
+        152.052,
+        156.344
+      ],
+      "she s tall and slim with long dark hair": [
+        9,
+        156.594,
+        159.212
+      ],
+      "he s really funny and very kind": [
+        9,
+        159.462,
+        161.19
+      ],
+      "what s he like": [
+        9,
+        161.44,
+        162.101
+      ],
+      "what does he look like": [
+        9,
+        162.351,
+        163.217
+      ],
+      "happy": [
+        9,
+        163.467,
+        163.791
+      ],
+      "tired": [
+        9,
+        164.041,
+        164.482
+      ],
+      "bored": [
+        9,
+        164.732,
+        165.212
+      ],
+      "angry": [
+        9,
+        165.462,
+        165.99
+      ],
+      "upset": [
+        9,
+        166.24,
+        166.723
+      ],
+      "worried": [
+        9,
+        166.973,
+        167.443
+      ],
+      "nervous": [
+        9,
+        167.693,
+        168.298
+      ],
+      "excited": [
+        9,
+        168.548,
+        169.14
+      ],
+      "scared": [
+        9,
+        169.39,
+        170.02
+      ],
+      "surprised": [
+        9,
+        170.27,
+        170.946
+      ],
+      "confused": [
+        9,
+        171.196,
+        171.932
+      ],
+      "proud": [
+        9,
+        172.182,
+        172.606
+      ],
+      "embarrassed": [
+        9,
+        172.856,
+        173.595
+      ],
+      "relaxed": [
+        9,
+        173.845,
+        174.531
+      ],
+      "stressed": [
+        9,
+        174.781,
+        175.385
+      ],
+      "wake up get up take a shower": [
+        9,
+        175.635,
+        178.181
+      ],
+      "brush my teeth get dressed have breakfast": [
+        9,
+        178.431,
+        181.537
+      ],
+      "go to work start work have lunch": [
+        9,
+        181.787,
+        184.629
+      ],
+      "finish work come home cook dinner": [
+        9,
+        184.879,
+        187.663
+      ],
+      "do the dishes do the laundry go shopping": [
+        9,
+        187.913,
+        190.783
+      ],
+      "take a nap watch tv check my phone": [
+        9,
+        191.033,
+        194.008
+      ],
+      "go for a walk read a book go to bed": [
+        9,
+        194.258,
+        196.888
+      ],
+      "living room bedroom kitchen bathroom balcony yard": [
+        9,
+        197.138,
+        202.25
+      ],
+      "sofa bed table chair fridge oven washing machine": [
+        9,
+        202.5,
+        208.686
+      ],
+      "i live in an apartment a flat on the third floor": [
+        9,
+        208.936,
+        211.905
+      ],
+      "bank bakery pharmacy hospital school supermarket": [
+        9,
+        212.155,
+        217.377
+      ],
+      "post office restaurant caf park mosque museum": [
+        9,
+        217.627,
+        222.916
+      ],
+      "bus stop subway underground gas station petrol station": [
+        9,
+        223.166,
+        227.887
+      ],
+      "bread rice meat chicken fish eggs cheese butter": [
+        9,
+        228.137,
+        235.317
+      ],
+      "tomato potato onion cucumber carrot": [
+        9,
+        235.567,
+        239.789
+      ],
+      "apple orange banana grapes watermelon": [
+        9,
+        240.039,
+        244.26
+      ],
+      "water tea coffee juice milk": [
+        9,
+        244.51,
+        248.423
+      ],
+      "delicious sweet salty spicy sour bitter": [
+        9,
+        248.673,
+        253.982
+      ],
+      "it s sunny cloudy rainy windy snowy foggy": [
+        9,
+        254.232,
+        259.473
+      ],
+      "it s hot warm cool cold freezing": [
+        9,
+        259.723,
+        265.217
+      ],
+      "what s the weather like today": [
+        9,
+        265.467,
+        266.652
+      ],
+      "it s going to rain later": [
+        9,
+        266.902,
+        267.91
+      ],
+      "what do you do": [
+        9,
+        268.16,
+        270.139
+      ],
+      "i m a teacher i work as a teacher": [
+        9,
+        270.389,
+        271.161
+      ],
+      "i work at a school i work in education": [
+        9,
+        271.411,
+        273.839
+      ],
+      "i ve been teaching for five years": [
+        9,
+        274.089,
+        275.698
+      ],
+      "i work full time part time": [
+        9,
+        275.948,
+        277.634
+      ],
+      "i m self employed i m retired": [
+        9,
+        277.884,
+        279.978
+      ],
+      "teacher doctor nurse engineer lawyer driver": [
+        9,
+        280.228,
+        286.616
+      ],
+      "artist photographer writer translator accountant": [
+        9,
+        286.866,
+        291.9
+      ],
+      "shop assistant programmer designer chef": [
+        9,
+        292.15,
+        296.063
+      ],
+      "what do you do in your free time": [
+        9,
+        296.313,
+        297.308
+      ],
+      "in my free time i like": [
+        9,
+        297.558,
+        298.874
+      ],
+      "drawing painting reading writing cooking": [
+        9,
+        299.124,
+        303.884
+      ],
+      "watching movies listening to music playing football": [
+        9,
+        304.134,
+        307.488
+      ],
+      "going to the gym hiking traveling gaming": [
+        9,
+        307.738,
+        311.977
+      ],
+      "i m really into": [
+        9,
+        312.227,
+        313.123
+      ],
+      "small": [
+        9,
+        313.373,
+        313.848
+      ],
+      "expensive": [
+        9,
+        314.098,
+        314.638
+      ],
+      "cheap": [
+        9,
+        314.888,
+        315.133
+      ],
+      "new young": [
+        9,
+        315.383,
+        316.741
+      ],
+      "difficult hard": [
+        9,
+        316.991,
+        318.404
+      ],
+      "early": [
+        9,
+        318.654,
+        319.024
+      ],
+      "right": [
+        9,
+        319.274,
+        319.541
+      ],
+      "wrong": [
+        9,
+        319.791,
+        320.187
+      ],
+      "empty": [
+        9,
+        320.437,
+        320.786
+      ],
+      "closed": [
+        9,
+        321.036,
+        321.516
+      ],
+      "clean": [
+        9,
+        321.766,
+        322.134
+      ],
+      "dirty": [
+        9,
+        322.384,
+        322.788
+      ],
+      "noisy": [
+        9,
+        323.038,
+        323.484
+      ],
+      "quiet": [
+        9,
+        323.734,
+        324.087
+      ],
+      "strong": [
+        9,
+        324.337,
+        324.828
+      ],
+      "dangerous": [
+        9,
+        325.078,
+        325.847
+      ],
+      "cheap 2 early 3 noisy 4 empty": [
+        9,
+        326.097,
+        329.678
+      ],
+      "easy 6 weak 7 dirty 8 busy": [
+        9,
+        329.928,
+        333.266
+      ],
+      "how long have you been doing it": [
+        9,
+        333.516,
+        334.429
+      ],
+      "what do you like about your job": [
+        9,
+        334.679,
+        335.812
+      ],
+      "is there anything you re not a fan of": [
+        9,
+        336.062,
+        337.558
+      ],
+      "hi i m emma nice to meet you": [
+        9,
+        337.808,
+        339.72
+      ],
+      "hi emma i m amir nice to meet you too": [
+        9,
+        339.97,
+        342.357
+      ],
+      "where are you from amir": [
+        9,
+        342.607,
+        343.486
+      ],
+      "i m from iran i live in tehran how about you": [
+        9,
+        343.736,
+        347.091
+      ],
+      "i m from canada from toronto so what do you do": [
+        9,
+        347.341,
+        350.409
+      ],
+      "i m a teacher i teach at a high school": [
+        9,
+        350.659,
+        352.549
+      ],
+      "oh that s cool how long have you been teaching": [
+        9,
+        352.799,
+        355.143
+      ],
+      "about five years now what about you": [
+        9,
+        355.393,
+        357.544
+      ],
+      "i m a nurse so how s your english it sounds great": [
+        9,
+        357.794,
+        361.218
+      ],
+      "thanks i m still learning but i m getting better": [
+        9,
+        361.468,
+        364.07
+      ],
+      "well you re doing really well": [
+        9,
+        364.32,
+        365.596
+      ],
+      "thank you that s very kind of you": [
+        9,
+        365.846,
+        367.497
+      ],
+      "nice to meet you": [
+        9,
+        367.747,
+        368.369
+      ],
+      "how about you what about you": [
+        9,
+        368.619,
+        370.34
+      ],
+      "so what do you do": [
+        9,
+        370.59,
+        371.337
+      ],
+      "that s cool": [
+        9,
+        371.587,
+        372.124
+      ],
+      "i m getting better": [
+        9,
+        372.374,
+        372.976
+      ],
+      "that s very kind of you": [
+        9,
+        373.226,
+        374.073
+      ],
+      "so do you enjoy teaching": [
+        9,
+        374.323,
+        375.567
+      ],
+      "yeah i do it can be tiring but i love working with kids": [
+        9,
+        375.817,
+        379.319
+      ],
+      "what subject do you teach": [
+        9,
+        379.569,
+        380.516
+      ],
+      "art mostly i m also a photographer": [
+        9,
+        380.766,
+        383.224
+      ],
+      "no way that s amazing what kind of photos do you take": [
+        9,
+        383.474,
+        386.859
+      ],
+      "mostly street and nature photography sometimes portraits too": [
+        9,
+        387.109,
+        390.71
+      ],
+      "do you post them online": [
+        9,
+        390.96,
+        391.848
+      ],
+      "sometimes yeah i ll show you some if you want": [
+        9,
+        392.098,
+        394.4
+      ],
+      "i d love to see them": [
+        9,
+        394.65,
+        395.586
+      ],
+      "sure what do you like doing when you re not working": [
+        9,
+        395.836,
+        399.548
+      ],
+      "i m really into hiking i go almost every weekend": [
+        9,
+        399.798,
+        402.268
+      ],
+      "nice i used to go hiking a lot but i don t have much time now": [
+        9,
+        402.518,
+        405.175
+      ],
+      "it can be tiring": [
+        9,
+        405.425,
+        406.207
+      ],
+      "funny stuff": [
+        9,
+        406.457,
+        406.974
+      ],
+      "i d love to": [
+        9,
+        407.224,
+        407.757
+      ],
+      "i used to": [
+        9,
+        408.007,
+        408.535
+      ],
+      "do you enjoy your job": [
+        9,
+        408.785,
+        409.674
+      ],
+      "what do you like doing when you re not working": [
+        9,
+        409.924,
+        411.426
+      ],
+      "what did you use to do as a hobby": [
+        9,
+        411.676,
+        413.137
+      ],
+      "hi there are you ready to order": [
+        9,
+        413.387,
+        414.929
+      ],
+      "yes please could i have a cappuccino": [
+        9,
+        415.179,
+        417.521
+      ],
+      "sure what size small medium or large": [
+        9,
+        417.771,
+        420.128
+      ],
+      "medium please": [
+        9,
+        420.378,
+        420.916
+      ],
+      "anything else": [
+        9,
+        421.166,
+        421.701
+      ],
+      "yes i d like a piece of chocolate cake": [
+        9,
+        421.951,
+        423.527
+      ],
+      "for here or to go": [
+        9,
+        423.777,
+        424.558
+      ],
+      "for here please": [
+        9,
+        424.808,
+        425.297
+      ],
+      "excuse me could we get the check please": [
+        9,
+        425.547,
+        427.306
+      ],
+      "of course here you go": [
+        9,
+        427.556,
+        428.95
+      ],
+      "can i pay by card": [
+        9,
+        429.2,
+        429.917
+      ],
+      "sure": [
+        9,
+        430.167,
+        430.389
+      ],
+      "thanks keep the change": [
+        9,
+        430.639,
+        431.745
+      ],
+      "are you ready to order": [
+        9,
+        431.995,
+        432.702
+      ],
+      "could i have i d like": [
+        9,
+        432.952,
+        434.799
+      ],
+      "the check the bill": [
+        9,
+        435.049,
+        435.923
+      ],
+      "here you go": [
+        9,
+        436.173,
+        436.503
+      ],
+      "keep the change": [
+        9,
+        436.753,
+        437.193
+      ],
+      "hi can i help you": [
+        9,
+        437.443,
+        438.179
+      ],
+      "i m just looking thanks": [
+        9,
+        438.429,
+        439.34
+      ],
+      "excuse me do you have this in a larger size": [
+        9,
+        439.59,
+        441.732
+      ],
+      "let me check what size are you": [
+        9,
+        441.982,
+        443.376
+      ],
+      "medium i think": [
+        9,
+        443.626,
+        444.259
+      ],
+      "here you go the fitting room is over there": [
+        9,
+        444.509,
+        446.129
+      ],
+      "thanks it fits perfectly how much is it": [
+        9,
+        446.379,
+        448.89
+      ],
+      "it s 45 dollars": [
+        9,
+        449.14,
+        449.891
+      ],
+      "is there any discount": [
+        9,
+        450.141,
+        450.933
+      ],
+      "actually it s 20 off today": [
+        9,
+        451.183,
+        452.705
+      ],
+      "great i ll take it": [
+        9,
+        452.955,
+        453.759
+      ],
+      "i m just looking": [
+        9,
+        454.009,
+        454.503
+      ],
+      "do you have this in": [
+        9,
+        454.753,
+        455.551
+      ],
+      "it fits": [
+        9,
+        455.801,
+        456.168
+      ],
+      "how much is it": [
+        9,
+        456.418,
+        456.843
+      ],
+      "i ll take it": [
+        9,
+        457.093,
+        457.434
+      ],
+      "excuse me sorry to bother you is there a pharmacy near here": [
+        9,
+        457.684,
+        460.437
+      ],
+      "yes there s one on park street": [
+        9,
+        460.687,
+        462.034
+      ],
+      "how do i get there": [
+        9,
+        462.284,
+        462.803
+      ],
+      "go straight ahead for two blocks then turn left at the traffic lights": [
+        9,
+        463.053,
+        465.625
+      ],
+      "it s on your right next to the bank": [
+        9,
+        465.875,
+        467.22
+      ],
+      "is it far": [
+        9,
+        467.47,
+        467.948
+      ],
+      "no it s about a five minute walk": [
+        9,
+        468.198,
+        469.687
+      ],
+      "sorry could you say that again a bit more slowly": [
+        9,
+        469.937,
+        472.459
+      ],
+      "sure straight for two blocks left at the lights and it s on the right": [
+        9,
+        472.709,
+        478.701
+      ],
+      "got it thanks so much": [
+        9,
+        478.951,
+        479.979
+      ],
+      "no problem": [
+        9,
+        480.229,
+        480.709
+      ],
+      "sorry to bother you": [
+        9,
+        480.959,
+        481.674
+      ],
+      "go straight ahead": [
+        9,
+        481.924,
+        482.564
+      ],
+      "turn left right": [
+        9,
+        482.814,
+        483.809
+      ],
+      "it s on your right": [
+        9,
+        484.059,
+        484.605
+      ],
+      "a five minute walk": [
+        9,
+        484.855,
+        485.559
+      ],
+      "hey can you hear me": [
+        9,
+        485.809,
+        486.776
+      ],
+      "yeah i can hear you can you see me": [
+        9,
+        487.026,
+        488.752
+      ],
+      "yes perfectly so nice to finally talk": [
+        9,
+        489.002,
+        491.587
+      ],
+      "same here how s your day going": [
+        9,
+        491.837,
+        493.483
+      ],
+      "pretty good thanks it s evening here what time is it there": [
+        9,
+        493.733,
+        496.651
+      ],
+      "it s 9 a m i just had breakfast": [
+        9,
+        496.901,
+        498.496
+      ],
+      "oh nice so should we speak english first and then persian": [
+        9,
+        498.746,
+        501.711
+      ],
+      "sounds good thirty minutes each": [
+        9,
+        501.961,
+        503.463
+      ],
+      "perfect by the way please correct me if i make mistakes": [
+        9,
+        503.713,
+        506.637
+      ],
+      "sure no problem oh sorry you re breaking up a bit": [
+        9,
+        506.887,
+        509.763
+      ],
+      "is it better now": [
+        9,
+        510.013,
+        510.623
+      ],
+      "yes much better": [
+        9,
+        510.873,
+        511.792
+      ],
+      "can you hear me": [
+        9,
+        512.042,
+        512.805
+      ],
+      "same here": [
+        9,
+        513.055,
+        513.68
+      ],
+      "how s your day going": [
+        9,
+        513.93,
+        514.53
+      ],
+      "please correct me": [
+        9,
+        514.78,
+        515.33
+      ],
+      "you re breaking up": [
+        9,
+        515.58,
+        516.195
+      ],
+      "how was your weekend": [
+        9,
+        516.445,
+        517.282
+      ],
+      "it was great actually we went to the mountains": [
+        9,
+        517.532,
+        518.287
+      ],
+      "oh really where did you go": [
+        9,
+        518.537,
+        518.962
+      ],
+      "to darband near tehran we went hiking and had lunch there": [
+        9,
+        519.212,
+        522.518
+      ],
+      "sounds amazing was it crowded": [
+        9,
+        522.768,
+        524.083
+      ],
+      "a little yeah but the weather was perfect": [
+        9,
+        524.333,
+        526.266
+      ],
+      "nice i didn t do much i just stayed home and watched a series": [
+        9,
+        526.516,
+        529.739
+      ],
+      "what did you watch": [
+        9,
+        529.989,
+        530.452
+      ],
+      "friends i ve seen it like five times but i still love it": [
+        9,
+        530.702,
+        533.282
+      ],
+      "ha me too it s great for learning english": [
+        10,
+        0.05,
+        2.867
+      ],
+      "actually": [
+        10,
+        3.117,
+        3.586
+      ],
+      "sounds amazing": [
+        10,
+        3.836,
+        4.502
+      ],
+      "i didn t do much": [
+        10,
+        4.752,
+        5.59
+      ],
+      "like five times": [
+        10,
+        5.84,
+        6.884
+      ],
+      "what do you think about learning languages with apps": [
+        10,
+        7.134,
+        8.892
+      ],
+      "honestly i think they re useful but they re not enough": [
+        10,
+        9.142,
+        11.833
+      ],
+      "really why do you say that": [
+        10,
+        12.083,
+        13.23
+      ],
+      "well apps are good for vocabulary but you need real conversations to speak": [
+        10,
+        13.48,
+        17.725
+      ],
+      "that s a good point but some people learn a lot with apps": [
+        10,
+        17.975,
+        20.506
+      ],
+      "i see what you mean but i m not sure they can speak fluently": [
+        10,
+        20.756,
+        23.261
+      ],
+      "fair enough so what s the best way in your opinion": [
+        10,
+        23.511,
+        25.971
+      ],
+      "if you ask me it s a mix watching shows reading and talking to people": [
+        10,
+        26.221,
+        30.393
+      ],
+      "yeah i totally agree": [
+        10,
+        30.643,
+        31.605
+      ],
+      "what do you think about": [
+        10,
+        31.855,
+        32.576
+      ],
+      "why do you say that": [
+        10,
+        32.826,
+        33.455
+      ],
+      "that s a good point": [
+        10,
+        33.705,
+        34.298
+      ],
+      "i see what you mean but": [
+        10,
+        34.548,
+        35.585
+      ],
+      "if you ask me": [
+        10,
+        35.835,
+        36.477
+      ],
+      "i totally agree": [
+        10,
+        36.727,
+        37.764
+      ],
+      "is social media good or bad for kids": [
+        10,
+        38.014,
+        40.07
+      ],
+      "is it better to live in a big city or a small town": [
+        10,
+        40.32,
+        42.496
+      ],
+      "should students wear school uniforms": [
+        10,
+        42.746,
+        44.26
+      ],
+      "are you free this friday": [
+        10,
+        44.51,
+        45.416
+      ],
+      "i think so why": [
+        10,
+        45.666,
+        46.633
+      ],
+      "do you want to grab a coffee": [
+        10,
+        46.883,
+        47.657
+      ],
+      "sure i d love to what time works for you": [
+        10,
+        47.907,
+        50.152
+      ],
+      "how about 5 o clock": [
+        10,
+        50.402,
+        51.077
+      ],
+      "hmm 5 is a bit early for me could we make it 6": [
+        10,
+        51.327,
+        54.125
+      ],
+      "6 works let s meet at the caf on vali asr street": [
+        10,
+        54.375,
+        57.191
+      ],
+      "perfect see you then": [
+        10,
+        57.441,
+        58.63
+      ],
+      "hey i m so sorry but something came up can we reschedule": [
+        10,
+        58.88,
+        62.064
+      ],
+      "no worries how about next monday": [
+        10,
+        62.314,
+        63.908
+      ],
+      "great thanks for understanding": [
+        10,
+        64.158,
+        65.493
+      ],
+      "are you free": [
+        10,
+        65.743,
+        66.191
+      ],
+      "grab a coffee": [
+        10,
+        66.441,
+        66.969
+      ],
+      "what time works for you": [
+        10,
+        67.219,
+        68.025
+      ],
+      "could we make it 6": [
+        10,
+        68.275,
+        69.057
+      ],
+      "something came up": [
+        10,
+        69.307,
+        70.012
+      ],
+      "reschedule": [
+        10,
+        70.262,
+        70.77
+      ],
+      "no worries": [
+        10,
+        71.02,
+        71.484
+      ],
+      "at check in": [
+        10,
+        71.734,
+        72.499
+      ],
+      "can i see your passport please": [
+        10,
+        72.749,
+        73.89
+      ],
+      "here you are": [
+        10,
+        74.14,
+        74.501
+      ],
+      "do you have any bags to check": [
+        10,
+        74.751,
+        75.732
+      ],
+      "just one and this is my carry on": [
+        10,
+        75.982,
+        77.576
+      ],
+      "window or aisle seat": [
+        10,
+        77.826,
+        78.733
+      ],
+      "window please": [
+        10,
+        78.983,
+        79.482
+      ],
+      "here s your boarding pass boarding starts at 10 30 gate 12": [
+        10,
+        79.732,
+        82.577
+      ],
+      "at the hotel": [
+        10,
+        82.827,
+        83.355
+      ],
+      "hi i have a reservation under the name karimi": [
+        10,
+        83.605,
+        85.808
+      ],
+      "let me check yes three nights a double room": [
+        10,
+        86.058,
+        88.519
+      ],
+      "that s right what time is breakfast": [
+        10,
+        88.769,
+        90.029
+      ],
+      "from 7 to 10 here s your key card room 305": [
+        10,
+        90.279,
+        92.982
+      ],
+      "thanks is there wi fi": [
+        10,
+        93.232,
+        94.276
+      ],
+      "yes the password is on the card": [
+        10,
+        94.526,
+        95.922
+      ],
+      "bags to check": [
+        10,
+        96.172,
+        96.976
+      ],
+      "carry on": [
+        10,
+        97.226,
+        97.649
+      ],
+      "window aisle seat": [
+        10,
+        97.899,
+        98.949
+      ],
+      "boarding pass": [
+        10,
+        99.199,
+        99.876
+      ],
+      "a reservation under the name": [
+        10,
+        100.126,
+        101.467
+      ],
+      "what seems to be the problem": [
+        10,
+        101.717,
+        102.675
+      ],
+      "i ve had a bad headache and a sore throat for three days": [
+        10,
+        102.925,
+        105.189
+      ],
+      "do you have a fever": [
+        10,
+        105.439,
+        106.096
+      ],
+      "yes a little and i feel really tired": [
+        10,
+        106.346,
+        108.08
+      ],
+      "any allergies to medicine": [
+        10,
+        108.33,
+        109.373
+      ],
+      "no not that i know of": [
+        10,
+        109.623,
+        110.623
+      ],
+      "ok it looks like a virus get some rest and drink plenty of water": [
+        10,
+        110.873,
+        114.262
+      ],
+      "take this twice a day after meals": [
+        10,
+        114.512,
+        115.891
+      ],
+      "how long will it take to get better": [
+        10,
+        116.141,
+        117.213
+      ],
+      "you should feel better in a few days": [
+        10,
+        117.463,
+        118.75
+      ],
+      "i ve had for three days": [
+        10,
+        119.0,
+        119.928
+      ],
+      "a sore throat a fever": [
+        10,
+        120.178,
+        121.755
+      ],
+      "not that i know of": [
+        10,
+        122.005,
+        122.688
+      ],
+      "twice a day after meals": [
+        10,
+        122.938,
+        124.041
+      ],
+      "excuse me i m sorry but i think there s a mistake with my order": [
+        10,
+        124.291,
+        126.972
+      ],
+      "i ordered the chicken not the fish": [
+        10,
+        127.222,
+        128.991
+      ],
+      "oh i m so sorry about that i ll change it right away": [
+        10,
+        129.241,
+        131.175
+      ],
+      "thanks no problem": [
+        10,
+        131.425,
+        132.318
+      ],
+      "you re late": [
+        10,
+        132.568,
+        133.157
+      ],
+      "i know i m really sorry the traffic was terrible": [
+        10,
+        133.407,
+        135.849
+      ],
+      "it s ok don t worry about it": [
+        10,
+        136.099,
+        137.117
+      ],
+      "it won t happen again i promise": [
+        10,
+        137.367,
+        138.551
+      ],
+      "i m sorry but i think there s a mistake": [
+        10,
+        138.801,
+        140.122
+      ],
+      "i m so sorry about that": [
+        10,
+        140.372,
+        141.383
+      ],
+      "right away": [
+        10,
+        141.633,
+        141.954
+      ],
+      "don t worry about it": [
+        10,
+        142.204,
+        142.799
+      ],
+      "it won t happen again": [
+        10,
+        143.049,
+        143.692
+      ],
+      "sorry i didn t catch that": [
+        10,
+        143.942,
+        144.827
+      ],
+      "could you say that again please": [
+        10,
+        145.077,
+        146.062
+      ],
+      "could you speak a bit more slowly": [
+        10,
+        146.312,
+        147.476
+      ],
+      "i m not sure how to say this but": [
+        10,
+        147.726,
+        149.257
+      ],
+      "let me think for a second": [
+        10,
+        149.507,
+        150.298
+      ],
+      "sorry my english isn t perfect but i ll try": [
+        10,
+        150.548,
+        152.148
+      ],
+      "of course sorry about that": [
+        10,
+        152.398,
+        153.651
+      ],
+      "how s it going": [
+        10,
+        153.901,
+        154.347
+      ],
+      "a i m going to work b pretty good thanks you c yes it is": [
+        10,
+        154.597,
+        159.573
+      ],
+      "do you mind if i sit here": [
+        10,
+        159.823,
+        160.614
+      ],
+      "a yes sit b no not at all go ahead c i don t mind you": [
+        10,
+        160.864,
+        165.672
+      ],
+      "thanks for your help": [
+        10,
+        165.922,
+        166.599
+      ],
+      "a no problem b yes thanks c welcome to you": [
+        10,
+        166.849,
+        171.028
+      ],
+      "i m sorry i m late": [
+        10,
+        171.278,
+        171.927
+      ],
+      "a yes you are b don t worry about it c no sorry": [
+        10,
+        172.177,
+        176.405
+      ],
+      "a yes i would like b yes please i d love some c i like tea": [
+        10,
+        176.655,
+        181.147
+      ],
+      "what you hear": [
+        10,
+        181.397,
+        181.892
+      ],
+      "gonna i m gonna call her": [
+        10,
+        182.142,
+        183.821
+      ],
+      "wanna do you wanna come": [
+        10,
+        184.071,
+        185.5
+      ],
+      "gotta hafta i gotta go": [
+        10,
+        185.75,
+        187.435
+      ],
+      "hasta": [
+        10,
+        187.685,
+        187.974
+      ],
+      "gimme gimme a second": [
+        10,
+        188.224,
+        189.576
+      ],
+      "lemme lemme see": [
+        10,
+        189.826,
+        191.144
+      ],
+      "dunno i dunno": [
+        10,
+        191.394,
+        192.654
+      ],
+      "kinda it s kinda weird": [
+        10,
+        192.904,
+        194.502
+      ],
+      "sorta": [
+        10,
+        194.752,
+        195.144
+      ],
+      "a lotta": [
+        10,
+        195.394,
+        195.914
+      ],
+      "outta get outta here": [
+        10,
+        196.164,
+        197.675
+      ],
+      "coulda": [
+        10,
+        197.925,
+        198.278
+      ],
+      "shoulda you shoulda told me": [
+        10,
+        198.528,
+        200.3
+      ],
+      "woulda": [
+        10,
+        200.55,
+        200.883
+      ],
+      "musta": [
+        10,
+        201.133,
+        201.676
+      ],
+      "whaddaya whaddaya want": [
+        10,
+        201.926,
+        203.265
+      ],
+      "whatcha whatcha doing": [
+        10,
+        203.515,
+        205.011
+      ],
+      "didja didja see that": [
+        10,
+        205.261,
+        206.839
+      ],
+      "wouldja": [
+        10,
+        207.089,
+        207.481
+      ],
+      "doncha": [
+        10,
+        207.731,
+        208.164
+      ],
+      "gotcha gotcha": [
+        10,
+        208.414,
+        209.763
+      ],
+      "cause cuz": [
+        10,
+        210.013,
+        211.221
+      ],
+      "em tell em": [
+        10,
+        211.471,
+        212.472
+      ],
+      "n rock n roll": [
+        10,
+        212.722,
+        214.082
+      ],
+      "an apple": [
+        10,
+        214.332,
+        214.761
+      ],
+      "pick it up": [
+        10,
+        215.011,
+        215.404
+      ],
+      "check it out": [
+        10,
+        215.654,
+        216.086
+      ],
+      "not at all": [
+        10,
+        216.336,
+        216.871
+      ],
+      "did you": [
+        10,
+        217.121,
+        217.464
+      ],
+      "would you": [
+        10,
+        217.714,
+        218.114
+      ],
+      "won t you": [
+        10,
+        218.364,
+        218.811
+      ],
+      "tell him": [
+        10,
+        219.061,
+        219.42
+      ],
+      "i m gonna call her later": [
+        10,
+        219.67,
+        220.614
+      ],
+      "whaddaya want for dinner": [
+        10,
+        220.864,
+        221.592
+      ],
+      "i dunno": [
+        10,
+        221.842,
+        222.269
+      ],
+      "lemme see": [
+        10,
+        222.519,
+        223.01
+      ],
+      "you shoulda told me": [
+        10,
+        223.26,
+        224.103
+      ],
+      "i gotta go": [
+        10,
+        224.353,
+        224.867
+      ],
+      "wanna grab a coffee": [
+        10,
+        225.117,
+        225.918
+      ],
+      "didja see that": [
+        10,
+        226.168,
+        226.724
+      ],
+      "gimme a sec": [
+        10,
+        226.974,
+        227.488
+      ],
+      "whatcha doing": [
+        10,
+        227.738,
+        228.264
+      ],
+      "it s kinda cold": [
+        10,
+        228.514,
+        229.48
+      ],
+      "get outta here": [
+        10,
+        229.73,
+        230.41
+      ],
+      "i am going to tell them": [
+        10,
+        230.66,
+        231.603
+      ],
+      "what do you think": [
+        10,
+        231.853,
+        232.466
+      ],
+      "i don t know what you want to do": [
+        10,
+        232.716,
+        233.771
+      ],
+      "you could have asked me": [
+        10,
+        234.021,
+        235.082
+      ],
+      "let me give you a hand": [
+        10,
+        235.332,
+        236.094
+      ],
+      "just kidding i m kidding": [
+        10,
+        236.344,
+        237.865
+      ],
+      "are you serious seriously": [
+        10,
+        238.115,
+        240.206
+      ],
+      "hang on hold on": [
+        10,
+        240.456,
+        241.679
+      ],
+      "i m in count me in": [
+        10,
+        241.929,
+        242.98
+      ],
+      "got it gotcha": [
+        10,
+        243.23,
+        244.321
+      ],
+      "cool awesome": [
+        10,
+        244.571,
+        245.96
+      ],
+      "cut it out knock it off": [
+        10,
+        246.21,
+        248.005
+      ],
+      "dude man guys": [
+        10,
+        248.255,
+        251.437
+      ],
+      "situations": [
+        10,
+        251.687,
+        252.458
+      ],
+      "your friend tells you he won the lottery": [
+        10,
+        252.708,
+        255.017
+      ],
+      "you broke your friend s cup by mistake": [
+        10,
+        255.267,
+        256.914
+      ],
+      "a friend offers more food but you re full": [
+        10,
+        257.164,
+        259.085
+      ],
+      "you want to stop working for today": [
+        10,
+        259.335,
+        260.509
+      ],
+      "someone invites you to a game and you want to join": [
+        10,
+        260.759,
+        262.724
+      ],
+      "your friend is very angry about something small": [
+        10,
+        262.974,
+        265.369
+      ],
+      "you understand the instructions": [
+        10,
+        265.619,
+        266.918
+      ],
+      "you re talking about reza and reza walks in": [
+        10,
+        267.168,
+        269.128
+      ],
+      "phrases": [
+        10,
+        269.378,
+        269.839
+      ],
+      "a my bad b chill out c no way d speak of the devil": [
+        10,
+        270.089,
+        277.822
+      ],
+      "e i m good thanks f let s call it a day g count me in h got it": [
+        10,
+        278.072,
+        283.15
+      ],
+      "i m gonna pick it up later": [
+        10,
+        283.4,
+        284.607
+      ],
+      "peppa pig bluey extra english": [
+        10,
+        284.857,
+        285.784
+      ],
+      "friends the big bang theory how i met your mother": [
+        10,
+        286.034,
+        288.831
+      ],
+      "modern family brooklyn nine nine the office": [
+        10,
+        289.081,
+        292.214
+      ],
+      "sherlock the crown succession": [
+        10,
+        292.464,
+        295.666
+      ],
+      "what s the word": [
+        10,
+        295.916,
+        298.429
+      ],
+      "let me think": [
+        10,
+        298.679,
+        299.651
+      ],
+      "that s a good question": [
+        10,
+        299.901,
+        300.302
+      ],
+      "how can i put it": [
+        10,
+        300.552,
+        301.253
+      ],
+      "you know": [
+        10,
+        301.503,
+        302.104
+      ],
+      "i mean": [
+        10,
+        302.354,
+        302.738
+      ],
+      "kind of sort of": [
+        10,
+        302.988,
+        305.527
+      ],
+      "anyway": [
+        10,
+        305.777,
+        306.121
+      ],
+      "do you like movies": [
+        10,
+        306.371,
+        306.958
+      ],
+      "yes i do": [
+        10,
+        307.208,
+        307.724
+      ],
+      "yeah i love them": [
+        10,
+        307.974,
+        308.809
+      ],
+      "i watch at least two movies a week mostly dramas": [
+        10,
+        309.059,
+        312.273
+      ],
+      "what kind of movies do you like": [
+        10,
+        312.523,
+        313.602
+      ],
+      "really how come": [
+        10,
+        313.852,
+        314.929
+      ],
+      "what was that like": [
+        10,
+        315.179,
+        315.829
+      ],
+      "how did that happen": [
+        10,
+        316.079,
+        316.891
+      ],
+      "what happened next": [
+        10,
+        317.141,
+        317.869
+      ],
+      "why do you think that is": [
+        10,
+        318.119,
+        319.077
+      ],
+      "that sounds interesting tell me more": [
+        10,
+        319.327,
+        321.233
+      ],
+      "oh i didn t know that": [
+        10,
+        321.483,
+        322.223
+      ],
+      "ok i m making tea now where s the sugar oh here it is": [
+        10,
+        322.473,
+        326.723
+      ],
+      "i m gonna check my email and then i ll start working": [
+        10,
+        326.973,
+        329.021
+      ],
+      "i need to buy bread on the way home": [
+        10,
+        329.271,
+        330.533
+      ],
+      "hmm what should i cook tonight maybe rice and chicken": [
+        10,
+        330.783,
+        334.166
+      ],
+      "refrigerator 2 dentist 3 umbrella": [
+        10,
+        334.416,
+        337.719
+      ],
+      "airport 5 scissors 6 grandmother": [
+        10,
+        337.969,
+        341.085
+      ],
+      "do you like your city": [
+        10,
+        341.335,
+        342.064
+      ],
+      "do you have any hobbies": [
+        10,
+        342.314,
+        343.043
+      ],
+      "did you have a good weekend": [
+        10,
+        343.293,
+        344.077
+      ],
+      "do you like cooking": [
+        10,
+        344.327,
+        344.896
+      ],
+      "getting to know someone": [
+        10,
+        345.146,
+        345.957
+      ],
+      "where are you from originally": [
+        10,
+        346.207,
+        347.173
+      ],
+      "what do you do for a living": [
+        10,
+        347.423,
+        348.283
+      ],
+      "what do you like most about your job": [
+        10,
+        348.533,
+        349.765
+      ],
+      "what do you usually do on weekends": [
+        10,
+        350.015,
+        351.279
+      ],
+      "do you have any brothers or sisters": [
+        10,
+        351.529,
+        352.657
+      ],
+      "life and opinions": [
+        10,
+        352.907,
+        354.053
+      ],
+      "what s the best thing about living in your country": [
+        10,
+        354.303,
+        356.045
+      ],
+      "what s something most people don t know about your city": [
+        10,
+        356.295,
+        358.242
+      ],
+      "what s the best advice you ve ever received": [
+        10,
+        358.492,
+        360.107
+      ],
+      "if you could live anywhere where would you live": [
+        10,
+        360.357,
+        362.094
+      ],
+      "what s something you ve changed your mind about": [
+        10,
+        362.344,
+        363.687
+      ],
+      "what s the best movie you ve seen recently": [
+        10,
+        363.937,
+        365.531
+      ],
+      "what s your favorite food": [
+        10,
+        365.781,
+        366.592
+      ],
+      "have you ever been to iran would you like to visit": [
+        10,
+        366.842,
+        368.956
+      ],
+      "what s a skill you d love to learn": [
+        10,
+        369.206,
+        370.647
+      ],
+      "what did you want to be when you were a kid": [
+        10,
+        370.897,
+        372.221
+      ],
+      "language": [
+        10,
+        372.471,
+        372.954
+      ],
+      "what slang do young people use these days": [
+        10,
+        373.204,
+        375.1
+      ],
+      "could you correct my mistakes": [
+        10,
+        375.35,
+        376.931
+      ],
+      "hi my name is amir and i m from tehran iran": [
+        10,
+        377.181,
+        380.926
+      ],
+      "i m a teacher i ve been teaching for about five years": [
+        10,
+        381.176,
+        384.246
+      ],
+      "i m also into photography so i spend a lot of my free time taking photos": [
+        10,
+        384.496,
+        388.258
+      ],
+      "i m learning english because i want to talk to people from": [
+        10,
+        388.508,
+        391.246
+      ],
+      "different countries and watch movies without subtitles": [
+        10,
+        391.496,
+        394.072
+      ],
+      "my english isn t perfect yet so please feel free to correct me": [
+        10,
+        394.322,
+        397.236
+      ],
+      "so tell me about yourself where are you from": [
+        10,
+        397.486,
+        399.831
+      ],
+      "hello let us practice natural american english": [
+        10,
+        400.081,
+        403.313
+      ],
+      "wanna i wanna grab a quick coffee": [
+        11,
+        0.08,
+        2.644
+      ],
+      "gonna i m gonna call you tonight": [
+        11,
+        2.994,
+        4.896
+      ],
+      "gotta i gotta run i m late": [
+        11,
+        5.246,
+        7.179
+      ],
+      "kinda it s kinda cold outside today": [
+        11,
+        7.529,
+        9.933
+      ],
+      "sorta i sorta understand what you mean": [
+        11,
+        10.283,
+        12.852
+      ],
+      "dunno i dunno where i left my keys": [
+        11,
+        13.202,
+        16.793
+      ],
+      "lemme lemme check my calendar real quick": [
+        11,
+        17.143,
+        20.65
+      ],
+      "gimme can you gimme a second": [
+        11,
+        21.0,
+        21.719
+      ],
+      "whatcha whatcha doing this weekend": [
+        11,
+        22.069,
+        24.184
+      ],
+      "didja didja see that new movie": [
+        11,
+        24.534,
+        26.834
+      ],
+      "coulda you coulda told me earlier": [
+        11,
+        27.184,
+        28.457
+      ],
+      "shoulda we shoulda left ten minutes ago": [
+        11,
+        28.807,
+        31.271
+      ],
+      "woulda i woulda helped if you had asked": [
+        11,
+        31.621,
+        33.97
+      ],
+      "outta we re outta milk again": [
+        11,
+        34.32,
+        36.387
+      ],
+      "hafta you hafta try this place": [
+        11,
+        36.737,
+        39.118
+      ],
+      "usta i usta live near the beach": [
+        11,
+        39.468,
+        41.514
+      ],
+      "lotta that takes a lotta patience": [
+        11,
+        41.864,
+        44.38
+      ],
+      "gotcha oh gotcha that makes total sense": [
+        11,
+        44.73,
+        48.074
+      ],
+      "betcha i betcha he forgot the address": [
+        11,
+        48.424,
+        50.833
+      ],
+      "jeet yet hey jeet yet let s grab lunch": [
+        11,
+        51.183,
+        54.195
+      ],
+      "cuz i stayed home cuz it was pouring": [
+        11,
+        54.545,
+        57.278
+      ],
+      "ya see ya tomorrow morning": [
+        11,
+        57.628,
+        59.408
+      ],
+      "tell em go tell em we re ready": [
+        11,
+        59.758,
+        61.718
+      ],
+      "ain t that ain t gonna work for us": [
+        11,
+        62.068,
+        64.146
       ]
     }
   }
