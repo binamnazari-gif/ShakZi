@@ -2545,7 +2545,7 @@
         try {
           const [manifestRes, articlesRes, booksRes] = await Promise.all([
             fetchJsonData('data/topics_manifest.json'),
-            fetchJsonData('data/articles.json'),
+            fetchJsonData('data/articles/index.json'),
             fetchJsonData('data/books.json')
           ]);
           if (manifestRes && Array.isArray(manifestRes.tabs) && manifestRes.tabs.length > 0) {
@@ -2900,8 +2900,9 @@
             '<div>' +
               '<div class="flex items-start justify-between gap-2 mb-3">' +
                 '<div class="flex flex-wrap items-center gap-1.5">' +
-                  '<span class="text-xs font-semibold px-2.5 py-1 rounded-lg subtle-box" style="color: var(--text-secondary);">' + escapeHtml(PILLAR_MAP[item.pillar] || '') + '</span>' +
-                  '<span class="text-xs font-semibold px-2.5 py-1 rounded-lg badge-strength">' + escapeHtml(item.discipline) + '</span>' +
+                  (PILLAR_MAP[item.pillar] ? '<span class="text-xs font-semibold px-2.5 py-1 rounded-lg subtle-box" style="color: var(--text-secondary);">' + escapeHtml(PILLAR_MAP[item.pillar]) + '</span>' : '') +
+                  (item.discipline ? '<span class="text-xs font-semibold px-2.5 py-1 rounded-lg badge-strength">' + escapeHtml(item.discipline) + '</span>' : '') +
+                  (item.readingMinutes ? '<span class="text-xs font-semibold px-2.5 py-1 rounded-lg subtle-box" style="color: var(--text-secondary);">' + toFaDigits(item.readingMinutes) + ' دقیقه مطالعه</span>' : '') +
                 '</div>' +
                 '<button type="button" data-bm-id="' + escapeHtml(item.id) + '" class="p-1.5 rounded-lg hover:opacity-80 shrink-0" aria-label="نشان کردن" style="color: ' + (isBm ? 'var(--accent-indigo)' : 'var(--text-muted)') + ';">' +
                   '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="' + (isBm ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="1.5">' +
@@ -2909,7 +2910,8 @@
                   '</svg>' +
                 '</button>' +
               '</div>' +
-              '<h2 class="text-lg font-extrabold leading-snug mb-2" style="color: var(--text-primary);">' + escapeHtml(item.title) + '</h2>' +
+              '<h2 class="text-lg font-extrabold leading-snug mb-1.5" style="color: var(--text-primary);">' + escapeHtml(item.title) + '</h2>' +
+              (item.credit ? '<div class="text-xs font-medium mb-2.5 leading-relaxed" style="color: var(--text-muted);">' + escapeHtml(item.credit) + '</div>' : '') +
               (item.verseRef ? '<div class="text-xs font-semibold mb-2" style="color: var(--accent-teal);">مرجع متنی: ' + escapeHtml(item.verseRef) + '</div>' : '') +
               '<p class="text-sm leading-relaxed" style="color: var(--text-secondary);">' + escapeHtml(item.summary) + '</p>' +
             '</div>' +
@@ -2923,7 +2925,7 @@
         }).join('');
       }
 
-      function openEntry(id, restoreScrollY) {
+      async function openEntry(id, restoreScrollY) {
         const entry = state.entries.find(function (e) { return e.id === id; });
         if (!entry) return;
         state.activeEntryId = id;
@@ -2937,6 +2939,23 @@
         syncTopNav();
 
         updateReaderBookmarkBtn();
+
+        if (entry.dataFile && !entry.contentHtml && typeof fetchJsonData === 'function') {
+          document.getElementById('readerContent').innerHTML =
+            '<div class="py-16 text-center text-sm font-medium" style="color: var(--text-muted);">در حال بارگذاری مقاله...</div>';
+          try {
+            const fullArt = await fetchJsonData(entry.dataFile);
+            if (state.activeEntryId !== id) return;
+            if (fullArt && typeof fullArt === 'object') {
+              Object.assign(entry, fullArt);
+            }
+          } catch (err) {
+            if (state.activeEntryId !== id) return;
+            document.getElementById('readerContent').innerHTML =
+              '<div class="py-12 text-center text-sm" style="color: var(--text-secondary);">خطا در بارگذاری متن مقاله. لطفاً اتصال اینترنت را بررسی کن و دوباره تلاش کن.</div>';
+            return;
+          }
+        }
 
         const relatedItems = (entry.relatedIds || [])
           .map(function (rid) { return state.entries.find(function (e) { return e.id === rid; }); })
@@ -2959,7 +2978,7 @@
               '<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">' +
                 relatedItems.map(function (r) {
                   return '<button type="button" data-open-id="' + escapeHtml(r.id) + '" class="subtle-box rounded-xl p-3.5 text-right hover:border-orange-700 transition">' +
-                    '<div class="text-xs font-semibold mb-1" style="color: var(--accent-teal);">' + escapeHtml(PILLAR_MAP[r.pillar] || '') + '</div>' +
+                    '<div class="text-xs font-semibold mb-1" style="color: var(--accent-teal);">' + escapeHtml(PILLAR_MAP[r.pillar] || r.discipline || '') + '</div>' +
                     '<div class="text-sm font-bold" style="color: var(--text-primary);">' + escapeHtml(r.title) + '</div>' +
                   '</button>';
                 }).join('') +
@@ -2975,6 +2994,20 @@
             '</div>'
           : '';
 
+        if (entry.contentHtml) {
+          document.getElementById('readerContent').innerHTML =
+            '<header class="pb-5 border-b" style="border-color: var(--border-color);">' +
+              '<div class="flex flex-wrap items-center gap-2 mb-3">' +
+                (PILLAR_MAP[entry.pillar] ? '<span class="text-xs font-semibold px-3 py-1 rounded-lg subtle-box" style="color: var(--text-secondary);">' + escapeHtml(PILLAR_MAP[entry.pillar]) + '</span>' : '') +
+                (entry.discipline ? '<span class="text-xs font-semibold px-3 py-1 rounded-lg badge-strength">' + escapeHtml(entry.discipline) + '</span>' : '') +
+                (entry.readingMinutes ? '<span class="text-xs font-semibold px-3 py-1 rounded-lg subtle-box" style="color: var(--text-secondary);">' + toFaDigits(entry.readingMinutes) + ' دقیقه مطالعه</span>' : '') +
+              '</div>' +
+              '<h1 class="text-2xl sm:text-3xl font-extrabold leading-snug mb-2" style="color: var(--text-primary);">' + escapeHtml(entry.title) + '</h1>' +
+              (entry.credit ? '<div class="text-sm font-medium leading-relaxed" style="color: var(--text-secondary);">' + escapeHtml(entry.credit) + '</div>' : '') +
+            '</header>' +
+            '<article class="book-prose reader-prose pt-2">' + entry.contentHtml + '</article>' +
+            relatedHtml;
+        } else {
         document.getElementById('readerContent').innerHTML =
           '<header class="pb-5 border-b" style="border-color: var(--border-color);">' +
             '<div class="flex flex-wrap items-center gap-2 mb-3">' +
@@ -3013,6 +3046,7 @@
             sourcesHtml +
           '</section>' +
           relatedHtml;
+        }
 
         updateReadingProgress();
         saveLastRead({
