@@ -5369,14 +5369,13 @@
       }
 
       function renderEnFullReference() {
-        const ref = INLINE_ENGLISH_COURSE.reference || {};
+        const ref = (INLINE_ENGLISH_COURSE && INLINE_ENGLISH_COURSE.reference) || {};
+        const q = (enState.refSearch || '').trim().toLowerCase();
         const wrap = document.getElementById('enRefTableWrap');
         const subBar = document.getElementById('enRefSubFilters');
         const metaRow = document.getElementById('enRefMetaRow');
         const quizBtn = document.getElementById('enRefQuizToggle');
         const speedWrap = document.getElementById('enRefSpeedWrap');
-        const q = (enState.refSearch || '').trim().toLowerCase();
-        const starSet = new Set(enState.refStars || []);
         const spkIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>';
 
         if (quizBtn) {
@@ -5390,53 +5389,40 @@
         });
 
         const filterDefs = {
-          irregular: [
-            { id: 'all', label: 'همه' },
-            { id: 'AAA', label: 'یکسان AAA' },
-            { id: 'ABB', label: 'دوتا یکسان ABB' },
-            { id: 'ABC', label: 'سه‌تایی ABC' },
-            { id: 'ABA', label: 'برگشتی ABA' },
-            { id: 'starred', label: 'نشان‌شده ★' }
-          ],
+          irregular: [],
           phrasal: [
             { id: 'all', label: 'همه' },
             { id: 'daily', label: 'روزمره' },
             { id: 'work', label: 'کار و برنامه' },
             { id: 'move', label: 'حرکت و سفر' },
-            { id: 'mood', label: 'روابط و حال‌وهوا' },
-            { id: 'starred', label: 'نشان‌شده ★' }
+            { id: 'mood', label: 'روابط و حال‌وهوا' }
           ],
           idioms: [
             { id: 'all', label: 'همه' },
             { id: 'reaction', label: 'واکنش سریع' },
             { id: 'daily', label: 'روزمره و دوستانه' },
-            { id: 'work', label: 'کار و تصمیم' },
-            { id: 'starred', label: 'نشان‌شده ★' }
+            { id: 'work', label: 'کار و تصمیم' }
           ],
-          reductions: [
-            { id: 'all', label: 'همه' },
-            { id: 'starred', label: 'نشان‌شده ★' }
-          ],
-          confusables: [
-            { id: 'all', label: 'همه' },
-            { id: 'starred', label: 'نشان‌شده ★' }
-          ]
+          reductions: [],
+          confusables: []
         };
-        const curDefs = filterDefs[enState.refTab] || filterDefs.irregular;
-        if (!curDefs.some(function (f) { return f.id === enState.refFilter; })) enState.refFilter = 'all';
+        const curDefs = filterDefs[enState.refTab] || [];
+        if (!curDefs.length || !curDefs.some(function (f) { return f.id === enState.refFilter; })) enState.refFilter = 'all';
         if (subBar) {
-          subBar.innerHTML = curDefs.map(function (f) {
-            return '<button type="button" class="en-ref-chip ' + (enState.refFilter === f.id ? 'active' : '') + '" data-ref-filter="' + f.id + '">' + f.label + '</button>';
-          }).join('');
+          if (curDefs.length) {
+            subBar.classList.remove('hidden');
+            subBar.innerHTML = curDefs.map(function (f) {
+              return '<button type="button" class="en-ref-chip ' + (enState.refFilter === f.id ? 'active' : '') + '" data-ref-filter="' + f.id + '">' + f.label + '</button>';
+            }).join('');
+          } else {
+            subBar.innerHTML = '';
+            subBar.classList.add('hidden');
+          }
         }
 
         function maskOrText(key, contentHtml, label) {
           if (!enState.refQuizMode || enState.refRevealed[key]) return contentHtml;
           return '<button type="button" class="en-quiz-mask" data-ref-reveal="' + escapeHtml(key) + '">' + (label || 'نمایش پاسخ') + '</button>';
-        }
-        function makeStarBtn(starKey) {
-          const on = starSet.has(starKey);
-          return '<button type="button" class="en-star-btn ' + (on ? 'starred' : '') + '" data-ref-star="' + escapeHtml(starKey) + '" title="' + (on ? 'حذف از نشان‌شده‌ها' : 'نشان کردن برای مرور') + '">' + (on ? '★' : '☆') + '</button>';
         }
 
         let htmlOut = '';
@@ -5447,9 +5433,6 @@
           const allRows = ref.irregularVerbs || [];
           totalCount = allRows.length;
           const rows = allRows.filter(function (r) {
-            const sk = 'irr-' + r.base;
-            if (enState.refFilter === 'starred' && !starSet.has(sk)) return false;
-            if (enState.refFilter !== 'all' && enState.refFilter !== 'starred' && r.pattern !== enState.refFilter) return false;
             if (q && !(r.base + ' ' + r.past + ' ' + r.pp + ' ' + r.fa).toLowerCase().includes(q)) return false;
             return true;
           });
@@ -5457,7 +5440,7 @@
           if (!rows.length) {
             htmlOut = '<div class="en-card rounded-2xl p-6 text-center text-sm" style="color: var(--text-secondary);">موردی پیدا نشد.</div>';
           } else {
-            htmlOut = '<div class="en-card rounded-2xl overflow-hidden"><div class="en-table-wrap"><table class="en-table"><thead><tr><th>فعل پایه</th><th>گذشته</th><th>قسمت سوم</th><th>معنی</th><th></th></tr></thead><tbody>';
+            htmlOut = '<div class="en-card rounded-2xl overflow-hidden"><div class="en-table-wrap"><table class="en-table"><thead><tr><th>فعل پایه</th><th>گذشته</th><th>قسمت سوم</th><th>معنی فارسی</th></tr></thead><tbody>';
             rows.forEach(function (r) {
               const sk = 'irr-' + r.base;
               const cleanPast = String(r.past || '').replace(/\(.*?\)|\[.*?\]/g, '').trim();
@@ -5467,12 +5450,10 @@
                 '<td dir="ltr" class="en-cell-ltr"><div class="en-cell-flex">' +
                   '<button type="button" class="en-speak-btn shrink-0" data-speak="' + escapeHtml(speakTxt) + '" title="شنیدن تلفظ">' + spkIcon + '</button>' +
                   '<strong>' + escapeHtml(r.base) + '</strong>' +
-                  (r.pattern ? '<span class="en-pattern-badge">' + escapeHtml(r.pattern) + '</span>' : '') +
                 '</div></td>' +
                 '<td dir="ltr" class="en-cell-ltr">' + maskOrText(sk + '-p', escapeHtml(r.past), '؟') + '</td>' +
                 '<td dir="ltr" class="en-cell-ltr">' + maskOrText(sk + '-pp', escapeHtml(r.pp), '؟') + '</td>' +
                 '<td>' + maskOrText(sk + '-fa', escapeHtml(r.fa), 'معنی') + '</td>' +
-                '<td><div class="flex items-center justify-end gap-1">' + makeStarBtn(sk) + makeSrsBtn(sk, r.base + ' / ' + r.past + ' / ' + r.pp, r.fa, '') + '</div></td>' +
               '</tr>';
             });
             htmlOut += '</tbody></table></div></div>';
@@ -5481,9 +5462,7 @@
           const allRows = ref.phrasalVerbs || [];
           totalCount = allRows.length;
           const rows = allRows.filter(function (r) {
-            const sk = 'phr-' + r.verb;
-            if (enState.refFilter === 'starred' && !starSet.has(sk)) return false;
-            if (enState.refFilter !== 'all' && enState.refFilter !== 'starred' && r.cat !== enState.refFilter) return false;
+            if (enState.refFilter !== 'all' && r.cat !== enState.refFilter) return false;
             if (q && !(r.verb + ' ' + r.fa + ' ' + r.example + ' ' + (r.exampleFa || '')).toLowerCase().includes(q)) return false;
             return true;
           });
@@ -5502,12 +5481,11 @@
                     '<div class="text-xs sm:text-sm font-semibold mt-0.5" style="color: var(--accent-teal);">' + maskOrText(sk + '-fa', escapeHtml(r.fa), 'نمایش معنی') + '</div>' +
                   '</div>' +
                 '</div>' +
-                '<div class="flex items-center gap-1 shrink-0">' + makeStarBtn(sk) + makeSrsBtn(sk, r.verb, r.fa, r.example) + '</div>' +
               '</div>' +
               '<div class="rounded-xl px-3 py-2 flex items-start justify-between gap-2" style="background: var(--bg-subtle); border: 1px solid var(--border-color);">' +
                 '<div class="min-w-0 flex-1">' +
                   '<div dir="ltr" class="text-left text-xs sm:text-sm font-semibold" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(r.example) + '</div>' +
-                  (r.exampleFa ? '<div class="text-xs mt-0.5" style="color: var(--text-secondary);">' + maskOrText(sk + '-ex', escapeHtml(r.exampleFa), 'ترجمه مثال') + '</div>' : '') +
+                  (r.exampleFa ? '<div class="text-xs mt-0.5" style="color: var(--text-secondary);">' + maskOrText(sk + '-ex', escapeHtml(r.exampleFa), 'ترجمه') + '</div>' : '') +
                 '</div>' +
                 '<button type="button" class="en-speak-btn shrink-0" data-speak="' + escapeHtml(r.example) + '" title="شنیدن مثال">' + spkIcon + '</button>' +
               '</div>' +
@@ -5517,9 +5495,7 @@
           const allRows = ref.movieIdioms || [];
           totalCount = allRows.length;
           const rows = allRows.filter(function (r) {
-            const sk = 'idm-' + r.phrase;
-            if (enState.refFilter === 'starred' && !starSet.has(sk)) return false;
-            if (enState.refFilter !== 'all' && enState.refFilter !== 'starred' && r.cat !== enState.refFilter) return false;
+            if (enState.refFilter !== 'all' && r.cat !== enState.refFilter) return false;
             if (q && !(r.phrase + ' ' + r.fa).toLowerCase().includes(q)) return false;
             return true;
           });
@@ -5534,15 +5510,12 @@
                   '<div class="text-xs sm:text-sm mt-0.5" style="color: var(--text-secondary);">' + maskOrText(sk + '-fa', escapeHtml(r.fa), 'نمایش معنی') + '</div>' +
                 '</div>' +
               '</div>' +
-              '<div class="flex items-center gap-1 shrink-0">' + makeStarBtn(sk) + makeSrsBtn(sk, r.phrase, r.fa, '') + '</div>' +
             '</article>';
           }).join('') + '</div>' : '<div class="en-card rounded-2xl p-6 text-center text-sm" style="color: var(--text-secondary);">موردی پیدا نشد.</div>';
         } else if (enState.refTab === 'reductions') {
           const allRows = ref.reductions || [];
           totalCount = allRows.length;
           const rows = allRows.filter(function (r) {
-            const sk = 'red-' + r.spoken;
-            if (enState.refFilter === 'starred' && !starSet.has(sk)) return false;
             if (q && !(r.spoken + ' ' + r.formal + ' ' + r.fa + ' ' + r.example + ' ' + r.exampleFa).toLowerCase().includes(q)) return false;
             return true;
           });
@@ -5557,12 +5530,11 @@
                     '<div class="flex items-center gap-2 flex-wrap" dir="ltr">' +
                       '<strong class="text-sm sm:text-base font-extrabold" style="color: var(--accent-teal); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(r.spoken) + '</strong>' +
                       '<span class="text-xs" style="color: var(--text-muted);">←</span>' +
-                      '<span class="text-xs sm:text-sm font-semibold" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + maskOrText(sk + '-fm', escapeHtml(r.formal), 'شکل رسمی') + '</span>' +
+                      '<span class="text-xs sm:text-sm font-semibold" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(r.formal) + '</span>' +
                     '</div>' +
                     '<div class="text-xs mt-0.5" style="color: var(--text-secondary);">' + maskOrText(sk + '-fa', escapeHtml(r.fa), 'معنی') + '</div>' +
                   '</div>' +
                 '</div>' +
-                '<div class="flex items-center gap-1 shrink-0">' + makeStarBtn(sk) + makeSrsBtn(sk, r.spoken + ' (= ' + r.formal + ')', r.fa, r.example) + '</div>' +
               '</div>' +
               '<div class="rounded-xl px-3 py-2" style="background: var(--bg-subtle); border: 1px solid var(--border-color);">' +
                 '<div dir="ltr" class="text-left text-xs sm:text-sm font-semibold" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(r.example) + '</div>' +
@@ -5574,8 +5546,6 @@
           const allRows = ref.confusables || [];
           totalCount = allRows.length;
           const rows = allRows.filter(function (r) {
-            const sk = 'cnf-' + r.pair;
-            if (enState.refFilter === 'starred' && !starSet.has(sk)) return false;
             if (q && !(r.pair + ' ' + r.ruleFa + ' ' + r.ex1 + ' ' + r.ex2).toLowerCase().includes(q)) return false;
             return true;
           });
@@ -5585,9 +5555,8 @@
             return '<article class="en-ref-card space-y-2">' +
               '<div class="flex items-center justify-between gap-2">' +
                 '<strong dir="ltr" class="text-sm sm:text-base font-extrabold" style="color: var(--accent-teal); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(r.pair) + '</strong>' +
-                '<div class="flex items-center gap-1 shrink-0">' + makeStarBtn(sk) + makeSrsBtn(sk, r.pair, r.ruleFa, r.ex1 + ' / ' + r.ex2) + '</div>' +
               '</div>' +
-              '<p class="text-xs sm:text-sm leading-6" style="color: var(--text-primary);">' + maskOrText(sk + '-rl', escapeHtml(r.ruleFa), 'نمایش تفاوت طلایی') + '</p>' +
+              '<p class="text-xs sm:text-sm leading-6" style="color: var(--text-primary);">' + maskOrText(sk + '-rl', escapeHtml(r.ruleFa), 'نمایش تفاوت') + '</p>' +
               '<div class="grid grid-cols-1 gap-1.5">' +
                 '<div class="rounded-xl px-3 py-2" style="background: var(--bg-subtle); border: 1px solid var(--border-color);">' +
                   '<div dir="ltr" class="text-left text-xs font-bold" style="color: var(--text-primary); font-family: \'Plus Jakarta Sans\', sans-serif;">' + escapeHtml(r.ex1) + '</div>' +
@@ -5603,8 +5572,7 @@
         }
 
         if (metaRow) {
-          metaRow.innerHTML = '<span>نمایش <strong>' + toFaNum(shownCount) + '</strong> از ' + toFaNum(totalCount) + ' مورد</span>' +
-            (starSet.size ? '<span class="font-bold" style="color: #D97706;">★ ' + toFaNum(starSet.size) + ' نشان‌شده</span>' : '<span>برای مرور سریع، ستاره یا حالت آزمون را بزنید</span>');
+          metaRow.innerHTML = '<span>نمایش <strong>' + toFaNum(shownCount) + '</strong> از ' + toFaNum(totalCount) + ' مورد</span>';
         }
         wrap.innerHTML = htmlOut;
         syncEnSpeedControls();
