@@ -636,12 +636,71 @@
     }
 
     .book-ref {
-      font-size: 0.74em;
+      font-size: 0.76em;
       font-weight: 700;
       color: var(--accent-teal);
-      margin-inline-start: 1px;
+      margin-inline-start: 2px;
+      padding: 1px 4px;
+      border-radius: 5px;
       vertical-align: super;
       line-height: 0;
+      cursor: pointer;
+      user-select: none;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .book-ref:hover,
+    .book-ref.fn-active {
+      background-color: var(--accent-teal);
+      color: #fff;
+    }
+    .fn-inline-card {
+      margin: 0.7rem 0 1.05rem;
+      padding: 0.85rem 1rem;
+      border-radius: 0.85rem;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-inline-start: 3px solid var(--accent-teal);
+      font-size: 0.88em;
+      line-height: 1.8;
+      color: var(--text-primary);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.65rem;
+      animation: fnCardIn 0.16s ease-out;
+    }
+    .fn-inline-card .fn-inline-body {
+      flex: 1;
+      min-width: 0;
+    }
+    .fn-inline-card .fn-inline-badge {
+      display: inline-block;
+      font-weight: 800;
+      color: var(--accent-teal);
+      margin-inline-end: 0.4rem;
+    }
+    .fn-inline-card .fn-inline-close {
+      flex-shrink: 0;
+      width: 26px;
+      height: 26px;
+      border-radius: 7px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      font-size: 1.05rem;
+      line-height: 1;
+    }
+    .fn-inline-card .fn-inline-close:hover {
+      color: var(--text-primary);
+      background-color: var(--border-color);
+    }
+    @keyframes fnCardIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
     .book-footnotes {
@@ -6681,6 +6740,90 @@
           }
         });
       }
+
+      // Interactive inline footnote card toggle (works in Articles & Books)
+      (function initInteractiveFootnotes() {
+        function normFnKey(str) {
+          if (!str) return '';
+          var ascii = String(str)
+            .replace(/[۰-۹]/g, function (d) { return String(d.charCodeAt(0) - 1776); })
+            .replace(/[٠-٩]/g, function (d) { return String(d.charCodeAt(0) - 1632); });
+          var m = ascii.match(/\d+/);
+          return m ? m[0] : ascii.trim();
+        }
+        function closeAllFnCards() {
+          document.querySelectorAll('.fn-inline-card').forEach(function (c) { c.remove(); });
+          document.querySelectorAll('.book-ref.fn-active').forEach(function (r) { r.classList.remove('fn-active'); });
+        }
+        document.addEventListener('click', function (ev) {
+          var closeBtn = ev.target && ev.target.closest ? ev.target.closest('.fn-inline-close') : null;
+          if (closeBtn) {
+            ev.preventDefault();
+            ev.stopPropagation();
+            closeAllFnCards();
+            return;
+          }
+          var refEl = ev.target && ev.target.closest ? ev.target.closest('.book-ref') : null;
+          if (!refEl) return;
+          ev.preventDefault();
+          ev.stopPropagation();
+
+          if (refEl.classList.contains('fn-active')) {
+            closeAllFnCards();
+            return;
+          }
+
+          closeAllFnCards();
+          var key = normFnKey(refEl.getAttribute('data-fn') || refEl.textContent);
+          if (!key) return;
+
+          var scope = refEl.closest('.book-prose, .reader-prose, #readerContent, #bookReaderContent') || document;
+          var fnBox = scope.querySelector('.book-footnotes');
+          if (!fnBox) return;
+
+          var targetItem = fnBox.querySelector('[data-fn-item="' + key + '"]');
+          if (!targetItem) {
+            var candidates = fnBox.querySelectorAll('p, li');
+            for (var i = 0; i < candidates.length; i++) {
+              var cand = candidates[i];
+              var lead = cand.querySelector('strong, b');
+              var leadTxt = lead ? lead.textContent : (cand.textContent || '').slice(0, 12);
+              if (normFnKey(leadTxt) === key) {
+                targetItem = cand;
+                break;
+              }
+            }
+          }
+          if (!targetItem) return;
+
+          var bodyHtml = targetItem.innerHTML
+            .replace(/^\s*<(strong|b)[^>]*>\s*\(?[۰-۹٠-٩0-9]+\)?[\.:\-–]?\s*<\/>\s*/i, '')
+            .replace(/^\s*\(?[۰-۹٠-٩0-9]+\)?[\.:\-–]\s*/, '')
+            .trim();
+
+          var card = document.createElement('div');
+          card.className = 'fn-inline-card';
+          card.setAttribute('role', 'note');
+          card.setAttribute('data-fn-for', key);
+          card.innerHTML =
+            '<div class="fn-inline-body">' +
+              '<span class="fn-inline-badge">پانویس ' + escapeHtml(refEl.textContent.trim()) + ':</span> ' +
+              bodyHtml +
+            '</div>' +
+            '<button type="button" class="fn-inline-close" aria-label="بستن پانویس">×</button>';
+
+          var anchorBlock = refEl.closest('p, li, blockquote, figcaption, h2, h3, h4, td, th') || refEl.parentNode;
+          if (anchorBlock && anchorBlock.parentNode) {
+            if (anchorBlock.tagName === 'TD' || anchorBlock.tagName === 'TH') {
+              var tblWrap = anchorBlock.closest('.en-table-wrap, table') || anchorBlock;
+              if (tblWrap.parentNode) tblWrap.parentNode.insertBefore(card, tblWrap.nextSibling);
+            } else {
+              anchorBlock.parentNode.insertBefore(card, anchorBlock.nextSibling);
+            }
+            refEl.classList.add('fn-active');
+          }
+        });
+      })();
 
 
       let deferredInstallPrompt = null;
