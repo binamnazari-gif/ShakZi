@@ -2715,15 +2715,17 @@
       'use strict';
 
       let TOPIC_TABS = [
-        { id: 'fallacies', label: 'مغالطات منطقی', author: 'مجموعه‌ی آموزشی شکزی', enTitle: 'Logical Fallacies', category: 'منطق و تفکر نقادانه', chaptersLabel: '۸ فصل · ۸۰ مغالطه', description: 'گزیده‌ی ۸۰ مغالطه‌ی کلیدی؛ از مغالطات صوری و حملات شخصی تا خطاهای آماری، بازی‌های زبانی و مرز باریک میان مغالطه و استدلال معتبر.', ctaLabel: 'مشاهده‌ی فصل‌ها', file: 'data/fallacies.json', count: 80, prevLabel: 'مغالطه‌ی قبلی', nextLabel: 'مغالطه‌ی بعدی', chapters: [] },
-        { id: 'evolution', label: 'پسرعموی شامپانزه', author: 'مجموعه‌ی آموزشی شکزی', enTitle: 'Evolutionary Biology', category: 'زیست‌شناسی تکاملی', chaptersLabel: '۱۱ فصل · ۱۱۵ قسمت', description: 'سفری گام‌به‌گام از تولد نظریه‌ی داروین و الفبای ژنتیک تا فسیل‌ها، تکامل انسان، پاسخ به چالش‌های رایج و شگفتی‌های زیست‌شناسی تکاملی مدرن.', ctaLabel: 'مشاهده‌ی فصل‌ها', file: 'data/evolution.json', count: 115, prevLabel: 'قسمت قبلی', nextLabel: 'قسمت بعدی', chapters: [] },
-        { id: 'toolkit', label: 'جعبه‌ابزار فیلسوف', author: 'مجموعه‌ی آموزشی شکزی', enTitle: "The Philosopher's Toolkit", category: 'فلسفه و استدلال', chaptersLabel: '۸ فصل · ۱۳۰ بخش', description: 'مجموعه‌ای جامع و کاربردی از ابزارهای استدلال، تمایزهای مفهومی، نقد فلسفی و ابزارهای مدرن تفکر نقادانه و علم؛ همراه با مثال‌ها و دام‌های رایج.', ctaLabel: 'مشاهده‌ی فصل‌ها', file: 'data/toolkit.json', count: 130, prevLabel: 'بخش قبلی', nextLabel: 'بخش بعدی', chapters: [] }
+        { id: 'fallacies', label: 'مغالطات منطقی', author: 'مجموعه‌ی آموزشی شکزی', enTitle: 'Logical Fallacies', category: 'منطق و تفکر نقادانه', chaptersLabel: '۸ فصل · ۸۰ مغالطه', description: 'گزیده‌ی ۸۰ مغالطه‌ی کلیدی؛ از مغالطات صوری و حملات شخصی تا خطاهای آماری، بازی‌های زبانی و مرز باریک میان مغالطه و استدلال معتبر.', ctaLabel: 'مشاهده‌ی فصل‌ها', file: 'data/encyclopedia/fallacies.json', count: 80, prevLabel: 'مغالطه‌ی قبلی', nextLabel: 'مغالطه‌ی بعدی', chapters: [] },
+        { id: 'evolution', label: 'پسرعموی شامپانزه', author: 'مجموعه‌ی آموزشی شکزی', enTitle: 'Evolutionary Biology', category: 'زیست‌شناسی تکاملی', chaptersLabel: '۱۱ فصل · ۱۱۵ قسمت', description: 'سفری گام‌به‌گام از تولد نظریه‌ی داروین و الفبای ژنتیک تا فسیل‌ها، تکامل انسان، پاسخ به چالش‌های رایج و شگفتی‌های زیست‌شناسی تکاملی مدرن.', ctaLabel: 'مشاهده‌ی فصل‌ها', file: 'data/encyclopedia/evolution.json', count: 115, prevLabel: 'قسمت قبلی', nextLabel: 'قسمت بعدی', chapters: [] },
+        { id: 'toolkit', label: 'جعبه‌ابزار فیلسوف', author: 'مجموعه‌ی آموزشی شکزی', enTitle: "The Philosopher's Toolkit", category: 'فلسفه و استدلال', chaptersLabel: '۸ فصل · ۱۳۰ بخش', description: 'مجموعه‌ای جامع و کاربردی از ابزارهای استدلال، تمایزهای مفهومی، نقد فلسفی و ابزارهای مدرن تفکر نقادانه و علم؛ همراه با مثال‌ها و دام‌های رایج.', ctaLabel: 'مشاهده‌ی فصل‌ها', file: 'data/encyclopedia/toolkit.json', count: 130, prevLabel: 'بخش قبلی', nextLabel: 'بخش بعدی', chapters: [] },
+        { id: 'logic', label: 'منطق و تفکر نقادانه', author: 'مجموعه‌ی آموزشی شکزی', enTitle: 'Logic & Critical Thinking', category: 'منطق و تفکر نقادانه', chaptersLabel: '۱۲ فصل · ۱۲۰ بخش', description: 'دوره‌ی جامع و گام‌به‌گام منطق و تفکر نقادانه برای همگان؛ از زبان، تعریف و نقشه‌کشی استدلال تا منطق ارسطویی، جدول‌های ارزش، منطق محمول‌ها، استقرا، احتمال و قضیه‌ی بیز، مرز علم و شبه‌علم، مغالطات، سوگیری‌های شناختی و راستی‌آزمایی مدرن.', ctaLabel: 'مشاهده‌ی فصل‌ها', file: 'data/encyclopedia/logic.json', count: 120, prevLabel: 'بخش قبلی', nextLabel: 'بخش بعدی', chapters: [] }
       ];
 
       let TOPIC_TAB_MAP = {
         fallacies: 'مغالطات منطقی',
         evolution: 'تکامل',
-        toolkit: 'جعبه‌ابزار فیلسوف'
+        toolkit: 'جعبه‌ابزار فیلسوف',
+        logic: 'منطق و تفکر نقادانه'
       };
 
       let CHAPTER_OPTIONS = {};
@@ -2797,7 +2799,7 @@
       async function loadCoreData() {
         try {
           const [manifestRes, articlesRes, booksRes] = await Promise.all([
-            fetchJsonData('data/topics_manifest.json'),
+            fetchJsonData('data/encyclopedia/index.json'),
             fetchJsonData('data/articles/index.json'),
             fetchJsonData('data/books/index.json')
           ]);
