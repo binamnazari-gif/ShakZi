@@ -698,6 +698,140 @@
       color: var(--text-primary);
       background-color: var(--border-color);
     }
+
+    /* === Shakzi Editorial Highlighter & Quote Share (v52) === */
+    mark.shakzi-hl {
+      color: inherit;
+      border-radius: 4px;
+      padding: 0.04em 0.14em;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+      cursor: pointer;
+      transition: filter 0.15s ease;
+    }
+    mark.shakzi-hl[data-hl-color="yellow"] {
+      background-color: rgba(250, 204, 21, 0.34);
+    }
+    mark.shakzi-hl[data-hl-color="green"] {
+      background-color: rgba(74, 222, 128, 0.27);
+    }
+    mark.shakzi-hl[data-hl-color="blue"] {
+      background-color: rgba(96, 165, 250, 0.27);
+    }
+    [data-theme="dark"] mark.shakzi-hl[data-hl-color="yellow"] {
+      background-color: rgba(234, 179, 8, 0.28);
+    }
+    [data-theme="dark"] mark.shakzi-hl[data-hl-color="green"] {
+      background-color: rgba(34, 197, 94, 0.26);
+    }
+    [data-theme="dark"] mark.shakzi-hl[data-hl-color="blue"] {
+      background-color: rgba(59, 130, 246, 0.30);
+    }
+    mark.shakzi-hl:hover {
+      filter: brightness(0.95);
+    }
+
+    #shakziHlBar {
+      position: fixed;
+      bottom: calc(74px + env(safe-area-inset-bottom, 0px));
+      left: 50%;
+      transform: translateX(-50%) translateY(12px);
+      z-index: 95;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 10px;
+      border-radius: 999px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.16s ease, transform 0.16s ease;
+      max-width: calc(100vw - 20px);
+    }
+    #shakziHlBar.open {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateX(-50%) translateY(0);
+    }
+    .hl-dot-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      border: 2px solid rgba(0, 0, 0, 0.12);
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+    .hl-dot-btn:active { transform: scale(0.92); }
+    .hl-dot-btn[data-color="yellow"] { background-color: #FDE047; }
+    .hl-dot-btn[data-color="green"] { background-color: #86EFAC; }
+    .hl-dot-btn[data-color="blue"] { background-color: #93C5FD; }
+    .hl-dot-btn.active {
+      box-shadow: 0 0 0 2px var(--bg-card), 0 0 0 4px var(--accent-teal);
+    }
+    .hl-bar-sep {
+      width: 1px;
+      height: 20px;
+      background-color: var(--border-color);
+      margin: 0 2px;
+      flex-shrink: 0;
+    }
+    .hl-act-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.14s ease;
+    }
+    .hl-act-btn:hover { background-color: var(--border-color); }
+    .hl-act-btn.danger {
+      color: #DC2626;
+      background-color: rgba(220, 38, 38, 0.08);
+      border-color: rgba(220, 38, 38, 0.22);
+    }
+    [data-theme="dark"] .hl-act-btn.danger { color: #F87171; }
+
+    #shakziQuoteModal {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      background: rgba(0, 0, 0, 0.62);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    #shakziQuoteModal.open { display: flex; }
+    .quote-modal-box {
+      width: 100%;
+      max-width: 440px;
+      max-height: 90vh;
+      overflow-y: auto;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 20px;
+      padding: 16px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+    .quote-preview-img {
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      border: 1px solid var(--border-color);
+      display: block;
+    }
+
     @keyframes fnCardIn {
       from { opacity: 0; transform: translateY(-4px); }
       to { opacity: 1; transform: translateY(0); }
@@ -6825,6 +6959,608 @@
         });
       })();
 
+      // === Unified Highlight & Text/Image Quote Share across Books, Articles & Encyclopedia (v52) ===
+      (function initShakziHighlightAndShare() {
+        var HL_STORAGE_KEY = 'shakzi_highlights_v1';
+        var CONTAINER_IDS = ['bookReaderContent', 'readerContent', 'topicReaderContent'];
+        var hlBar = document.getElementById('shakziHlBar');
+        var hlDeleteBtn = document.getElementById('hlDeleteBtn');
+        var hlShareTextBtn = document.getElementById('hlShareTextBtn');
+        var hlShareImgBtn = document.getElementById('hlShareImgBtn');
+        var quoteModal = document.getElementById('shakziQuoteModal');
+        var quotePreviewImg = document.getElementById('quotePreviewImg');
+        var quoteThemeToggleBtn = document.getElementById('quoteThemeToggleBtn');
+        var quoteModalCloseBtn = document.getElementById('quoteModalCloseBtn');
+        var quoteShareNowBtn = document.getElementById('quoteShareNowBtn');
+        var quoteDownloadBtn = document.getElementById('quoteDownloadBtn');
+
+        var isApplying = false;
+        var selTimer = null;
+        var activeCtx = null; // { mode: 'new'|'edit', container, docKey, start, end, text, hlId, color, sourceMeta }
+        var currentQuoteState = { text: '', sourceMeta: null, dark: false, blob: null, dataUrl: '' };
+        var cachedLogoImg = null;
+
+        function loadLogoImage() {
+          return new Promise(function (resolve) {
+            if (cachedLogoImg && cachedLogoImg.complete) return resolve(cachedLogoImg);
+            var img = new Image();
+            img.crossOrigin = 'anonymous';
+            img.onload = function () { cachedLogoImg = img; resolve(img); };
+            img.onerror = function () { resolve(null); };
+            img.src = 'assets/shakzi_logo.png';
+          });
+        }
+
+        function loadAllHighlights() {
+          try {
+            var raw = localStorage.getItem(HL_STORAGE_KEY);
+            var parsed = raw ? JSON.parse(raw) : {};
+            return (parsed && typeof parsed === 'object') ? parsed : {};
+          } catch (e) {
+            return {};
+          }
+        }
+
+        function saveAllHighlights(map) {
+          try {
+            localStorage.setItem(HL_STORAGE_KEY, JSON.stringify(map));
+          } catch (e) {}
+        }
+
+        function getDocInfo(container) {
+          if (!container) return null;
+          var cid = container.id;
+          if (cid === 'bookReaderContent' && state.library && state.library.activeBookId) {
+            var bookMeta = (typeof INITIAL_BOOKS !== 'undefined' ? INITIAL_BOOKS : []).find(function (b) { return b.id === state.library.activeBookId; });
+            var h1 = container.querySelector('h1');
+            var chTitle = h1 ? h1.textContent.trim() : '';
+            var bTitle = bookMeta ? bookMeta.title : 'کتابخانه شکزی';
+            var bAuthor = bookMeta && bookMeta.author ? bookMeta.author : '';
+            return {
+              docKey: 'book:' + state.library.activeBookId + ':' + (state.library.activeChapterNum || 1),
+              title: bTitle,
+              subtitle: (chTitle ? 'فصل ' + toFaDigits(state.library.activeChapterNum || 1) + ': ' + chTitle : '') + (bAuthor ? ' · ' + bAuthor : '')
+            };
+          }
+          if (cid === 'readerContent' && state.activeEntryId) {
+            var art = (state.entries || []).find(function (e) { return e.id === state.activeEntryId; });
+            return {
+              docKey: 'article:' + state.activeEntryId,
+              title: art ? art.title : 'مقالات شکزی',
+              subtitle: (art && art.credit) ? art.credit : (art && art.discipline ? art.discipline : 'مقالات شکزی')
+            };
+          }
+          if (cid === 'topicReaderContent' && state.topics && state.topics.activeTopicId) {
+            var top = (typeof INITIAL_TOPICS !== 'undefined' ? INITIAL_TOPICS : []).find(function (t) { return t.id === state.topics.activeTopicId; });
+            var tabLabel = (typeof TOPIC_TAB_MAP !== 'undefined' && state.topics.tab) ? (TOPIC_TAB_MAP[state.topics.tab] || 'دانشنامه') : 'دانشنامه';
+            return {
+              docKey: 'topic:' + (state.topics.tab || 'all') + ':' + state.topics.activeTopicId,
+              title: top ? top.title : 'دانشنامه شکزی',
+              subtitle: 'دانشنامه · ' + tabLabel
+            };
+          }
+          return null;
+        }
+
+        function getTextNodes(root) {
+          var nodes = [];
+          if (!root || typeof document.createTreeWalker !== 'function') return nodes;
+          var walker = document.createTreeWalker(root, 4 /* NodeFilter.SHOW_TEXT */, {
+            acceptNode: function (node) {
+              if (!node.nodeValue) return 2;
+              var p = node.parentElement;
+              if (p && p.closest && p.closest('.fn-inline-card, script, style, button')) return 2;
+              return 1;
+            }
+          });
+          var n;
+          while ((n = walker.nextNode())) nodes.push(n);
+          return nodes;
+        }
+
+        function getOffsetsFromRange(container, range) {
+          var nodes = getTextNodes(container);
+          var start = -1, end = -1, pos = 0;
+          for (var i = 0; i < nodes.length; i++) {
+            var n = nodes[i];
+            var len = n.nodeValue.length;
+            if (n === range.startContainer) start = pos + range.startOffset;
+            if (n === range.endContainer) end = pos + range.endOffset;
+            pos += len;
+          }
+          if (start === -1 || end === -1 || end <= start) return null;
+          return { start: start, end: end };
+        }
+
+        function unwrapHighlightById(container, hlId) {
+          var marks = container.querySelectorAll('mark.shakzi-hl[data-hl-id="' + hlId + '"]');
+          marks.forEach(function (m) {
+            var parent = m.parentNode;
+            if (!parent) return;
+            while (m.firstChild) parent.insertBefore(m.firstChild, m);
+            parent.removeChild(m);
+            parent.normalize();
+          });
+        }
+
+        function wrapRangeOffsets(container, hl) {
+          var nodes = getTextNodes(container);
+          var pos = 0;
+          var slices = [];
+          for (var i = 0; i < nodes.length; i++) {
+            var n = nodes[i];
+            var len = n.nodeValue.length;
+            var nStart = pos;
+            var nEnd = pos + len;
+            if (nEnd > hl.start && nStart < hl.end) {
+              var s = Math.max(0, hl.start - nStart);
+              var e = Math.min(len, hl.end - nStart);
+              if (e > s) slices.push({ node: n, start: s, end: e });
+            }
+            pos = nEnd;
+          }
+          for (var j = slices.length - 1; j >= 0; j--) {
+            var sl = slices[j];
+            var target = sl.node;
+            if (sl.end < target.nodeValue.length) target.splitText(sl.end);
+            if (sl.start > 0) target = target.splitText(sl.start);
+            var mark = document.createElement('mark');
+            mark.className = 'shakzi-hl';
+            mark.setAttribute('data-hl-id', hl.id);
+            mark.setAttribute('data-hl-color', hl.color || 'yellow');
+            if (target.parentNode) {
+              target.parentNode.insertBefore(mark, target);
+              mark.appendChild(target);
+            }
+          }
+        }
+
+        function applyHighlightsForContainer(container) {
+          if (!container || isApplying) return;
+          var info = getDocInfo(container);
+          if (!info) return;
+          var all = loadAllHighlights();
+          var list = all[info.docKey];
+          if (!Array.isArray(list) || list.length === 0) return;
+
+          isApplying = true;
+          try {
+            // Clear existing marks first to avoid duplicates
+            var oldMarks = container.querySelectorAll('mark.shakzi-hl');
+            oldMarks.forEach(function (m) {
+              var p = m.parentNode;
+              if (!p) return;
+              while (m.firstChild) p.insertBefore(m.firstChild, m);
+              p.removeChild(m);
+              p.normalize();
+            });
+            // Sort by start ascending so offsets stay deterministic
+            var sorted = list.slice().sort(function (a, b) { return a.start - b.start; });
+            sorted.forEach(function (hl) { wrapRangeOffsets(container, hl); });
+          } finally {
+            isApplying = false;
+          }
+        }
+
+        function showHlBar(ctx) {
+          activeCtx = ctx;
+          if (!hlBar) return;
+          hlBar.querySelectorAll('.hl-dot-btn').forEach(function (btn) {
+            btn.classList.toggle('active', ctx.mode === 'edit' && btn.getAttribute('data-color') === ctx.color);
+          });
+          if (hlDeleteBtn) hlDeleteBtn.classList.toggle('hidden', ctx.mode !== 'edit');
+          hlBar.classList.add('open');
+        }
+
+        function hideHlBar() {
+          activeCtx = null;
+          if (hlBar) hlBar.classList.remove('open');
+        }
+
+        function inspectSelection() {
+          var sel = window.getSelection ? window.getSelection() : null;
+          if (!sel || sel.isCollapsed || sel.rangeCount === 0) {
+            if (activeCtx && activeCtx.mode === 'new') hideHlBar();
+            return;
+          }
+          var text = sel.toString().replace(/\s+/g, ' ').trim();
+          if (text.length < 2) {
+            if (activeCtx && activeCtx.mode === 'new') hideHlBar();
+            return;
+          }
+          var range = sel.getRangeAt(0);
+          var container = null;
+          for (var i = 0; i < CONTAINER_IDS.length; i++) {
+            var el = document.getElementById(CONTAINER_IDS[i]);
+            if (el && el.contains(range.startContainer) && el.contains(range.endContainer)) {
+              container = el;
+              break;
+            }
+          }
+          if (!container) {
+            if (activeCtx && activeCtx.mode === 'new') hideHlBar();
+            return;
+          }
+          var info = getDocInfo(container);
+          if (!info) return;
+          var offsets = getOffsetsFromRange(container, range);
+          if (!offsets) return;
+          showHlBar({
+            mode: 'new',
+            container: container,
+            docKey: info.docKey,
+            start: offsets.start,
+            end: offsets.end,
+            text: text,
+            sourceMeta: info
+          });
+        }
+
+        function scheduleInspectSelection() {
+          if (selTimer) clearTimeout(selTimer);
+          selTimer = setTimeout(inspectSelection, 140);
+        }
+
+        // Prevent toolbar taps from collapsing selection before action runs
+        if (hlBar) {
+          hlBar.addEventListener('mousedown', function (ev) { ev.preventDefault(); });
+        }
+
+        document.addEventListener('selectionchange', scheduleInspectSelection);
+        document.addEventListener('touchend', function () { setTimeout(inspectSelection, 160); });
+        document.addEventListener('mouseup', function () { setTimeout(inspectSelection, 80); });
+
+        // Tap existing highlight to edit color / share / delete
+        document.addEventListener('click', function (ev) {
+          if (hlBar && hlBar.contains(ev.target)) return;
+          if (quoteModal && quoteModal.contains(ev.target)) return;
+          var mark = ev.target && ev.target.closest ? ev.target.closest('mark.shakzi-hl') : null;
+          if (mark) {
+            var sel = window.getSelection ? window.getSelection() : null;
+            if (sel && !sel.isCollapsed) return;
+            var container = mark.closest('#bookReaderContent, #readerContent, #topicReaderContent');
+            if (!container) return;
+            var info = getDocInfo(container);
+            if (!info) return;
+            var hlId = mark.getAttribute('data-hl-id');
+            var all = loadAllHighlights();
+            var list = all[info.docKey] || [];
+            var item = list.find(function (x) { return x.id === hlId; });
+            if (!item) return;
+            showHlBar({
+              mode: 'edit',
+              container: container,
+              docKey: info.docKey,
+              start: item.start,
+              end: item.end,
+              text: item.text,
+              hlId: hlId,
+              color: item.color || 'yellow',
+              sourceMeta: info
+            });
+            return;
+          }
+          if (activeCtx && activeCtx.mode === 'edit') hideHlBar();
+        });
+
+        // Color dot buttons
+        if (hlBar) {
+          hlBar.querySelectorAll('.hl-dot-btn').forEach(function (btn) {
+            btn.addEventListener('click', function (ev) {
+              ev.stopPropagation();
+              if (!activeCtx) return;
+              var color = btn.getAttribute('data-color') || 'yellow';
+              var all = loadAllHighlights();
+              var list = Array.isArray(all[activeCtx.docKey]) ? all[activeCtx.docKey] : [];
+
+              if (activeCtx.mode === 'edit' && activeCtx.hlId) {
+                list.forEach(function (item) {
+                  if (item.id === activeCtx.hlId) item.color = color;
+                });
+                all[activeCtx.docKey] = list;
+                saveAllHighlights(all);
+                activeCtx.container.querySelectorAll('mark.shakzi-hl[data-hl-id="' + activeCtx.hlId + '"]').forEach(function (m) {
+                  m.setAttribute('data-hl-color', color);
+                });
+                hideHlBar();
+                return;
+              }
+
+              // Remove any overlapping old highlights cleanly before adding new
+              list = list.filter(function (item) {
+                return (item.end <= activeCtx.start || item.start >= activeCtx.end);
+              });
+              var newHl = {
+                id: 'hl_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+                start: activeCtx.start,
+                end: activeCtx.end,
+                color: color,
+                text: activeCtx.text,
+                createdAt: Date.now()
+              };
+              list.push(newHl);
+              all[activeCtx.docKey] = list;
+              saveAllHighlights(all);
+
+              var targetContainer = activeCtx.container;
+              if (window.getSelection) {
+                try { window.getSelection().removeAllRanges(); } catch (e) {}
+              }
+              applyHighlightsForContainer(targetContainer);
+              hideHlBar();
+              showToast('هایلایت ذخیره شد');
+            });
+          });
+        }
+
+        // Delete highlight
+        if (hlDeleteBtn) {
+          hlDeleteBtn.addEventListener('click', function (ev) {
+            ev.stopPropagation();
+            if (!activeCtx || activeCtx.mode !== 'edit' || !activeCtx.hlId) return;
+            var all = loadAllHighlights();
+            var list = Array.isArray(all[activeCtx.docKey]) ? all[activeCtx.docKey] : [];
+            all[activeCtx.docKey] = list.filter(function (x) { return x.id !== activeCtx.hlId; });
+            if (all[activeCtx.docKey].length === 0) delete all[activeCtx.docKey];
+            saveAllHighlights(all);
+            isApplying = true;
+            try { unwrapHighlightById(activeCtx.container, activeCtx.hlId); } finally { isApplying = false; }
+            hideHlBar();
+            showToast('هایلایت حذف شد');
+          });
+        }
+
+        // Share as formatted Text
+        if (hlShareTextBtn) {
+          hlShareTextBtn.addEventListener('click', async function (ev) {
+            ev.stopPropagation();
+            if (!activeCtx || !activeCtx.text) return;
+            var meta = activeCtx.sourceMeta || { title: 'شکزی', subtitle: '' };
+            var cleanText = activeCtx.text.replace(/\(\s*[۰-۹0-9]+\s*\)/g, '').replace(/\s+/g, ' ').trim();
+            var attribution = '— «' + meta.title + '»' + (meta.subtitle ? ' (' + meta.subtitle + ')' : '') + ' | شکزی';
+            var payload = '«' + cleanText + '»\n\n' + attribution;
+            hideHlBar();
+            if (navigator.share) {
+              try {
+                await navigator.share({ title: meta.title, text: payload });
+                return;
+              } catch (e) {
+                if (e && e.name === 'AbortError') return;
+              }
+            }
+            try {
+              if (navigator.clipboard && navigator.clipboard.writeText) {
+                await navigator.clipboard.writeText(payload);
+                showToast('متن نقل‌قول با منبع کپی شد');
+                return;
+              }
+            } catch (e) {}
+            showToast('متن آماده نشد');
+          });
+        }
+
+        // Canvas 2D Quote Card Generator
+        function wrapRtlLines(ctx, text, maxWidth) {
+          var paragraphs = text.split(/\n+/);
+          var lines = [];
+          paragraphs.forEach(function (para, pIdx) {
+            var words = para.trim().split(/\s+/).filter(Boolean);
+            var line = '';
+            for (var i = 0; i < words.length; i++) {
+              var test = line ? (line + ' ' + words[i]) : words[i];
+              if (ctx.measureText(test).width > maxWidth && line) {
+                lines.push(line);
+                line = words[i];
+              } else {
+                line = test;
+              }
+            }
+            if (line) lines.push(line);
+            if (pIdx < paragraphs.length - 1) lines.push('');
+          });
+          return lines;
+        }
+
+        async function renderQuoteCardCanvas(quoteText, meta, isDark) {
+          var cleanText = quoteText.replace(/\(\s*[۰-۹0-9]+\s*\)/g, '').replace(/\s+/g, ' ').trim();
+          var W = 1080;
+          var padX = 96;
+          var maxW = W - padX * 2;
+          var fontSize = cleanText.length > 420 ? 34 : (cleanText.length > 240 ? 40 : 46);
+          var lineH = Math.round(fontSize * 1.92);
+
+          var tmpCanvas = document.createElement('canvas');
+          var tctx = tmpCanvas.getContext('2d');
+          tctx.font = '500 ' + fontSize + 'px IRANSansX, Vazirmatn, Tahoma, sans-serif';
+          var lines = wrapRtlLines(tctx, cleanText, maxW);
+          if (lines.length > 18) {
+            lines = lines.slice(0, 18);
+            lines[17] = lines[17].replace(/\S+$/, '...');
+          }
+
+          var topArea = 185;
+          var textBlockH = lines.length * lineH;
+          var footerArea = 210;
+          var H = Math.max(920, topArea + textBlockH + footerArea);
+
+          var canvas = document.createElement('canvas');
+          canvas.width = W;
+          canvas.height = H;
+          var ctx = canvas.getContext('2d');
+
+          var bg = isDark ? '#14171C' : '#F9F7F3';
+          var cardBg = isDark ? '#1B1F27' : '#FFFDF9';
+          var border = isDark ? 'rgba(255,255,255,0.09)' : 'rgba(15,23,42,0.09)';
+          var textCol = isDark ? '#F3F4F6' : '#1F2937';
+          var mutedCol = isDark ? '#9CA3AF' : '#64748B';
+          var accentCol = isDark ? '#2DD4BF' : '#0F766E';
+          var markCol = isDark ? 'rgba(45,212,191,0.16)' : 'rgba(15,118,110,0.13)';
+
+          // Background + inner editorial frame
+          ctx.fillStyle = bg;
+          ctx.fillRect(0, 0, W, H);
+          ctx.fillStyle = cardBg;
+          ctx.beginPath();
+          if (ctx.roundRect) ctx.roundRect(36, 36, W - 72, H - 72, 36);
+          else ctx.rect(36, 36, W - 72, H - 72);
+          ctx.fill();
+          ctx.strokeStyle = border;
+          ctx.lineWidth = 2;
+          ctx.stroke();
+
+          // Top accent bar + decorative quote mark
+          ctx.fillStyle = accentCol;
+          ctx.beginPath();
+          if (ctx.roundRect) ctx.roundRect(W - padX - 64, 92, 64, 7, 4);
+          else ctx.rect(W - padX - 64, 92, 64, 7);
+          ctx.fill();
+
+          ctx.save();
+          ctx.direction = 'rtl';
+          ctx.textAlign = 'right';
+          ctx.fillStyle = markCol;
+          ctx.font = '800 130px IRANSansX, sans-serif';
+          ctx.fillText('«', W - padX + 8, 178);
+
+          // Main quote body
+          ctx.fillStyle = textCol;
+          ctx.font = '500 ' + fontSize + 'px IRANSansX, Vazirmatn, Tahoma, sans-serif';
+          var y = topArea + fontSize;
+          lines.forEach(function (ln) {
+            if (ln) ctx.fillText(ln, W - padX, y);
+            y += lineH;
+          });
+
+          // Footer divider
+          var divY = H - 172;
+          ctx.strokeStyle = border;
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.moveTo(padX, divY);
+          ctx.lineTo(W - padX, divY);
+          ctx.stroke();
+
+          // Attribution on right
+          ctx.fillStyle = textCol;
+          ctx.font = '700 28px IRANSansX, Tahoma, sans-serif';
+          var srcTitle = (meta && meta.title) ? meta.title : 'شکزی';
+          ctx.fillText(srcTitle, W - padX, divY + 56);
+
+          if (meta && meta.subtitle) {
+            ctx.fillStyle = mutedCol;
+            ctx.font = '500 22px IRANSansX, Tahoma, sans-serif';
+            var sub = meta.subtitle.length > 52 ? meta.subtitle.slice(0, 52) + '…' : meta.subtitle;
+            ctx.fillText(sub, W - padX, divY + 94);
+          }
+
+          // Shakzi brand on left
+          ctx.textAlign = 'left';
+          var logoImg = await loadLogoImage();
+          var brandX = padX;
+          if (logoImg) {
+            ctx.drawImage(logoImg, brandX, divY + 34, 54, 54);
+            brandX += 68;
+          }
+          ctx.fillStyle = accentCol;
+          ctx.font = '700 34px Falsafeh, IRANSansX, sans-serif';
+          ctx.fillText('شکزی', brandX, divY + 72);
+          ctx.restore();
+
+          return new Promise(function (resolve) {
+            var dataUrl = canvas.toDataURL('image/png');
+            if (canvas.toBlob) {
+              canvas.toBlob(function (blob) { resolve({ blob: blob, dataUrl: dataUrl }); }, 'image/png');
+            } else {
+              resolve({ blob: null, dataUrl: dataUrl });
+            }
+          });
+        }
+
+        async function refreshQuoteModal() {
+          var res = await renderQuoteCardCanvas(currentQuoteState.text, currentQuoteState.sourceMeta, currentQuoteState.dark);
+          currentQuoteState.blob = res.blob;
+          currentQuoteState.dataUrl = res.dataUrl;
+          if (quotePreviewImg) quotePreviewImg.src = res.dataUrl;
+        }
+
+        if (hlShareImgBtn) {
+          hlShareImgBtn.addEventListener('click', async function (ev) {
+            ev.stopPropagation();
+            if (!activeCtx || !activeCtx.text) return;
+            currentQuoteState.text = activeCtx.text;
+            currentQuoteState.sourceMeta = activeCtx.sourceMeta;
+            currentQuoteState.dark = document.documentElement.getAttribute('data-theme') === 'dark';
+            hideHlBar();
+            await refreshQuoteModal();
+            if (quoteModal) quoteModal.classList.add('open');
+          });
+        }
+
+        if (quoteThemeToggleBtn) {
+          quoteThemeToggleBtn.addEventListener('click', async function () {
+            currentQuoteState.dark = !currentQuoteState.dark;
+            await refreshQuoteModal();
+          });
+        }
+
+        function closeQuoteModal() {
+          if (quoteModal) quoteModal.classList.remove('open');
+        }
+        if (quoteModalCloseBtn) quoteModalCloseBtn.addEventListener('click', closeQuoteModal);
+        if (quoteModal) {
+          quoteModal.addEventListener('click', function (ev) {
+            if (ev.target === quoteModal) closeQuoteModal();
+          });
+        }
+
+        function triggerPngDownload() {
+          if (!currentQuoteState.dataUrl) return;
+          var a = document.createElement('a');
+          a.href = currentQuoteState.dataUrl;
+          a.download = 'shakzi-quote.png';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          showToast('کارت نقل‌قول ذخیره شد');
+        }
+
+        if (quoteDownloadBtn) quoteDownloadBtn.addEventListener('click', triggerPngDownload);
+        if (quoteShareNowBtn) {
+          quoteShareNowBtn.addEventListener('click', async function () {
+            if (currentQuoteState.blob && navigator.share) {
+              try {
+                var file = new File([currentQuoteState.blob], 'shakzi-quote.png', { type: 'image/png' });
+                if (!navigator.canShare || navigator.canShare({ files: [file] })) {
+                  await navigator.share({
+                    files: [file],
+                    title: (currentQuoteState.sourceMeta && currentQuoteState.sourceMeta.title) || 'شکزی'
+                  });
+                  closeQuoteModal();
+                  return;
+                }
+              } catch (e) {
+                if (e && e.name === 'AbortError') return;
+              }
+            }
+            triggerPngDownload();
+          });
+        }
+
+        // Automatically re-apply saved highlights whenever any of the 3 readers renders new content
+        if (typeof MutationObserver !== 'undefined') {
+          CONTAINER_IDS.forEach(function (cid) {
+            var el = document.getElementById(cid);
+            if (!el) return;
+            var obs = new MutationObserver(function () {
+              if (isApplying) return;
+              hideHlBar();
+              setTimeout(function () { applyHighlightsForContainer(el); }, 30);
+            });
+            obs.observe(el, { childList: true });
+          });
+        }
+      })();
+
 
       let deferredInstallPrompt = null;
       function initPWA() {
@@ -6908,5 +7644,44 @@
         bindExpander('catalogSearchToggle', 'catalogSearchPanel', 'catalogSearchChevron', 'searchInput');
       })();
 </script>
+
+  <!-- Floating Highlight & Share Bar (v52) -->
+  <div id="shakziHlBar" role="toolbar" aria-label="ابزار هایلایت و اشتراک‌گذاری">
+    <button type="button" class="hl-dot-btn" data-color="yellow" aria-label="هایلایت زرد ملایم" title="زرد ملایم"></button>
+    <button type="button" class="hl-dot-btn" data-color="green" aria-label="هایلایت سبز ملایم" title="سبز ملایم"></button>
+    <button type="button" class="hl-dot-btn" data-color="blue" aria-label="هایلایت آبی ملایم" title="آبی ملایم"></button>
+    <span class="hl-bar-sep"></span>
+    <button type="button" id="hlShareTextBtn" class="hl-act-btn">
+      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>متن</span>
+    </button>
+    <button type="button" id="hlShareImgBtn" class="hl-act-btn">
+      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+      <span>عکس</span>
+    </button>
+    <button type="button" id="hlDeleteBtn" class="hl-act-btn danger hidden" aria-label="حذف هایلایت">
+      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path></svg>
+      <span>حذف</span>
+    </button>
+  </div>
+
+  <!-- Quote Card Image Share Modal (v52) -->
+  <div id="shakziQuoteModal" role="dialog" aria-modal="true" aria-label="کارت نقل‌قول شکزی">
+    <div class="quote-modal-box">
+      <div class="flex items-center justify-between mb-3">
+        <span class="text-sm font-extrabold" style="color: var(--text-primary);">کارت نقل‌قول شکزی</span>
+        <div class="flex items-center gap-2">
+          <button type="button" id="quoteThemeToggleBtn" class="hl-act-btn text-xs">تغییر تم کارت</button>
+          <button type="button" id="quoteModalCloseBtn" class="p-1.5 rounded-lg" style="color: var(--text-muted);" aria-label="بستن">✕</button>
+        </div>
+      </div>
+      <img id="quotePreviewImg" class="quote-preview-img mb-3" alt="پیش‌نمایش کارت نقل‌قول">
+      <div class="grid grid-cols-2 gap-2.5">
+        <button type="button" id="quoteShareNowBtn" class="py-2.5 px-3 rounded-xl text-sm font-bold text-white transition" style="background-color: var(--accent-teal);">اشتراک‌گذاری</button>
+        <button type="button" id="quoteDownloadBtn" class="py-2.5 px-3 rounded-xl text-sm font-bold subtle-box transition" style="color: var(--text-primary);">ذخیره عکس</button>
+      </div>
+    </div>
+  </div>
+
 </body>
 </html>
