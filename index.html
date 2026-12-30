@@ -568,14 +568,24 @@
 
     .book-prose blockquote:not(.book-epigraph),
     .book-quote {
-      margin: 1.25rem 0;
-      padding: 0.85rem 1.1rem;
-      border-inline-start: 2.5px solid var(--border-strong);
+      margin: 1.35rem 0;
+      padding: 0.95rem 1.15rem;
+      border-inline-start: 3px solid var(--accent-teal);
       background-color: var(--bg-subtle);
-      border-radius: 0.5rem 0.15rem 0.15rem 0.5rem;
+      border-radius: 0.55rem 0.15rem 0.15rem 0.55rem;
       color: var(--text-secondary);
       font-size: 0.94em;
       line-height: 1.9;
+    }
+
+    .book-prose blockquote:not(.book-epigraph) cite,
+    .book-quote cite {
+      display: block;
+      margin-top: 0.55rem;
+      font-style: normal;
+      font-size: 0.84em;
+      font-weight: 600;
+      color: var(--text-muted);
     }
 
     .book-prose blockquote:not(.book-epigraph) p:last-child,
@@ -3958,7 +3968,8 @@
             (meta.totalReadTime ? '<span class="text-[13px] tabular-nums" style="color: var(--text-muted);">' + escapeHtml(meta.totalReadTime) + '</span>' : '') +
           '</div>' +
           '<h1 class="text-xl sm:text-2xl font-semibold leading-snug" style="color: var(--text-primary);">' + escapeHtml(meta.title) + '</h1>' +
-          '<div class="text-sm" style="color: var(--text-muted);">نویسنده: ' + escapeHtml(meta.author) + (meta.originalTitle ? ' · <bdi dir="ltr" class="font-en text-xs">' + escapeHtml(meta.originalTitle) + '</bdi>' : '') + '</div>' +
+          '<div class="text-sm" style="color: var(--text-muted);">نویسنده: ' + escapeHtml(meta.author) + '</div>' +
+          (meta.originalTitle ? '<div dir="ltr" class="font-en text-xs mt-1 leading-relaxed" style="color: var(--text-muted); text-align: right; unicode-bidi: isolate;">' + escapeHtml(meta.originalTitle) + '</div>' : '') +
           '<p class="text-sm leading-relaxed" style="color: var(--text-secondary);">' + escapeHtml(meta.description || '') + '</p>';
 
         listEl.innerHTML = '<div class="p-6 text-center text-sm" style="color: var(--text-muted);">در حال آماده‌سازی فصل‌ها…</div>';
@@ -3992,7 +4003,7 @@
               '<div class="flex items-start gap-3 min-w-0">' +
                 '<span class="w-7 h-7 rounded-lg subtle-box text-[13px] font-semibold tabular-nums flex items-center justify-center shrink-0 mt-0.5" style="color: var(--accent-teal);">' + toFaDigits(ch.num) + '</span>' +
                 '<div class="min-w-0">' +
-                  '<div class="text-sm sm:text-base font-semibold leading-snug" style="color: var(--text-primary);">' + escapeHtml(ch.label + ': ' + ch.title) + '</div>' +
+                  '<div class="text-sm sm:text-base font-semibold leading-snug" style="color: var(--text-primary);">' + escapeHtml(ch.label && ch.label !== ch.title ? ch.label + ': ' + ch.title : ch.title) + '</div>' +
                   (subPreview ? '<div class="text-xs mt-1 line-clamp-1" style="color: var(--text-muted);">' + escapeHtml(subPreview) + '</div>' : '') +
                   (ch.readTime ? '<div class="text-xs mt-1 tabular-nums" style="color: var(--text-muted);">' + escapeHtml(ch.readTime) + '</div>' : '') +
                 '</div>' +
