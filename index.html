@@ -2605,7 +2605,7 @@
           const [manifestRes, articlesRes, booksRes] = await Promise.all([
             fetchJsonData('data/topics_manifest.json'),
             fetchJsonData('data/articles/index.json'),
-            fetchJsonData('data/books.json')
+            fetchJsonData('data/books/index.json')
           ]);
           if (manifestRes && Array.isArray(manifestRes.tabs) && manifestRes.tabs.length > 0) {
             TOPIC_TABS = manifestRes.tabs;
