@@ -411,12 +411,15 @@
     }
 
     #readingProgressWrap {
-      position: sticky;
-      top: 97px;
-      z-index: 29;
-      height: 2px;
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 31;
+      height: 2.5px;
       width: 100%;
       background: transparent;
+      pointer-events: none;
     }
 
     #readingProgressFill {
@@ -805,11 +808,21 @@
     }
     .hl-act-btn:hover { background-color: var(--border-color); }
     .hl-act-btn.danger {
-      color: #DC2626;
-      background-color: rgba(220, 38, 38, 0.08);
-      border-color: rgba(220, 38, 38, 0.22);
+      color: #B91C1C;
+      background-color: #FEE2E2;
+      border-color: #FCA5A5;
     }
-    [data-theme="dark"] .hl-act-btn.danger { color: #F87171; }
+    .hl-act-btn.danger:hover {
+      background-color: #FECACA;
+    }
+    [data-theme="dark"] .hl-act-btn.danger {
+      color: #FCA5A5;
+      background-color: #3B181A;
+      border-color: #7F1D1D;
+    }
+    [data-theme="dark"] .hl-act-btn.danger:hover {
+      background-color: #4C1D20;
+    }
 
     #shakziQuoteModal {
       position: fixed;
@@ -1938,12 +1951,11 @@
         </div>
       </div>
     </div>
+    <!-- Reading Progress Bar (Reader View Only, flush on header bottom edge) -->
+    <div id="readingProgressWrap" class="hidden" aria-hidden="true">
+      <div id="readingProgressFill"></div>
+    </div>
   </header>
-
-  <!-- Reading Progress Bar (Reader View Only) -->
-  <div id="readingProgressWrap" class="hidden" aria-hidden="true">
-    <div id="readingProgressFill"></div>
-  </div>
 
   <!-- Main Container -->
   <main class="flex-1 max-w-6xl w-full mx-auto px-3 sm:px-6 pt-2 pb-6 sm:pt-3 sm:pb-8">
