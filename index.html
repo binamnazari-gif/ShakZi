@@ -699,7 +699,7 @@
       background-color: var(--border-color);
     }
 
-    /* === Shakzi Editorial Highlighter & Quote Share (v52) === */
+    /* === Shakzi Editorial Highlighter & Quote Share (v53) === */
     mark.shakzi-hl {
       color: inherit;
       border-radius: 4px;
@@ -736,7 +736,7 @@
       bottom: calc(74px + env(safe-area-inset-bottom, 0px));
       left: 50%;
       transform: translateX(-50%) translateY(12px);
-      z-index: 95;
+      z-index: 999;
       display: flex;
       align-items: center;
       gap: 6px;
@@ -804,7 +804,7 @@
     #shakziQuoteModal {
       position: fixed;
       inset: 0;
-      z-index: 120;
+      z-index: 1050;
       background: rgba(0, 0, 0, 0.62);
       backdrop-filter: blur(4px);
       display: none;
@@ -2649,6 +2649,44 @@
       </button>
     </div>
   </nav>
+
+  <!-- Floating Highlight & Share Bar (v53) -->
+  <div id="shakziHlBar" role="toolbar" aria-label="ابزار هایلایت و اشتراک‌گذاری">
+    <button type="button" class="hl-dot-btn" data-color="yellow" aria-label="هایلایت زرد ملایم" title="زرد ملایم"></button>
+    <button type="button" class="hl-dot-btn" data-color="green" aria-label="هایلایت سبز ملایم" title="سبز ملایم"></button>
+    <button type="button" class="hl-dot-btn" data-color="blue" aria-label="هایلایت آبی ملایم" title="آبی ملایم"></button>
+    <span class="hl-bar-sep"></span>
+    <button type="button" id="hlShareTextBtn" class="hl-act-btn">
+      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>متن</span>
+    </button>
+    <button type="button" id="hlShareImgBtn" class="hl-act-btn">
+      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+      <span>عکس</span>
+    </button>
+    <button type="button" id="hlDeleteBtn" class="hl-act-btn danger hidden" aria-label="حذف هایلایت">
+      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path></svg>
+      <span>حذف</span>
+    </button>
+  </div>
+
+  <!-- Quote Card Image Share Modal (v53) -->
+  <div id="shakziQuoteModal" role="dialog" aria-modal="true" aria-label="کارت نقل‌قول شکزی">
+    <div class="quote-modal-box">
+      <div class="flex items-center justify-between mb-3">
+        <span class="text-sm font-extrabold" style="color: var(--text-primary);">کارت نقل‌قول شکزی</span>
+        <div class="flex items-center gap-2">
+          <button type="button" id="quoteThemeToggleBtn" class="hl-act-btn text-xs">تغییر تم کارت</button>
+          <button type="button" id="quoteModalCloseBtn" class="p-1.5 rounded-lg" style="color: var(--text-muted);" aria-label="بستن">✕</button>
+        </div>
+      </div>
+      <img id="quotePreviewImg" class="quote-preview-img mb-3" alt="پیش‌نمایش کارت نقل‌قول">
+      <div class="grid grid-cols-2 gap-2.5">
+        <button type="button" id="quoteShareNowBtn" class="py-2.5 px-3 rounded-xl text-sm font-bold text-white transition" style="background-color: var(--accent-teal);">اشتراک‌گذاری</button>
+        <button type="button" id="quoteDownloadBtn" class="py-2.5 px-3 rounded-xl text-sm font-bold subtle-box transition" style="color: var(--text-primary);">ذخیره عکس</button>
+      </div>
+    </div>
+  </div>
 
   <script>
     (function () {
@@ -6959,7 +6997,7 @@
         });
       })();
 
-      // === Unified Highlight & Text/Image Quote Share across Books, Articles & Encyclopedia (v52) ===
+      // === Unified Highlight & Text/Image Quote Share across Books, Articles & Encyclopedia (v53) ===
       (function initShakziHighlightAndShare() {
         var HL_STORAGE_KEY = 'shakzi_highlights_v1';
         var CONTAINER_IDS = ['bookReaderContent', 'readerContent', 'topicReaderContent'];
@@ -6976,6 +7014,8 @@
 
         var isApplying = false;
         var selTimer = null;
+        var isInteractingWithBar = false;
+        var barInteractTimer = null;
         var activeCtx = null; // { mode: 'new'|'edit', container, docKey, start, end, text, hlId, color, sourceMeta }
         var currentQuoteState = { text: '', sourceMeta: null, dark: false, blob: null, dataUrl: '' };
         var cachedLogoImg = null;
@@ -7064,8 +7104,31 @@
           for (var i = 0; i < nodes.length; i++) {
             var n = nodes[i];
             var len = n.nodeValue.length;
-            if (n === range.startContainer) start = pos + range.startOffset;
-            if (n === range.endContainer) end = pos + range.endOffset;
+            if (len === 0) continue;
+            var localStart = -1, localEnd = -1;
+            if (typeof document.createRange === 'function' && typeof Range !== 'undefined') {
+              try {
+                var nRange = document.createRange();
+                nRange.selectNodeContents(n);
+                var rangeEndVsNodeStart = range.compareBoundaryPoints(Range.START_TO_END, nRange);
+                var rangeStartVsNodeEnd = range.compareBoundaryPoints(Range.END_TO_START, nRange);
+                if (rangeEndVsNodeStart > 0 && rangeStartVsNodeEnd < 0) {
+                  localStart = (n === range.startContainer)
+                    ? range.startOffset
+                    : (range.compareBoundaryPoints(Range.START_TO_START, nRange) <= 0 ? 0 : len);
+                  localEnd = (n === range.endContainer)
+                    ? range.endOffset
+                    : (range.compareBoundaryPoints(Range.END_TO_END, nRange) >= 0 ? len : 0);
+                }
+              } catch (e) {}
+            } else {
+              if (n === range.startContainer) localStart = range.startOffset;
+              if (n === range.endContainer) localEnd = range.endOffset;
+            }
+            if (localStart !== -1 && localEnd !== -1 && localEnd > localStart) {
+              if (start === -1) start = pos + localStart;
+              end = pos + localEnd;
+            }
             pos += len;
           }
           if (start === -1 || end === -1 || end <= start) return null;
@@ -7158,6 +7221,7 @@
         }
 
         function inspectSelection() {
+          if (isInteractingWithBar) return;
           var sel = window.getSelection ? window.getSelection() : null;
           if (!sel || sel.isCollapsed || sel.rangeCount === 0) {
             if (activeCtx && activeCtx.mode === 'new') hideHlBar();
@@ -7201,9 +7265,16 @@
           selTimer = setTimeout(inspectSelection, 140);
         }
 
-        // Prevent toolbar taps from collapsing selection before action runs
+        // Prevent toolbar taps from collapsing selection before action runs (desktop + mobile)
         if (hlBar) {
-          hlBar.addEventListener('mousedown', function (ev) { ev.preventDefault(); });
+          function markBarInteract() {
+            isInteractingWithBar = true;
+            if (barInteractTimer) clearTimeout(barInteractTimer);
+            barInteractTimer = setTimeout(function () { isInteractingWithBar = false; }, 500);
+          }
+          hlBar.addEventListener('mousedown', function (ev) { markBarInteract(); ev.preventDefault(); });
+          hlBar.addEventListener('pointerdown', markBarInteract, { passive: true });
+          hlBar.addEventListener('touchstart', markBarInteract, { passive: true });
         }
 
         document.addEventListener('selectionchange', scheduleInspectSelection);
@@ -7644,44 +7715,5 @@
         bindExpander('catalogSearchToggle', 'catalogSearchPanel', 'catalogSearchChevron', 'searchInput');
       })();
 </script>
-
-  <!-- Floating Highlight & Share Bar (v52) -->
-  <div id="shakziHlBar" role="toolbar" aria-label="ابزار هایلایت و اشتراک‌گذاری">
-    <button type="button" class="hl-dot-btn" data-color="yellow" aria-label="هایلایت زرد ملایم" title="زرد ملایم"></button>
-    <button type="button" class="hl-dot-btn" data-color="green" aria-label="هایلایت سبز ملایم" title="سبز ملایم"></button>
-    <button type="button" class="hl-dot-btn" data-color="blue" aria-label="هایلایت آبی ملایم" title="آبی ملایم"></button>
-    <span class="hl-bar-sep"></span>
-    <button type="button" id="hlShareTextBtn" class="hl-act-btn">
-      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-      <span>متن</span>
-    </button>
-    <button type="button" id="hlShareImgBtn" class="hl-act-btn">
-      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
-      <span>عکس</span>
-    </button>
-    <button type="button" id="hlDeleteBtn" class="hl-act-btn danger hidden" aria-label="حذف هایلایت">
-      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path></svg>
-      <span>حذف</span>
-    </button>
-  </div>
-
-  <!-- Quote Card Image Share Modal (v52) -->
-  <div id="shakziQuoteModal" role="dialog" aria-modal="true" aria-label="کارت نقل‌قول شکزی">
-    <div class="quote-modal-box">
-      <div class="flex items-center justify-between mb-3">
-        <span class="text-sm font-extrabold" style="color: var(--text-primary);">کارت نقل‌قول شکزی</span>
-        <div class="flex items-center gap-2">
-          <button type="button" id="quoteThemeToggleBtn" class="hl-act-btn text-xs">تغییر تم کارت</button>
-          <button type="button" id="quoteModalCloseBtn" class="p-1.5 rounded-lg" style="color: var(--text-muted);" aria-label="بستن">✕</button>
-        </div>
-      </div>
-      <img id="quotePreviewImg" class="quote-preview-img mb-3" alt="پیش‌نمایش کارت نقل‌قول">
-      <div class="grid grid-cols-2 gap-2.5">
-        <button type="button" id="quoteShareNowBtn" class="py-2.5 px-3 rounded-xl text-sm font-bold text-white transition" style="background-color: var(--accent-teal);">اشتراک‌گذاری</button>
-        <button type="button" id="quoteDownloadBtn" class="py-2.5 px-3 rounded-xl text-sm font-bold subtle-box transition" style="color: var(--text-primary);">ذخیره عکس</button>
-      </div>
-    </div>
-  </div>
-
 </body>
 </html>
