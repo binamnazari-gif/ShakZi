@@ -699,33 +699,33 @@
       background-color: var(--border-color);
     }
 
-    /* === Shakzi Editorial Highlighter & Quote Share (v53) === */
+    /* === Shakzi Editorial Highlighter & Quote Share (v54) === */
     mark.shakzi-hl {
       color: inherit;
-      border-radius: 4px;
-      padding: 0.04em 0.14em;
+      border-radius: 3px;
+      padding: 0.34em 0.16em;
       box-decoration-break: clone;
       -webkit-box-decoration-break: clone;
       cursor: pointer;
       transition: filter 0.15s ease;
     }
     mark.shakzi-hl[data-hl-color="yellow"] {
-      background-color: rgba(250, 204, 21, 0.34);
+      background-color: #FBEFA9;
     }
     mark.shakzi-hl[data-hl-color="green"] {
-      background-color: rgba(74, 222, 128, 0.27);
+      background-color: #D1F0D9;
     }
     mark.shakzi-hl[data-hl-color="blue"] {
-      background-color: rgba(96, 165, 250, 0.27);
+      background-color: #D2E6FA;
     }
     [data-theme="dark"] mark.shakzi-hl[data-hl-color="yellow"] {
-      background-color: rgba(234, 179, 8, 0.28);
+      background-color: #4C4118;
     }
     [data-theme="dark"] mark.shakzi-hl[data-hl-color="green"] {
-      background-color: rgba(34, 197, 94, 0.26);
+      background-color: #19412C;
     }
     [data-theme="dark"] mark.shakzi-hl[data-hl-color="blue"] {
-      background-color: rgba(59, 130, 246, 0.30);
+      background-color: #1B3554;
     }
     mark.shakzi-hl:hover {
       filter: brightness(0.95);
@@ -2650,7 +2650,7 @@
     </div>
   </nav>
 
-  <!-- Floating Highlight & Share Bar (v53) -->
+  <!-- Floating Highlight & Share Bar (v54) -->
   <div id="shakziHlBar" role="toolbar" aria-label="ابزار هایلایت و اشتراک‌گذاری">
     <button type="button" class="hl-dot-btn" data-color="yellow" aria-label="هایلایت زرد ملایم" title="زرد ملایم"></button>
     <button type="button" class="hl-dot-btn" data-color="green" aria-label="هایلایت سبز ملایم" title="سبز ملایم"></button>
@@ -2670,7 +2670,7 @@
     </button>
   </div>
 
-  <!-- Quote Card Image Share Modal (v53) -->
+  <!-- Quote Card Image Share Modal (v54) -->
   <div id="shakziQuoteModal" role="dialog" aria-modal="true" aria-label="کارت نقل‌قول شکزی">
     <div class="quote-modal-box">
       <div class="flex items-center justify-between mb-3">
@@ -6997,7 +6997,7 @@
         });
       })();
 
-      // === Unified Highlight & Text/Image Quote Share across Books, Articles & Encyclopedia (v53) ===
+      // === Unified Highlight & Text/Image Quote Share across Books, Articles & Encyclopedia (v54) ===
       (function initShakziHighlightAndShare() {
         var HL_STORAGE_KEY = 'shakzi_highlights_v1';
         var CONTAINER_IDS = ['bookReaderContent', 'readerContent', 'topicReaderContent'];
@@ -7449,10 +7449,10 @@
             lines[17] = lines[17].replace(/\S+$/, '...');
           }
 
-          var topArea = 185;
+          var topArea = 116;
           var textBlockH = lines.length * lineH;
-          var footerArea = 210;
-          var H = Math.max(920, topArea + textBlockH + footerArea);
+          var footerArea = 220;
+          var H = Math.max(820, topArea + textBlockH + footerArea);
 
           var canvas = document.createElement('canvas');
           canvas.width = W;
@@ -7479,24 +7479,16 @@
           ctx.lineWidth = 2;
           ctx.stroke();
 
-          // Top accent bar + decorative quote mark
-          ctx.fillStyle = accentCol;
-          ctx.beginPath();
-          if (ctx.roundRect) ctx.roundRect(W - padX - 64, 92, 64, 7, 4);
-          else ctx.rect(W - padX - 64, 92, 64, 7);
-          ctx.fill();
-
           ctx.save();
           ctx.direction = 'rtl';
           ctx.textAlign = 'right';
-          ctx.fillStyle = markCol;
-          ctx.font = '800 130px IRANSansX, sans-serif';
-          ctx.fillText('«', W - padX + 8, 178);
 
-          // Main quote body
+          // Main quote body (clean, balanced editorial frame without top marks)
           ctx.fillStyle = textCol;
           ctx.font = '500 ' + fontSize + 'px IRANSansX, Vazirmatn, Tahoma, sans-serif';
-          var y = topArea + fontSize;
+          var divYPreview = H - 172;
+          var availBodyH = divYPreview - 36;
+          var y = 36 + Math.max(76, Math.round((availBodyH - textBlockH) / 2)) + Math.round(fontSize * 0.85);
           lines.forEach(function (ln) {
             if (ln) ctx.fillText(ln, W - padX, y);
             y += lineH;
@@ -7529,7 +7521,16 @@
           var logoImg = await loadLogoImage();
           var brandX = padX;
           if (logoImg) {
-            ctx.drawImage(logoImg, brandX, divY + 34, 54, 54);
+            var lw = 54, lh = 54;
+            var off = document.createElement('canvas');
+            off.width = lw;
+            off.height = lh;
+            var octx = off.getContext('2d');
+            octx.drawImage(logoImg, 0, 0, lw, lh);
+            octx.globalCompositeOperation = 'source-in';
+            octx.fillStyle = isDark ? '#F3F4F6' : '#1F2937';
+            octx.fillRect(0, 0, lw, lh);
+            ctx.drawImage(off, brandX, divY + 34, lw, lh);
             brandX += 68;
           }
           ctx.fillStyle = accentCol;
