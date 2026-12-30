@@ -58,5 +58,17 @@
     "totalReadTime": "حدود ۷ ساعت مطالعه",
     "dataFile": "data/books/the-social-leap.json",
     "description": "روایتی جذاب و علمی از ویلیام فون هیپل درباره‌ی این‌که چگونه همکاری اجتماعی، زندگی در علفزارها، تکامل مغز، انتخاب جنسی، خودفریبی و رهبری، ذهن انسان مدرن را شکل داده‌اند و شناخت این میراث تکاملی چگونه می‌تواند به شادکامی و زندگی بهتر کمک کند."
+  },
+  {
+    "id": "book-skeptics-guide",
+    "title": "راهنمای شک‌گرایان برای شناخت جهان",
+    "author": "استیون نوولا و همکاران",
+    "originalTitle": "The Skeptics' Guide to the Universe: How to Know What's Really Real in a World Increasingly Full of Fake",
+    "category": "تفکر نقادانه",
+    "format": "کتاب دیجیتال · ۶۷ فصل کامل",
+    "chaptersCount": 67,
+    "totalReadTime": "حدود ۱۳ ساعت مطالعه",
+    "dataFile": "data/books/skeptics-guide.json",
+    "description": "راهنمای جامع استیون نوولا و تیم پادکست SGU برای تفکر نقادانه و شک‌گرایی علمی؛ از خطاپذیری حافظه و ادراک، سوگیری‌های شناختی و مغالطه‌های منطقی تا مرز علم و شبه‌علم، تئوری‌های توطئه، دارونما، جادونمایی کوانتومی و ژورنالیسم علمی."
   }
 ]
