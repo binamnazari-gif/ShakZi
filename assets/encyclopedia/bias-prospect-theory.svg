@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" width="700" height="340" role="img" aria-label="منحنی ارزش نامتقارن در نظریه‌ی چشم‌انداز و زیان‌گریزی">
+  <defs>
+    <style>
+      .t-title { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 17px; font-weight: 700; fill: #0f172a; }
+      .t-sub { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 13px; font-weight: 600; fill: #334155; }
+      .t-body { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12px; fill: #475569; }
+      .t-small { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 11px; fill: #64748b; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #ffffff; }
+      .t-en { font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 11px; fill: #64748b; }
+    </style>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a56db"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="700" height="340" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+    <text x="350" y="34" text-anchor="middle" class="t-title">منحنی ارزش در نظریه‌ی چشم‌انداز (کانمن و تورسکی)</text>
+    <!-- Axes -->
+    <line x1="65" y1="175" x2="635" y2="175" stroke="#64748b" stroke-width="1.8" marker-end="url(#arr-slate)"/>
+    <line x1="350" y1="322" x2="350" y2="56" stroke="#64748b" stroke-width="1.8" marker-end="url(#arr-slate)"/>
+    <text x="630" y="164" text-anchor="end" class="t-sub" fill="#059669">سود (+)</text>
+    <text x="72" y="164" text-anchor="start" class="t-sub" fill="#dc2626">زیان (−)</text>
+    <text x="362" y="68" text-anchor="start" class="t-small">ارزش روانی (لذت)</text>
+    <text x="362" y="318" text-anchor="start" class="t-small">درد روانی</text>
+
+    <!-- Gain curve (concave, shallower) -->
+    <path d="M 350 175 C 395 128, 470 100, 610 92" fill="none" stroke="#059669" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Loss curve (convex, steeper ~2.25x) -->
+    <path d="M 350 175 C 312 248, 250 288, 95 304" fill="none" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Reference Point -->
+    <circle cx="350" cy="175" r="5.5" fill="#0f172a"/>
+    <text x="362" y="194" text-anchor="start" class="t-small">نقطه‌ی مرجع (وضع فعلی)</text>
+
+    <!-- Symmetric x comparison (+X vs -X) -->
+    <line x1="490" y1="175" x2="490" y2="104" stroke="#059669" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <line x1="350" y1="104" x2="490" y2="104" stroke="#059669" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <circle cx="490" cy="104" r="4.5" fill="#059669"/>
+    <text x="490" y="192" text-anchor="middle" class="t-small">+۱۰ میلیون</text>
+    <text x="515" y="138" text-anchor="start" class="t-body" fill="#047857">لذت سود: ۱ واحد</text>
+
+    <line x1="210" y1="175" x2="210" y2="288" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <line x1="210" y1="288" x2="350" y2="288" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <circle cx="210" cy="288" r="4.5" fill="#dc2626"/>
+    <text x="210" y="164" text-anchor="middle" class="t-small">−۱۰ میلیون</text>
+    <text x="198" y="246" text-anchor="end" class="t-body" fill="#b91c1c">درد زیان ≈ ۲ تا ۲.۲۵ برابر!</text>
+    
+</svg>

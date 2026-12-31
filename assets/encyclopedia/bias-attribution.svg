@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 274" width="700" height="274" role="img" aria-label="مقایسه‌ی اسناد رفتاری برای خود در برابر دیگران در خطای بنیادین اسناد">
+  <defs>
+    <style>
+      .t-title { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 17px; font-weight: 700; fill: #0f172a; }
+      .t-sub { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 13px; font-weight: 600; fill: #334155; }
+      .t-body { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12px; fill: #475569; }
+      .t-small { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 11px; fill: #64748b; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #ffffff; }
+      .t-en { font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 11px; fill: #64748b; }
+    </style>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a56db"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="700" height="274" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+    <text x="350" y="34" text-anchor="middle" class="t-title">خطای بنیادین اسناد: دو عینک متفاوت برای یک رفتار یکسان</text>
+    <text x="350" y="56" text-anchor="middle" class="t-small">مثال: دیر رسیدن به یک جلسه‌ی مهم یا پیچیدن ناگهانی در ترافیک</text>
+
+    <!-- Self Box -->
+    <rect x="372" y="78" width="288" height="172" rx="12" fill="#eff6ff" stroke="#1a56db" stroke-width="2"/>
+    <text x="516" y="108" text-anchor="middle" class="t-sub" fill="#1e40af">وقتی «خودمان» اشتباه می‌کنیم</text>
+    <rect x="396" y="124" width="240" height="44" rx="8" fill="#1a56db"/>
+    <text x="516" y="151" text-anchor="middle" class="t-white">اسناد به شرایط بیرونی (موقعیت)</text>
+    <text x="516" y="194" text-anchor="middle" class="t-body">«ترافیک غیرعادی بود، کار اضطراری</text>
+    <text x="516" y="214" text-anchor="middle" class="t-body">پیش آمد، وگرنه من آدم منظمی‌ام!»</text>
+
+    <!-- Others Box -->
+    <rect x="40" y="78" width="288" height="172" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+    <text x="184" y="108" text-anchor="middle" class="t-sub" fill="#991b1b">وقتی «دیگران» همان اشتباه را می‌کنند</text>
+    <rect x="64" y="124" width="240" height="44" rx="8" fill="#dc2626"/>
+    <text x="184" y="151" text-anchor="middle" class="t-white">اسناد به ذات و شخصیت</text>
+    <text x="184" y="194" text-anchor="middle" class="t-body">«آدم بی‌نظم، بی‌مسئولیت و</text>
+    <text x="184" y="214" text-anchor="middle" class="t-body">بی‌احترامی است!»</text>
+    
+</svg>

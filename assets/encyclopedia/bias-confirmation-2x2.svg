@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 326" width="700" height="326" role="img" aria-label="ماتریس دو در دو سوگیری تأیید و نادیده گرفتن شواهد نقیض">
+  <defs>
+    <style>
+      .t-title { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 17px; font-weight: 700; fill: #0f172a; }
+      .t-sub { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 13px; font-weight: 600; fill: #334155; }
+      .t-body { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12px; fill: #475569; }
+      .t-small { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 11px; fill: #64748b; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #ffffff; }
+      .t-en { font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 11px; fill: #64748b; }
+    </style>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a56db"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="700" height="326" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+    <text x="350" y="34" text-anchor="middle" class="t-title">ماتریس ۲×۲ شواهد: چگونه سوگیری تأیید فقط یک خانه را می‌بیند؟</text>
+    <text x="350" y="56" text-anchor="middle" class="t-small">مثال: بررسی باور «هر وقت دارو/روش الف را مصرف می‌کنم، حتماً خوب می‌شوم»</text>
+    <!-- Headers -->
+    <rect x="260" y="74" width="190" height="36" rx="8" fill="#1e293b"/>
+    <text x="355" y="97" text-anchor="middle" class="t-white">نتیجه رخ داد (بله)</text>
+    <rect x="466" y="74" width="190" height="36" rx="8" fill="#475569"/>
+    <text x="561" y="97" text-anchor="middle" class="t-white">نتیجه رخ نداد (خیر)</text>
+
+    <rect x="44" y="122" width="200" height="84" rx="8" fill="#1e293b"/>
+    <text x="144" y="160" text-anchor="middle" class="t-white">علت/روش الف</text>
+    <text x="144" y="180" text-anchor="middle" class="t-white">وجود داشت</text>
+
+    <rect x="44" y="218" width="200" height="84" rx="8" fill="#475569"/>
+    <text x="144" y="256" text-anchor="middle" class="t-white">علت/روش الف</text>
+    <text x="144" y="276" text-anchor="middle" class="t-white">وجود نداشت</text>
+
+    <!-- Cell 1,1 Highlighted -->
+    <rect x="260" y="122" width="190" height="84" rx="10" fill="#dbeafe" stroke="#1a56db" stroke-width="2.5"/>
+    <text x="355" y="152" text-anchor="middle" class="t-sub" fill="#1e3a8a">خانه‌ی A (مورد تأیید)</text>
+    <text x="355" y="174" text-anchor="middle" class="t-body">ذهن این خانه را بزرگ‌نمایی</text>
+    <text x="355" y="192" text-anchor="middle" class="t-body">و فوراً به یاد می‌آورد</text>
+
+    <!-- Cell 1,2 -->
+    <rect x="466" y="122" width="190" height="84" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="561" y="152" text-anchor="middle" class="t-sub" fill="#991b1b">خانه‌ی B (نقض باور)</text>
+    <text x="561" y="174" text-anchor="middle" class="t-body">اغلب توجیه یا فراموش</text>
+    <text x="561" y="192" text-anchor="middle" class="t-body">می‌شود («استثنا بود!»)</text>
+
+    <!-- Cell 2,1 -->
+    <rect x="260" y="218" width="190" height="84" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="355" y="248" text-anchor="middle" class="t-sub">خانه‌ی C (بهبودی خودبه‌خودی)</text>
+    <text x="355" y="270" text-anchor="middle" class="t-body">بدون روش الف هم رخ داد؛</text>
+    <text x="355" y="288" text-anchor="middle" class="t-body">معمولاً نادیده گرفته می‌شود</text>
+
+    <!-- Cell 2,2 -->
+    <rect x="466" y="218" width="190" height="84" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="561" y="248" text-anchor="middle" class="t-sub">خانه‌ی D (نبود هر دو)</text>
+    <text x="561" y="270" text-anchor="middle" class="t-body">برای سنجش رابطه‌ی واقعی،</text>
+    <text x="561" y="288" text-anchor="middle" class="t-body">هر ۴ خانه باید بررسی شوند</text>
+    
+</svg>
