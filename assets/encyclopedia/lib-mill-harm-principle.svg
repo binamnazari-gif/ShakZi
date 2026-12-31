@@ -26,7 +26,7 @@
 
 <rect x="0" y="0" width="760" height="390" rx="12" fill="#fbfaf7" stroke="#e5e0d5" stroke-width="1.5"/>
 
-  <text x="728" y="38" text-anchor="end" class="t-title">اصل ضرر جان استوارت میل (۱۸۵۹): مرز آزادی فرد و قدرت دولت</text>
+  <text x="728" y="38" text-anchor="end" class="t-title">اصل آسیب جان استوارت میل (۱۸۵۹): مرز آزادی فرد و قدرت دولت</text>
   <text x="728" y="60" text-anchor="end" class="t-sub">تنها دلیل مشروع برای اعمال اجبار قانون بر یک شهروند بالغ، جلوگیری از آسیب مستقیم به دیگران است</text>
 
   <!-- Outer circle: Society / Law -->
@@ -42,6 +42,6 @@
   <text x="645" y="264" text-anchor="end" class="t-body" fill="#14532d">• نقد، اقناع و گفت‌وگو آزاد است، اما اجبار و مجازاتِ دولتی ممنوع است!</text>
 
   <!-- Bottom note -->
-  <text x="380" y="356" text-anchor="middle" class="t-bold" fill="#1e293b">مرز حیاتی میل: «رنجشِ خاطر» یا «مخالفت با سلیقه‌ی اکثریت» معادل «ضررِ قابل مجازات» نیست!</text>
+  <text x="380" y="356" text-anchor="middle" class="t-bold" fill="#1e293b">مرز حیاتی میل: «رنجشِ خاطر» یا «مخالفت با سلیقه‌ی اکثریت» معادل «آسیبِ قابل مجازات» نیست!</text>
 
 </svg>
