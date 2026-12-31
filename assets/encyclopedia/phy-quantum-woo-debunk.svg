@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" width="760" height="410" role="img" style="background:#fbfaf7;border-radius:12px;">
+
+  <defs>
+    <style>
+      .t-title { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 19px; font-weight: 700; fill: #182230; }
+      .t-sub { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 400; fill: #526071; }
+      .t-head { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 14px; font-weight: 700; fill: #182230; }
+      .t-body { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12px; font-weight: 400; fill: #334155; }
+      .t-small { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 11px; font-weight: 400; fill: #475569; }
+      .t-bold { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1e293b; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #ffffff; }
+      .t-math { font-family: 'STIX Two Text', Georgia, serif; font-size: 14px; font-weight: 700; fill: #0f172a; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+  </defs>
+
+<rect x="0" y="0" width="760" height="410" rx="12" fill="#fbfaf7" stroke="#e5e0d5" stroke-width="1.5"/>
+
+  <text x="728" y="38" text-anchor="end" class="t-title">فیزیک کوانتوم واقعی در برابر «کوانتوم‌فروشی» (شبه‌علم)</text>
+  <text x="728" y="60" text-anchor="end" class="t-sub">چهار تحریف رایج در کتاب‌های موفقیت و درمان‌های جعلی و پاسخ دقیق فیزیک آزمایشگاهی</text>
+
+  <!-- Column headers -->
+  <rect x="395" y="84" width="335" height="36" rx="8" fill="#991b1b"/>
+  <text x="562" y="107" text-anchor="middle" class="t-white">ادعای شبه‌علمی (کوانتوم‌فروشی)</text>
+
+  <rect x="30" y="84" width="350" height="36" rx="8" fill="#15803d"/>
+  <text x="205" y="107" text-anchor="middle" class="t-white">واقعیت فیزیک کوانتومی</text>
+
+  <!-- Row 1 -->
+  <rect x="395" y="128" width="335" height="58" rx="8" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="716" y="151" text-anchor="end" class="t-bold" fill="#991b1b">۱. «آگاهی انسان واقعیت را می‌سازد!»</text>
+  <text x="716" y="171" text-anchor="end" class="t-small">استناد غلط به «اثر ناظر» در آزمایش دوشکاف.</text>
+
+  <rect x="30" y="128" width="350" height="58" rx="8" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="366" y="151" text-anchor="end" class="t-bold" fill="#166534">ناظر = آشکارساز فیزیکی، نه ذهن انسان</text>
+  <text x="366" y="171" text-anchor="end" class="t-small">برخورد یک فوتون یا حسگر بدون حضور انسان همان اثر را دارد.</text>
+
+  <!-- Row 2 -->
+  <rect x="395" y="194" width="335" height="58" rx="8" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="716" y="217" text-anchor="end" class="t-bold" fill="#991b1b">۲. «افکارت فرکانس دارند و پول جذب می‌کنند!»</text>
+  <text x="716" y="237" text-anchor="end" class="t-small">قانون جذب، ارتعاش مثبت و هم‌فرکانسی با کائنات.</text>
+
+  <rect x="30" y="194" width="350" height="58" rx="8" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="366" y="217" text-anchor="end" class="t-bold" fill="#166534">فکر موج رادیویی یا نیروی جاذبه نیست</text>
+  <text x="366" y="237" text-anchor="end" class="t-small">سیگنال مغزی چند میلی‌ولت است و چند میلی‌متر دورتر محو می‌شود.</text>
+
+  <!-- Row 3 -->
+  <rect x="395" y="260" width="335" height="58" rx="8" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="716" y="283" text-anchor="end" class="t-bold" fill="#991b1b">۳. «درهم‌تنیدگی یعنی تله‌پاتی ذهنی!»</text>
+  <text x="716" y="303" text-anchor="end" class="t-small">ادعای انتقال فوری پیام و حس میان انسان‌ها.</text>
+
+  <rect x="30" y="260" width="350" height="58" rx="8" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="366" y="283" text-anchor="end" class="t-bold" fill="#166534">قضیه‌ی عدم مخابره (No-Communication)</text>
+  <text x="366" y="303" text-anchor="end" class="t-small">با درهم‌تنیدگی هیچ اطلاعاتی قابل ارسال نیست؛ و در محیط گرم فوراً می‌شکند.</text>
+
+  <!-- Row 4 -->
+  <rect x="395" y="326" width="335" height="58" rx="8" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="716" y="349" text-anchor="end" class="t-bold" fill="#991b1b">۴. «درمان کوانتومی و آبِ با حافظه‌ی کوانتومی»</text>
+  <text x="716" y="369" text-anchor="end" class="t-small">فروش پکیج‌های شفای کوانتومی و دستگاه بیورزونانس.</text>
+
+  <rect x="30" y="326" width="350" height="58" rx="8" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="366" y="349" text-anchor="end" class="t-bold" fill="#166534">فیزیک کوانتوم در مقیاس اتمی و خلأ است</text>
+  <text x="366" y="369" text-anchor="end" class="t-small">ناهمدوسی (Decoherence) در بدن گرم ظرف کسری از فمتوثانیه رخ می‌دهد.</text>
+
+</svg>

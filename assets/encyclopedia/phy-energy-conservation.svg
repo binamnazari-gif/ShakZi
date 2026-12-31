@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" role="img" style="background:#fbfaf7;border-radius:12px;">
+
+  <defs>
+    <style>
+      .t-title { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 19px; font-weight: 700; fill: #182230; }
+      .t-sub { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 400; fill: #526071; }
+      .t-head { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 14px; font-weight: 700; fill: #182230; }
+      .t-body { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12px; font-weight: 400; fill: #334155; }
+      .t-small { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 11px; font-weight: 400; fill: #475569; }
+      .t-bold { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1e293b; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #ffffff; }
+      .t-math { font-family: 'STIX Two Text', Georgia, serif; font-size: 14px; font-weight: 700; fill: #0f172a; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+  </defs>
+
+<rect x="0" y="0" width="760" height="390" rx="12" fill="#fbfaf7" stroke="#e5e0d5" stroke-width="1.5"/>
+
+  <text x="728" y="38" text-anchor="end" class="t-title">قانون پایستگی انرژی: هیچ انرژی خلق یا نابود نمی‌شود</text>
+  <text x="728" y="60" text-anchor="end" class="t-sub">انرژی یک عددِ ثابت در حسابداری طبیعت است که تنها از شکلی به شکل دیگر تبدیل می‌شود</text>
+
+  <!-- Roller coaster / pendulum energy transformation -->
+  <rect x="35" y="84" width="695" height="196" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+
+  <!-- Curve path -->
+  <path d="M 95 125 C 180 125, 240 248, 380 248 C 520 248, 580 155, 665 155" fill="none" stroke="#94a3b8" stroke-width="3"/>
+
+  <!-- Point 1: Top left (Potential 100%) -->
+  <circle cx="115" cy="126" r="10" fill="#1d4ed8"/>
+  <rect x="52" y="148" width="142" height="58" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="123" y="168" text-anchor="middle" class="t-bold" fill="#1e3a8a">نقطه‌ی اوج</text>
+  <text x="123" y="184" text-anchor="middle" class="t-small">پتانسیل: ۱۰۰ ژول</text>
+  <text x="123" y="199" text-anchor="middle" class="t-small">جنبشی: ۰ ژول</text>
+
+  <!-- Point 2: Bottom (Kinetic 90% + Heat 10%) -->
+  <circle cx="380" cy="248" r="10" fill="#15803d"/>
+  <rect x="295" y="110" width="170" height="72" rx="8" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="380" y="130" text-anchor="middle" class="t-bold" fill="#166534">کفِ مسیر (بیشترین سرعت)</text>
+  <text x="380" y="148" text-anchor="middle" class="t-small">پتانسیل: ۰ ژول</text>
+  <text x="380" y="164" text-anchor="middle" class="t-small">جنبشی: ۹۰ ژول | گرما: ۱۰ ژول</text>
+  <line x1="380" y1="182" x2="380" y2="234" stroke="#15803d" stroke-width="1.6" stroke-dasharray="4,3"/>
+
+  <!-- Point 3: End right (Potential 75 + Heat 25) -->
+  <circle cx="645" cy="155" r="10" fill="#d97706"/>
+  <rect x="556" y="176" width="158" height="72" rx="8" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="635" y="196" text-anchor="middle" class="t-bold" fill="#92400e">قله‌ی دوم (با اصطکاک)</text>
+  <text x="635" y="214" text-anchor="middle" class="t-small">پتانسیل: ۷۵ ژول</text>
+  <text x="635" y="230" text-anchor="middle" class="t-small">گرما و صدا: ۲۵ ژول</text>
+  <text x="635" y="244" text-anchor="middle" class="t-bold" fill="#b45309">جمع کل = همچنان ۱۰۰ ژول!</text>
+
+  <!-- Bottom summary bar -->
+  <rect x="35" y="296" width="695" height="72" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="712" y="322" text-anchor="end" class="t-bold" fill="#0f172a">ریشه‌ی عمیق‌تر (قضیه‌ی امی نوتر، ۱۹۱۸):</text>
+  <text x="712" y="346" text-anchor="end" class="t-body">چرا انرژی پایسته است؟ چون قوانین فیزیک امروز دقیقاً همان قوانین دیروز و فردا هستند (تقارن در زمان).</text>
+
+</svg>
