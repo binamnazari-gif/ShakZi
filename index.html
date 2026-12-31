@@ -2715,15 +2715,15 @@
       'use strict';
 
       let TOPIC_TABS = [
-        { id: 'math', label: 'ریاضیات از صفر تا صد', author: 'مجموعه‌ی آموزشی شکزی', enTitle: 'Mathematics from Zero to Calculus', category: 'ریاضیات و تفکر شهودی', chaptersLabel: '۱۲ فصل · ۱۲۰ بخش', ctaLabel: 'مشاهده‌ی فصل‌ها', file: 'data/encyclopedia/math.json', count: 120, prevLabel: 'بخش قبلی', nextLabel: 'بخش بعدی', chapters: [] },
-        { id: 'logic', label: 'منطق و تفکر نقادانه', author: 'مجموعه‌ی آموزشی شکزی', enTitle: 'Logic & Critical Thinking', category: 'منطق و تفکر نقادانه', chaptersLabel: '۱۲ فصل · ۱۲۰ بخش', description: 'دوره‌ی جامع و گام‌به‌گام منطق و تفکر نقادانه برای همگان؛ از زبان، تعریف و نقشه‌کشی استدلال تا منطق ارسطویی، جدول‌های ارزش، منطق محمول‌ها، استقرا، احتمال و قضیه‌ی بیز، مرز علم و شبه‌علم، مغالطات، سوگیری‌های شناختی و راستی‌آزمایی مدرن.', ctaLabel: 'مشاهده‌ی فصل‌ها', file: 'data/encyclopedia/logic.json', count: 120, prevLabel: 'بخش قبلی', nextLabel: 'بخش بعدی', chapters: [] },
+        { id: 'math', label: 'ریاضی', author: 'مجموعه‌ی آموزشی شکزی', enTitle: 'Mathematics', category: 'ریاضیات', chaptersLabel: '۹ فصل · ۱۱۳ بخش', description: 'ریاضیات زبان الگوها، اندازه‌گیری و استدلال دقیق در طبیعت و زندگی روزمره است؛ از تولد اعداد، کسرها و جبر تا هندسه، مثلثات، احتمال و حساب دیفرانسیل و انتگرال، با نگاهی شهودی و به دور از حفظیات خشک مدرسه‌ای.', ctaLabel: 'مشاهده‌ی فصل‌ها', file: 'data/encyclopedia/math.json', count: 113, prevLabel: 'بخش قبلی', nextLabel: 'بخش بعدی', chapters: [] },
+        { id: 'logic', label: 'منطق و تفکر نقادانه', author: 'مجموعه‌ی آموزشی شکزی', enTitle: 'Logic & Critical Thinking', category: 'منطق و استدلال', chaptersLabel: '۱۰ فصل · ۱۱۹ بخش', description: 'آشنایی با ساختار استدلال، دقت در زبان و تعریف، منطق صوری و استقرایی، سواد آماری، مرز علم و شبه‌علم و شناخت خطاهای رایج ذهن در داوری و تصمیم‌گیری.', ctaLabel: 'مشاهده‌ی فصل‌ها', file: 'data/encyclopedia/logic.json', count: 119, prevLabel: 'بخش قبلی', nextLabel: 'بخش بعدی', chapters: [] },
         { id: 'toolkit', label: 'جعبه‌ابزار فیلسوف', author: 'مجموعه‌ی آموزشی شکزی', enTitle: "The Philosopher's Toolkit", category: 'فلسفه و استدلال', chaptersLabel: '۸ فصل · ۱۳۰ بخش', description: 'مجموعه‌ای جامع و کاربردی از ابزارهای استدلال، تمایزهای مفهومی، نقد فلسفی و ابزارهای مدرن تفکر نقادانه و علم؛ همراه با مثال‌ها و دام‌های رایج.', ctaLabel: 'مشاهده‌ی فصل‌ها', file: 'data/encyclopedia/toolkit.json', count: 130, prevLabel: 'بخش قبلی', nextLabel: 'بخش بعدی', chapters: [] },
         { id: 'evolution', label: 'پسرعموی شامپانزه', author: 'مجموعه‌ی آموزشی شکزی', enTitle: 'Evolutionary Biology', category: 'زیست‌شناسی تکاملی', chaptersLabel: '۱۱ فصل · ۱۱۵ قسمت', description: 'سفری گام‌به‌گام از تولد نظریه‌ی داروین و الفبای ژنتیک تا فسیل‌ها، تکامل انسان، پاسخ به چالش‌های رایج و شگفتی‌های زیست‌شناسی تکاملی مدرن.', ctaLabel: 'مشاهده‌ی فصل‌ها', file: 'data/encyclopedia/evolution.json', count: 115, prevLabel: 'قسمت قبلی', nextLabel: 'قسمت بعدی', chapters: [] },
         { id: 'fallacies', label: 'مغالطات منطقی', author: 'مجموعه‌ی آموزشی شکزی', enTitle: 'Logical Fallacies', category: 'منطق و تفکر نقادانه', chaptersLabel: '۸ فصل · ۸۰ مغالطه', description: 'گزیده‌ی ۸۰ مغالطه‌ی کلیدی؛ از مغالطات صوری و حملات شخصی تا خطاهای آماری، بازی‌های زبانی و مرز باریک میان مغالطه و استدلال معتبر.', ctaLabel: 'مشاهده‌ی فصل‌ها', file: 'data/encyclopedia/fallacies.json', count: 80, prevLabel: 'مغالطه‌ی قبلی', nextLabel: 'مغالطه‌ی بعدی', chapters: [] }
       ];
 
       let TOPIC_TAB_MAP = {
-        math: 'ریاضیات از صفر تا صد',
+        math: 'ریاضی',
         logic: 'منطق و تفکر نقادانه',
         toolkit: 'جعبه‌ابزار فیلسوف',
         evolution: 'تکامل',
