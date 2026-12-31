@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" style="background:#fbfaf7;border-radius:12px;">
+
+  <defs>
+    <style>
+      .t-title { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 19px; font-weight: 700; fill: #182230; }
+      .t-sub { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 400; fill: #526071; }
+      .t-head { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 14px; font-weight: 700; fill: #182230; }
+      .t-body { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12px; font-weight: 400; fill: #334155; }
+      .t-small { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 11px; font-weight: 400; fill: #475569; }
+      .t-bold { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1e293b; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #ffffff; }
+      .t-num { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 13px; font-weight: 700; fill: #0f172a; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+  </defs>
+
+<rect x="0" y="0" width="760" height="400" rx="12" fill="#fbfaf7" stroke="#e5e0d5" stroke-width="1.5"/>
+
+  <text x="728" y="38" text-anchor="end" class="t-title">توهمِ پولی: سود اسمی ۲۵٪ در تورم ۴۰٪ یعنی زیان واقعی!</text>
+  <text x="728" y="60" text-anchor="end" class="t-sub">مقایسه‌ی عددِ روی برگه (اسمی) با قدرت خرید واقعی پس از یک سال بر اساس معادله‌ی فیشر</text>
+
+  <!-- Step 1: Start -->
+  <rect x="530" y="95" width="195" height="96" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="627" y="122" text-anchor="middle" class="t-head" fill="#312e81">سرمایه‌ی اولیه (امروز)</text>
+  <text x="627" y="148" text-anchor="middle" class="t-num" fill="#1e1b4b">۱۰۰ میلیون تومان</text>
+  <text x="627" y="173" text-anchor="middle" class="t-small">قدرت خرید = ۱۰۰ واحد کالا</text>
+
+  <!-- Arrow to Nominal -->
+  <line x1="530" y1="143" x2="475" y2="143" stroke="#334155" stroke-width="2" marker-end="url(#arr-dark)"/>
+
+  <!-- Step 2: Nominal after 1 year -->
+  <rect x="275" y="95" width="195" height="96" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="372" y="122" text-anchor="middle" class="t-head" fill="#065f46">عددِ حساب پس از ۱ سال</text>
+  <text x="372" y="148" text-anchor="middle" class="t-num" fill="#064e3b">۱۲۵ میلیون تومان</text>
+  <text x="372" y="173" text-anchor="middle" class="t-small">سود اسمی بانکی: +۲۵٪</text>
+
+  <!-- Arrow to Real -->
+  <line x1="275" y1="143" x2="220" y2="143" stroke="#b91c1c" stroke-width="2" marker-end="url(#arr-red)"/>
+
+  <!-- Step 3: Real Purchasing Power -->
+  <rect x="30" y="95" width="185" height="96" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="122" y="122" text-anchor="middle" class="t-head" fill="#991b1b">قدرت خرید واقعی</text>
+  <text x="122" y="148" text-anchor="middle" class="t-num" fill="#7f1d1d">۸۹٫۳ واحد کالا</text>
+  <text x="122" y="173" text-anchor="middle" class="t-small" fill="#991b1b">زیان واقعی: ۱۰٫۷٪−</text>
+
+  <!-- Bar comparison -->
+  <rect x="30" y="220" width="695" height="150" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="705" y="246" text-anchor="end" class="t-bold">مقایسه‌ی بصری سبد کالای ۱۰۰ میلیون تومانی پس از یک سال تورم ۴۰ درصدی:</text>
+
+  <!-- Bar 1: Cost of same basket -->
+  <text x="705" y="278" text-anchor="end" class="t-body">هزینه‌ی خرید همان سبد کالا</text>
+  <rect x="110" y="264" width="420" height="22" rx="5" fill="#fca5a5"/>
+  <text x="100" y="280" text-anchor="end" class="t-bold" fill="#991b1b">۱۴۰ میلیون</text>
+
+  <!-- Bar 2: Your bank balance -->
+  <text x="705" y="313" text-anchor="end" class="t-body">موجودی سپرده‌ی شما (با ۲۵٪ سود)</text>
+  <rect x="155" y="299" width="375" height="22" rx="5" fill="#6ee7b7"/>
+  <text x="145" y="315" text-anchor="end" class="t-bold" fill="#065f46">۱۲۵ میلیون</text>
+
+  <!-- Gap highlight -->
+  <rect x="110" y="299" width="45" height="22" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-dasharray="3,2"/>
+  <text x="380" y="352" text-anchor="middle" class="t-small" fill="#7f1d1d">شکافِ ۱۵ میلیون تومانی = مالیاتِ پنهان تورم | رابطه‌ی دقیق فیشر: (۱٫۲۵ ÷ ۱٫۴۰) − ۱ = −۱۰٫۷٪</text>
+
+</svg>

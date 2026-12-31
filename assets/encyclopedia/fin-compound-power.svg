@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" width="760" height="410" role="img" style="background:#fbfaf7;border-radius:12px;">
+
+  <defs>
+    <style>
+      .t-title { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 19px; font-weight: 700; fill: #182230; }
+      .t-sub { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 400; fill: #526071; }
+      .t-head { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 14px; font-weight: 700; fill: #182230; }
+      .t-body { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12px; font-weight: 400; fill: #334155; }
+      .t-small { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 11px; font-weight: 400; fill: #475569; }
+      .t-bold { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1e293b; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #ffffff; }
+      .t-num { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 13px; font-weight: 700; fill: #0f172a; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+  </defs>
+
+<rect x="0" y="0" width="760" height="410" rx="12" fill="#fbfaf7" stroke="#e5e0d5" stroke-width="1.5"/>
+
+  <text x="728" y="38" text-anchor="end" class="t-title">قدرتِ نمایی بهره‌ی مرکب و اثر فرسایشی کارمزدها (افق ۲۰ ساله)</text>
+  <text x="728" y="60" text-anchor="end" class="t-sub">مقایسه‌ی رشد ۱۰۰ واحد سرمایه‌ی واقعی با بازده ۱۰٪ مرکب، ۱۰٪ ساده، و اثر کارمزد سالانه‌ی ۲٪</text>
+
+  <!-- Chart area -->
+  <rect x="55" y="82" width="665" height="250" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Horizontal grid lines -->
+  <line x1="95" y1="300" x2="690" y2="300" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="95" y1="250" x2="690" y2="250" stroke="#f1f5f9" stroke-width="1"/>
+  <line x1="95" y1="200" x2="690" y2="200" stroke="#f1f5f9" stroke-width="1"/>
+  <line x1="95" y1="150" x2="690" y2="150" stroke="#f1f5f9" stroke-width="1"/>
+  <line x1="95" y1="105" x2="690" y2="105" stroke="#f1f5f9" stroke-width="1"/>
+
+  <!-- Y axis labels -->
+  <text x="86" y="304" text-anchor="end" class="t-small">۱۰۰</text>
+  <text x="86" y="254" text-anchor="end" class="t-small">۲۵۰</text>
+  <text x="86" y="204" text-anchor="end" class="t-small">۴۰۰</text>
+  <text x="86" y="154" text-anchor="end" class="t-small">۵۵۰</text>
+  <text x="86" y="109" text-anchor="end" class="t-small">۷۰۰</text>
+
+  <!-- X axis labels (Years 0 to 20) -->
+  <text x="105" y="320" text-anchor="middle" class="t-small">سال ۰</text>
+  <text x="248" y="320" text-anchor="middle" class="t-small">سال ۵</text>
+  <text x="392" y="320" text-anchor="middle" class="t-small">سال ۱۰</text>
+  <text x="535" y="320" text-anchor="middle" class="t-small">سال ۱۵</text>
+  <text x="678" y="320" text-anchor="middle" class="t-small">سال ۲۰</text>
+
+  <!-- Curve 1: Compound 10% (100 -> 161 -> 259 -> 418 -> 673) -->
+  <!-- y = 300 - (val - 100) * (195 / 600) -->
+  <path d="M 105 300 Q 248 280, 392 248 T 678 114" fill="none" stroke="#15803d" stroke-width="3.2"/>
+  <circle cx="678" cy="114" r="5" fill="#15803d"/>
+  <text x="665" y="102" text-anchor="end" class="t-bold" fill="#15803d">۶۷۳ واحد (مرکب ۱۰٪)</text>
+
+  <!-- Curve 2: Compound 8% (10% minus 2% fee: 100 -> 147 -> 216 -> 317 -> 466) -->
+  <path d="M 105 300 Q 248 285, 392 262 T 678 181" fill="none" stroke="#d97706" stroke-width="2.6" stroke-dasharray="6,4"/>
+  <circle cx="678" cy="181" r="4.5" fill="#d97706"/>
+  <text x="665" y="170" text-anchor="end" class="t-bold" fill="#b45309">۴۶۶ واحد (با ۲٪ کارمزد)</text>
+
+  <!-- Curve 3: Simple 10% (100 -> 150 -> 200 -> 250 -> 300) -->
+  <line x1="105" y1="300" x2="678" y2="235" stroke="#64748b" stroke-width="2.2"/>
+  <circle cx="678" cy="235" r="4" fill="#64748b"/>
+  <text x="665" y="253" text-anchor="end" class="t-small" fill="#475569">۳۰۰ واحد (بهره‌ی ساده)</text>
+
+  <!-- Fee loss bracket -->
+  <line x1="686" y1="117" x2="686" y2="178" stroke="#dc2626" stroke-width="2"/>
+  <text x="615" y="148" text-anchor="end" class="t-small" fill="#b91c1c">۲۰۷ واحد زیانِ تنها ۲٪ کارمزد!</text>
+
+  <!-- Legend / Rule of 72 -->
+  <rect x="55" y="346" width="665" height="44" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.2"/>
+  <text x="705" y="373" text-anchor="end" class="t-body" fill="#14532d">قاعده‌ی ۷۲: مدت دو برابر شدن سرمایه ≈ ۷۲ ÷ نرخ بازده سالانه | کارمزد کوچک در ۲۰ سال بیش از ۳۰٪ ثروت نهایی را می‌بلعد.</text>
+
+</svg>

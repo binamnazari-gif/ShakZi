@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" width="760" height="410" role="img" style="background:#fbfaf7;border-radius:12px;">
+
+  <defs>
+    <style>
+      .t-title { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 19px; font-weight: 700; fill: #182230; }
+      .t-sub { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 400; fill: #526071; }
+      .t-head { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 14px; font-weight: 700; fill: #182230; }
+      .t-body { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12px; font-weight: 400; fill: #334155; }
+      .t-small { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 11px; font-weight: 400; fill: #475569; }
+      .t-bold { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1e293b; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #ffffff; }
+      .t-num { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 13px; font-weight: 700; fill: #0f172a; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+  </defs>
+
+<rect x="0" y="0" width="760" height="410" rx="12" fill="#fbfaf7" stroke="#e5e0d5" stroke-width="1.5"/>
+
+  <text x="728" y="38" text-anchor="end" class="t-title">نقشه‌ی دارایی‌ها و تله‌های رایج در اقتصاد تورمی ایران</text>
+  <text x="728" y="60" text-anchor="end" class="t-sub">ارزیابی واقع‌بینانه‌ی پنج گزینه‌ی اصلی خانواده‌های ایرانی از نظر حفظ قدرت خرید، نقدشوندگی و ریسک</text>
+
+  <!-- Table header -->
+  <rect x="30" y="84" width="700" height="36" rx="8" fill="#1e293b"/>
+  <text x="710" y="107" text-anchor="end" class="t-white">دارایی / ابزار</text>
+  <text x="530" y="107" text-anchor="middle" class="t-white">سپر در برابر تورم</text>
+  <text x="390" y="107" text-anchor="middle" class="t-white">نقدشوندگی</text>
+  <text x="175" y="107" text-anchor="middle" class="t-white">تله یا ریسک کلیدی در ایران</text>
+
+  <!-- Row 1: Fixed Income -->
+  <rect x="30" y="124" width="700" height="50" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="710" y="153" text-anchor="end" class="t-bold">سپرده و صندوق درآمد ثابت</text>
+  <rect x="488" y="136" width="84" height="24" rx="12" fill="#fee2e2"/>
+  <text x="530" y="153" text-anchor="middle" class="t-small" fill="#991b1b">ضعیف</text>
+  <rect x="348" y="136" width="84" height="24" rx="12" fill="#dcfce7"/>
+  <text x="390" y="153" text-anchor="middle" class="t-small" fill="#166534">بسیار بالا</text>
+  <text x="320" y="153" text-anchor="end" class="t-small">نرخ بهره‌ی واقعی منفی (فرسایش تدریجی در بلندمدت)</text>
+
+  <!-- Row 2: Gold & Gold ETFs -->
+  <rect x="30" y="178" width="700" height="50" rx="6" fill="#fefce8" stroke="#fde68a"/>
+  <text x="710" y="207" text-anchor="end" class="t-bold">طلا و صندوق‌های طلا</text>
+  <rect x="488" y="190" width="84" height="24" rx="12" fill="#dcfce7"/>
+  <text x="530" y="207" text-anchor="middle" class="t-small" fill="#166534">قوی</text>
+  <rect x="348" y="190" width="84" height="24" rx="12" fill="#dcfce7"/>
+  <text x="390" y="207" text-anchor="middle" class="t-small" fill="#166534">بالا</text>
+  <text x="320" y="207" text-anchor="end" class="t-small">حباب سکه، اجرت ساخت، پلتفرم‌های بی‌مجوز آب‌شده</text>
+
+  <!-- Row 3: Tehran Stock Exchange -->
+  <rect x="30" y="232" width="700" height="50" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="710" y="261" text-anchor="end" class="t-bold">بورس (سهام و صندوق سهامی)</text>
+  <rect x="488" y="244" width="84" height="24" rx="12" fill="#fef3c7"/>
+  <text x="530" y="261" text-anchor="middle" class="t-small" fill="#92400e">متغیر (بلندمدت)</text>
+  <rect x="348" y="244" width="84" height="24" rx="12" fill="#fef3c7"/>
+  <text x="390" y="261" text-anchor="middle" class="t-small" fill="#92400e">متوسط</text>
+  <text x="320" y="261" text-anchor="end" class="t-small">قیمت‌گذاری دستوری، دامنه‌ی نوسان و قفل صف فروش</text>
+
+  <!-- Row 4: Real Estate -->
+  <rect x="30" y="286" width="700" height="50" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="710" y="315" text-anchor="end" class="t-bold">مسکن و زمین</text>
+  <rect x="488" y="298" width="84" height="24" rx="12" fill="#dcfce7"/>
+  <text x="530" y="315" text-anchor="middle" class="t-small" fill="#166534">قوی</text>
+  <rect x="348" y="298" width="84" height="24" rx="12" fill="#fee2e2"/>
+  <text x="390" y="315" text-anchor="middle" class="t-small" fill="#991b1b">بسیار پایین</text>
+  <text x="320" y="315" text-anchor="end" class="t-small">سرمایه‌ی اولیه زیاد، رکود معاملاتی، غیرقابل تقسیم</text>
+
+  <!-- Row 5: FX & Stablecoins -->
+  <rect x="30" y="340" width="700" height="50" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="710" y="369" text-anchor="end" class="t-bold">ارز خارجی و استیبل‌کوین</text>
+  <rect x="488" y="352" width="84" height="24" rx="12" fill="#fef3c7"/>
+  <text x="530" y="369" text-anchor="middle" class="t-small" fill="#92400e">متوسط (ریالی)</text>
+  <rect x="348" y="352" width="84" height="24" rx="12" fill="#dcfce7"/>
+  <text x="390" y="369" text-anchor="middle" class="t-small" fill="#166534">بالا</text>
+  <text x="320" y="369" text-anchor="end" class="t-small">تورمِ خود دلار، ریسک فریز تتر و صرافی‌های نامعتبر</text>
+
+</svg>

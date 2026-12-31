@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" style="background:#fbfaf7;border-radius:12px;">
+
+  <defs>
+    <style>
+      .t-title { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 19px; font-weight: 700; fill: #182230; }
+      .t-sub { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 400; fill: #526071; }
+      .t-head { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 14px; font-weight: 700; fill: #182230; }
+      .t-body { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12px; font-weight: 400; fill: #334155; }
+      .t-small { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 11px; font-weight: 400; fill: #475569; }
+      .t-bold { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1e293b; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #ffffff; }
+      .t-num { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 13px; font-weight: 700; fill: #0f172a; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+  </defs>
+
+<rect x="0" y="0" width="760" height="400" rx="12" fill="#fbfaf7" stroke="#e5e0d5" stroke-width="1.5"/>
+
+  <text x="728" y="38" text-anchor="end" class="t-title">علمِ تنوع‌بخشی: چگونه ریسک غیرسیستماتیک حذف می‌شود؟</text>
+  <text x="728" y="60" text-anchor="end" class="t-sub">با افزودن دارایی‌های ناهمبسته، ریسک اختصاصی سقوط می‌کند اما ریسک کل بازار (سیستماتیک) باقی می‌ماند</text>
+
+  <rect x="55" y="82" width="665" height="255" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Axes -->
+  <line x1="100" y1="305" x2="680" y2="305" stroke="#334155" stroke-width="1.6"/>
+  <line x1="100" y1="105" x2="100" y2="305" stroke="#334155" stroke-width="1.6"/>
+
+  <!-- Systematic risk floor -->
+  <rect x="101" y="228" width="578" height="76" fill="#fef2f2" opacity="0.8"/>
+  <line x1="100" y1="228" x2="680" y2="228" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <text x="668" y="256" text-anchor="end" class="t-bold" fill="#991b1b">ریسک سیستماتیک (ریسک کل اقتصاد، تورم، تحریم و جنگ)</text>
+  <text x="668" y="276" text-anchor="end" class="t-small" fill="#991b1b">با خرید سهام بیشتر در همان یک بازار حذف نمی‌شود</text>
+
+  <!-- Unsystematic risk curve -->
+  <path d="M 120 118 C 165 185, 250 215, 360 222 C 470 226, 580 227, 670 227" fill="none" stroke="#1d4ed8" stroke-width="3.2"/>
+  <circle cx="120" cy="118" r="5" fill="#1d4ed8"/>
+  <circle cx="340" cy="221" r="5" fill="#15803d"/>
+
+  <!-- Annotations -->
+  <rect x="155" y="108" width="235" height="54" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="378" y="129" text-anchor="end" class="t-bold" fill="#1e3a8a">ریسک غیرسیستماتیک (قابل حذف)</text>
+  <text x="378" y="148" text-anchor="end" class="t-small" fill="#1e40af">ورشکستگی یک شرکت یا خطای یک مدیر</text>
+
+  <rect x="425" y="138" width="240" height="54" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2"/>
+  <text x="653" y="159" text-anchor="end" class="t-bold" fill="#166534">نقطه‌ی بهینه‌ی تنوع‌بخشی</text>
+  <text x="653" y="178" text-anchor="end" class="t-small" fill="#15803d">ترکیب دارایی‌های ناهمبسته (طلا، سهام، اوراق)</text>
+
+  <!-- Axis labels -->
+  <text x="390" y="328" text-anchor="middle" class="t-bold">تعداد دارایی‌های ناهمبسته در سبد ←</text>
+  <text x="72" y="205" text-anchor="middle" class="t-bold" transform="rotate(-90 72 205)">میزان ریسک کل سبد</text>
+
+  <text x="380" y="370" text-anchor="middle" class="t-small">هری مارکوویتز (نوبل اقتصاد ۱۹۹۰): «تنوع‌بخشی تنها ناهار رایگان در دنیای مالی است.»</text>
+
+</svg>

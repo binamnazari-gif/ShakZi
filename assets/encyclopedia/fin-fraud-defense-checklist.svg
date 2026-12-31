@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" width="760" height="410" role="img" style="background:#fbfaf7;border-radius:12px;">
+
+  <defs>
+    <style>
+      .t-title { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 19px; font-weight: 700; fill: #182230; }
+      .t-sub { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 400; fill: #526071; }
+      .t-head { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 14px; font-weight: 700; fill: #182230; }
+      .t-body { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12px; font-weight: 400; fill: #334155; }
+      .t-small { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 11px; font-weight: 400; fill: #475569; }
+      .t-bold { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1e293b; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #ffffff; }
+      .t-num { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 13px; font-weight: 700; fill: #0f172a; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+  </defs>
+
+<rect x="0" y="0" width="760" height="410" rx="12" fill="#fbfaf7" stroke="#e5e0d5" stroke-width="1.5"/>
+
+  <text x="728" y="38" text-anchor="end" class="t-title">سپر شش‌لایه‌ی تشخیص کلاهبرداری در ۶۰ ثانیه</text>
+  <text x="728" y="60" text-anchor="end" class="t-sub">اگر پیشنهادی حتی در دو مورد از این شش آزمون رد شود، سرمایه‌ی خود را هرگز وارد نکنید</text>
+
+  <!-- Row 1 (Cards 1, 2, 3) -->
+  <rect x="515" y="88" width="215" height="132" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4"/>
+  <text x="714" y="114" text-anchor="end" class="t-head" fill="#991b1b">۱. تست سود تضمینی</text>
+  <text x="714" y="138" text-anchor="end" class="t-small">آیا وعده‌ی سود ماهانه‌ی ثابت</text>
+  <text x="714" y="156" text-anchor="end" class="t-small">یا بسیار بالاتر از نرخ بازار</text>
+  <text x="714" y="174" text-anchor="end" class="t-small">«بدون ریسک» داده می‌شود؟</text>
+  <text x="714" y="204" text-anchor="end" class="t-bold" fill="#b91c1c">چراغ قرمز قطعی!</text>
+
+  <rect x="272" y="88" width="215" height="132" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.4"/>
+  <text x="471" y="114" text-anchor="end" class="t-head" fill="#92400e">۲. تست منبع جریان نقدی</text>
+  <text x="471" y="138" text-anchor="end" class="t-small">دقیقاً چه کالا یا خدمتی فروخته</text>
+  <text x="471" y="156" text-anchor="end" class="t-small">می‌شود که این سود را بسازد؟</text>
+  <text x="471" y="174" text-anchor="end" class="t-small">یا سود از جیب تازه‌واردهاست؟</text>
+  <text x="471" y="204" text-anchor="end" class="t-bold" fill="#b45309">پاسخ مبهم = هشدار!</text>
+
+  <rect x="30" y="88" width="215" height="132" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="229" y="114" text-anchor="end" class="t-head" fill="#1e40af">۳. استعلام مجوز واقعی</text>
+  <text x="229" y="138" text-anchor="end" class="t-small">آیا در فهرست نهاد ناظر رسمی</text>
+  <text x="229" y="156" text-anchor="end" class="t-small">(بورس یا بانک مرکزی) ثبت است؟</text>
+  <text x="229" y="174" text-anchor="end" class="t-small">ثبت شرکت یا اینماد، مجوز مالی نیست.</text>
+  <text x="229" y="204" text-anchor="end" class="t-bold" fill="#1d4ed8">استعلام مستقیم بگیرید</text>
+
+  <!-- Row 2 (Cards 4, 5, 6) -->
+  <rect x="515" y="240" width="215" height="132" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.4"/>
+  <text x="714" y="266" text-anchor="end" class="t-head" fill="#166534">۴. آزمون برداشت و خروج</text>
+  <text x="714" y="290" text-anchor="end" class="t-small">آیا اصل پول و سود هر زمان قابل</text>
+  <text x="714" y="308" text-anchor="end" class="t-small">برداشت است یا شرط «تمدید»</text>
+  <text x="714" y="326" text-anchor="end" class="t-small">و جریمه‌ی خروج سنگین دارد؟</text>
+  <text x="714" y="356" text-anchor="end" class="t-bold" fill="#15803d">قفل‌کردن پول = تله</text>
+
+  <rect x="272" y="240" width="215" height="132" rx="10" fill="#faf5ff" stroke="#9333ea" stroke-width="1.4"/>
+  <text x="471" y="266" text-anchor="end" class="t-head" fill="#6b21a8">۵. فشار زمانی و عضوگیری</text>
+  <text x="471" y="290" text-anchor="end" class="t-small">آیا می‌گویند «فقط تا امشب وقت</text>
+  <text x="471" y="308" text-anchor="end" class="t-small">داری» یا بابت معرفی دوستانت</text>
+  <text x="471" y="326" text-anchor="end" class="t-small">پورسانت سنگین می‌دهند؟</text>
+  <text x="471" y="356" text-anchor="end" class="t-bold" fill="#7e22ce">فوریت مصنوعی = فریب</text>
+
+  <rect x="30" y="240" width="215" height="132" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/>
+  <text x="229" y="266" text-anchor="end" class="t-head" fill="#1e293b">۶. اعتبار قرضی و پیچیدگی</text>
+  <text x="229" y="290" text-anchor="end" class="t-small">آیا به جای صورت مالی شفاف،</text>
+  <text x="229" y="308" text-anchor="end" class="t-small">پشت سلبریتی، اصطلاحات عجیب</text>
+  <text x="229" y="326" text-anchor="end" class="t-small">یا ربات هوش مصنوعی قایم شده‌اند؟</text>
+  <text x="229" y="356" text-anchor="end" class="t-bold" fill="#334155">نفهمیدی؟ وارد نشو!</text>
+
+</svg>
