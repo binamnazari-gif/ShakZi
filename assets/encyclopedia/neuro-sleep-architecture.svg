@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" direction="rtl">
+  <rect width="800" height="420" rx="18" fill="#F8F7F4"/>
+  <text x="400" y="38" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="20" font-weight="700" fill="#1E293B">معماریِ خواب شبانه: چرخه‌های ۹۰ دقیقه‌ای NREM و REM</text>
+  <text x="400" y="62" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#64748B">نیمه‌ی اول شب سرشار از خوابِ عمیقِ ترمیمی است؛ نیمه‌ی دوم سرشار از خوابِ رویا (REM)</text>
+
+  <!-- Chart frame -->
+  <rect x="60" y="90" width="660" height="215" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Horizontal guides -->
+  <line x1="60" y1="125" x2="720" y2="125" stroke="#E2E8F0" stroke-dasharray="4,4"/>
+  <line x1="60" y1="168" x2="720" y2="168" stroke="#E2E8F0" stroke-dasharray="4,4"/>
+  <line x1="60" y1="215" x2="720" y2="215" stroke="#E2E8F0" stroke-dasharray="4,4"/>
+  <line x1="60" y1="270" x2="720" y2="270" stroke="#E2E8F0" stroke-dasharray="4,4"/>
+
+  <!-- Y-axis labels (right side for RTL) -->
+  <text x="730" y="130" text-anchor="start" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#475569">بیداری</text>
+  <text x="730" y="173" text-anchor="start" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#D97706">REM</text>
+  <text x="730" y="220" text-anchor="start" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#2563EB">سبک</text>
+  <text x="730" y="275" text-anchor="start" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#0F766E">عمیق</text>
+
+  <!-- Hypnogram polyline (left-to-right time 0h -> 8h) -->
+  <polyline points="80,125 100,215 120,272 195,272 210,215 225,168 250,168 265,215 290,272 340,272 360,215 375,168 415,168 430,215 460,248 490,248 510,215 525,168 585,168 600,215 620,168 685,168 705,125" fill="none" stroke="#1E3A8A" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- REM highlight bars -->
+  <rect x="225" y="158" width="25" height="18" rx="4" fill="#F59E0B" opacity="0.5"/>
+  <rect x="375" y="158" width="40" height="18" rx="4" fill="#F59E0B" opacity="0.5"/>
+  <rect x="525" y="158" width="60" height="18" rx="4" fill="#F59E0B" opacity="0.5"/>
+  <rect x="620" y="158" width="65" height="18" rx="4" fill="#F59E0B" opacity="0.5"/>
+
+  <!-- Deep sleep highlight bars -->
+  <rect x="120" y="264" width="75" height="16" rx="4" fill="#14B8A6" opacity="0.5"/>
+  <rect x="290" y="264" width="50" height="16" rx="4" fill="#14B8A6" opacity="0.5"/>
+
+  <!-- X-axis time labels -->
+  <text x="80" y="324" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="11.5" fill="#64748B">شروع خواب</text>
+  <text x="235" y="324" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="11.5" fill="#64748B">ساعت ۲</text>
+  <text x="390" y="324" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="11.5" fill="#64748B">ساعت ۴</text>
+  <text x="545" y="324" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="11.5" fill="#64748B">ساعت ۶</text>
+  <text x="700" y="324" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="11.5" fill="#64748B">ساعت ۸</text>
+
+  <!-- Two explanatory cards -->
+  <rect x="415" y="344" width="345" height="58" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="587" y="368" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#0F766E">خواب عمیق (NREM): شست‌وشوی سموم (گلیمفاتیک)</text>
+  <text x="587" y="388" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#115E59">و انتقال خاطرات از هیپوکامپ به قشر مغز</text>
+
+  <rect x="40" y="344" width="355" height="58" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="217" y="368" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#92400E">خواب REM: درمان هیجانی و خلاقیت شبانه</text>
+  <text x="217" y="388" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#78350F">کم‌خوابیِ صبحگاهی بخش اصلی REM را نابود می‌کند</text>
+</svg>

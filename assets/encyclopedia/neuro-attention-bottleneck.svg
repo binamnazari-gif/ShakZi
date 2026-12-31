@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" direction="rtl">
+  <rect width="800" height="400" rx="18" fill="#F8F7F4"/>
+  <text x="400" y="38" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="20" font-weight="700" fill="#1E293B">گلوگاهِ توجه: چرا گوریلِ وسط صحنه را نمی‌بینیم؟</text>
+  <text x="400" y="62" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#64748B">میلیون‌ها بیت داده‌ی حسی در ثانیه وارد می‌شود، اما آگاهی فقط کسر ناچیزی را پردازش می‌کند</text>
+
+  <!-- Right: Sensory flood -->
+  <rect x="555" y="95" width="210" height="225" rx="14" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="660" y="124" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#1D4ED8">طوفانِ ورودی‌های حسی</text>
+  <text x="660" y="158" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#1E3A8A">• میلیون‌ها پیکسل بینایی</text>
+  <text x="660" y="186" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#1E3A8A">• صداهای محیط و گفتگوها</text>
+  <text x="660" y="214" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#1E3A8A">• حس تماس لباس و دما</text>
+  <text x="660" y="242" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#1E3A8A">• پیامک‌ها و اعلان‌ها</text>
+  <text x="660" y="286" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#2563EB">~ ۱۱ میلیون بیت بر ثانیه</text>
+
+  <!-- Funnel -->
+  <polygon points="545,115 390,175 390,240 545,300" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="475" y="202" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#92400E">صافیِ توجه</text>
+  <text x="475" y="224" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#B45309">(نورافکنِ باریک)</text>
+
+  <!-- Dropped items -->
+  <path d="M 465 276 L 465 322" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="4,3"/>
+  <text x="465" y="344" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="700" fill="#B91C1C">حذف‌شده: کوریِ بی‌توجهی (گوریلِ نامرئی) و کوریِ تغییر</text>
+
+  <!-- Left: Conscious Awareness -->
+  <rect x="35" y="135" width="335" height="145" rx="14" fill="#0F766E"/>
+  <text x="202" y="168" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">کانونِ آگاهی و حافظه‌ی کاری</text>
+  <text x="202" y="198" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#CCFBF1">ظرفیت پردازش آگاهانه: حدود ۴۰ تا ۵۰ بیت بر ثانیه</text>
+  <text x="202" y="226" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#CCFBF1">«چندکارگی» واقعی وجود ندارد؛ فقط پرش سریع</text>
+  <text x="202" y="250" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#FDE68A">میان کارها همراه با هزینه‌ی خطا و خستگی</text>
+
+  <!-- Arrow funnel -> awareness -->
+  <line x1="390" y1="207" x2="378" y2="207" stroke="#0F766E" stroke-width="4"/>
+  <polygon points="382,200 370,207 382,214" fill="#0F766E"/>
+
+  <text x="400" y="382" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#475569">در آزمایش کلاسیک چابریس و سایمونز، نیمی از تماشاگران هنگام شمارش پاس‌های بسکتبال، گوریلِ وسط زمین را ندیدند</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 410" width="800" height="410" direction="rtl">
+  <rect width="800" height="410" rx="18" fill="#F8F7F4"/>
+  <text x="400" y="38" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="20" font-weight="700" fill="#1E293B">محور استرس (HPA): نجات‌دهنده در خطرِ حاد، فرساینده در استرسِ مزمن</text>
+  <text x="400" y="62" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#64748B">بدن برای فرارِ ۳ دقیقه‌ای از شیر تکامل یافته، نه برای ۳ ماه نگرانیِ مداوم درباره‌ی قسط و آینده</text>
+
+  <!-- Right Column: Acute Stress -->
+  <rect x="420" y="92" width="340" height="238" rx="14" fill="#F0FDFA" stroke="#0D9488" stroke-width="2"/>
+  <text x="590" y="122" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="700" fill="#0F766E">استرسِ حاد (گورخر در برابر شیر)</text>
+  <text x="590" y="156" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#134E4A">۱. هیپوتالاموس → هیپوفیز → غده‌ی فوق‌کلیه</text>
+  <text x="590" y="186" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#134E4A">۲. آزادسازی سریع آدرنالین و کورتیزول</text>
+  <text x="590" y="216" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#134E4A">۳. بسیج گلوکز به عضلات و افزایش هوشیاری</text>
+  <text x="590" y="246" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#134E4A">۴. پایان خطر → بازخورد منفی و خاموشی محور</text>
+  <rect x="445" y="270" width="290" height="40" rx="8" fill="#0F766E"/>
+  <text x="590" y="295" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">نتیجه: سازگارانه و نجات‌بخش</text>
+
+  <!-- Left Column: Chronic Stress -->
+  <rect x="40" y="92" width="340" height="238" rx="14" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+  <text x="210" y="122" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="700" fill="#B91C1C">استرسِ مزمنِ روانی (انسانِ مدرن)</text>
+  <text x="210" y="156" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#7F1D1D">• کورتیزولِ پیوسته بالا و خاموش‌نشدن آژیر</text>
+  <text x="210" y="186" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#7F1D1D">• تحلیل دندریت‌های هیپوکامپ (افت حافظه)</text>
+  <text x="210" y="216" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#7F1D1D">• بزرگ‌تر و حساس‌تر شدن آمیگدال (اضطراب)</text>
+  <text x="210" y="246" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#7F1D1D">• تضعیف قشر پیش‌پیشانی، خواب و ایمنی</text>
+  <rect x="65" y="270" width="290" height="40" rx="8" fill="#B91C1C"/>
+  <text x="210" y="295" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">نتیجه: فرسایشِ زیستی (بارِ آلوستاتیک)</text>
+
+  <!-- Footer -->
+  <rect x="40" y="348" width="720" height="42" rx="10" fill="#1E293B"/>
+  <text x="400" y="374" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#F8FAFC">مهار استرس مزمن فقط «آرام باش» نیست؛ نیازمند خواب کافی، تحرک، کنترل‌پذیری و حمایت اجتماعی است</text>
+</svg>

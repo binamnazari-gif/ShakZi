@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" height="430" direction="rtl">
+  <rect width="800" height="430" rx="18" fill="#F8F7F4"/>
+  <text x="400" y="38" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="20" font-weight="700" fill="#1E293B">مغزِ پیش‌بینی‌کننده: ادراک یعنی «توهمِ کنترل‌شده»</text>
+  <text x="400" y="62" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#64748B">مغز دوربینِ منفعل نیست؛ مدل درونی جهان را حدس می‌زند و فقط خطای پیش‌بینی را اصلاح می‌کند</text>
+
+  <!-- Top box: Internal Model -->
+  <rect x="190" y="88" width="420" height="86" rx="14" fill="#1E3A8A"/>
+  <text x="400" y="122" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">مدلِ درونی مغز (باورها، حافظه و انتظاراتِ پیشین)</text>
+  <text x="400" y="150" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#BFDBFE">قشرهای عالی مغز پیوسته حدس می‌زنند لحظه‌ی بعد چه باید ببینند و بشنوند</text>
+
+  <!-- Right arrow: Top-down Prediction -->
+  <path d="M 540 174 L 540 248" stroke="#2563EB" stroke-width="4"/>
+  <polygon points="532,246 540,260 548,246" fill="#2563EB"/>
+  <rect x="556" y="192" width="210" height="52" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="661" y="214" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#1D4ED8">جریانِ بالا به پایین (Top-Down)</text>
+  <text x="661" y="234" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#1E40AF">ارسال پیش‌بینی‌های پیوسته به حواس</text>
+
+  <!-- Left arrow: Bottom-up Prediction Error -->
+  <path d="M 260 260 L 260 186" stroke="#DC2626" stroke-width="4"/>
+  <polygon points="252,188 260,174 268,188" fill="#DC2626"/>
+  <rect x="34" y="192" width="210" height="52" rx="10" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.5"/>
+  <text x="139" y="214" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#B91C1C">جریانِ پایین به بالا (Bottom-Up)</text>
+  <text x="139" y="234" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#991B1B">فقط «خطای پیش‌بینی» بالا فرستاده می‌شود</text>
+
+  <!-- Middle comparator -->
+  <rect x="295" y="198" width="210" height="40" rx="20" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="400" y="223" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#92400E">مقایسه‌ی حدس با داده‌ی حسی</text>
+
+  <!-- Bottom box: Sensory Input -->
+  <rect x="190" y="264" width="420" height="82" rx="14" fill="#0F766E"/>
+  <text x="400" y="298" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">اندام‌های حسی (چشم، گوش، پوست و احشای درونی)</text>
+  <text x="400" y="324" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#CCFBF1">داده‌های خام، مبهم و پُر از نویز از جهان بیرون و درون بدن</text>
+
+  <!-- Footer insight -->
+  <rect x="35" y="366" width="730" height="44" rx="10" fill="#E2E8F0"/>
+  <text x="400" y="393" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#1E293B">نتیجه: تجربه‌ی آگاهانه‌ی شما «بهترین حدسِ مغز» است؛ وقتی داده‌ی حسی کم است، توهمِ پیشین برنده می‌شود</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" height="430" direction="rtl">
+  <rect width="800" height="430" rx="18" fill="#F8F7F4"/>
+  <text x="400" y="38" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="20" font-weight="700" fill="#1E293B">معماریِ حافظه‌ی انسان: یک سیستم نیست، چند سیستمِ موازی است</text>
+  <text x="400" y="62" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#64748B">بیمار H.M. پس از برداشتن هیپوکامپ خاطره‌ی جدید نمی‌ساخت، اما مهارت حرکتی تازه یاد می‌گرفت</text>
+
+  <!-- Top: Memory -->
+  <rect x="285" y="85" width="230" height="48" rx="12" fill="#1E293B"/>
+  <text x="400" y="115" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#FFFFFF">سیستم‌های حافظه‌ی مغز</text>
+
+  <!-- Branches -->
+  <line x1="400" y1="133" x2="400" y2="155" stroke="#475569" stroke-width="2"/>
+  <line x1="150" y1="155" x2="650" y2="155" stroke="#475569" stroke-width="2"/>
+  <line x1="650" y1="155" x2="650" y2="178" stroke="#475569" stroke-width="2"/>
+  <line x1="400" y1="155" x2="400" y2="178" stroke="#475569" stroke-width="2"/>
+  <line x1="150" y1="155" x2="150" y2="178" stroke="#475569" stroke-width="2"/>
+
+  <!-- Branch 1: Working Memory -->
+  <rect x="545" y="178" width="215" height="175" rx="14" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="652" y="206" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#92400E">حافظه‌ی کاری (کوتاه‌مدت)</text>
+  <text x="652" y="232" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="700" fill="#B45309">مرکز: قشر پیش‌پیشانی</text>
+  <text x="652" y="262" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#78350F">تخته‌سیاهِ موقت ذهن؛</text>
+  <text x="652" y="284" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#78350F">ظرفیت حدود ۴ بسته داده</text>
+  <text x="652" y="306" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#78350F">برای چند ثانیه (مثل حفظ</text>
+  <text x="652" y="328" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#78350F">شماره تلفن پیش از نوشتن)</text>
+
+  <!-- Branch 2: Explicit / Declarative -->
+  <rect x="292" y="178" width="216" height="175" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="400" y="206" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#1D4ED8">حافظه‌ی آشکار (آگاهانه)</text>
+  <text x="400" y="232" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="700" fill="#1E40AF">مرکز: هیپوکامپ + قشر مغز</text>
+  <text x="400" y="262" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#1E3A8A">• رویدادی: خاطرات زندگی</text>
+  <text x="400" y="286" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#1E3A8A">• معنایی: حقایق و واژگان</text>
+  <text x="400" y="316" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#DC2626">بسیار آسیب‌پذیر در برابر</text>
+  <text x="400" y="336" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#DC2626">بازنویسی و خاطره‌ی کاذب</text>
+
+  <!-- Branch 3: Implicit / Procedural -->
+  <rect x="40" y="178" width="215" height="175" rx="14" fill="#F0FDFA" stroke="#0D9488" stroke-width="2"/>
+  <text x="147" y="206" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#0F766E">حافظه‌ی نهان (ناخودآگاه)</text>
+  <text x="147" y="232" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="700" fill="#115E59">مرکز: عقده‌های قاعده‌ای و مخچه</text>
+  <text x="147" y="262" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#134E4A">• مهارتی: دوچرخه‌سواری و تایپ</text>
+  <text x="147" y="286" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#134E4A">• شرطی‌شدن هیجانی (آمیگدال)</text>
+  <text x="147" y="310" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#134E4A">• عادت‌های خودکار روزمره</text>
+  <text x="147" y="336" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#0F766E">بسیار پایدار حتی در آلزایمر</text>
+
+  <!-- Footer -->
+  <rect x="40" y="372" width="720" height="40" rx="10" fill="#E2E8F0"/>
+  <text x="400" y="397" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#1E293B">هر بار یادآوری یک خاطره، آن را دوباره باز و آسیب‌پذیر می‌کند (بازتحکیم) و سپس با جزئیات جدید ذخیره می‌سازد</text>
+</svg>
