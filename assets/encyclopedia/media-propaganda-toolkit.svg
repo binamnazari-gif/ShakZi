@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" direction="rtl" role="img">
+
+  <defs>
+    <style>
+      .t-title { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 18px; font-weight: 800; fill: #0f172a; }
+      .t-sub { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12.5px; font-weight: 500; fill: #475569; }
+      .t-h { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .t-b { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12px; font-weight: 500; fill: #334155; }
+      .t-sm { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 11px; font-weight: 500; fill: #475569; }
+      .t-bold { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12.5px; font-weight: 700; }
+      .t-w { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="410" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="728" y="38" text-anchor="end" class="t-title">جعبه‌ابزار کلاسیک و مدرن پروپاگاندا و دست‌کاری افکار عمومی</text>
+  <text x="728" y="60" text-anchor="end" class="t-sub">شش تکنیک پرتکرار که به جای «استدلال»، مستقیماً احساسات، ترس و هویت قبیله‌ای را هدف می‌گیرند</text>
+
+  <!-- Row 1 -->
+  <rect x="515" y="84" width="215" height="126" rx="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="716" y="110" text-anchor="end" class="t-h" fill="#1d4ed8">۱. قاب‌بندی (Framing)</text>
+  <text x="716" y="136" text-anchor="end" class="t-b">تغییر زاویه و واژگان بدون تغییر اصل</text>
+  <text x="716" y="156" text-anchor="end" class="t-b">خبر؛ مثلاً «معترض» در برابر «آشوبگر»</text>
+  <text x="716" y="176" text-anchor="end" class="t-b">یا «مالیات» در برابر «کمک ملی».</text>
+
+  <rect x="272" y="84" width="215" height="126" rx="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="473" y="110" text-anchor="end" class="t-h" fill="#b91c1c">۲. چه-درباره‌گویی (Whataboutism)</text>
+  <text x="473" y="136" text-anchor="end" class="t-b">فرار از پاسخگویی با انگشت اشاره به</text>
+  <text x="473" y="156" text-anchor="end" class="t-b">خطای دیگران: «پس چرا درباره‌ی فلان</text>
+  <text x="473" y="176" text-anchor="end" class="t-b">کشور حرف نمی‌زنید؟»</text>
+
+  <rect x="30" y="84" width="215" height="126" rx="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="231" y="110" text-anchor="end" class="t-h" fill="#0f766e">۳. شیلنگِ دروغ (Firehose)</text>
+  <text x="231" y="136" text-anchor="end" class="t-b">تولید انبوه روایت‌های متناقض با سرعت</text>
+  <text x="231" y="156" text-anchor="end" class="t-b">بالا تا مخاطب خسته شود و بگوید:</text>
+  <text x="231" y="176" text-anchor="end" class="t-b">«هیچ‌چیز معلوم نیست؛ همه دروغ‌اند!»</text>
+
+  <!-- Row 2 -->
+  <rect x="515" y="226" width="215" height="126" rx="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="716" y="252" text-anchor="end" class="t-h" fill="#7c3aed">۴. دوگانه‌ی کاذب و دشمن‌تراشی</text>
+  <text x="716" y="278" text-anchor="end" class="t-b">تقسیم جهان به «ماِ پاک» و «آن‌های</text>
+  <text x="716" y="298" text-anchor="end" class="t-b">خائن»؛ حذف هرگونه صدای میانه و</text>
+  <text x="716" y="318" text-anchor="end" class="t-b">برچسب‌زنی به منتقدان.</text>
+
+  <rect x="272" y="226" width="215" height="126" rx="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="473" y="252" text-anchor="end" class="t-h" fill="#c2410c">۵. گزینش‌چینی (Cherry-Picking)</text>
+  <text x="473" y="278" text-anchor="end" class="t-b">بزرگ‌نمایی یک حادثه‌ی نادر یا یک آمار</text>
+  <text x="473" y="298" text-anchor="end" class="t-b">تکی و پنهان کردن تصویر کلی و نرخ</text>
+  <text x="473" y="318" text-anchor="end" class="t-b">پایه در جامعه.</text>
+
+  <rect x="30" y="226" width="215" height="126" rx="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="231" y="252" text-anchor="end" class="t-h" fill="#0369a1">۶. چمن‌مصنوعی (Astroturfing)</text>
+  <text x="231" y="278" text-anchor="end" class="t-b">ساخت «موج مردمیِ قلابی» با ارتش</text>
+  <text x="231" y="298" text-anchor="end" class="t-b">ربات‌ها و حساب‌های جعلی تا یک دیدگاه</text>
+  <text x="231" y="318" text-anchor="end" class="t-b">حاشیه‌ای، «خواست اکثریت» جلوه کند.</text>
+
+  <rect x="30" y="366" width="700" height="30" rx="8" fill="#fef3c7"/>
+  <text x="380" y="386" text-anchor="middle" class="t-bold" fill="#92400e">پادزهر فوری: هرگاه خبری شما را در ۵ ثانیه به‌شدت عصبانی یا مغرور کرد، مکث کنید؛ دقیقاً همین واکنشِ سریع، هدف پروپاگانداست!</text>
+
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" direction="rtl" role="img">
+
+  <defs>
+    <style>
+      .t-title { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 18px; font-weight: 800; fill: #0f172a; }
+      .t-sub { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12.5px; font-weight: 500; fill: #475569; }
+      .t-h { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .t-b { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12px; font-weight: 500; fill: #334155; }
+      .t-sm { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 11px; font-weight: 500; fill: #475569; }
+      .t-bold { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12.5px; font-weight: 700; }
+      .t-w { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="390" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="728" y="38" text-anchor="end" class="t-title">اختلال اطلاعاتی: تفاوت سه نوع خبر و محتوای مشکل‌دار</text>
+  <text x="728" y="60" text-anchor="end" class="t-sub">چارچوب کلر واردل و حسین درخشان: تفکیک بر اساس «نادرستی محتوا» و «قصد آسیب‌رسانی»</text>
+
+  <!-- Card 1: Misinformation -->
+  <rect x="515" y="88" width="215" height="222" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.8"/>
+  <rect x="515" y="88" width="215" height="40" rx="12" fill="#2563eb"/>
+  <text x="622" y="114" text-anchor="middle" class="t-w">اطلاعات نادرست (Misinformation)</text>
+  <text x="716" y="152" text-anchor="end" class="t-bold" fill="#1d4ed8">نادرست است · بدون قصد فریب</text>
+  <text x="716" y="178" text-anchor="end" class="t-b">• اشتباه سهوی یا سوءتفاهم</text>
+  <text x="716" y="202" text-anchor="end" class="t-b">• بازنشر شایعه از روی نگرانی</text>
+  <text x="716" y="226" text-anchor="end" class="t-b">• طنز یا شوخی که جدی گرفته شده</text>
+  <text x="716" y="256" text-anchor="end" class="t-sm">نمونه: ارسال خبر دروغ پزشکی در گروه</text>
+  <text x="716" y="274" text-anchor="end" class="t-sm">خانوادگی با نیت دلسوزانه</text>
+
+  <!-- Card 2: Disinformation -->
+  <rect x="272" y="88" width="215" height="222" rx="12" fill="#fef2f2" stroke="#ef4444" stroke-width="1.8"/>
+  <rect x="272" y="88" width="215" height="40" rx="12" fill="#dc2626"/>
+  <text x="380" y="114" text-anchor="middle" class="t-w">فریب‌اطلاعاتی (Disinformation)</text>
+  <text x="473" y="152" text-anchor="end" class="t-bold" fill="#b91c1c">نادرست است · با قصد فریب عمدی</text>
+  <text x="473" y="178" text-anchor="end" class="t-b">• جعل عمدی برای سود مالی یا سیاسی</text>
+  <text x="473" y="202" text-anchor="end" class="t-b">• پروپاگاندای سازمان‌یافته و ربات‌ها</text>
+  <text x="473" y="226" text-anchor="end" class="t-b">• دیپ‌فیک و خبرسازی انتخاباتی</text>
+  <text x="473" y="256" text-anchor="end" class="t-sm">نمونه: ساخت ویدیوی جعلی علیه رقیب</text>
+  <text x="473" y="274" text-anchor="end" class="t-sm">پیش از روز رأی‌گیری</text>
+
+  <!-- Card 3: Malinformation -->
+  <rect x="30" y="88" width="215" height="222" rx="12" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.8"/>
+  <rect x="30" y="88" width="215" height="40" rx="12" fill="#d97706"/>
+  <text x="137" y="114" text-anchor="middle" class="t-w">اطلاعات آسیب‌زا (Malinformation)</text>
+  <text x="231" y="152" text-anchor="end" class="t-bold" fill="#b45309">واقعی است · برای آسیب‌رسانی</text>
+  <text x="231" y="178" text-anchor="end" class="t-b">• افشای اطلاعات خصوصی (داکسینگ)</text>
+  <text x="231" y="202" text-anchor="end" class="t-b">• تقطیع واقعیت خارج از بافت</text>
+  <text x="231" y="226" text-anchor="end" class="t-b">• انتشار هدفمند اسناد هک‌شده</text>
+  <text x="231" y="256" text-anchor="end" class="t-sm">نمونه: انتشار آدرس منزل یک روزنامه‌نگار</text>
+  <text x="231" y="274" text-anchor="end" class="t-sm">برای ارعاب و خاموش کردن او</text>
+
+  <rect x="30" y="328" width="700" height="42" rx="10" fill="#e2e8f0"/>
+  <text x="380" y="354" text-anchor="middle" class="t-bold" fill="#1e293b">نکته‌ی کلیدی: بسیاری از کمپین‌های فریب (Disinformation) با بازنشرِ دلسوزانه‌ی شهروندانِ عادی (Misinformation) فراگیر می‌شوند!</text>
+
+</svg>

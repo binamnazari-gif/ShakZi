@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" direction="rtl" role="img">
+
+  <defs>
+    <style>
+      .t-title { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 18px; font-weight: 800; fill: #0f172a; }
+      .t-sub { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12.5px; font-weight: 500; fill: #475569; }
+      .t-h { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .t-b { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12px; font-weight: 500; fill: #334155; }
+      .t-sm { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 11px; font-weight: 500; fill: #475569; }
+      .t-bold { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12.5px; font-weight: 700; }
+      .t-w { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="380" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="728" y="38" text-anchor="end" class="t-title">دو راهبرد در برابر اطلاعات نادرست: سانسورِ متمرکز یا جامعه‌ی باز؟</text>
+  <text x="728" y="60" text-anchor="end" class="t-sub">چرا سپردنِ انحصار حقیقت به «وزارت حقیقت دولتی» درمان نیست، و سپر واقعیِ جامعه‌ی آزاد چگونه کار می‌کند</text>
+
+  <!-- Right: Centralized Ministry of Truth -->
+  <rect x="395" y="88" width="335" height="224" rx="12" fill="#fef2f2" stroke="#ef4444" stroke-width="1.8"/>
+  <rect x="395" y="88" width="335" height="38" rx="12" fill="#b91c1c"/>
+  <text x="562" y="112" text-anchor="middle" class="t-w">راهبرد بسته: سانسور و «وزارت حقیقت»</text>
+  <text x="716" y="150" text-anchor="end" class="t-b">• چه کسی بر خودِ سانسورچی نظارت می‌کند؟</text>
+  <text x="716" y="176" text-anchor="end" class="t-b">• تبدیل سریع ابزار سانسور به سلاح علیه منتقدان</text>
+  <text x="716" y="202" text-anchor="end" class="t-b">• رشد تئوری‌های توطئه و بی‌اعتمادی عمیق‌تر مردم</text>
+  <text x="716" y="228" text-anchor="end" class="t-b">• ناتوانی سیستم در اصلاح خطاهای رسمیِ خودش</text>
+  <text x="716" y="262" text-anchor="end" class="t-bold" fill="#991b1b">پیامد: انحصارِ دروغِ رسمی به جای حقیقت!</text>
+
+  <!-- Left: Open Society Immune System -->
+  <rect x="30" y="88" width="335" height="224" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <rect x="30" y="88" width="335" height="38" rx="12" fill="#15803d"/>
+  <text x="197" y="112" text-anchor="middle" class="t-w">راهبرد باز: سیستم ایمنیِ چندلایه و آزاد</text>
+  <text x="351" y="150" text-anchor="end" class="t-b">• رقابت آزاد رسانه‌های مستقل و روزنامه‌نگاری تحقیقی</text>
+  <text x="351" y="176" text-anchor="end" class="t-b">• سواد رسانه‌ای و پیش‌واکسیناسیون شناختی شهروندان</text>
+  <text x="351" y="202" text-anchor="end" class="t-b">• ابزارهای شفافیت، C2PA و یادداشت‌های جمعیِ متکثر</text>
+  <text x="351" y="228" text-anchor="end" class="t-b">• آزادی نقدِ خطاهای هم دولت و هم رسانه‌های بزرگ</text>
+  <text x="351" y="262" text-anchor="end" class="t-bold" fill="#166534">پیامد: خوداصلاحی پایدار و تاب‌آوریِ جمعی</text>
+
+  <rect x="30" y="328" width="700" height="36" rx="8" fill="#e2e8f0"/>
+  <text x="380" y="351" text-anchor="middle" class="t-bold" fill="#1e293b">حقیقت در تاریک‌خانه‌ی سانسور رشد نمی‌کند؛ در نورِ رقابتِ آزاد، شفافیت و شهروندانِ پرسشگر زنده می‌ماند.</text>
+
+</svg>

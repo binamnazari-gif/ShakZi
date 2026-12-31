@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" direction="rtl" role="img">
+
+  <defs>
+    <style>
+      .t-title { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 18px; font-weight: 800; fill: #0f172a; }
+      .t-sub { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12.5px; font-weight: 500; fill: #475569; }
+      .t-h { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .t-b { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12px; font-weight: 500; fill: #334155; }
+      .t-sm { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 11px; font-weight: 500; fill: #475569; }
+      .t-bold { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12.5px; font-weight: 700; }
+      .t-w { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="390" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="728" y="38" text-anchor="end" class="t-title">پشت پرده‌ی یک مدل زبانی بزرگ (LLM): از متن تا پاسخ</text>
+  <text x="728" y="60" text-anchor="end" class="t-sub">مدل زبانی «بانک اطلاعاتیِ حقیقت» نیست؛ یک موتور آماریِ بسیار پیشرفته برای پیش‌بینی محتمل‌ترین توکن بعدی است</text>
+
+  <!-- Step 1 -->
+  <rect x="575" y="96" width="155" height="122" rx="11" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.6"/>
+  <text x="652" y="122" text-anchor="middle" class="t-h" fill="#1d4ed8">۱. توکن‌سازی</text>
+  <text x="652" y="146" text-anchor="middle" class="t-b">شکستن جمله به تکه‌ها</text>
+  <text x="652" y="166" text-anchor="middle" class="t-b">(توکن‌ها) و تبدیل هر</text>
+  <text x="652" y="186" text-anchor="middle" class="t-b">تکه به عدد و بردار معنا</text>
+
+  <!-- Step 2 -->
+  <rect x="395" y="96" width="155" height="122" rx="11" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6"/>
+  <text x="472" y="122" text-anchor="middle" class="t-h" fill="#15803d">۲. مکانیسم توجه</text>
+  <text x="472" y="146" text-anchor="middle" class="t-b">لایه‌های ترنسفورمر</text>
+  <text x="472" y="166" text-anchor="middle" class="t-b">رابطه‌ی هر کلمه را با</text>
+  <text x="472" y="186" text-anchor="middle" class="t-b">کل بافت جمله می‌سنجند</text>
+
+  <!-- Step 3 -->
+  <rect x="215" y="96" width="155" height="122" rx="11" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+  <text x="292" y="122" text-anchor="middle" class="t-h" fill="#b45309">۳. توزیع احتمال</text>
+  <text x="292" y="146" text-anchor="middle" class="t-b">محاسبه‌ی احتمال برای</text>
+  <text x="292" y="166" text-anchor="middle" class="t-b">ده‌ها هزار توکن ممکن</text>
+  <text x="292" y="186" text-anchor="middle" class="t-b">به عنوان کلمه‌ی بعدی</text>
+
+  <!-- Step 4 -->
+  <rect x="30" y="96" width="160" height="122" rx="11" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+  <text x="110" y="122" text-anchor="middle" class="t-h" fill="#5b21b6">۴. تولید گام‌به‌گام</text>
+  <text x="110" y="146" text-anchor="middle" class="t-b">انتخاب توکن بعدی و</text>
+  <text x="110" y="166" text-anchor="middle" class="t-b">تکرار همین چرخه تا</text>
+  <text x="110" y="186" text-anchor="middle" class="t-b">تکمیل کل پاسخ روان</text>
+
+  <line x1="575" y1="157" x2="556" y2="157" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="395" y1="157" x2="376" y2="157" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="215" y1="157" x2="196" y2="157" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Training stages bar -->
+  <rect x="30" y="242" width="700" height="124" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="714" y="268" text-anchor="end" class="t-h">سه مرحله‌ی آموزش مدل‌های امروزی:</text>
+  <text x="714" y="294" text-anchor="end" class="t-b">• <tspan font-weight="700" fill="#1d4ed8">پیش‌آموزش (Pre-training):</tspan> خواندن تریلیون‌ها کلمه برای یادگیری زبان، الگوها و دانش عمومی جهان.</text>
+  <text x="714" y="320" text-anchor="end" class="t-b">• <tspan font-weight="700" fill="#15803d">تنظیم دقیق (Fine-tuning):</tspan> آموزش نحوه‌ی پاسخ‌دهیِ مفید، ساختارمند و پیروی از دستور کاربر.</text>
+  <text x="714" y="346" text-anchor="end" class="t-b">• <tspan font-weight="700" fill="#b45309">همسوسازی (RLHF):</tspan> رتبه‌بندی پاسخ‌ها توسط انسان‌ها؛ سودمند برای ادب و کمک، اما گاهی عامل «چاپلوسیِ مدل»!</text>
+
+</svg>
