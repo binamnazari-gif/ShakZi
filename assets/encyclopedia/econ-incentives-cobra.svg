@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" direction="rtl" role="img" aria-label="اثر کبرا و پیامدهای ناخواسته در سیاست‌گذاری">
+  <defs>
+    <style>
+      .t { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #1e293b; }
+      .t-muted { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #475569; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #ffffff; }
+      .t-blue { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #1d4ed8; }
+      .t-red { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #b91c1c; }
+      .t-green { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #047857; }
+      .t-amber { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #b45309; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <rect width="760" height="340" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <text x="380" y="38" text-anchor="middle" font-size="18" font-weight="700" class="t">چگونه نیت خیر به فاجعه می‌انجامد؟ (چرخهٔ اثر کبرا)</text>
+  <text x="380" y="60" text-anchor="middle" font-size="12.5" class="t-muted">وقتی سیاست‌گذار به جای تغییر ریشه‌ی مسئله، انگیزه‌ی اشتباه ایجاد می‌کند</text>
+
+  <!-- Step 1 (Right) -->
+  <rect x="540" y="95" width="185" height="92" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="632" y="124" text-anchor="middle" font-size="14" font-weight="700" class="t-blue">۱. سیاست با نیت خیر</text>
+  <text x="632" y="148" text-anchor="middle" font-size="12" class="t">تعیین جایزه برای</text>
+  <text x="632" y="168" text-anchor="middle" font-size="12" class="t">تحویل هر مار کبرای مرده</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="536" y1="141" x2="486" y2="141" stroke="#475569" stroke-width="2.2" marker-end="url(#arr-dark)"/>
+
+  <!-- Step 2 (Center) -->
+  <rect x="288" y="95" width="190" height="92" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="383" y="124" text-anchor="middle" font-size="14" font-weight="700" class="t-amber">۲. واکنش هوشمند به انگیزه</text>
+  <text x="383" y="148" text-anchor="middle" font-size="12" class="t">مردم به جای شکار مار،</text>
+  <text x="383" y="168" text-anchor="middle" font-size="12" class="t">مزرعه‌ی پرورش کبرا می‌زنند!</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="284" y1="141" x2="234" y2="141" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)"/>
+
+  <!-- Step 3 (Left) -->
+  <rect x="35" y="95" width="192" height="92" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="131" y="124" text-anchor="middle" font-size="14" font-weight="700" class="t-red">۳. لغو جایزه و انفجار بحران</text>
+  <text x="131" y="148" text-anchor="middle" font-size="12" class="t">مارهای بی‌ارزش رها می‌شوند؛</text>
+  <text x="131" y="168" text-anchor="middle" font-size="12" class="t">جمعیت کبراها چندبرابر می‌شود</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="45" y="228" width="670" height="82" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="256" text-anchor="middle" font-size="13.5" font-weight="700" class="t">درس کلیدی اقتصاد انگیزه‌ها:</text>
+  <text x="380" y="280" text-anchor="middle" font-size="12.5" class="t-muted">سیاست‌ها را نباید با «نیت نویسنده» سنجید؛ باید پرسید این قانون دقیقاً چه رفتاری را سودآور می‌کند؟</text>
+  <text x="380" y="299" text-anchor="middle" font-size="11.5" class="t-muted">نمونه‌های امروز: یارانه‌ی بی‌هدف، مالیات‌های تنبیهی کار و قانون‌هایی که ازدواج یا اشتغال را پرهزینه می‌کنند</text>
+
+</svg>

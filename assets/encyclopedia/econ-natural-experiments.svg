@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" direction="rtl" role="img" aria-label="آزمایشگاه‌های طبیعی اقتصاد در قرن بیستم">
+  <defs>
+    <style>
+      .t { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #1e293b; }
+      .t-muted { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #475569; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #ffffff; }
+      .t-blue { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #1d4ed8; }
+      .t-red { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #b91c1c; }
+      .t-green { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #047857; }
+      .t-amber { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #b45309; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <rect width="760" height="360" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <text x="380" y="34" text-anchor="middle" font-size="18" font-weight="700" class="t">آزمایشگاه‌های طبیعی تاریخ: یک ملت، دو نظام اقتصادی</text>
+  <text x="380" y="56" text-anchor="middle" font-size="12.5" class="t-muted">وقتی زبان، فرهنگ، تاریخ و جغرافیا یکسان است اما فقط «آزادی اقتصادی» فرق دارد</text>
+
+  <!-- Card 1: Two Koreas -->
+  <rect x="515" y="82" width="215" height="215" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8"/>
+  <rect x="515" y="82" width="215" height="38" rx="12" fill="#1e293b"/>
+  <text x="622" y="106" text-anchor="middle" font-size="13.5" font-weight="700" class="t-white">شبهٔ‌جزیره‌ی کره (۱۹۵۳ تا امروز)</text>
+  <text x="714" y="145" text-anchor="start" font-size="12" font-weight="700" class="t-green">کره‌ی جنوبی (بازار آزاد):</text>
+  <text x="714" y="165" text-anchor="start" font-size="11.5" class="t">از فقر مطلق به غول فناوری</text>
+  <text x="714" y="182" text-anchor="start" font-size="11.5" class="t">درآمد سرانه &gt; ۳۳٬۰۰۰ دلار</text>
+  <line x1="532" y1="200" x2="714" y2="200" stroke="#e2e8f0"/>
+  <text x="714" y="224" text-anchor="start" font-size="12" font-weight="700" class="t-red">کره‌ی شمالی (اقتصاد دستوری):</text>
+  <text x="714" y="244" text-anchor="start" font-size="11.5" class="t">قحطی، خاموشی مطلق در شب</text>
+  <text x="714" y="261" text-anchor="start" font-size="11.5" class="t">درآمد سرانه ~ ۱٬۰۰۰ دلار</text>
+
+  <!-- Card 2: Two Germanys -->
+  <rect x="272" y="82" width="215" height="215" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8"/>
+  <rect x="272" y="82" width="215" height="38" rx="12" fill="#1e293b"/>
+  <text x="380" y="106" text-anchor="middle" font-size="13.5" font-weight="700" class="t-white">دو آلمان (۱۹۴۹ تا ۱۹۸۹)</text>
+  <text x="471" y="145" text-anchor="start" font-size="12" font-weight="700" class="t-green">آلمان غربی (اصلاحات ارهارد):</text>
+  <text x="471" y="165" text-anchor="start" font-size="11.5" class="t">لغو قیمت‌گذاری دستوری در ۱۹۴۸</text>
+  <text x="471" y="182" text-anchor="start" font-size="11.5" class="t">معجزه‌ی اقتصادی و رفاه بالا</text>
+  <line x1="289" y1="200" x2="471" y2="200" stroke="#e2e8f0"/>
+  <text x="471" y="224" text-anchor="start" font-size="12" font-weight="700" class="t-red">آلمان شرقی (سوسیالیسم دولتی):</text>
+  <text x="471" y="244" text-anchor="start" font-size="11.5" class="t">صف ۱۰ ساله برای خودروی ترابانت</text>
+  <text x="471" y="261" text-anchor="start" font-size="11.5" class="t">دیوار برلین برای منع فرار شهروندان</text>
+
+  <!-- Card 3: China Before & After 1978 -->
+  <rect x="30" y="82" width="215" height="215" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8"/>
+  <rect x="30" y="82" width="215" height="38" rx="12" fill="#1e293b"/>
+  <text x="137" y="106" text-anchor="middle" font-size="13.5" font-weight="700" class="t-white">چین پیش و پس از ۱۹۷۸</text>
+  <text x="229" y="145" text-anchor="start" font-size="12" font-weight="700" class="t-red">دوران مائو (اشتراکی‌سازی):</text>
+  <text x="229" y="165" text-anchor="start" font-size="11.5" class="t">قحطی بزرگ و فقر بالای ۸۵٪</text>
+  <text x="229" y="182" text-anchor="start" font-size="11.5" class="t">نابودی انگیزه‌ی تولید کشاورزی</text>
+  <line x1="47" y1="200" x2="229" y2="200" stroke="#e2e8f0"/>
+  <text x="229" y="224" text-anchor="start" font-size="12" font-weight="700" class="t-green">پس از دنگ شیائوپینگ (بازار):</text>
+  <text x="229" y="244" text-anchor="start" font-size="11.5" class="t">مالکیت، تجارت آزاد و عضویت WTO</text>
+  <text x="229" y="261" text-anchor="start" font-size="11.5" class="t">نجات ۸۰۰ میلیون نفر از فقر شدید</text>
+
+  <text x="380" y="334" text-anchor="middle" font-size="12" class="t-muted">در هیچ دوره‌ای مردم برای فرار از اقتصاد بازار به سمت اقتصاد دستوری، دیوار نساختند یا جانشان را به خطر نینداختند.</text>
+
+</svg>

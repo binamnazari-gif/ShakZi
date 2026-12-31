@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" direction="rtl" role="img" aria-label="سقوط فقر شدید جهانی در ۲۰۰ سال گذشته">
+  <defs>
+    <style>
+      .t { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #1e293b; }
+      .t-muted { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #475569; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #ffffff; }
+      .t-blue { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #1d4ed8; }
+      .t-red { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #b91c1c; }
+      .t-green { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #047857; }
+      .t-amber { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #b45309; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <rect width="760" height="380" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <text x="380" y="36" text-anchor="middle" font-size="18" font-weight="700" class="t">فرار بزرگ ۲۰۰ ساله: سهم جمعیت جهان در فقر شدید</text>
+  <text x="380" y="58" text-anchor="middle" font-size="12.5" class="t-muted">بر اساس داده‌های تاریخی بانک جهانی و Our World in Data (بازتاب‌یافته در مانیفست سرمایه‌داری)</text>
+
+  <!-- Axes -->
+  <line x1="90" y1="295" x2="690" y2="295" stroke="#64748b" stroke-width="1.8"/>
+  <line x1="90" y1="90" x2="90" y2="295" stroke="#64748b" stroke-width="1.8"/>
+
+  <!-- Horizontal Gridlines -->
+  <line x1="90" y1="100" x2="690" y2="100" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+  <line x1="90" y1="149" x2="690" y2="149" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+  <line x1="90" y1="198" x2="690" y2="198" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+  <line x1="90" y1="246" x2="690" y2="246" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+
+  <!-- Y Labels -->
+  <text x="78" y="104" text-anchor="start" font-size="11.5" class="t-muted">۱۰۰٪</text>
+  <text x="78" y="153" text-anchor="start" font-size="11.5" class="t-muted">۷۵٪</text>
+  <text x="78" y="202" text-anchor="start" font-size="11.5" class="t-muted">۵۰٪</text>
+  <text x="78" y="250" text-anchor="start" font-size="11.5" class="t-muted">۲۵٪</text>
+  <text x="78" y="299" text-anchor="start" font-size="11.5" class="t-muted">۰٪</text>
+
+  <!-- Area fill under curve -->
+  <polygon points="110,121 240,145 370,185 480,213 575,238 665,278 665,295 110,295" fill="#10b981" fill-opacity="0.16"/>
+  <!-- Curve -->
+  <polyline points="110,121 240,145 370,185 480,213 575,238 665,278" fill="none" stroke="#059669" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- Data Points -->
+  <circle cx="110" cy="121" r="6" fill="#b91c1c"/>
+  <text x="110" y="108" text-anchor="middle" font-size="12" font-weight="700" class="t-red">~۸۹٪</text>
+  <text x="110" y="316" text-anchor="middle" font-size="12" class="t">۱۸۲۰</text>
+
+  <circle cx="240" cy="145" r="5" fill="#059669"/>
+  <text x="240" y="132" text-anchor="middle" font-size="11.5" font-weight="700" class="t">~۷۶٪</text>
+  <text x="240" y="316" text-anchor="middle" font-size="12" class="t">۱۹۰۰</text>
+
+  <circle cx="370" cy="185" r="5" fill="#059669"/>
+  <text x="370" y="172" text-anchor="middle" font-size="11.5" font-weight="700" class="t">~۵۵٪</text>
+  <text x="370" y="316" text-anchor="middle" font-size="12" class="t">۱۹۵۰</text>
+
+  <circle cx="480" cy="213" r="5" fill="#059669"/>
+  <text x="480" y="200" text-anchor="middle" font-size="11.5" font-weight="700" class="t">۴۲٪</text>
+  <text x="480" y="316" text-anchor="middle" font-size="12" class="t">۱۹۸۱</text>
+
+  <circle cx="575" cy="238" r="5" fill="#059669"/>
+  <text x="575" y="225" text-anchor="middle" font-size="11.5" font-weight="700" class="t">۲۹٪</text>
+  <text x="575" y="316" text-anchor="middle" font-size="12" class="t">۲۰۰۰</text>
+
+  <circle cx="665" cy="278" r="6.5" fill="#047857"/>
+  <text x="665" y="264" text-anchor="middle" font-size="12.5" font-weight="700" class="t-green">۸.۴٪</text>
+  <text x="665" y="316" text-anchor="middle" font-size="12" class="t">۲۰۲۲</text>
+
+  <!-- Callout Box -->
+  <rect x="430" y="96" width="245" height="68" rx="10" fill="#ffffff" stroke="#10b981" stroke-width="1.5"/>
+  <text x="552" y="119" text-anchor="middle" font-size="12.5" font-weight="700" class="t-green">عصر تجارت باز و جهانی‌شدن</text>
+  <text x="552" y="139" text-anchor="middle" font-size="11.5" class="t-muted">بیش از ۱.۱ میلیارد نفر از فقر شدید</text>
+  <text x="552" y="155" text-anchor="middle" font-size="11.5" class="t-muted">نجات یافتند؛ هم‌زمان با رشد جمعیت!</text>
+
+  <text x="380" y="355" text-anchor="middle" font-size="11.5" class="t-muted">در همین دوره امید به زندگی جهانی از حدود ۳۰ سال به بالای ۷۲ سال و باسوادی از ۱۲٪ به حدود ۸۸٪ رسید.</text>
+
+</svg>

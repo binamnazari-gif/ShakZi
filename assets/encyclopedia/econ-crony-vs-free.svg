@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" direction="rtl" role="img" aria-label="مقایسه سرمایه‌داری بازار آزاد و سرمایه‌داری رانتی">
+  <defs>
+    <style>
+      .t { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #1e293b; }
+      .t-muted { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #475569; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #ffffff; }
+      .t-blue { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #1d4ed8; }
+      .t-red { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #b91c1c; }
+      .t-green { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #047857; }
+      .t-amber { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #b45309; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <rect width="760" height="380" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <text x="380" y="34" text-anchor="middle" font-size="18" font-weight="700" class="t">تفاوت سرمایه‌داری بازار آزاد با سرمایه‌داری رانتی (خودی‌ها)</text>
+  <text x="380" y="56" text-anchor="middle" font-size="12.5" class="t-muted">بخش بزرگی از نقدهای عمومی به «سرمایه‌داری» در واقع توصیف سرمایه‌داری رانتی است</text>
+
+  <!-- Right Column: Free Market -->
+  <rect x="395" y="80" width="335" height="270" rx="14" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <rect x="395" y="80" width="335" height="44" rx="14" fill="#059669"/>
+  <text x="562" y="108" text-anchor="middle" font-size="15" font-weight="700" class="t-white">سرمایه‌داری بازار آزاد (رقابتی)</text>
+
+  <text x="712" y="152" text-anchor="start" font-size="12.5" font-weight="700" class="t-green">• منبع سود:</text>
+  <text x="712" y="172" text-anchor="start" font-size="12" class="t">رضایت مصرف‌کننده، کیفیت بهتر و قیمت کمتر</text>
+
+  <text x="712" y="204" text-anchor="start" font-size="12.5" font-weight="700" class="t-green">• نقش دولت:</text>
+  <text x="712" y="224" text-anchor="start" font-size="12" class="t">داور بی‌طرف؛ تضمین مالکیت و اجرای قرارداد</text>
+
+  <text x="712" y="256" text-anchor="start" font-size="12.5" font-weight="700" class="t-green">• سرنوشت شرکت ناکارآمد:</text>
+  <text x="712" y="276" text-anchor="start" font-size="12" class="t">ورشکستگی و واگذاری منابع به نوآوران بهتر</text>
+
+  <text x="712" y="308" text-anchor="start" font-size="12.5" font-weight="700" class="t-green">• ورود رقیب جدید:</text>
+  <text x="712" y="328" text-anchor="start" font-size="12" class="t">باز، آزاد و بدون نیاز به رانت و مجوز انحصاری</text>
+
+  <!-- Left Column: Crony Capitalism -->
+  <rect x="30" y="80" width="335" height="270" rx="14" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <rect x="30" y="80" width="335" height="44" rx="14" fill="#dc2626"/>
+  <text x="197" y="108" text-anchor="middle" font-size="15" font-weight="700" class="t-white">سرمایه‌داری رانتی (انحصار دولتی)</text>
+
+  <text x="347" y="152" text-anchor="start" font-size="12.5" font-weight="700" class="t-red">• منبع سود:</text>
+  <text x="347" y="172" text-anchor="start" font-size="12" class="t">لابی‌گری، تعرفه‌ی واردات، ارز ترجیحی و انحصار</text>
+
+  <text x="347" y="204" text-anchor="start" font-size="12.5" font-weight="700" class="t-red">• نقش دولت:</text>
+  <text x="347" y="224" text-anchor="start" font-size="12" class="t">توزیع‌کننده‌ی امتیاز، مجوز و وام‌های ویژه</text>
+
+  <text x="347" y="256" text-anchor="start" font-size="12.5" font-weight="700" class="t-red">• سرنوشت شرکت ناکارآمد:</text>
+  <text x="347" y="276" text-anchor="start" font-size="12" class="t">نجات با پول مالیات‌دهندگان (شرکت‌های زامبی)</text>
+
+  <text x="347" y="308" text-anchor="start" font-size="12.5" font-weight="700" class="t-red">• ورود رقیب جدید:</text>
+  <text x="347" y="328" text-anchor="start" font-size="12" class="t">مسدود با موانع قانونی و دیواری از مقررات</text>
+
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" direction="rtl" role="img" aria-label="تورم به عنوان مالیات پنهان و اثر کانتیلون">
+  <defs>
+    <style>
+      .t { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #1e293b; }
+      .t-muted { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #475569; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #ffffff; }
+      .t-blue { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #1d4ed8; }
+      .t-red { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #b91c1c; }
+      .t-green { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #047857; }
+      .t-amber { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #b45309; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <rect width="760" height="340" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <text x="380" y="36" text-anchor="middle" font-size="18" font-weight="700" class="t">تورم چگونه مثل «مالیات پنهان» ثروت را جابه‌جا می‌کند؟</text>
+  <text x="380" y="58" text-anchor="middle" font-size="12.5" class="t-muted">چاپ پول بدون رشد تولید (اثر کانتیلون): چرا نخستین دریافت‌کنندگان سود می‌برند و حقوق‌بگیران زیان می‌کنند؟</text>
+
+  <!-- Step 1 -->
+  <rect x="535" y="95" width="190" height="105" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="630" y="122" text-anchor="middle" font-size="13.5" font-weight="700" class="t-blue">۱. خلق پول جدید</text>
+  <text x="630" y="146" text-anchor="middle" font-size="12" class="t">کسری بودجه‌ی دولت با</text>
+  <text x="630" y="166" text-anchor="middle" font-size="12" class="t">استقراض از بانک مرکزی و</text>
+  <text x="630" y="186" text-anchor="middle" font-size="12" class="t">چاپ پول پوشش داده می‌شود</text>
+
+  <line x1="531" y1="147" x2="482" y2="147" stroke="#475569" stroke-width="2.2" marker-end="url(#arr-dark)"/>
+
+  <!-- Step 2 -->
+  <rect x="285" y="95" width="190" height="105" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="380" y="122" text-anchor="middle" font-size="13.5" font-weight="700" class="t-amber">۲. برندگان ردیف اول</text>
+  <text x="380" y="146" text-anchor="middle" font-size="12" class="t">دولت، پیمانکاران و مالکان</text>
+  <text x="380" y="166" text-anchor="middle" font-size="12" class="t">دارایی‌ها پیش از جهش قیمت،</text>
+  <text x="380" y="186" text-anchor="middle" font-size="12" class="t">پول تازه را خرج می‌کنند</text>
+
+  <line x1="281" y1="147" x2="232" y2="147" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)"/>
+
+  <!-- Step 3 -->
+  <rect x="35" y="95" width="190" height="105" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="130" y="122" text-anchor="middle" font-size="13.5" font-weight="700" class="t-red">۳. بازندگان ردیف آخر</text>
+  <text x="130" y="146" text-anchor="middle" font-size="12" class="t">کارگران، کارمندان و</text>
+  <text x="130" y="166" text-anchor="middle" font-size="12" class="t">بازنشستگان وقتی پول به دستشان</text>
+  <text x="130" y="186" text-anchor="middle" font-size="12" class="t">می‌رسد، قیمت‌ها بالا رفته است</text>
+
+  <!-- Bottom formula bar -->
+  <rect x="45" y="232" width="670" height="78" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="258" text-anchor="middle" font-size="13.5" font-weight="700" class="t">اگر پول دو برابر شود اما کالا و خدمات ثابت بماند، جامعه ثروتمندتر نشده است؛</text>
+  <text x="380" y="280" text-anchor="middle" font-size="12.5" class="t-muted">فقط هر اسکناس نیمی از قدرت خریدش را از دست داده و این افت، بی‌تصویب مجلس از جیب مردم کسر شده است.</text>
+  <text x="380" y="300" text-anchor="middle" font-size="11.5" class="t-muted">میلتون فریدمن: «تورم همیشه و همه‌جا پدیده‌ای پولی است.»</text>
+
+</svg>
