@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" width="760" height="410" role="img" style="background:#fbfaf7;border-radius:12px;">
+
+  <defs>
+    <style>
+      .t-title { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 19px; font-weight: 700; fill: #182230; }
+      .t-sub { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 400; fill: #526071; }
+      .t-head { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 14px; font-weight: 700; fill: #182230; }
+      .t-body { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12px; font-weight: 400; fill: #334155; }
+      .t-small { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 11px; font-weight: 400; fill: #475569; }
+      .t-bold { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1e293b; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+  </defs>
+
+<rect x="0" y="0" width="760" height="410" rx="12" fill="#fbfaf7" stroke="#e5e0d5" stroke-width="1.5"/>
+
+  <text x="728" y="38" text-anchor="end" class="t-title">چهار مکتب بزرگ فلسفه‌ی اخلاق: معیارِ «درست و نادرست» چیست؟</text>
+  <text x="728" y="60" text-anchor="end" class="t-sub">مقایسه‌ی پرسش محوری، فیلسوفان شاخص، نقطه‌ی قوت و نقد اصلی هر رویکرد اخلاقی</text>
+
+  <!-- Card 1: Utilitarianism (top-right) -->
+  <rect x="392" y="84" width="338" height="142" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="714" y="109" text-anchor="end" class="t-head" fill="#1e3a8a">۱. نتیجه‌گرایی / فایده‌گرایی</text>
+  <text x="714" y="130" text-anchor="end" class="t-small">فیلسوفان: جرمی بنتام، جان استوارت میل، پیتر سینگر</text>
+  <text x="714" y="151" text-anchor="end" class="t-bold" fill="#1e40af">معیار: بیشترین رفاه و کمترین رنج برای بیشترین افراد</text>
+  <text x="714" y="173" text-anchor="end" class="t-small">• قوت: شفاف، عملی و بی‌طرف در سیاست‌گذاری عمومی</text>
+  <text x="714" y="193" text-anchor="end" class="t-small">• چالش: خطر قربانی کردن حقوق یک فرد بی‌گناه برای اکثریت</text>
+
+  <!-- Card 2: Deontology (top-left) -->
+  <rect x="30" y="84" width="342" height="142" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="356" y="109" text-anchor="end" class="t-head" fill="#166534">۲. وظیفه‌گرایی (اخلاق کانتی)</text>
+  <text x="356" y="130" text-anchor="end" class="t-small">فیلسوفان: ایمانوئل کانت، رابرت نوزیک</text>
+  <text x="356" y="151" text-anchor="end" class="t-bold" fill="#15803d">معیار: احترام به کرامت و حقوق فرد (انسان غایت است، نه ابزار)</text>
+  <text x="356" y="173" text-anchor="end" class="t-small">• قوت: سپر محکم حقوق بشر و منع شکنجه و بی‌عدالتی</text>
+  <text x="356" y="193" text-anchor="end" class="t-small">• چالش: انعطاف‌ناپذیری در بحران‌ها و تعارض دو وظیفه</text>
+
+  <!-- Card 3: Virtue Ethics (bottom-right) -->
+  <rect x="392" y="244" width="338" height="142" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="714" y="269" text-anchor="end" class="t-head" fill="#92400e">۳. اخلاق فضیلت</text>
+  <text x="714" y="290" text-anchor="end" class="t-small">فیلسوفان: ارسطو، الیزابت انسکومب، مارتا نوسبام</text>
+  <text x="714" y="311" text-anchor="end" class="t-bold" fill="#b45309">معیار: چه نوع انسانی باید باشیم؟ (شجاعت، عدالت، خرد عملی)</text>
+  <text x="714" y="333" text-anchor="end" class="t-small">• قوت: تمرکز بر منش، پرورش شخصیت و بافت واقعی زندگی</text>
+  <text x="714" y="353" text-anchor="end" class="t-small">• چالش: نبود دستورالعمل دقیق هنگام تعارض فضیلت‌ها</text>
+
+  <!-- Card 4: Contractualism (bottom-left) -->
+  <rect x="30" y="244" width="342" height="142" rx="10" fill="#faf5ff" stroke="#9333ea" stroke-width="1.5"/>
+  <text x="356" y="269" text-anchor="end" class="t-head" fill="#6b21a8">۴. قراردادگرایی و عدالت به عنوان انصاف</text>
+  <text x="356" y="290" text-anchor="end" class="t-small">فیلسوفان: جان لاک، جان رالز، تی. ام. اسکنلن</text>
+  <text x="356" y="311" text-anchor="end" class="t-bold" fill="#7e22ce">معیار: قواعدی که پشت «پرده‌ی جهل» همه با آن موافقت کنند</text>
+  <text x="356" y="333" text-anchor="end" class="t-small">• قوت: پایه‌ی بی‌طرفی قانون و حقوق برابر شهروندان</text>
+  <text x="356" y="353" text-anchor="end" class="t-small">• چالش: پیچیدگی توافق بر سر میزان بازتوزیع و اولویت‌ها</text>
+
+</svg>

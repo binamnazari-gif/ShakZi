@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" role="img" style="background:#fbfaf7;border-radius:12px;">
+
+  <defs>
+    <style>
+      .t-title { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 19px; font-weight: 700; fill: #182230; }
+      .t-sub { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 400; fill: #526071; }
+      .t-head { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 14px; font-weight: 700; fill: #182230; }
+      .t-body { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12px; font-weight: 400; fill: #334155; }
+      .t-small { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 11px; font-weight: 400; fill: #475569; }
+      .t-bold { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1e293b; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+  </defs>
+
+<rect x="0" y="0" width="760" height="390" rx="12" fill="#fbfaf7" stroke="#e5e0d5" stroke-width="1.5"/>
+
+  <text x="728" y="38" text-anchor="end" class="t-title">تفاوت «حاکمیت قانون» با «حکومت با ابزار قانون»</text>
+  <text x="728" y="60" text-anchor="end" class="t-sub">داشتن کتاب قانون و دادگاه به معنای حاکمیت قانون نیست؛ معیار اصلی، قرار گرفتنِ خودِ حاکم زیر قانون است</text>
+
+  <!-- Right Column: Rule of Law -->
+  <rect x="395" y="86" width="335" height="275" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6"/>
+  <rect x="395" y="86" width="335" height="40" rx="10" fill="#15803d"/>
+  <text x="562" y="111" text-anchor="middle" class="t-white">حاکمیت قانون (Rule of Law)</text>
+  <text x="714" y="152" text-anchor="end" class="t-bold" fill="#14532d">• قانون بالای سرِ حاکم و شهروند است:</text>
+  <text x="714" y="170" text-anchor="end" class="t-small">هیچ مقام و نهادی مصونیت فراقانونی ندارد.</text>
+  <text x="714" y="198" text-anchor="end" class="t-bold" fill="#14532d">• شفاف، عمومی و قابل پیش‌بینی:</text>
+  <text x="714" y="216" text-anchor="end" class="t-small">قانون عطف‌به‌ماسَبَق نمی‌شود و ناگهانی عوض نمی‌شود.</text>
+  <text x="714" y="244" text-anchor="end" class="t-bold" fill="#14532d">• قوه‌ی قضاییه‌ی مستقل:</text>
+  <text x="714" y="262" text-anchor="end" class="t-small">قاضی می‌تواند علیه خودِ دولت رأی بدهد.</text>
+  <text x="714" y="290" text-anchor="end" class="t-bold" fill="#14532d">• نتیجه در اقتصاد و جامعه:</text>
+  <text x="714" y="308" text-anchor="end" class="t-small">امنیت مالکیت، سرمایه‌گذاری بلندمدت و اعتماد عمومی.</text>
+
+  <!-- Left Column: Rule by Law -->
+  <rect x="30" y="86" width="345" height="275" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+  <rect x="30" y="86" width="345" height="40" rx="10" fill="#991b1b"/>
+  <text x="202" y="111" text-anchor="middle" class="t-white">حکومت با ابزار قانون (Rule by Law)</text>
+  <text x="358" y="152" text-anchor="end" class="t-bold" fill="#7f1d1d">• حاکم بالای سر قانون است:</text>
+  <text x="358" y="170" text-anchor="end" class="t-small">قانون چماقی علیه شهروند است، نه قیدی بر قدرت.</text>
+  <text x="358" y="198" text-anchor="end" class="t-bold" fill="#7f1d1d">• قوانین مبهم و کشسان:</text>
+  <text x="358" y="216" text-anchor="end" class="t-small">عبارات کلی که هر منتقدی را بتوان مجرم شناخت.</text>
+  <text x="358" y="244" text-anchor="end" class="t-bold" fill="#7f1d1d">• دادگاه وابسته به قدرت:</text>
+  <text x="358" y="262" text-anchor="end" class="t-small">اجرای گزینشی قانون: سخت‌گیری بر رقیب، چشم‌پوشی بر خودی.</text>
+  <text x="358" y="290" text-anchor="end" class="t-bold" fill="#7f1d1d">• نتیجه در اقتصاد و جامعه:</text>
+  <text x="358" y="308" text-anchor="end" class="t-small">فرار سرمایه، رانت، فساد ساختاری و بی‌اعتمادی.</text>
+
+</svg>
