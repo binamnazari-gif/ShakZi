@@ -504,6 +504,9 @@
       border-radius: 0.5rem;
       background-color: #ffffff;
     }
+    .book-figure.enc-figure img {
+      background-color: #faf8f3;
+    }
 
     .book-figure figcaption {
       margin-top: 0.7rem;
@@ -3455,6 +3458,9 @@
             if (t.indexOf('<blockquote>') === 0) {
               const inner = t.replace(/^<blockquote>/, '').replace(/<\/blockquote>$/, '');
               return '<blockquote class="subtle-box border-r-4 rounded-xl p-4 my-3" style="border-right-color: var(--accent-teal);">' + inner.replace(/\n/g, '<br>') + '</blockquote>';
+            }
+            if (t.indexOf('<figure') === 0) {
+              return t;
             }
             if (t.indexOf('•') === 0) {
               const bulletInner = t.replace(/^•\s*/, '').replace(/\n/g, '<br>');
