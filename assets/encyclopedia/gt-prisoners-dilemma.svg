@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" height="430" direction="rtl">
+  <rect width="800" height="430" rx="18" fill="#F8F7F4"/>
+  <text x="400" y="38" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="20" font-weight="700" fill="#1E293B">ماتریس معمای زندانی: وقتی عقلانیتِ فردی به نتیجه‌ی بدِ جمعی می‌رسد</text>
+  <text x="400" y="62" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#64748B">اعداد داخل هر خانه: (سال زندانِ بازیکن الف ، سال زندانِ بازیکن ب) — عدد کمتر بهتر است</text>
+
+  <!-- Player B header (top) -->
+  <rect x="210" y="84" width="440" height="36" rx="8" fill="#1E3A8A"/>
+  <text x="430" y="108" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">بازیکن ب (متهم دوم)</text>
+
+  <rect x="435" y="126" width="215" height="34" rx="6" fill="#DBEAFE"/>
+  <text x="542" y="148" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="700" fill="#1D4ED8">سکوت (همکاری)</text>
+
+  <rect x="210" y="126" width="215" height="34" rx="6" fill="#FEE2E2"/>
+  <text x="317" y="148" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="700" fill="#B91C1C">اعتراف (خیانت)</text>
+
+  <!-- Player A header (right side for RTL) -->
+  <rect x="660" y="168" width="105" height="190" rx="10" fill="#0F766E"/>
+  <text x="712" y="255" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">بازیکن الف</text>
+  <text x="712" y="278" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#CCFBF1">(متهم اول)</text>
+
+  <!-- Row labels -->
+  <rect x="570" y="168" width="84" height="90" rx="6" fill="#CCFBF1"/>
+  <text x="612" y="208" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#0F766E">سکوت</text>
+  <text x="612" y="228" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="11.5" fill="#115E59">(همکاری)</text>
+
+  <rect x="570" y="268" width="84" height="90" rx="6" fill="#FEE2E2"/>
+  <text x="612" y="308" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#B91C1C">اعتراف</text>
+  <text x="612" y="328" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="11.5" fill="#991B1B">(خیانت)</text>
+
+  <!-- Cell 1,1: Cooperate / Cooperate (right-top) -->
+  <rect x="392" y="168" width="170" height="90" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="477" y="198" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="700" fill="#047857">۱ سال ، ۱ سال</text>
+  <text x="477" y="222" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#065F46">بهینه‌ی جمعی (پارتو)</text>
+  <text x="477" y="242" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="11.5" fill="#047857">اما ناپایدار در بازیِ تک‌نوبتی!</text>
+
+  <!-- Cell 1,2: A Cooperate, B Defect (left-top) -->
+  <rect x="210" y="168" width="172" height="90" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <text x="296" y="198" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="700" fill="#92400E">۱۰ سال ، ۰ سال</text>
+  <text x="296" y="222" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#B45309">ب آزاد می‌شود</text>
+  <text x="296" y="242" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="11.5" fill="#92400E">الف بیشترین ضرر را می‌دهد</text>
+
+  <!-- Cell 2,1: A Defect, B Cooperate (right-bottom) -->
+  <rect x="392" y="268" width="170" height="90" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <text x="477" y="298" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="700" fill="#92400E">۰ سال ، ۱۰ سال</text>
+  <text x="477" y="322" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#B45309">الف آزاد می‌شود</text>
+  <text x="477" y="342" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="11.5" fill="#92400E">ب بیشترین ضرر را می‌دهد</text>
+
+  <!-- Cell 2,2: Defect / Defect (left-bottom) -> Nash Equilibrium -->
+  <rect x="210" y="268" width="172" height="90" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="3"/>
+  <text x="296" y="298" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="700" fill="#B91C1C">۵ سال ، ۵ سال</text>
+  <text x="296" y="322" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="700" fill="#DC2626">★ تعادلِ نش (پایدار)</text>
+  <text x="296" y="342" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="11.5" fill="#991B1B">هر دو بدتر از حالت همکاری!</text>
+
+  <!-- Side annotation -->
+  <rect x="35" y="168" width="160" height="190" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="115" y="198" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">منطقِ تله:</text>
+  <text x="115" y="226" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#334155">چه طرف مقابل سکوت</text>
+  <text x="115" y="246" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#334155">کند (۰ بهتر از ۱)</text>
+  <text x="115" y="268" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#334155">و چه اعتراف کند</text>
+  <text x="115" y="288" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#334155">(۵ بهتر از ۱۰)،</text>
+  <text x="115" y="314" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="700" fill="#B91C1C">«اعتراف» استراتژیِ</text>
+  <text x="115" y="334" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="700" fill="#B91C1C">غالبِ هر دو است!</text>
+
+  <!-- Footer -->
+  <rect x="35" y="374" width="730" height="40" rx="10" fill="#1E293B"/>
+  <text x="400" y="399" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#F8FAFC">مسابقه‌ی تسلیحاتی، دوپینگ ورزشی و جنگ قیمت دقیقاً همین ساختار را دارند؛ راه خروج تغییر «قواعد بازی» یا تکرار آن است</text>
+</svg>

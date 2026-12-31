@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" direction="rtl">
+  <rect width="800" height="400" rx="18" fill="#F8F7F4"/>
+  <text x="400" y="38" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="20" font-weight="700" fill="#1E293B">تفکرِ مرتبه‌ی اول در برابر تفکرِ مرتبه‌ی دوم: کالبدشکافیِ اثرِ کبرا</text>
+  <text x="400" y="62" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#64748B">چرا نیتِ خوب وقتی واکنشِ هوشمندِ انسان‌ها به انگیزه‌ی جدید را نادیده بگیرد، بحران را بدتر می‌کند</text>
+
+  <!-- Step 1 -->
+  <rect x="575" y="96" width="190" height="120" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="670" y="124" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#1D4ED8">۱. نیتِ خوب (مرتبه‌ی ۱)</text>
+  <text x="670" y="152" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#1E3A8A">دولت می‌خواهد مارهای</text>
+  <text x="670" y="174" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#1E3A8A">کبرا را کم کند ← برای</text>
+  <text x="670" y="196" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8">هر مارِ مُرده جایزه می‌گذارد</text>
+
+  <line x1="575" y1="156" x2="543" y2="156" stroke="#475569" stroke-width="3"/>
+  <polygon points="545,149 533,156 545,163" fill="#475569"/>
+
+  <!-- Step 2 -->
+  <rect x="315" y="96" width="215" height="120" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="422" y="124" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#92400E">۲. واکنشِ انگیزشی (مرتبه‌ی ۲)</text>
+  <text x="422" y="152" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#78350F">انسان‌ها مهره‌ی بی‌جان نیستند!</text>
+  <text x="422" y="174" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#78350F">درآمدِ آسان می‌بینند ← شروع به</text>
+  <text x="422" y="196" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="700" fill="#B45309">پرورشِ خانگیِ مار کبرا می‌کنند!</text>
+
+  <line x1="315" y1="156" x2="283" y2="156" stroke="#DC2626" stroke-width="3"/>
+  <polygon points="285,149 273,156 285,163" fill="#DC2626"/>
+
+  <!-- Step 3 -->
+  <rect x="35" y="96" width="235" height="120" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="152" y="124" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#B91C1C">۳. پیامدِ ناخواسته (مرتبه‌ی ۳)</text>
+  <text x="152" y="152" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#7F1D1D">دولت متوجه می‌شود و جایزه را</text>
+  <text x="152" y="174" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#7F1D1D">لغو می‌کند ← پرورش‌دهندگان مارها</text>
+  <text x="152" y="196" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="700" fill="#B91C1C">را در شهر رها می‌کنند؛ مارها دو برابر!</text>
+
+  <!-- Modern parallels -->
+  <rect x="35" y="242" width="730" height="132" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="400" y="270" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14.5" font-weight="700" fill="#1E293B">نمونه‌های مدرنِ همین تله در اقتصاد و سیاست‌گذاری:</text>
+  <text x="745" y="302" text-anchor="start" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#334155">• <tspan font-weight="700" fill="#0F766E">سقفِ دستوریِ اجاره:</tspan> نیت: کمک به مستأجر ← مرتبه‌ی ۲: توقف ساخت‌وساز و تخریب کیفیت مسکن ← کمبود شدیدتر!</text>
+  <text x="745" y="330" text-anchor="start" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#334155">• <tspan font-weight="700" fill="#0F766E">ارزِ ترجیحی و قیمت‌گذاری:</tspan> نیت: ارزانی کالا ← مرتبه‌ی ۲: صف، رانت، قاچاق معکوس و نابودی تولیدکننده!</text>
+  <text x="745" y="358" text-anchor="start" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#334155">• <tspan font-weight="700" fill="#0F766E">پاداش بر پایه‌ی تعداد مقاله:</tspan> نیت: رشد علم ← مرتبه‌ی ۲: تولید انبوهِ مقالاتِ بی‌ارزش و دست‌کاری آمار!</text>
+</svg>

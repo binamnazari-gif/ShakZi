@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 410" width="800" height="410" direction="rtl">
+  <rect width="800" height="410" rx="18" fill="#F8F7F4"/>
+  <text x="400" y="38" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="20" font-weight="700" fill="#1E293B">اطلاعاتِ نامتقارن: دو تله‌ی اصلی و دو راه‌حلِ هوشمندانه</text>
+  <text x="400" y="62" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#64748B">وقتی یک طرف معامله بیشتر از طرف دیگر می‌داند، بازار چگونه دچار بحران می‌شود و چگونه نجات می‌یابد؟</text>
+
+  <!-- Right Column: Before Contract -->
+  <rect x="415" y="88" width="345" height="246" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="587" y="118" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="700" fill="#1D4ED8">پیش از قرارداد: ویژگیِ پنهان</text>
+  <rect x="438" y="134" width="299" height="84" rx="10" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.5"/>
+  <text x="587" y="158" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#B91C1C">تله: کژگزینی (Adverse Selection)</text>
+  <text x="587" y="182" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#7F1D1D">بازار لیموهای آکرلاف: کالاهای بد، کالاهای</text>
+  <text x="587" y="202" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#7F1D1D">خوب را از بازار بیرون می‌کنند!</text>
+
+  <rect x="438" y="232" width="299" height="86" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="587" y="256" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#047857">راه‌حل‌ها: سیگنال‌دهی و غربالگری</text>
+  <text x="587" y="280" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#065F46">• گارانتی، برند، بازرسی مستقل، امتیاز کاربران</text>
+  <text x="587" y="302" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#065F46">• منوهای انتخاب برای خودافشایی (فرانشیز بیمه)</text>
+
+  <!-- Left Column: After Contract -->
+  <rect x="40" y="88" width="355" height="246" rx="14" fill="#FAF5FF" stroke="#9333EA" stroke-width="2"/>
+  <text x="217" y="118" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="700" fill="#7E22CE">پس از قرارداد: رفتارِ پنهان</text>
+  <rect x="63" y="134" width="309" height="84" rx="10" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.5"/>
+  <text x="217" y="158" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#B91C1C">تله: خطرِ اخلاقی (Moral Hazard)</text>
+  <text x="217" y="182" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#7F1D1D">وقتی هزینه‌ی ریسک را دیگری می‌دهد (بیمه،</text>
+  <text x="217" y="202" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#7F1D1D">نجاتِ دولتیِ بانک‌ها)، فرد بی‌پرواتر می‌شود!</text>
+
+  <rect x="63" y="232" width="309" height="86" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="217" y="256" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#047857">راه‌حل‌ها: «پوست در بازی» و همسویی</text>
+  <text x="217" y="280" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#065F46">• مشارکت در زیان (فرانشیز، سهامِ بلندمدت مدیر)</text>
+  <text x="217" y="302" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#065F46">• قراردادهای مبتنی بر نتیجه و شفافیت پیوسته</text>
+
+  <!-- Footer -->
+  <rect x="40" y="352" width="720" height="40" rx="10" fill="#1E293B"/>
+  <text x="400" y="377" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#F8FAFC">قاعده‌ی طلایی: هرگز تصمیم‌گیری را به کسی نسپارید که اگر اشتباه کرد، هزینه‌اش را خودش نپردازد</text>
+</svg>

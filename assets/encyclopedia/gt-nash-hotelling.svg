@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" direction="rtl">
+  <rect width="800" height="400" rx="18" fill="#F8F7F4"/>
+  <text x="400" y="38" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="20" font-weight="700" fill="#1E293B">قانونِ هتلینگ: چرا دو بستنی‌فروشِ ساحل دقیقاً کنار هم می‌ایستند؟</text>
+  <text x="400" y="62" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#64748B">تفاوتِ «بهینه‌ی اجتماعی» با «تعادلِ نش» در یک خط ساحلیِ ۱ کیلومتری</text>
+
+  <!-- Scenario 1: Socially Optimal (Unstable) -->
+  <rect x="40" y="88" width="720" height="122" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="740" y="114" text-anchor="start" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14.5" font-weight="700" fill="#0F766E">۱. حالتِ بهینه‌ی اجتماعی (کمترین پیاده‌روی برای مشتریان) — اما ناپایدار!</text>
+  <line x1="80" y1="162" x2="720" y2="162" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+  <!-- Midpoint -->
+  <line x1="400" y1="148" x2="400" y2="176" stroke="#64748B" stroke-width="2" stroke-dasharray="4,3"/>
+  <!-- Vendor A at 25% -->
+  <circle cx="240" cy="162" r="14" fill="#2563EB"/>
+  <text x="240" y="167" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">الف</text>
+  <text x="240" y="196" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#1D4ED8">نقطه‌ی ۲۵۰ متر (۵۰٪ سهم)</text>
+  <!-- Vendor B at 75% -->
+  <circle cx="560" cy="162" r="14" fill="#D97706"/>
+  <text x="560" y="167" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">ب</text>
+  <text x="560" y="196" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#B45309">نقطه‌ی ۷۵۰ متر (۵۰٪ سهم)</text>
+  <!-- Temptation arrows -->
+  <path d="M 262 146 L 330 146" stroke="#2563EB" stroke-width="2.5"/>
+  <polygon points="328,140 340,146 328,152" fill="#2563EB"/>
+  <path d="M 538 146 L 470 146" stroke="#D97706" stroke-width="2.5"/>
+  <polygon points="472,140 460,146 472,152" fill="#D97706"/>
+  <text x="400" y="140" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="700" fill="#DC2626">وسوسه‌ی حرکت به مرکز برای بلعیدن سهم رقیب!</text>
+
+  <!-- Scenario 2: Nash Equilibrium -->
+  <rect x="40" y="226" width="720" height="122" rx="12" fill="#FEF2F2" stroke="#EF4444" stroke-width="2"/>
+  <text x="740" y="252" text-anchor="start" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14.5" font-weight="700" fill="#B91C1C">۲. تعادلِ نش (پایدار): هر دو دقیقاً در وسط ساحل (نقطه‌ی ۵۰۰ متر) قفل می‌شوند!</text>
+  <line x1="80" y1="300" x2="720" y2="300" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="384" cy="300" r="14" fill="#2563EB"/>
+  <text x="384" y="305" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">الف</text>
+  <circle cx="416" cy="300" r="14" fill="#D97706"/>
+  <text x="416" y="305" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">ب</text>
+  <text x="400" y="334" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="700" fill="#991B1B">هر دو هنوز ۵۰٪ سهم دارند، مشتریان دو برابر راه می‌روند، اما هیچ فروشنده‌ای جرئتِ دورشدن از وسط را ندارد!</text>
+
+  <text x="400" y="378" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#475569">همین منطق توضیح می‌دهد چرا پمپ‌بنزین‌ها، کافه‌ها و حتی نامزدهای دو حزب سیاسی رقیب، کنار هم و در «مرکز» جمع می‌شوند</text>
+</svg>

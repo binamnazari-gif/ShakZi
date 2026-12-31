@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" direction="rtl">
+  <rect width="800" height="400" rx="18" fill="#F8F7F4"/>
+  <text x="400" y="38" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="20" font-weight="700" fill="#1E293B">مقایسه‌ی چهار نوع حراج: چرا حراجِ قیمتِ دومِ ویکری نبوغ‌آمیز است؟</text>
+  <text x="400" y="62" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#64748B">طراحی مکانیسم یعنی ساختنِ قواعدی که در آن «راست‌گویی» بهترین استراتژیِ خودِ بازیکن باشد</text>
+
+  <!-- 4 columns -->
+  <!-- 1: English -->
+  <rect x="595" y="90" width="170" height="235" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.8"/>
+  <text x="680" y="118" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14.5" font-weight="700" fill="#1D4ED8">حراجِ انگلیسی</text>
+  <text x="680" y="140" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#3B82F6">(صعودیِ علنی)</text>
+  <text x="680" y="176" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#1E3A8A">قیمت بالا می‌رود تا</text>
+  <text x="680" y="198" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#1E3A8A">یک نفر بماند.</text>
+  <text x="680" y="238" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#0F766E">استراتژیِ بهینه:</text>
+  <text x="680" y="260" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#1E3A8A">بمان تا به ارزشِ</text>
+  <text x="680" y="280" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#1E3A8A">واقعیِ خودت برسد</text>
+
+  <!-- 2: Dutch -->
+  <rect x="410" y="90" width="170" height="235" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="1.8"/>
+  <text x="495" y="118" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14.5" font-weight="700" fill="#92400E">حراجِ هلندی</text>
+  <text x="495" y="140" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#B45309">(نزولیِ سریع)</text>
+  <text x="495" y="176" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#78350F">قیمت از بالا پایین</text>
+  <text x="495" y="198" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#78350F">می‌آید؛ اولین دکمه!</text>
+  <text x="495" y="238" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#B45309">چالشِ استراتژیک:</text>
+  <text x="495" y="260" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#78350F">مبادله میان ارزان‌خرید</text>
+  <text x="495" y="280" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#78350F">و خطرِ باخت به رقیب</text>
+
+  <!-- 3: First-Price Sealed -->
+  <rect x="225" y="90" width="170" height="235" rx="12" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.8"/>
+  <text x="310" y="118" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14.5" font-weight="700" fill="#B91C1C">پاکتِ بسته (قیمت اول)</text>
+  <text x="310" y="140" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#DC2626">(مناقصه‌های رایج)</text>
+  <text x="310" y="176" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#7F1D1D">بالاترین قیمت برنده</text>
+  <text x="310" y="198" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#7F1D1D">و همان را می‌پردازد.</text>
+  <text x="310" y="238" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#B91C1C">نتیجه:</text>
+  <text x="310" y="260" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#7F1D1D">همه کمتر از ارزشِ</text>
+  <text x="310" y="280" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" fill="#7F1D1D">واقعی پیشنهاد می‌دهند</text>
+
+  <!-- 4: Vickrey Second-Price -->
+  <rect x="35" y="90" width="175" height="235" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="3"/>
+  <text x="122" y="118" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14.5" font-weight="700" fill="#047857">★ حراجِ ویکری</text>
+  <text x="122" y="140" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#059669">(پاکت بسته، قیمتِ دوم)</text>
+  <text x="122" y="176" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#065F46">بالاترین قیمت برنده،</text>
+  <text x="122" y="198" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#065F46">اما قیمتِ نفرِ دوم را</text>
+  <text x="122" y="218" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#065F46">می‌پردازد!</text>
+  <text x="122" y="254" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="700" fill="#047857">معجزه‌ی طراحی:</text>
+  <text x="122" y="276" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#065F46">نوشتنِ ارزشِ واقعی</text>
+  <text x="122" y="296" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#065F46">استراتژیِ غالب است!</text>
+
+  <!-- Footer -->
+  <rect x="35" y="344" width="730" height="40" rx="10" fill="#1E293B"/>
+  <text x="400" y="369" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#F8FAFC">تبلیغاتِ آنلاینِ گوگل و بسیاری از حراج‌های مدرنِ دیجیتال بر پایه‌ی تعمیمِ همین منطقِ قیمتِ دومِ ویکری کار می‌کنند</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" direction="rtl">
+  <rect width="800" height="400" rx="18" fill="#F8F7F4"/>
+  <text x="400" y="38" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="20" font-weight="700" fill="#1E293B">چهار رازِ پیروزیِ «تلافیِ متقابل» (Tit-for-Tat) در تورنمنت اکسلراد</text>
+  <text x="400" y="62" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#64748B">چگونه یک برنامه‌ی چهارخطی ساده‌، تمام استراتژی‌های حیله‌گر و پیچیده را در معمای زندانیِ تکراری شکست داد</text>
+
+  <!-- Card 1: Nice -->
+  <rect x="415" y="90" width="345" height="118" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="587" y="120" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#047857">۱. خوش‌نیت و همکار (Nice)</text>
+  <text x="587" y="148" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#065F46">هرگز نخستین کسی نیست که خیانت می‌کند؛</text>
+  <text x="587" y="172" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#065F46">بازی را با همکاری شروع می‌کند و سودِ متقابل</text>
+  <text x="587" y="194" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#065F46">بلندمدت را با همکاران دیگر می‌سازد</text>
+
+  <!-- Card 2: Provocable -->
+  <rect x="40" y="90" width="355" height="118" rx="14" fill="#FEF2F2" stroke="#EF4444" stroke-width="2"/>
+  <text x="217" y="120" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#B91C1C">۲. قاطع و تلافی‌جو (Provocable)</text>
+  <text x="217" y="148" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#7F1D1D">ساده‌لوح نیست! به محض دیدنِ خیانت،</text>
+  <text x="217" y="172" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#7F1D1D">در نوبت بعدی فوراً پاسخ متقابل می‌دهد</text>
+  <text x="217" y="194" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#7F1D1D">تا سوءاستفاده‌گران را متوقف کند</text>
+
+  <!-- Card 3: Forgiving -->
+  <rect x="415" y="224" width="345" height="118" rx="14" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="587" y="254" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#1D4ED8">۳. بخشنده و بی‌کینه (Forgiving)</text>
+  <text x="587" y="282" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#1E3A8A">کینه‌ی ابدی نمی‌گیرد؛ به محض اینکه</text>
+  <text x="587" y="306" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#1E3A8A">طرف مقابل به همکاری برگردد، دوباره</text>
+  <text x="587" y="328" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#1E3A8A">همکاری می‌کند و چرخه‌ی انتقام را می‌شکند</text>
+
+  <!-- Card 4: Clear -->
+  <rect x="40" y="224" width="355" height="118" rx="14" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="217" y="254" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#92400E">۴. شفاف و قابل فهم (Clear)</text>
+  <text x="217" y="282" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#78350F">قواعدش آن‌قدر روشن است که طرف مقابل</text>
+  <text x="217" y="306" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#78350F">خیلی زود می‌فهمد بهترین راهِ سودبردن</text>
+  <text x="217" y="328" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#78350F">از او، همکاریِ صادقانه است</text>
+
+  <!-- Footer -->
+  <rect x="40" y="356" width="720" height="32" rx="8" fill="#1E293B"/>
+  <text x="400" y="377" text-anchor="middle" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12.5" fill="#F8FAFC">در دنیای واقعیِ پر از سوءتفاهم (نویز)، نسخه‌ی «تلافیِ متقابلِ بخشنده» (بخشش گاه‌به‌گاهِ یک خطا) حتی بهتر عمل می‌کند</text>
+</svg>
