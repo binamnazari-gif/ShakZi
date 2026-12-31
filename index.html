@@ -14,7 +14,7 @@
   <link rel="apple-touch-icon" href="assets/icon-192.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <style>
     :root {
@@ -91,6 +91,29 @@
     [dir="ltr"], .font-en {
       font-family: var(--font-en);
       unicode-bidi: isolate;
+    }
+
+    .math-expr {
+      font-family: 'STIX Two Text', 'Cambria Math', 'Latin Modern Math', Georgia, 'Times New Roman', serif;
+      direction: ltr;
+      unicode-bidi: isolate;
+      font-size: 1.07em;
+      letter-spacing: 0.015em;
+      padding: 0.03em 0.34em;
+      margin: 0 0.08em;
+      border-radius: 6px;
+      background-color: rgba(15, 118, 110, 0.075);
+      border: 1px solid rgba(15, 118, 110, 0.16);
+      color: var(--text-primary);
+    }
+    .dark .math-expr {
+      background-color: rgba(45, 212, 191, 0.11);
+      border-color: rgba(45, 212, 191, 0.24);
+    }
+    .math-expr i {
+      font-style: italic;
+      font-family: 'STIX Two Text', 'Cambria Math', Georgia, 'Times New Roman', serif;
+      padding-right: 0.04em;
     }
 
     .tabular-nums {
@@ -3613,7 +3636,7 @@
         const rowsEl = document.getElementById('topicsRowsList');
 
         function buildEntryRowHtml(item, idx, showChapterBadge, compactIndent) {
-          const rowNumLabel = item.secCode ? item.secCode : toFaDigits(item.num ? item.num : (idx + 1));
+          const rowNumLabel = item.secCode ? toFaDigits(item.secCode) : toFaDigits(item.num ? item.num : (idx + 1));
           const badgeLabel = item.chapter ? ('فصل ' + toFaDigits(item.chapter)) : (TOPIC_TAB_MAP[item.tab] || '');
           const padClass = compactIndent ? 'ps-5 pe-4 sm:ps-6 sm:pe-5 py-3' : 'px-4 sm:px-5 py-3';
           return '<button type="button" data-open-topic="' + escapeHtml(item.id) + '" class="topic-row w-full text-start ' + padClass + ' flex items-center justify-between gap-3" style="border-color: var(--border-color);">' +
@@ -3816,7 +3839,7 @@
         document.getElementById('topicReaderContent').innerHTML =
           '<header class="pb-4 border-b" style="border-color: var(--border-color);">' +
             '<span class="inline-block text-[13px] font-medium px-2 py-1 rounded-md badge-strength mb-3">' + escapeHtml(badgeText) + '</span>' +
-            '<h1 class="text-xl sm:text-2xl font-semibold leading-snug" style="color: var(--text-primary);">' + (item.secCode ? '<span class="tabular-nums" style="color: var(--text-muted);">' + escapeHtml(item.secCode) + '</span> ' : (item.num ? '<span class="tabular-nums" style="color: var(--text-muted);">' + toFaDigits(item.num) + '.</span> ' : '')) + escapeHtml(item.title) + '</h1>' +
+            '<h1 class="text-xl sm:text-2xl font-semibold leading-snug" style="color: var(--text-primary);">' + (item.secCode ? '<span dir="ltr" class="tabular-nums inline-block" style="color: var(--text-muted);">' + escapeHtml(toFaDigits(item.secCode)) + '</span> ' : (item.num ? '<span class="tabular-nums" style="color: var(--text-muted);">' + toFaDigits(item.num) + '.</span> ' : '')) + escapeHtml(item.title) + '</h1>' +
             (item.enTitle ? '<div class="mt-2"><bdi dir="ltr" class="font-en text-sm font-medium" style="color: var(--text-muted);">' + escapeHtml(item.enTitle) + '</bdi></div>' : '') +
           '</header>' +
           '<div style="color: var(--text-primary);">' + formatTopicBodyHtml(item) + '</div>';
@@ -3841,7 +3864,7 @@
 
         const secParts = [TOPIC_TAB_MAP[item.tab] || 'دانشنامه'];
         if (item.chapter) secParts.push('فصل ' + toFaDigits(item.chapter));
-        const displayTitle = (item.secCode ? item.secCode + '. ' : (item.num ? toFaDigits(item.num) + '. ' : '')) + item.title;
+        const displayTitle = (item.secCode ? toFaDigits(item.secCode) + '. ' : (item.num ? toFaDigits(item.num) + '. ' : '')) + item.title;
         saveLastRead({
           type: 'topic',
           id: item.id,
