@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" direction="rtl" role="img">
+
+  <defs>
+    <style>
+      .t-title { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 18px; font-weight: 800; fill: #0f172a; }
+      .t-sub { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12.5px; font-weight: 500; fill: #475569; }
+      .t-h { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .t-b { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12px; font-weight: 500; fill: #334155; }
+      .t-sm { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 11px; font-weight: 500; fill: #475569; }
+      .t-bold { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12.5px; font-weight: 700; }
+      .t-w { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="380" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="728" y="38" text-anchor="end" class="t-title">دو مسیرِ تغییر سیاسی: اصلاحِ نهادیِ برک در برابر انقلابِ ریشه‌کن</text>
+  <text x="728" y="60" text-anchor="end" class="t-sub">مقایسه‌ی انقلاب شکوهمند ۱۶۸۸ بریتانیا با انقلاب ۱۷۸۹ فرانسه در تحلیلِ ادموند برک (۱۷۹۰)</text>
+
+  <!-- Right: Burkean Evolution -->
+  <rect x="395" y="88" width="335" height="224" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <rect x="395" y="88" width="335" height="38" rx="12" fill="#15803d"/>
+  <text x="562" y="112" text-anchor="middle" class="t-w">اصلاحِ تدریجی و مشروطیت (الگوی ۱۶۸۸)</text>
+  <text x="716" y="150" text-anchor="end" class="t-b">• حفظ پیوستگی تاریخی و سرمایه اجتماعیِ نسل‌ها</text>
+  <text x="716" y="176" text-anchor="end" class="t-b">• اصلاحِ گام‌به‌گام و قابل آزمونِ نهادهای موجود</text>
+  <text x="716" y="202" text-anchor="end" class="t-b">• احترام به مالکیت، دادگاه و آزادی‌های ملموس</text>
+  <text x="716" y="228" text-anchor="end" class="t-b">• توافق و مصالحه به جای حذف فیزیکیِ مخالفان</text>
+  <text x="716" y="262" text-anchor="end" class="t-bold" fill="#166534">نتیجه: ثبات قرون‌متوالی، پارلمان قوی و شکوفایی</text>
+
+  <!-- Left: Utopian Revolution -->
+  <rect x="30" y="88" width="335" height="224" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+  <rect x="30" y="88" width="335" height="38" rx="12" fill="#b91c1c"/>
+  <text x="197" y="112" text-anchor="middle" class="t-w">انقلابِ ایدئولوژیک و سالِ صفر (الگوی ۱۷۸۹/۱۹۱۷)</text>
+  <text x="351" y="150" text-anchor="end" class="t-b">• تخریب کاملِ همه‌ی نهادها و سنت‌ها در یک شب</text>
+  <text x="351" y="176" text-anchor="end" class="t-b">• طراحی جامعه روی «کاغذ سفید» با شعارهای انتزاعی</text>
+  <text x="351" y="202" text-anchor="end" class="t-b">• خلاء قدرت، هرج‌ومرج و رادیکال‌شدنِ پی‌درپی</text>
+  <text x="351" y="228" text-anchor="end" class="t-b">• حکومت وحشت، گیوتین و سپس دیکتاتورِ جدید!</text>
+  <text x="351" y="262" text-anchor="end" class="t-bold" fill="#991b1b">نتیجه: ناپلئون، استالین و بازگشت استبدادِ بدتر</text>
+
+  <rect x="30" y="328" width="700" height="36" rx="8" fill="#e2e8f0"/>
+  <text x="380" y="351" text-anchor="middle" class="t-bold" fill="#1e293b">پندِ ادموند برک: «دولتی که ابزار تغییر و اصلاح ندارد، ابزار بقای خویش را هم ندارد—اما اصلاح با ویران‌سازی یکی نیست!»</text>
+
+</svg>

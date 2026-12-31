@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" direction="rtl" role="img">
+
+  <defs>
+    <style>
+      .t-title { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 18px; font-weight: 800; fill: #0f172a; }
+      .t-sub { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12.5px; font-weight: 500; fill: #475569; }
+      .t-h { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .t-b { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12px; font-weight: 500; fill: #334155; }
+      .t-sm { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 11px; font-weight: 500; fill: #475569; }
+      .t-bold { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12.5px; font-weight: 700; }
+      .t-w { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="390" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="728" y="38" text-anchor="end" class="t-title">معماریِ جامعه‌ی باز در برابر نظامِ تمامیت‌خواه</text>
+  <text x="728" y="60" text-anchor="end" class="t-sub">جمع‌بندیِ اندیشه‌ی کارل پوپر، آیزایا برلین و فردریش هایک در شش محورِ بنیادین</text>
+
+  <!-- Right: Open Society -->
+  <rect x="395" y="86" width="335" height="232" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <rect x="395" y="86" width="335" height="36" rx="12" fill="#15803d"/>
+  <text x="562" y="109" text-anchor="middle" class="t-w">جامعه‌ی باز (پوپر · برلین · هایک)</text>
+  <text x="716" y="146" text-anchor="end" class="t-b">• <tspan font-weight="700">معرفت‌شناسی:</tspan> خطاپذیری و نقد آزاد</text>
+  <text x="716" y="172" text-anchor="end" class="t-b">• <tspan font-weight="700">ارزش‌ها:</tspan> کثرت‌گرایی و تنوع سبک زندگی</text>
+  <text x="716" y="198" text-anchor="end" class="t-b">• <tspan font-weight="700">اصلاحات:</tspan> مهندسی تدریجی و قابل بازگشت</text>
+  <text x="716" y="224" text-anchor="end" class="t-b">• <tspan font-weight="700">سیاست:</tspan> برکناریِ بدون خونریزی حاکمان</text>
+  <text x="716" y="250" text-anchor="end" class="t-b">• <tspan font-weight="700">اقتصاد:</tspan> مالکیت خصوصی و دانش پراکنده</text>
+  <text x="716" y="276" text-anchor="end" class="t-b">• <tspan font-weight="700">جایگاه فرد:</tspan> شهروندِ آزاد و غایت در خود</text>
+
+  <!-- Left: Totalitarian System -->
+  <rect x="30" y="86" width="335" height="232" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+  <rect x="30" y="86" width="335" height="36" rx="12" fill="#b91c1c"/>
+  <text x="197" y="109" text-anchor="middle" class="t-w">جامعه‌ی بسته و تمامیت‌خواه</text>
+  <text x="351" y="146" text-anchor="end" class="t-b">• <tspan font-weight="700">معرفت‌شناسی:</tspan> یقینِ مطلق و حقیقتِ رسمی</text>
+  <text x="351" y="172" text-anchor="end" class="t-b">• <tspan font-weight="700">ارزش‌ها:</tspan> یکتاگرایی و همسان‌سازی اجباری</text>
+  <text x="351" y="198" text-anchor="end" class="t-b">• <tspan font-weight="700">اصلاحات:</tspan> مهندسیِ آرمان‌شهری و خشونت‌آمیز</text>
+  <text x="351" y="224" text-anchor="end" class="t-b">• <tspan font-weight="700">سیاست:</tspan> قدرتِ مادام‌العمر و سرکوب مخالف</text>
+  <text x="351" y="250" text-anchor="end" class="t-b">• <tspan font-weight="700">اقتصاد:</tspan> کنترل متمرکز، رانت و وابستگی به دولت</text>
+  <text x="351" y="276" text-anchor="end" class="t-b">• <tspan font-weight="700">جایگاه فرد:</tspan> مهره‌ی مصرفی در خدمت ایدئولوژی</text>
+
+  <rect x="30" y="334" width="700" height="38" rx="8" fill="#e2e8f0"/>
+  <text x="380" y="358" text-anchor="middle" class="t-bold" fill="#1e293b">رمزِ ماندگاری جامعه‌ی باز: اشتباه می‌کند، اما چون نقد آزاد است، اشتباهاتش را پیش از فروپاشی اصلاح می‌نماید!</text>
+
+</svg>

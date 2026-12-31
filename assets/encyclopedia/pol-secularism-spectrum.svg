@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" direction="rtl" role="img">
+
+  <defs>
+    <style>
+      .t-title { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 18px; font-weight: 800; fill: #0f172a; }
+      .t-sub { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12.5px; font-weight: 500; fill: #475569; }
+      .t-h { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .t-b { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12px; font-weight: 500; fill: #334155; }
+      .t-sm { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 11px; font-weight: 500; fill: #475569; }
+      .t-bold { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 12.5px; font-weight: 700; }
+      .t-w { font-family: 'IRANSansX', 'Vazirmatn', system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="390" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="728" y="38" text-anchor="end" class="t-title">طیفِ رابطه‌ی دین و دولت در جهان مدرن</text>
+  <text x="728" y="60" text-anchor="end" class="t-sub">چرا «سکولاریسمِ لیبرال» دقیقاً در نقطه‌ی تعادلِ آزادیِ وجدان میان دو افراطِ «تئوکراسی» و «آتئیسم دولتی» قرار دارد</text>
+
+  <!-- Right: Theocracy -->
+  <rect x="520" y="92" width="210" height="215" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+  <rect x="520" y="92" width="210" height="36" rx="12" fill="#b91c1c"/>
+  <text x="625" y="115" text-anchor="middle" class="t-w">حکومت دینی (تئوکراسی)</text>
+  <text x="716" y="152" text-anchor="end" class="t-b">• یک دین/قرائت حاکم بر قانون</text>
+  <text x="716" y="176" text-anchor="end" class="t-b">• تبعیض علیه اقلیت‌ها و بی‌دینان</text>
+  <text x="716" y="200" text-anchor="end" class="t-b">• پلیس عقیده و اجبارِ عبادی</text>
+  <text x="716" y="224" text-anchor="end" class="t-b">• تولید ریاکاری و فرسایش اخلاق</text>
+  <text x="716" y="264" text-anchor="end" class="t-bold" fill="#991b1b">اجبار به ایمانِ رسمی</text>
+
+  <!-- Center: Liberal Secularism -->
+  <rect x="275" y="84" width="215" height="231" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2.2"/>
+  <rect x="275" y="84" width="215" height="40" rx="12" fill="#15803d"/>
+  <text x="382" y="109" text-anchor="middle" class="t-w">سکولاریسم لیبرال (بی‌طرفی)</text>
+  <text x="476" y="148" text-anchor="end" class="t-b">• جدایی نهاد دین از نهاد دولت</text>
+  <text x="476" y="172" text-anchor="end" class="t-b">• حقوق کاملاً برابر شهروندی</text>
+  <text x="476" y="196" text-anchor="end" class="t-b">• آزادی کاملِ دین و بی‌دینی</text>
+  <text x="476" y="220" text-anchor="end" class="t-b">• قانون بر پایه‌ی عقلِ عمومی</text>
+  <text x="476" y="244" text-anchor="end" class="t-b">• نقد آزادانه‌ی همه‌ی باورها</text>
+  <text x="476" y="280" text-anchor="end" class="t-bold" fill="#166534">آزادیِ وجدان برای همه</text>
+
+  <!-- Left: State Atheism -->
+  <rect x="30" y="92" width="215" height="215" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8"/>
+  <rect x="30" y="92" width="215" height="36" rx="12" fill="#c2410c"/>
+  <text x="137" y="115" text-anchor="middle" class="t-w">آتئیسم دولتیِ اقتدارگرا</text>
+  <text x="231" y="152" text-anchor="end" class="t-b">• ممنوعیت و سرکوب مذهب</text>
+  <text x="231" y="176" text-anchor="end" class="t-b">• بستن عبادتگاه‌ها (شوروی/مائو)</text>
+  <text x="231" y="200" text-anchor="end" class="t-b">• جایگزینیِ ایدئولوژی به جای دین</text>
+  <text x="231" y="224" text-anchor="end" class="t-b">• نقضِ آزادیِ وجدانِ شهروندان</text>
+  <text x="231" y="264" text-anchor="end" class="t-bold" fill="#9a3412">اجبار به بی‌دینیِ رسمی</text>
+
+  <rect x="30" y="334" width="700" height="38" rx="8" fill="#e2e8f0"/>
+  <text x="380" y="358" text-anchor="middle" class="t-bold" fill="#1e293b">سکولاریسم یعنی «دولتِ بی‌طرف»، نه «دولتِ دین‌ستیز»؛ هم مؤمن و هم خداناباور زیر چترِ یک قانونِ برابر در امان‌اند.</text>
+
+</svg>
