@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">ساعت ۲۴ ساعته‌ی تاریخ ۴٫۵ میلیارد ساله‌ی زمین</text>
+  
+  <circle cx="245" cy="220" r="135" fill="#fff" stroke="#1f2937" stroke-width="3"/>
+  <path d="M 245 220 L 245 85 A 135 135 0 0 1 362 152 Z" fill="#fef3c7"/>
+  <path d="M 245 220 L 362 152 A 135 135 0 1 1 128 152 Z" fill="#ccfbf1"/>
+  <path d="M 245 220 L 128 152 A 135 135 0 0 1 245 85 Z" fill="#dbeafe"/>
+  <line x1="245" y1="220" x2="245" y2="85" stroke="#c2410c" stroke-width="3"/>
+  <circle cx="245" cy="220" r="6" fill="#1f2937"/>
+  <text x="245" y="72" class="s">۰۰:۰۰ (تولد زمین)</text>
+  <text x="396" y="152" class="s">۰۴:۰۰ (آغاز حیات)</text>
+  <text x="86" y="148" class="s">۲۰:۳۰ (پرسلولی‌ها)</text>
+  <rect x="445" y="95" width="280" height="255" rx="14" fill="#fff" stroke="#d6d3cd" stroke-width="1.6"/>
+  <text x="585" y="128" class="s" fill="#1f2937">اگر ۴٫۵ میلیارد سال = ۲۴ ساعت باشد:</text>
+  <text x="585" y="164" class="m">۰۴:۰۰ — نخستین باکتری‌ها</text>
+  <text x="585" y="196" class="m">۱۳:۰۰ — ورود اکسیژن به جو</text>
+  <text x="585" y="228" class="m">۲۰:۳۰ — نخستین جانداران پرسلولی</text>
+  <text x="585" y="260" class="m">۲۲:۵۰ — ظهور دایناسورها</text>
+  <text x="585" y="292" class="m">۲۳:۳۹ — انقراض دایناسورها</text>
+  <text x="585" y="326" class="s" fill="#c2410c">۲۳:۵۹:۵۸ — ظهور انسان خردمند!</text>
+
+</svg>

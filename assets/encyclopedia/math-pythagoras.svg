@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">اثبات ۳۰ ثانیه‌ای قضیه‌ی فیثاغورس</text>
+  
+  <!-- Left square: a^2 + b^2 + 4 triangles -->
+  <rect x="70" y="75" width="240" height="240" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+  <rect x="70" y="75" width="90" height="90" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="160" y="165" width="150" height="150" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+  <polygon points="160,75 310,75 160,165" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <polygon points="310,75 310,165 160,165" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <polygon points="70,165 160,165 70,315" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <polygon points="160,165 160,315 70,315" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="115" y="127" class="math" font-size="22" fill="#0f766e">a²</text>
+  <text x="235" y="248" class="math" font-size="26" fill="#1d4ed8">b²</text>
+  <text x="190" y="346" class="s">مربعِ سمت چپ = a² + b² + ۴ مثلث</text>
+  <text x="380" y="205" class="math" font-size="34">=</text>
+  <!-- Right square: c^2 + 4 triangles -->
+  <rect x="450" y="75" width="240" height="240" fill="#ffedd5" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="450,75 540,75 450,225" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <polygon points="540,75 690,75 690,165" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <polygon points="690,165 690,315 600,315" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <polygon points="450,225 600,315 450,315" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="570" y="205" class="math" font-size="30" fill="#c2410c">c²</text>
+  <text x="570" y="346" class="s">مربعِ سمت راست = c² + ۴ مثلث</text>
+  <text x="380" y="392" class="t" fill="#c2410c">با حذف ۴ مثلث یکسان از هر دو مربع ← a² + b² = c²</text>
+
+</svg>

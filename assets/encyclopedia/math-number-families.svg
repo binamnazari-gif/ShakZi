@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">نقشه‌ی خانواده‌ی اعداد در ریاضیات</text>
+  
+  <rect x="40" y="54" width="680" height="334" rx="22" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+  <text x="580" y="84" class="s" fill="#6d28d9">اعداد مختلط (ℂ) — شامل i = √−1</text>
+  <rect x="65" y="102" width="520" height="266" rx="18" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="455" y="130" class="s" fill="#1d4ed8">اعداد حقیقی (ℝ)</text>
+  <text x="515" y="346" class="m">اعداد گنگ: π ، √2 ، e</text>
+  <rect x="88" y="148" width="375" height="200" rx="16" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="360" y="175" class="s" fill="#0f766e">اعداد گویا (ℚ)</text>
+  <text x="380" y="330" class="m">کسرها: 1/2 ، −3/4 ، 0.25</text>
+  <rect x="110" y="192" width="250" height="136" rx="14" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="275" y="218" class="s" fill="#b45309">اعداد صحیح (ℤ)</text>
+  <text x="285" y="310" class="m">... ، −3 ، −2 ، −1 ، 0</text>
+  <rect x="132" y="232" width="140" height="62" rx="12" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="202" y="257" class="s" fill="#c2410c">اعداد طبیعی (ℕ)</text>
+  <text x="202" y="280" class="m">1 , 2 , 3 , 4 , ...</text>
+
+</svg>

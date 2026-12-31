@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">منحنی اثر دانینگ-کروگر</text>
+  
+  <line x1="95" y1="345" x2="685" y2="345" stroke="#1f2937" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="95" y1="345" x2="95" y2="62" stroke="#1f2937" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M 100 330 C 135 270, 165 95, 215 102 C 265 108, 285 315, 355 305 C 440 290, 520 180, 665 152" fill="none" stroke="#c2410c" stroke-width="3.8"/>
+  <circle cx="215" cy="102" r="7" fill="#c2410c"/>
+  <circle cx="355" cy="305" r="7" fill="#1d4ed8"/>
+  <circle cx="640" cy="156" r="7" fill="#0f766e"/>
+  <text x="220" y="84" class="s" fill="#c2410c">قله‌ی اعتمادبه‌نفسِ بی‌خبر</text>
+  <text x="360" y="330" class="s" fill="#1d4ed8">دره‌ی ناامیدی</text>
+  <text x="580" y="136" class="s" fill="#0f766e">فلات تسلط واقعی</text>
+  <text x="395" y="382" class="m">میزان دانش و مهارت واقعی ←</text>
+  <text x="52" y="205" class="m" transform="rotate(-90 52 205)">میزان اعتمادبه‌نفس ←</text>
+
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">ذره‌بین بی‌نهایت روی منحنی</text>
+  
+  <!-- Panel 1: full curve -->
+  <rect x="40" y="75" width="205" height="250" rx="12" fill="#fff" stroke="#d6d3cd" stroke-width="1.6"/>
+  <path d="M 65 295 Q 142 120 225 100" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+  <circle cx="135" cy="180" r="24" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-dasharray="4,3"/>
+  <text x="142" y="352" class="s">۱. نمای دور: کاملاً خمیده</text>
+  <!-- Panel 2: medium zoom -->
+  <rect x="278" y="75" width="205" height="250" rx="12" fill="#fff" stroke="#d6d3cd" stroke-width="1.6"/>
+  <path d="M 300 285 Q 380 190 462 122" fill="none" stroke="#1d4ed8" stroke-width="3.2"/>
+  <circle cx="380" cy="200" r="24" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-dasharray="4,3"/>
+  <text x="380" y="352" class="s">۲. زوم بیشتر: تقریباً صاف</text>
+  <!-- Panel 3: infinite zoom -->
+  <rect x="515" y="75" width="205" height="250" rx="12" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <line x1="538" y1="275" x2="698" y2="125" stroke="#0f766e" stroke-width="3.5"/>
+  <text x="617" y="352" class="s" fill="#0f766e">۳. زیر ذره‌بین بی‌نهایت: خط راست!</text>
+  <line x1="248" y1="200" x2="274" y2="200" stroke="#c2410c" stroke-width="2.5" marker-end="url(#arrTerra)"/>
+  <line x1="486" y1="200" x2="512" y2="200" stroke="#c2410c" stroke-width="2.5" marker-end="url(#arrTerra)"/>
+  <text x="380" y="392" class="m">ایده‌ی اصلی حساب دیفرانسیل: هر منحنی همواری در مقیاس بسیار ریز مثل خط راست رفتار می‌کند</text>
+
+</svg>

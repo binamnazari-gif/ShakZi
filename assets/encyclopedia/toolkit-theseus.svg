@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">پارادوکس کشتی تسئوس و معمای هویت</text>
+  
+  <rect x="45" y="90" width="200" height="230" rx="14" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="145" y="125" class="s" fill="#1d4ed8">۱. کشتی اولیه (A)</text>
+  <path d="M 80 220 L 210 220 L 190 258 L 100 258 Z" fill="#92400e" stroke="#1f2937" stroke-width="2"/>
+  <line x1="145" y1="220" x2="145" y2="150" stroke="#1f2937" stroke-width="2.5"/>
+  <polygon points="145,155 190,195 145,205" fill="#fff" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="145" y="294" class="m">۱۰۰٪ تخته‌های چوبی قدیم</text>
+
+  <line x1="250" y1="205" x2="278" y2="205" stroke="#1f2937" stroke-width="2.2" marker-end="url(#arr)"/>
+
+  <rect x="282" y="90" width="200" height="230" rx="14" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="382" y="125" class="s" fill="#0f766e">۲. کشتی تعمیرشده (A')</text>
+  <path d="M 317 220 L 447 220 L 427 258 L 337 258 Z" fill="#0f766e" stroke="#1f2937" stroke-width="2"/>
+  <line x1="382" y1="220" x2="382" y2="150" stroke="#1f2937" stroke-width="2.5"/>
+  <polygon points="382,155 427,195 382,205" fill="#fff" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="382" y="294" class="m">همه‌ی تخته‌ها تدریجی عوض شدند</text>
+
+  <line x1="487" y1="205" x2="515" y2="205" stroke="#1f2937" stroke-width="2.2" marker-end="url(#arr)"/>
+
+  <rect x="518" y="90" width="200" height="230" rx="14" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="618" y="125" class="s" fill="#b45309">۳. کشتی بازساخته (B)</text>
+  <path d="M 553 220 L 683 220 L 663 258 L 573 258 Z" fill="#92400e" stroke="#1f2937" stroke-width="2"/>
+  <line x1="618" y1="220" x2="618" y2="150" stroke="#1f2937" stroke-width="2.5"/>
+  <polygon points="618,155 663,195 618,205" fill="#fff" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="618" y="294" class="m">ساخته‌شده از تخته‌های کهنه‌ی قبلی</text>
+
+  <text x="380" y="370" class="t" fill="#c2410c">کدام‌یک کشتی واقعی تسئوس است؟ تداوم شکل یا تداوم ماده؟</text>
+
+</svg>

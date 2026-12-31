@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">اثر گلوگاه و اثر بنیان‌گذار در رانش ژنتیکی</text>
+  
+  <path d="M 85 110 L 255 110 L 325 182 L 425 182 L 425 238 L 325 238 L 255 310 L 85 310 Z" fill="#fff" stroke="#1f2937" stroke-width="2.5"/>
+  <circle cx="115" cy="170" r="11" fill="#0f766e" stroke="#fff" stroke-width="1.5"/><circle cx="145" cy="155" r="11" fill="#c2410c" stroke="#fff" stroke-width="1.5"/><circle cx="175" cy="175" r="11" fill="#1d4ed8" stroke="#fff" stroke-width="1.5"/><circle cx="130" cy="205" r="11" fill="#b45309" stroke="#fff" stroke-width="1.5"/><circle cx="165" cy="215" r="11" fill="#6d28d9" stroke="#fff" stroke-width="1.5"/><circle cx="115" cy="245" r="11" fill="#1d4ed8" stroke="#fff" stroke-width="1.5"/><circle cx="150" cy="255" r="11" fill="#0f766e" stroke="#fff" stroke-width="1.5"/><circle cx="190" cy="235" r="11" fill="#c2410c" stroke="#fff" stroke-width="1.5"/><circle cx="215" cy="195" r="11" fill="#b45309" stroke="#fff" stroke-width="1.5"/><circle cx="215" cy="240" r="11" fill="#0f766e" stroke="#fff" stroke-width="1.5"/><circle cx="175" cy="140" r="11" fill="#b45309" stroke="#fff" stroke-width="1.5"/><circle cx="135" cy="130" r="11" fill="#1d4ed8" stroke="#fff" stroke-width="1.5"/><circle cx="195" cy="155" r="11" fill="#0f766e" stroke="#fff" stroke-width="1.5"/><circle cx="145" cy="280" r="11" fill="#6d28d9" stroke="#fff" stroke-width="1.5"/><circle cx="185" cy="275" r="11" fill="#1d4ed8" stroke="#fff" stroke-width="1.5"/><circle cx="530" cy="195" r="11" fill="#0f766e" stroke="#fff" stroke-width="1.5"/><circle cx="565" cy="215" r="11" fill="#1d4ed8" stroke="#fff" stroke-width="1.5"/><circle cx="545" cy="245" r="11" fill="#0f766e" stroke="#fff" stroke-width="1.5"/><circle cx="585" cy="235" r="11" fill="#0f766e" stroke="#fff" stroke-width="1.5"/><circle cx="615" cy="205" r="11" fill="#1d4ed8" stroke="#fff" stroke-width="1.5"/><circle cx="600" cy="255" r="11" fill="#0f766e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="365" cy="210" r="11" fill="#0f766e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="395" cy="212" r="11" fill="#1d4ed8" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="572" cy="225" r="78" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="170" y="348" class="s">جمعیت اولیه (تنوع ژنتیکی بالا)</text>
+  <text x="375" y="152" class="s" fill="#c2410c">گلوگاه (فاجعه / مهاجرت)</text>
+  <text x="572" y="348" class="s" fill="#c2410c">جمعیت بازمانده (بخش بزرگی از تنوع از بین رفت)</text>
+
+</svg>

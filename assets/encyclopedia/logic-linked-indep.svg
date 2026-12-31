@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">تفاوت پشتیبانی هم‌بسته و مستقل در استدلال</text>
+  
+  <!-- Linked (left) -->
+  <rect x="45" y="65" width="315" height="310" rx="14" fill="#fff" stroke="#d6d3cd" stroke-width="1.6"/>
+  <text x="202" y="96" class="s" fill="#c2410c">پشتیبانی هم‌بسته (وابسته)</text>
+  <rect x="75" y="122" width="105" height="50" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="1.8"/>
+  <text x="127" y="152" class="s">مقدمه‌ی ۱</text>
+  <text x="202" y="154" class="t" fill="#c2410c">+</text>
+  <rect x="225" y="122" width="105" height="50" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="1.8"/>
+  <text x="277" y="152" class="s">مقدمه‌ی ۲</text>
+  <line x1="127" y1="185" x2="277" y2="185" stroke="#c2410c" stroke-width="2.5"/>
+  <line x1="202" y1="185" x2="202" y2="250" stroke="#c2410c" stroke-width="2.5" marker-end="url(#arrTerra)"/>
+  <rect x="115" y="258" width="175" height="52" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="202" y="289" class="s">نتیجه</text>
+  <text x="202" y="346" class="m">حذف هر مقدمه کل پل را فرو می‌ریزد</text>
+
+  <!-- Independent (right) -->
+  <rect x="400" y="65" width="315" height="310" rx="14" fill="#fff" stroke="#d6d3cd" stroke-width="1.6"/>
+  <text x="557" y="96" class="s" fill="#0f766e">پشتیبانی مستقل</text>
+  <rect x="430" y="122" width="105" height="50" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="482" y="152" class="s">مقدمه‌ی ۱</text>
+  <rect x="580" y="122" width="105" height="50" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="632" y="152" class="s">مقدمه‌ی ۲</text>
+  <line x1="482" y1="172" x2="525" y2="252" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrTeal)"/>
+  <line x1="632" y1="172" x2="590" y2="252" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrTeal)"/>
+  <rect x="470" y="258" width="175" height="52" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="557" y="289" class="s">نتیجه</text>
+  <text x="557" y="346" class="m">هر مقدمه به‌تنهایی ستون جداگانه است</text>
+
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">مغالطه‌ی مرد پوشالی در برابر روش استیل‌من</text>
+  
+  <rect x="230" y="64" width="300" height="58" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="380" y="90" class="s" fill="#1d4ed8">ادعای واقعی طرف مقابل</text>
+  <text x="380" y="110" class="m">«باید بودجه‌ی حمل‌ونقل عمومی را افزایش دهیم»</text>
+
+  <line x1="310" y1="122" x2="190" y2="178" stroke="#c2410c" stroke-width="2.5" marker-end="url(#arrTerra)"/>
+  <line x1="450" y1="122" x2="570" y2="178" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrTeal)"/>
+
+  <rect x="55" y="185" width="290" height="175" rx="14" fill="#ffedd5" stroke="#c2410c" stroke-width="2.2"/>
+  <text x="200" y="218" class="t" fill="#c2410c">مرد پوشالی (Strawman)</text>
+  <text x="200" y="252" class="s">تحریف و ضعیف کردن حرف رقیب</text>
+  <text x="200" y="286" class="m">«پس تو می‌خواهی کل جاده‌ها را ببندی</text>
+  <text x="200" y="308" class="m">و ماشین مردم را مصادره کنی!»</text>
+  <text x="200" y="342" class="m" fill="#c2410c">هدف: پیروزی آسان و نمایشی</text>
+
+  <rect x="415" y="185" width="290" height="175" rx="14" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2"/>
+  <text x="560" y="218" class="t" fill="#0f766e">فولادین‌سازی (Steelman)</text>
+  <text x="560" y="252" class="s">تقویت به بهترین شکل ممکن و سپس نقد</text>
+  <text x="560" y="286" class="m">«توسعه‌ی مترو و اتوبوس ترافیک را کم می‌کند،</text>
+  <text x="560" y="308" class="m">اما باید ببینیم تأمین بودجه‌اش چطور ممکن است»</text>
+  <text x="560" y="342" class="m" fill="#0f766e">هدف: رسیدن به حقیقت</text>
+
+</svg>

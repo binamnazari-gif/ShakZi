@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">همبستگی به معنای علیت نیست: چهار سناریوی ممکن</text>
+  
+  <!-- 1 -->
+  <rect x="45" y="68" width="320" height="145" rx="12" fill="#fff" stroke="#d6d3cd"/>
+  <text x="205" y="96" class="s" fill="#0f766e">۱. علیت مستقیم</text>
+  <rect x="85" y="120" width="80" height="44" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="125" y="147" class="s">A</text>
+  <line x1="168" y1="142" x2="238" y2="142" stroke="#0f766e" stroke-width="2.8" marker-end="url(#arrTeal)"/>
+  <rect x="245" y="120" width="80" height="44" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="285" y="147" class="s">B</text>
+  <text x="205" y="192" class="m">A واقعاً باعث B می‌شود</text>
+
+  <!-- 2 -->
+  <rect x="395" y="68" width="320" height="145" rx="12" fill="#fff" stroke="#d6d3cd"/>
+  <text x="555" y="96" class="s" fill="#b45309">۲. علیت معکوس</text>
+  <rect x="435" y="120" width="80" height="44" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="475" y="147" class="s">A</text>
+  <line x1="590" y1="142" x2="520" y2="142" stroke="#b45309" stroke-width="2.8" marker-end="url(#arr)"/>
+  <rect x="595" y="120" width="80" height="44" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="635" y="147" class="s">B</text>
+  <text x="555" y="192" class="m">در واقع B علت A بوده است</text>
+
+  <!-- 3 -->
+  <rect x="45" y="232" width="320" height="155" rx="12" fill="#fff" stroke="#c2410c" stroke-width="2"/>
+  <text x="205" y="258" class="s" fill="#c2410c">۳. علت مشترک پنهان (مهم‌ترین دام!)</text>
+  <rect x="165" y="272" width="80" height="36" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="205" y="295" class="s" fill="#c2410c">C (گرما)</text>
+  <line x1="185" y1="308" x2="140" y2="336" stroke="#c2410c" stroke-width="2.2" marker-end="url(#arrTerra)"/>
+  <line x1="225" y1="308" x2="270" y2="336" stroke="#c2410c" stroke-width="2.2" marker-end="url(#arrTerra)"/>
+  <text x="125" y="360" class="m">A (بستنی)</text>
+  <text x="285" y="360" class="m">B (غرق‌شدن)</text>
+
+  <!-- 4 -->
+  <rect x="395" y="232" width="320" height="155" rx="12" fill="#fff" stroke="#d6d3cd"/>
+  <text x="555" y="258" class="s" fill="#57534e">۴. تصادف محض</text>
+  <rect x="435" y="292" width="80" height="44" rx="8" fill="#f3f4f6" stroke="#57534e"/>
+  <text x="475" y="319" class="s">A</text>
+  <text x="555" y="319" class="t" fill="#c2410c">≠</text>
+  <rect x="595" y="292" width="80" height="44" rx="8" fill="#f3f4f6" stroke="#57534e"/>
+  <text x="635" y="319" class="s">B</text>
+  <text x="555" y="368" class="m">دو روند هم‌زمانِ کاملاً بی‌ربط</text>
+
+</svg>

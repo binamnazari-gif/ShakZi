@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">اثبات تصویری اتحاد مربع مجموع بدون حفظ کردن</text>
+  
+  <rect x="130" y="76" width="190" height="190" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.2"/>
+  <rect x="320" y="76" width="95" height="190" fill="#fef3c7" stroke="#b45309" stroke-width="2.2"/>
+  <rect x="130" y="266" width="190" height="95" fill="#fef3c7" stroke="#b45309" stroke-width="2.2"/>
+  <rect x="320" y="266" width="95" height="95" fill="#ffedd5" stroke="#c2410c" stroke-width="2.2"/>
+  <text x="225" y="178" class="math" font-size="26" fill="#1d4ed8">a²</text>
+  <text x="367" y="178" class="math" font-size="22" fill="#b45309">a·b</text>
+  <text x="225" y="320" class="math" font-size="22" fill="#b45309">a·b</text>
+  <text x="367" y="320" class="math" font-size="24" fill="#c2410c">b²</text>
+  <text x="225" y="66" class="math" font-size="18">a</text>
+  <text x="367" y="66" class="math" font-size="18">b</text>
+  <text x="112" y="178" class="math" font-size="18">a</text>
+  <text x="112" y="320" class="math" font-size="18">b</text>
+  <rect x="465" y="135" width="250" height="150" rx="14" fill="#fff" stroke="#d6d3cd" stroke-width="1.8"/>
+  <text x="590" y="182" class="math" font-size="22" fill="#1f2937">(a + b)² =</text>
+  <text x="590" y="220" class="math" font-size="22" fill="#1d4ed8">a² + 2ab + b²</text>
+  <text x="590" y="260" class="m">دقیقاً مجموع مساحت ۴ تکه!</text>
+
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">ماتریس اعتبار (Validity) و استواری (Soundness)</text>
+  
+  <text x="275" y="88" class="s" fill="#0f766e">ساختار منطقی معتبر (Valid)</text>
+  <text x="555" y="88" class="s" fill="#c2410c">ساختار منطقی نامعتبر (Invalid)</text>
+  <text x="85" y="175" class="s" fill="#1d4ed8">مقدمه‌ها صادق</text>
+  <text x="85" y="305" class="s" fill="#b45309">مقدمه‌ها کاذب</text>
+
+  <rect x="155" y="108" width="245" height="125" rx="12" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.5"/>
+  <text x="277" y="158" class="t" fill="#0f766e">استدلال استوار (Sound)</text>
+  <text x="277" y="188" class="m">طلایی‌ترین حالت: نتیجه قطعاً صادق است</text>
+
+  <rect x="430" y="108" width="250" height="125" rx="12" fill="#ffedd5" stroke="#c2410c" stroke-width="1.8"/>
+  <text x="555" y="158" class="s" fill="#c2410c">نامعتبر و نااستوار</text>
+  <text x="555" y="188" class="m">مقدمه‌ها درست‌اند اما ربطی به نتیجه ندارند</text>
+
+  <rect x="155" y="250" width="245" height="125" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+  <text x="277" y="300" class="s" fill="#b45309">معتبر اما نااستوار</text>
+  <text x="277" y="330" class="m">اسکلت سالم است ولی داده‌ی ورودی غلط است</text>
+
+  <rect x="430" y="250" width="250" height="125" rx="12" fill="#f3f4f6" stroke="#57534e" stroke-width="1.8"/>
+  <text x="555" y="300" class="s" fill="#57534e">نامعتبر و نااستوار</text>
+  <text x="555" y="330" class="m">هم ساختار خراب است هم مقدمه‌ها غلط‌اند</text>
+
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">مغالطه‌ی هفت‌تیرکش تگزاس (گلچین کردن شواهد)</text>
+  
+  <rect x="65" y="85" width="260" height="250" rx="14" fill="#fff" stroke="#d6d3cd" stroke-width="2"/>
+  <text x="195" y="114" class="s" fill="#1d4ed8">۱. شلیک‌های کاملاً تصادفی روی دیوار</text>
+  <rect x="435" y="85" width="260" height="250" rx="14" fill="#fff" stroke="#d6d3cd" stroke-width="2"/>
+  <text x="565" y="114" class="s" fill="#c2410c">۲. کشیدن سیبل دور یک خوشه‌ی تصادفی!</text>
+  <circle cx="615" cy="206" r="40" fill="none" stroke="#c2410c" stroke-width="2.5"/>
+  <circle cx="615" cy="206" r="24" fill="none" stroke="#c2410c" stroke-width="2"/>
+  <circle cx="615" cy="206" r="10" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <circle cx="110" cy="145" r="4.5" fill="#1f2937"/><circle cx="155" cy="270" r="4.5" fill="#1f2937"/><circle cx="190" cy="180" r="4.5" fill="#1f2937"/><circle cx="245" cy="220" r="4.5" fill="#1f2937"/><circle cx="270" cy="130" r="4.5" fill="#1f2937"/><circle cx="205" cy="295" r="4.5" fill="#1f2937"/><circle cx="135" cy="215" r="4.5" fill="#1f2937"/><circle cx="260" cy="265" r="4.5" fill="#1f2937"/><circle cx="510" cy="145" r="4.5" fill="#1f2937"/><circle cx="555" cy="270" r="4.5" fill="#1f2937"/><circle cx="590" cy="180" r="4.5" fill="#1f2937"/><circle cx="645" cy="220" r="4.5" fill="#1f2937"/><circle cx="670" cy="130" r="4.5" fill="#1f2937"/><circle cx="605" cy="295" r="4.5" fill="#1f2937"/><circle cx="535" cy="215" r="4.5" fill="#1f2937"/><circle cx="660" cy="265" r="4.5" fill="#1f2937"/><circle cx="215" cy="198" r="4.5" fill="#1f2937"/><circle cx="228" cy="210" r="4.5" fill="#1f2937"/><circle cx="204" cy="212" r="4.5" fill="#1f2937"/><circle cx="615" cy="198" r="4.5" fill="#1f2937"/><circle cx="628" cy="210" r="4.5" fill="#1f2937"/><circle cx="604" cy="212" r="4.5" fill="#1f2937"/>
+  <line x1="335" y1="210" x2="420" y2="210" stroke="#c2410c" stroke-width="3" marker-end="url(#arrTerra)"/>
+  <text x="380" y="376" class="m">گلچین کردن داده‌های تصادفی و سپس ادعا کردن که «از اول هدف همین بوده!»</text>
+
+</svg>

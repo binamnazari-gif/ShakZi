@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">مفهوم شیب خط در دستگاه مختصات</text>
+  
+  <line x1="120" y1="75" x2="120" y2="355" stroke="#e7e5e0" stroke-width="1"/><line x1="170" y1="75" x2="170" y2="355" stroke="#e7e5e0" stroke-width="1"/><line x1="220" y1="75" x2="220" y2="355" stroke="#e7e5e0" stroke-width="1"/><line x1="270" y1="75" x2="270" y2="355" stroke="#e7e5e0" stroke-width="1"/><line x1="320" y1="75" x2="320" y2="355" stroke="#e7e5e0" stroke-width="1"/><line x1="370" y1="75" x2="370" y2="355" stroke="#e7e5e0" stroke-width="1"/><line x1="420" y1="75" x2="420" y2="355" stroke="#e7e5e0" stroke-width="1"/><line x1="470" y1="75" x2="470" y2="355" stroke="#e7e5e0" stroke-width="1"/><line x1="520" y1="75" x2="520" y2="355" stroke="#e7e5e0" stroke-width="1"/><line x1="570" y1="75" x2="570" y2="355" stroke="#e7e5e0" stroke-width="1"/><line x1="620" y1="75" x2="620" y2="355" stroke="#e7e5e0" stroke-width="1"/><line x1="120" y1="75" x2="620" y2="75" stroke="#e7e5e0" stroke-width="1"/><line x1="120" y1="115" x2="620" y2="115" stroke="#e7e5e0" stroke-width="1"/><line x1="120" y1="155" x2="620" y2="155" stroke="#e7e5e0" stroke-width="1"/><line x1="120" y1="195" x2="620" y2="195" stroke="#e7e5e0" stroke-width="1"/><line x1="120" y1="235" x2="620" y2="235" stroke="#e7e5e0" stroke-width="1"/><line x1="120" y1="275" x2="620" y2="275" stroke="#e7e5e0" stroke-width="1"/><line x1="120" y1="315" x2="620" y2="315" stroke="#e7e5e0" stroke-width="1"/><line x1="120" y1="355" x2="620" y2="355" stroke="#e7e5e0" stroke-width="1"/>
+  <line x1="120" y1="355" x2="635" y2="355" stroke="#1f2937" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="120" y1="355" x2="120" y2="62" stroke="#1f2937" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="150" y1="335" x2="580" y2="95" stroke="#1d4ed8" stroke-width="3.5"/>
+  <line x1="250" y1="279" x2="450" y2="279" stroke="#0f766e" stroke-width="3" stroke-dasharray="6,4"/>
+  <line x1="450" y1="279" x2="450" y2="168" stroke="#c2410c" stroke-width="3" stroke-dasharray="6,4"/>
+  <circle cx="250" cy="279" r="6" fill="#1f2937"/>
+  <circle cx="450" cy="168" r="6" fill="#1f2937"/>
+  <text x="350" y="302" class="s" fill="#0f766e">تغییر افقی (Δx = ۴)</text>
+  <text x="530" y="228" class="s" fill="#c2410c">تغییر عمودی (Δy = ۲٫۸)</text>
+  <rect x="145" y="92" width="215" height="68" rx="10" fill="#fff" stroke="#1d4ed8" stroke-width="1.6"/>
+  <text x="252" y="122" class="math" font-size="20" fill="#1d4ed8">m = Δy / Δx</text>
+  <text x="252" y="148" class="m">شیب = نرخ تغییر عمودی به افقی</text>
+
+</svg>

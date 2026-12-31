@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">منحنی زنگوله‌ای (توزیع نرمال) و قانون ۶۸–۹۵–۹۹٫۷</text>
+  
+  <polygon points="210,330 210.0,298.9 218.5,292.2 227.0,284.5 235.5,275.8 244.0,266.1 252.5,255.3 261.0,243.7 269.5,231.2 278.0,218.0 286.5,204.4 295.0,190.5 303.5,176.6 312.0,163.0 320.5,150.0 329.0,137.9 337.5,127.0 346.0,117.7 354.5,110.1 363.0,104.6 371.5,101.1 380.0,100.0 388.5,101.1 397.0,104.6 405.5,110.1 414.0,117.7 422.5,127.0 431.0,137.9 439.5,150.0 448.0,163.0 456.5,176.6 465.0,190.5 473.5,204.4 482.0,218.0 490.5,231.2 499.0,243.7 507.5,255.3 516.0,266.1 524.5,275.8 533.0,284.5 541.5,292.2 550.0,298.9 550,330" fill="#dbeafe" opacity="0.7"/>
+  <polygon points="295,330 295.0,190.5 303.5,176.6 312.0,163.0 320.5,150.0 329.0,137.9 337.5,127.0 346.0,117.7 354.5,110.1 363.0,104.6 371.5,101.1 380.0,100.0 388.5,101.1 397.0,104.6 405.5,110.1 414.0,117.7 422.5,127.0 431.0,137.9 439.5,150.0 448.0,163.0 456.5,176.6 465.0,190.5 465,330" fill="#ccfbf1" opacity="0.9"/>
+  <polyline points="108.0,328.6 116.5,328.1 125.0,327.4 133.5,326.6 142.0,325.4 150.5,324.0 159.0,322.2 167.5,319.9 176.0,317.1 184.5,313.7 193.0,309.5 201.5,304.6 210.0,298.9 218.5,292.2 227.0,284.5 235.5,275.8 244.0,266.1 252.5,255.3 261.0,243.7 269.5,231.2 278.0,218.0 286.5,204.4 295.0,190.5 303.5,176.6 312.0,163.0 320.5,150.0 329.0,137.9 337.5,127.0 346.0,117.7 354.5,110.1 363.0,104.6 371.5,101.1 380.0,100.0 388.5,101.1 397.0,104.6 405.5,110.1 414.0,117.7 422.5,127.0 431.0,137.9 439.5,150.0 448.0,163.0 456.5,176.6 465.0,190.5 473.5,204.4 482.0,218.0 490.5,231.2 499.0,243.7 507.5,255.3 516.0,266.1 524.5,275.8 533.0,284.5 541.5,292.2 550.0,298.9 558.5,304.6 567.0,309.5 575.5,313.7 584.0,317.1 592.5,319.9 601.0,322.2 609.5,324.0 618.0,325.4 626.5,326.6 635.0,327.4 643.5,328.1 652.0,328.6" fill="none" stroke="#1f2937" stroke-width="3"/>
+  <line x1="80" y1="330" x2="680" y2="330" stroke="#1f2937" stroke-width="2"/>
+  <line x1="380" y1="95" x2="380" y2="330" stroke="#57534e" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="380" y="230" class="t" fill="#0f766e">۶۸٪</text>
+  <text x="380" y="255" class="m">(±1σ)</text>
+  <text x="252" y="295" class="s" fill="#1d4ed8">۱۳٫۵٪</text>
+  <text x="508" y="295" class="s" fill="#1d4ed8">۱۳٫۵٪</text>
+  <text x="380" y="356" class="s">میانگین (μ)</text>
+  <text x="295" y="356" class="m">−1σ</text>
+  <text x="465" y="356" class="m">+1σ</text>
+  <text x="210" y="356" class="m">−2σ</text>
+  <text x="550" y="356" class="m">+2σ</text>
+  <text x="380" y="392" class="s" fill="#1d4ed8">۹۵٪ داده‌ها در بازه‌ی ±2σ و ۹۹٫۷٪ در بازه‌ی ±3σ قرار می‌گیرند</text>
+
+</svg>

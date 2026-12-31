@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">هرم مخالفت پل گراهام</text>
+  <rect x="285.0" y="62" width="190" height="38" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.8"/><text x="380" y="86" class="s" fill="#0f766e">۷. رد هسته‌ی مرکزی استدلال</text><rect x="250.0" y="106" width="260" height="38" rx="8" fill="#ecfdf5" stroke="#0f766e" stroke-width="1.8"/><text x="380" y="130" class="s" fill="#0f766e">۶. نقد دقیقِ شواهد و مقدمه‌ها</text><rect x="212.5" y="150" width="335" height="38" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/><text x="380" y="174" class="s" fill="#1d4ed8">۵. ارائه استدلال مخالف با دلیل</text><rect x="172.5" y="194" width="415" height="38" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.8"/><text x="380" y="218" class="s" fill="#6d28d9">۴. مخالفتِ صرف (بدون دلیل)</text><rect x="132.5" y="238" width="495" height="38" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/><text x="380" y="262" class="s" fill="#b45309">۳. ایراد گرفتن به لحن و ظاهر</text><rect x="92.5" y="282" width="575" height="38" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="1.8"/><text x="380" y="306" class="s" fill="#c2410c">۲. حمله به شخص (Ad Hominem)</text><rect x="52.5" y="326" width="655" height="38" rx="8" fill="#fee2e2" stroke="#991b1b" stroke-width="1.8"/><text x="380" y="350" class="s" fill="#991b1b">۱. فحاشی و برچسب‌زنی</text><text x="380" y="394" class="m">نقد حرفه‌ای و سازنده همیشه در دو پله‌ی بالایی هرم اتفاق می‌افتد</text>
+</svg>

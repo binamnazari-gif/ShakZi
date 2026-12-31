@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">مثلث خیام-پاسکال و الگوی توان‌های ۲</text>
+  
+  <circle cx="340" cy="92" r="20" fill="#fff" stroke="#d6d3cd" stroke-width="2"/><text x="340" y="97" class="s">1</text><text x="640" y="97" class="m">جمع = 1 (2^0)</text><circle cx="308" cy="142" r="20" fill="#fff" stroke="#d6d3cd" stroke-width="2"/><text x="308" y="147" class="s">1</text><circle cx="372" cy="142" r="20" fill="#fff" stroke="#d6d3cd" stroke-width="2"/><text x="372" y="147" class="s">1</text><text x="640" y="147" class="m">جمع = 2 (2^1)</text><circle cx="276" cy="192" r="20" fill="#fff" stroke="#d6d3cd" stroke-width="2"/><text x="276" y="197" class="s">1</text><circle cx="340" cy="192" r="20" fill="#fff" stroke="#d6d3cd" stroke-width="2"/><text x="340" y="197" class="s">2</text><circle cx="404" cy="192" r="20" fill="#fff" stroke="#d6d3cd" stroke-width="2"/><text x="404" y="197" class="s">1</text><text x="640" y="197" class="m">جمع = 4 (2^2)</text><circle cx="244" cy="242" r="20" fill="#fff" stroke="#d6d3cd" stroke-width="2"/><text x="244" y="247" class="s">1</text><circle cx="308" cy="242" r="20" fill="#fff" stroke="#d6d3cd" stroke-width="2"/><text x="308" y="247" class="s">3</text><circle cx="372" cy="242" r="20" fill="#fff" stroke="#d6d3cd" stroke-width="2"/><text x="372" y="247" class="s">3</text><circle cx="436" cy="242" r="20" fill="#fff" stroke="#d6d3cd" stroke-width="2"/><text x="436" y="247" class="s">1</text><text x="640" y="247" class="m">جمع = 8 (2^3)</text><circle cx="212" cy="292" r="20" fill="#fff" stroke="#d6d3cd" stroke-width="2"/><text x="212" y="297" class="s">1</text><circle cx="276" cy="292" r="20" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/><text x="276" y="297" class="s">4</text><circle cx="340" cy="292" r="20" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/><text x="340" y="297" class="s">6</text><circle cx="404" cy="292" r="20" fill="#fff" stroke="#d6d3cd" stroke-width="2"/><text x="404" y="297" class="s">4</text><circle cx="468" cy="292" r="20" fill="#fff" stroke="#d6d3cd" stroke-width="2"/><text x="468" y="297" class="s">1</text><text x="640" y="297" class="m">جمع = 16 (2^4)</text><circle cx="180" cy="342" r="20" fill="#fff" stroke="#d6d3cd" stroke-width="2"/><text x="180" y="347" class="s">1</text><circle cx="244" cy="342" r="20" fill="#fff" stroke="#d6d3cd" stroke-width="2"/><text x="244" y="347" class="s">5</text><circle cx="308" cy="342" r="20" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/><text x="308" y="347" class="s">10</text><circle cx="372" cy="342" r="20" fill="#fff" stroke="#d6d3cd" stroke-width="2"/><text x="372" y="347" class="s">10</text><circle cx="436" cy="342" r="20" fill="#fff" stroke="#d6d3cd" stroke-width="2"/><text x="436" y="347" class="s">5</text><circle cx="500" cy="342" r="20" fill="#fff" stroke="#d6d3cd" stroke-width="2"/><text x="500" y="347" class="s">1</text><text x="640" y="347" class="m">جمع = 32 (2^5)</text>
+  <text x="145" y="350" class="m" fill="#0f766e">هر عدد = جمع دو عدد بالایی (4 + 6 = 10)</text>
+
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">چرا در جمع کسرها مخرج مشترک می‌گیریم؟</text>
+  
+  <rect x="100" y="86" width="125" height="44" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <rect x="227" y="86" width="125" height="44" rx="5" fill="#fff" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="226" y="74" class="s" fill="#0f766e">۱/۲</text>
+  <text x="380" y="116" class="math" font-size="28">+</text>
+  <rect x="408" y="86" width="83" height="44" rx="5" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <rect x="493" y="86" width="83" height="44" rx="5" fill="#fff" stroke="#c2410c" stroke-width="1.5"/>
+  <rect x="578" y="86" width="83" height="44" rx="5" fill="#fff" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="534" y="74" class="s" fill="#c2410c">۱/۳</text>
+  <line x1="226" y1="140" x2="226" y2="184" stroke="#57534e" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="534" y1="140" x2="534" y2="184" stroke="#57534e" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="380" y="168" class="m">هم‌اندازه کردن تکه‌ها (مخرج مشترک ۶)</text>
+  <rect x="100" y="208" width="40" height="44" rx="4" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.6"/><rect x="142" y="208" width="40" height="44" rx="4" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.6"/><rect x="184" y="208" width="40" height="44" rx="4" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.6"/><rect x="226" y="208" width="40" height="44" rx="4" fill="#fff" stroke="#0f766e" stroke-width="1.6"/><rect x="268" y="208" width="40" height="44" rx="4" fill="#fff" stroke="#0f766e" stroke-width="1.6"/><rect x="310" y="208" width="40" height="44" rx="4" fill="#fff" stroke="#0f766e" stroke-width="1.6"/>
+  <text x="226" y="200" class="s" fill="#0f766e">۳/۶</text>
+  <text x="380" y="238" class="math" font-size="28">+</text>
+  <rect x="408" y="208" width="40" height="44" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="1.6"/><rect x="450" y="208" width="40" height="44" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="1.6"/><rect x="492" y="208" width="40" height="44" rx="4" fill="#fff" stroke="#c2410c" stroke-width="1.6"/><rect x="534" y="208" width="40" height="44" rx="4" fill="#fff" stroke="#c2410c" stroke-width="1.6"/><rect x="576" y="208" width="40" height="44" rx="4" fill="#fff" stroke="#c2410c" stroke-width="1.6"/><rect x="618" y="208" width="40" height="44" rx="4" fill="#fff" stroke="#c2410c" stroke-width="1.6"/>
+  <text x="534" y="200" class="s" fill="#c2410c">۲/۶</text>
+  <line x1="380" y1="262" x2="380" y2="296" stroke="#1f2937" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="254" y="316" width="40" height="48" rx="4" fill="#ccfbf1" stroke="#1f2937" stroke-width="1.8"/><rect x="296" y="316" width="40" height="48" rx="4" fill="#ccfbf1" stroke="#1f2937" stroke-width="1.8"/><rect x="338" y="316" width="40" height="48" rx="4" fill="#ccfbf1" stroke="#1f2937" stroke-width="1.8"/><rect x="380" y="316" width="40" height="48" rx="4" fill="#ffedd5" stroke="#1f2937" stroke-width="1.8"/><rect x="422" y="316" width="40" height="48" rx="4" fill="#ffedd5" stroke="#1f2937" stroke-width="1.8"/><rect x="464" y="316" width="40" height="48" rx="4" fill="#fff" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="380" y="392" class="t" fill="#1f2937">حاصل جمع = ۵/۶</text>
+
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">خط اعداد: جمع حرکت به راست و تفریق حرکت به چپ است</text>
+  
+  <line x1="60" y1="238" x2="700" y2="238" stroke="#1f2937" stroke-width="3" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <line x1="120" y1="228" x2="120" y2="248" stroke="#1f2937" stroke-width="2"/><text x="120" y="274" class="s">−5</text><line x1="172" y1="228" x2="172" y2="248" stroke="#1f2937" stroke-width="2"/><text x="172" y="274" class="s">−4</text><line x1="224" y1="228" x2="224" y2="248" stroke="#1f2937" stroke-width="2"/><text x="224" y="274" class="s">−3</text><line x1="276" y1="228" x2="276" y2="248" stroke="#1f2937" stroke-width="2"/><text x="276" y="274" class="s">−2</text><line x1="328" y1="228" x2="328" y2="248" stroke="#1f2937" stroke-width="2"/><text x="328" y="274" class="s">−1</text><line x1="380" y1="228" x2="380" y2="248" stroke="#1f2937" stroke-width="2"/><text x="380" y="274" class="s">0</text><line x1="432" y1="228" x2="432" y2="248" stroke="#1f2937" stroke-width="2"/><text x="432" y="274" class="s">1</text><line x1="484" y1="228" x2="484" y2="248" stroke="#1f2937" stroke-width="2"/><text x="484" y="274" class="s">2</text><line x1="536" y1="228" x2="536" y2="248" stroke="#1f2937" stroke-width="2"/><text x="536" y="274" class="s">3</text><line x1="588" y1="228" x2="588" y2="248" stroke="#1f2937" stroke-width="2"/><text x="588" y="274" class="s">4</text><line x1="640" y1="228" x2="640" y2="248" stroke="#1f2937" stroke-width="2"/><text x="640" y="274" class="s">5</text><line x1="692" y1="228" x2="692" y2="248" stroke="#1f2937" stroke-width="2"/><text x="692" y="274" class="s">6</text>
+  <circle cx="276" cy="238" r="7" fill="#c2410c"/>
+  <text x="276" y="305" class="m" fill="#c2410c">نقطه‌ی شروع (2−)</text>
+  <path d="M 276 222 Q 406 115 536 222" fill="none" stroke="#0f766e" stroke-width="3" marker-end="url(#arrTeal)"/>
+  <text x="406" y="148" class="s" fill="#0f766e">جمع (+5): ۵ گام به راست ← 3</text>
+  <path d="M 536 254 Q 432 340 328 254" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-dasharray="6,4" marker-end="url(#arrBlue)"/>
+  <text x="432" y="352" class="s" fill="#1d4ed8">تفریق (−4): ۴ گام به چپ ← 1−</text>
+
+</svg>

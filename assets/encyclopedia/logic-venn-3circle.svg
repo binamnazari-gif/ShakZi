@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">سنجش اعتبار قیاس با نمودار ون سه‌دایره‌ای</text>
+  
+  <circle cx="240" cy="185" r="88" fill="#ccfbf1" fill-opacity="0.45" stroke="#0f766e" stroke-width="2.5"/>
+  <circle cx="345" cy="185" r="88" fill="#dbeafe" fill-opacity="0.45" stroke="#1d4ed8" stroke-width="2.5"/>
+  <circle cx="292" cy="272" r="88" fill="#fef3c7" fill-opacity="0.45" stroke="#b45309" stroke-width="2.5"/>
+  <text x="165" y="128" class="s" fill="#0f766e">S (اصغر)</text>
+  <text x="425" y="128" class="s" fill="#1d4ed8">P (اکبر)</text>
+  <text x="292" y="384" class="s" fill="#b45309">M (حد اوسط)</text>
+  <rect x="485" y="120" width="235" height="190" rx="12" fill="#fff" stroke="#d6d3cd" stroke-width="1.6"/>
+  <text x="602" y="156" class="s" fill="#1f2937">قیاس معتبر AAA-1</text>
+  <text x="602" y="192" class="m">۱. همه‌ی Mها P هستند</text>
+  <text x="602" y="218" class="m">۲. همه‌ی Sها M هستند</text>
+  <line x1="515" y1="236" x2="690" y2="236" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="602" y="266" class="s" fill="#0f766e">∴ همه‌ی Sها P هستند</text>
+  <text x="602" y="294" class="m">پس از رسم دو مقدمه، نتیجه</text>
+
+</svg>

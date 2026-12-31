@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">نمونه‌ی نقشه‌کشی استدلال چندمرحله‌ای</text>
+  
+  <rect x="105" y="72" width="230" height="50" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+  <text x="220" y="102" class="s">[۲] هواشناسی: احتمال بارش ۹۵٪</text>
+  <line x1="220" y1="122" x2="220" y2="168" stroke="#b45309" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="105" y="176" width="230" height="52" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="220" y="207" class="s">[۳] نتیجه‌ی میانی: باران می‌بارد</text>
+  <text x="380" y="208" class="t" fill="#c2410c">+</text>
+  <rect x="425" y="176" width="235" height="52" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="542" y="207" class="s">[۱] اگر باران ببارد، بازی لغو می‌شود</text>
+  <line x1="220" y1="242" x2="542" y2="242" stroke="#c2410c" stroke-width="2.5"/>
+  <line x1="380" y1="242" x2="380" y2="298" stroke="#c2410c" stroke-width="2.5" marker-end="url(#arrTerra)"/>
+  <rect x="220" y="306" width="320" height="56" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.2"/>
+  <text x="380" y="339" class="t" fill="#1d4ed8">[۴] نتیجه‌ی اصلی: بازی لغو خواهد شد</text>
+
+</svg>

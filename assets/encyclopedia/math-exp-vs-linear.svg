@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" rx="14" fill="#faf8f3"/>
+  <style>
+    text { font-family: IRANSansX, Vazirmatn, Tahoma, Arial, sans-serif; fill: #1f2937; }
+    .t { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .s { font-size: 13.5px; font-weight: 600; text-anchor: middle; }
+    .m { font-size: 12px; fill: #57534e; text-anchor: middle; }
+    .math { font-family: Georgia, "Times New Roman", serif; font-weight: 700; text-anchor: middle; }
+  </style>
+  <text x="380.0" y="34" class="t">تفاوت رشد خطی و رشد نمایی</text>
+  
+  <line x1="110" y1="345" x2="680" y2="345" stroke="#1f2937" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="110" y1="345" x2="110" y2="62" stroke="#1f2937" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="110,345.0 120,341.8 130,338.6 140,335.4 150,332.2 160,329.0 170,325.8 180,322.6 190,319.4 200,316.2 210,313.0 220,309.8 230,306.6 240,303.4 250,300.2 260,297.0 270,293.8 280,290.6 290,287.4 300,284.2 310,281.0 320,277.8 330,274.6 340,271.4 350,268.2 360,265.0 370,261.8 380,258.6 390,255.4 400,252.2 410,249.0 420,245.8 430,242.6 440,239.4 450,236.2 460,233.0 470,229.8 480,226.6 490,223.4 500,220.2 510,217.0 520,213.8 530,210.6 540,207.4 550,204.2 560,201.0 570,197.8 580,194.6 590,191.4 600,188.2 610,185.0 620,181.8 630,178.6 640,175.4 650,172.2" fill="none" stroke="#1d4ed8" stroke-width="3.2"/>
+  <polyline points="110,341.0 120,340.5 130,339.9 140,339.3 150,338.6 160,337.8 170,336.9 180,335.9 190,334.7 200,333.5 210,332.0 220,330.4 230,328.6 240,326.5 250,324.2 260,321.6 270,318.7 280,315.4 290,311.7 300,307.5 310,302.8 320,297.5 330,291.6 340,284.9 350,277.4 360,269.0 370,259.5 380,248.8 390,236.8 400,223.2 410,208.0 420,190.9 430,171.6 440,150.0 450,125.6 460,98.2 470,70.0 480,70.0 490,70.0 500,70.0 510,70.0 520,70.0 530,70.0 540,70.0" fill="none" stroke="#c2410c" stroke-width="3.5"/>
+  <text x="595" y="198" class="s" fill="#1d4ed8">رشد خطی (جمع ثابت)</text>
+  <text x="455" y="95" class="s" fill="#c2410c">رشد نمایی (ضرب پی‌درپی)</text>
+  <text x="395" y="382" class="m">زمان (تعداد دوره‌ها)</text>
+  <text x="275" y="305" class="m">در ابتدا کند به نظر می‌رسد، سپس ناگهان منفجر می‌شود!</text>
+
+</svg>
