@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" width="760" height="350" direction="rtl" role="img" aria-label="ساختار کارآزمایی بالینی تصادفی دوسوکور">
+  <defs>
+    <style>
+      .t { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #1e293b; }
+      .t-muted { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #475569; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #ffffff; }
+      .t-blue { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #1d4ed8; }
+      .t-red { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #b91c1c; }
+      .t-green { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #047857; }
+      .t-amber { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #b45309; }
+      .t-teal { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #0f766e; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="760" height="350" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <text x="380" y="34" text-anchor="middle" font-size="18" font-weight="700" class="t">کارآزمایی تصادفی دوسوکور (RCT) چگونه خطا را حذف می‌کند؟</text>
+  <text x="380" y="56" text-anchor="middle" font-size="12.5" class="t-muted">نه بیمار می‌داند کدام قرص را می‌خورد و نه پزشک؛ تا قضاوت کاملاً بی‌طرف بماند</text>
+
+  <!-- Pool of Patients -->
+  <rect x="575" y="128" width="150" height="84" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="650" y="158" text-anchor="middle" font-size="13.5" font-weight="700" class="t-blue">داوطلبان واجد شرایط</text>
+  <text x="650" y="180" text-anchor="middle" font-size="11.5" class="t">مثلاً ۱۰۰۰ بیمار با</text>
+  <text x="650" y="198" text-anchor="middle" font-size="11.5" class="t">ویژگی‌های مشابه</text>
+
+  <!-- Randomization -->
+  <line x1="572" y1="170" x2="522" y2="170" stroke="#475569" stroke-width="2" marker-end="url(#arr-dark)"/>
+  <rect x="425" y="140" width="94" height="60" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="472" y="166" text-anchor="middle" font-size="12.5" font-weight="700" class="t-amber">قرعه‌کشی</text>
+  <text x="472" y="186" text-anchor="middle" font-size="11.5" class="t-amber">تصادفی</text>
+
+  <!-- Split Arrows -->
+  <line x1="422" y1="158" x2="368" y2="122" stroke="#059669" stroke-width="2" marker-end="url(#arr-green)"/>
+  <line x1="422" y1="182" x2="368" y2="218" stroke="#475569" stroke-width="2" marker-end="url(#arr-dark)"/>
+
+  <!-- Group A: Real Drug -->
+  <rect x="195" y="88" width="168" height="68" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="279" y="114" text-anchor="middle" font-size="13" font-weight="700" class="t-green">گروه مداخله (۵۰۰ نفر)</text>
+  <text x="279" y="136" text-anchor="middle" font-size="11.5" class="t">دریافت داروی واقعی (کد A)</text>
+
+  <!-- Group B: Placebo/Standard -->
+  <rect x="195" y="184" width="168" height="68" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+  <text x="279" y="210" text-anchor="middle" font-size="13" font-weight="700" class="t">گروه شاهد (۵۰۰ نفر)</text>
+  <text x="279" y="232" text-anchor="middle" font-size="11.5" class="t">دارونما یا درمان استاندارد (کد B)</text>
+
+  <!-- Merge to Analysis -->
+  <line x1="192" y1="122" x2="145" y2="158" stroke="#059669" stroke-width="2" marker-end="url(#arr-green)"/>
+  <line x1="192" y1="218" x2="145" y2="182" stroke="#475569" stroke-width="2" marker-end="url(#arr-dark)"/>
+
+  <rect x="28" y="128" width="112" height="84" rx="12" fill="#1e293b"/>
+  <text x="84" y="158" text-anchor="middle" font-size="13" font-weight="700" class="t-white">بازگشایی کد</text>
+  <text x="84" y="179" text-anchor="middle" font-size="11.5" class="t-white">مقایسه‌ی آماری</text>
+  <text x="84" y="197" text-anchor="middle" font-size="11.5" class="t-white">سود و عارضه</text>
+
+  <!-- Bottom Box -->
+  <rect x="45" y="276" width="670" height="52" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="298" text-anchor="middle" font-size="12.5" font-weight="700" class="t">چرا این طراحی جادویی است؟</text>
+  <text x="380" y="317" text-anchor="middle" font-size="11.5" class="t-muted">تصادفی‌سازی تفاوت‌های پنهان بیماران را خنثی می‌کند، و دوسوکور بودن اثر دارونما و سوگیری پزشک را حذف می‌نماید.</text>
+
+</svg>

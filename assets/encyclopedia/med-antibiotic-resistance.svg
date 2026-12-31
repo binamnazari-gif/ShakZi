@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" direction="rtl" role="img" aria-label="مکانیزم تکاملی مقاومت آنتی‌بیوتیکی">
+  <defs>
+    <style>
+      .t { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #1e293b; }
+      .t-muted { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #475569; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #ffffff; }
+      .t-blue { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #1d4ed8; }
+      .t-red { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #b91c1c; }
+      .t-green { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #047857; }
+      .t-amber { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #b45309; }
+      .t-teal { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #0f766e; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="760" height="340" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <text x="380" y="34" text-anchor="middle" font-size="18" font-weight="700" class="t">مقاومت آنتی‌بیوتیکی: چگونه انتخاب طبیعی «ابرمیکروب» می‌سازد؟</text>
+  <text x="380" y="56" text-anchor="middle" font-size="12.5" class="t-muted">آنتی‌بیوتیک باکتری را «تغییر» نمی‌دهد؛ فقط باکتری‌های حساس را می‌کشد و میدان را برای جهش‌یافته‌ی مقاوم خالی می‌کند</text>
+
+  <!-- Step 1 -->
+  <rect x="530" y="92" width="195" height="125" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.8"/>
+  <text x="627" y="118" text-anchor="middle" font-size="13.5" font-weight="700" class="t-blue">۱. جمعیت اولیه</text>
+  <text x="627" y="144" text-anchor="middle" font-size="12" class="t">میلیون‌ها باکتریِ حساس</text>
+  <text x="627" y="164" text-anchor="middle" font-size="12" class="t">در کنار یکی دو باکتری</text>
+  <text x="627" y="184" text-anchor="middle" font-size="12" class="t">که تصادفاً جهشِ</text>
+  <text x="627" y="204" text-anchor="middle" font-size="12" font-weight="700" class="t-red">مقاومت دارند</text>
+
+  <line x1="526" y1="154" x2="482" y2="154" stroke="#475569" stroke-width="2" marker-end="url(#arr-dark)"/>
+
+  <!-- Step 2 -->
+  <rect x="282" y="92" width="195" height="125" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+  <text x="380" y="118" text-anchor="middle" font-size="13.5" font-weight="700" class="t-amber">۲. مصرف بی‌رویه یا ناقص</text>
+  <text x="380" y="144" text-anchor="middle" font-size="12" class="t">آنتی‌بیوتیک باکتری‌های</text>
+  <text x="380" y="164" text-anchor="middle" font-size="12" class="t">معمولی و مفید را می‌کشد؛</text>
+  <text x="380" y="184" text-anchor="middle" font-size="12" class="t">اما باکتریِ مقاوم زنده</text>
+  <text x="380" y="204" text-anchor="middle" font-size="12" class="t">می‌ماند و بی‌رقیب می‌شود</text>
+
+  <line x1="278" y1="154" x2="234" y2="154" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+
+  <!-- Step 3 -->
+  <rect x="35" y="92" width="195" height="125" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="132" y="118" text-anchor="middle" font-size="13.5" font-weight="700" class="t-red">۳. چیرگی ابرمیکروب</text>
+  <text x="132" y="144" text-anchor="middle" font-size="12" class="t">باکتری‌های مقاوم تکثیر</text>
+  <text x="132" y="164" text-anchor="middle" font-size="12" class="t">می‌شوند و ژن مقاومت را</text>
+  <text x="132" y="184" text-anchor="middle" font-size="12" class="t">به دیگر باکتری‌ها می‌دهند؛</text>
+  <text x="132" y="204" text-anchor="middle" font-size="12" font-weight="700" class="t-red">دارو دیگر اثر نمی‌کند!</text>
+
+  <rect x="45" y="246" width="670" height="66" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="272" text-anchor="middle" font-size="13" font-weight="700" class="t">قاعده‌ی طلایی: آنتی‌بیوتیک روی ویروس‌ها (سرماخوردگی و آنفلوآنزا) مطلقاً هیچ اثری ندارد!</text>
+  <text x="380" y="294" text-anchor="middle" font-size="12" class="t-muted">مصرف خودسرانه‌ی آن فقط باکتری‌های مقاوم را پرورش می‌دهد که فردا ممکن است جان خودتان یا عزیزانتان را تهدید کنند.</text>
+
+</svg>

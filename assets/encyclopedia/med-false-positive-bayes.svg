@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" width="760" height="370" direction="rtl" role="img" aria-label="پارادوکس مثبت کاذب در آزمایش‌های غربالگری">
+  <defs>
+    <style>
+      .t { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #1e293b; }
+      .t-muted { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #475569; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #ffffff; }
+      .t-blue { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #1d4ed8; }
+      .t-red { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #b91c1c; }
+      .t-green { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #047857; }
+      .t-amber { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #b45309; }
+      .t-teal { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; fill: #0f766e; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="760" height="370" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <text x="380" y="34" text-anchor="middle" font-size="18" font-weight="700" class="t">پارادوکس مثبت کاذب: چرا نتیجه‌ی «مثبت» همیشه به معنای بیماری نیست؟</text>
+  <text x="380" y="56" text-anchor="middle" font-size="12.5" class="t-muted">مثال عددی: آزمایشی با دقت ۹۵٪ برای بیماریِ نادری با شیوع ۱ درصد در میان ۱۰۰۰ نفر</text>
+
+  <!-- Top Box: 1000 people -->
+  <rect x="275" y="74" width="210" height="44" rx="10" fill="#1e293b"/>
+  <text x="380" y="101" text-anchor="middle" font-size="13.5" font-weight="700" class="t-white">۱۰۰۰ فردِ ظاهراً سالم</text>
+
+  <line x1="330" y1="118" x2="200" y2="148" stroke="#059669" stroke-width="2" marker-end="url(#arr-green)"/>
+  <line x1="430" y1="118" x2="560" y2="148" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+
+  <!-- Sick (Right) -->
+  <rect x="445" y="152" width="265" height="92" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="577" y="178" text-anchor="middle" font-size="13.5" font-weight="700" class="t-red">بیمارِ واقعی: ۱۰ نفر (۱٪)</text>
+  <text x="577" y="204" text-anchor="middle" font-size="12.5" class="t">آزمایش با حساسیت ۹۵٪</text>
+  <text x="577" y="228" text-anchor="middle" font-size="13" font-weight="700" class="t-red">← حدود ۱۰ نتیجه‌ی مثبت واقعی</text>
+
+  <!-- Healthy (Left) -->
+  <rect x="50" y="152" width="285" height="92" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
+  <text x="192" y="178" text-anchor="middle" font-size="13.5" font-weight="700" class="t-green">کاملاً سالم: ۹۹۰ نفر (۹۹٪)</text>
+  <text x="192" y="204" text-anchor="middle" font-size="12.5" class="t">خطای مثبت کاذب ۵٪ روی ۹۹۰ نفر</text>
+  <text x="192" y="228" text-anchor="middle" font-size="13" font-weight="700" class="t-amber">← حدود ۵۰ نتیجه‌ی مثبتِ کاذب!</text>
+
+  <!-- Conclusion Box -->
+  <rect x="45" y="266" width="670" height="80" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="380" y="294" text-anchor="middle" font-size="14" font-weight="700" class="t-blue">نتیجه‌ی شگفت‌انگیز: از ۶۰ نفری که جواب آزمایششان «مثبت» شده، فقط ۱۰ نفر واقعاً بیمارند!</text>
+  <text x="380" y="318" text-anchor="middle" font-size="12.5" class="t">یعنی احتمال واقعیِ بیماری پس از یک آزمایش مثبتِ ۹۵ درصدی، فقط حدود ۱۶ درصد است (نه ۹۵ درصد!).</text>
+  <text x="380" y="337" text-anchor="middle" font-size="11.5" class="t-muted">به همین دلیل آزمایش‌های غربالگری بی‌دلیل در افراد کم‌خطر، موجی از اضطراب و جراحی‌های غیرضروری می‌سازد.</text>
+
+</svg>
