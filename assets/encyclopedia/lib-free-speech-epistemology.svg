@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" style="background:#fbfaf7;border-radius:12px;">
+
+  <defs>
+    <style>
+      .t-title { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 19px; font-weight: 700; fill: #182230; }
+      .t-sub { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 400; fill: #526071; }
+      .t-head { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 14px; font-weight: 700; fill: #182230; }
+      .t-body { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12px; font-weight: 400; fill: #334155; }
+      .t-small { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 11px; font-weight: 400; fill: #475569; }
+      .t-bold { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1e293b; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+  </defs>
+
+<rect x="0" y="0" width="760" height="400" rx="12" fill="#fbfaf7" stroke="#e5e0d5" stroke-width="1.5"/>
+
+  <text x="728" y="38" text-anchor="end" class="t-title">چرا بدون آزادی بیان، حقیقت می‌میرد؟ (چهار دلیلِ جان استوارت میل)</text>
+  <text x="728" y="60" text-anchor="end" class="t-sub">ما خطاپذیریم؛ سرکوب یک عقیده در همه‌ی سناریوهای ممکن به زیان جست‌وجوی حقیقت است</text>
+
+  <!-- 4 horizontal process cards -->
+  <rect x="40" y="86" width="680" height="62" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.4"/>
+  <rect x="645" y="96" width="60" height="42" rx="8" fill="#1d4ed8"/>
+  <text x="675" y="122" text-anchor="middle" class="t-white">حالت ۱</text>
+  <text x="630" y="112" text-anchor="end" class="t-bold" fill="#1e3a8a">اگر عقیده‌ی سرکوب‌شده «درست» باشد:</text>
+  <text x="630" y="133" text-anchor="end" class="t-small">جامعه فرصت مبادله‌ی خطا با حقیقت را از دست می‌دهد (مثل محاکمه‌ی گالیله و سقراط).</text>
+
+  <rect x="40" y="160" width="680" height="62" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.4"/>
+  <rect x="645" y="170" width="60" height="42" rx="8" fill="#15803d"/>
+  <text x="675" y="196" text-anchor="middle" class="t-white">حالت ۲</text>
+  <text x="630" y="186" text-anchor="end" class="t-bold" fill="#166534">اگر عقیده‌ی سرکوب‌شده «نیمه‌درست» باشد (رایج‌ترین حالت!):</text>
+  <text x="630" y="207" text-anchor="end" class="t-small">حقیقت کامل معمولاً از برخورد و ترکیب تکه‌های حقیقت در دیدگاه‌های رقیب به دست می‌آید.</text>
+
+  <rect x="40" y="234" width="680" height="62" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.4"/>
+  <rect x="645" y="244" width="60" height="42" rx="8" fill="#d97706"/>
+  <text x="675" y="270" text-anchor="middle" class="t-white">حالت ۳</text>
+  <text x="630" y="260" text-anchor="end" class="t-bold" fill="#92400e">اگر عقیده‌ی سرکوب‌شده «کاملاً غلط» باشد:</text>
+  <text x="630" y="281" text-anchor="end" class="t-small">بدون چالش و نقد، حقیقتِ فعلی به یک «جزمِ مرده» و تقلید کورکورانه تبدیل می‌شود و دلیلش فراموش می‌گردد.</text>
+
+  <rect x="40" y="308" width="680" height="62" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4"/>
+  <rect x="645" y="318" width="60" height="42" rx="8" fill="#b91c1c"/>
+  <text x="675" y="344" text-anchor="middle" class="t-white">اصل کلیدی</text>
+  <text x="630" y="334" text-anchor="end" class="t-bold" fill="#991b1b">خطرِ ادعای معصومیتِ سانسورچی:</text>
+  <text x="630" y="355" text-anchor="end" class="t-small">هر کسی که به خود حق سانسور می‌دهد، ناگفته ادعا می‌کند «من خطاناپذیرم»—و تاریخ نشان داده هیچ قدرتی خطاناپذیر نیست.</text>
+
+</svg>

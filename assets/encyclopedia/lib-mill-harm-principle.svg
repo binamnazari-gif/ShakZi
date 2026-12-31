@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" role="img" style="background:#fbfaf7;border-radius:12px;">
+
+  <defs>
+    <style>
+      .t-title { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 19px; font-weight: 700; fill: #182230; }
+      .t-sub { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 400; fill: #526071; }
+      .t-head { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 14px; font-weight: 700; fill: #182230; }
+      .t-body { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12px; font-weight: 400; fill: #334155; }
+      .t-small { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 11px; font-weight: 400; fill: #475569; }
+      .t-bold { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1e293b; }
+      .t-white { font-family: IRANSansX, Vazirmatn, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+  </defs>
+
+<rect x="0" y="0" width="760" height="390" rx="12" fill="#fbfaf7" stroke="#e5e0d5" stroke-width="1.5"/>
+
+  <text x="728" y="38" text-anchor="end" class="t-title">اصل ضرر جان استوارت میل (۱۸۵۹): مرز آزادی فرد و قدرت دولت</text>
+  <text x="728" y="60" text-anchor="end" class="t-sub">تنها دلیل مشروع برای اعمال اجبار قانون بر یک شهروند بالغ، جلوگیری از آسیب مستقیم به دیگران است</text>
+
+  <!-- Outer circle: Society / Law -->
+  <rect x="45" y="90" width="670" height="230" rx="16" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="695" y="118" text-anchor="end" class="t-head" fill="#991b1b">قلمرو مداخله‌ی مشروع قانون (اعمال دگرارجاع / آسیب مستقیم به حقوق دیگران)</text>
+  <text x="695" y="140" text-anchor="end" class="t-small" fill="#7f1d1d">خشونت فیزیکی · سرقت و کلاهبرداری · نقض قرارداد · تحریک فوری به خشونت · آلوده‌کردن آب و هوای مشترک</text>
+
+  <!-- Inner box: Individual Sovereignty -->
+  <rect x="95" y="162" width="570" height="136" rx="14" fill="#f0fdf4" stroke="#15803d" stroke-width="2.2"/>
+  <text x="645" y="190" text-anchor="end" class="t-head" fill="#166534">قلمرو حاکمیت مطلق فرد (اعمال خودارجاع — قانون حق دخالت ندارد)</text>
+  <text x="645" y="216" text-anchor="end" class="t-body" fill="#14532d">• آزادی وجدان، باور، دین یا بی‌دینی و بیان عقیده (حتی اگر اکثریت را برنجاند)</text>
+  <text x="645" y="240" text-anchor="end" class="t-body" fill="#14532d">• سبک زندگی، پوشش، مطالعه، هنر و انتخاب‌های شخصی میان بزرگسالان رضایت‌مند</text>
+  <text x="645" y="264" text-anchor="end" class="t-body" fill="#14532d">• نقد، اقناع و گفت‌وگو آزاد است، اما اجبار و مجازاتِ دولتی ممنوع است!</text>
+
+  <!-- Bottom note -->
+  <text x="380" y="356" text-anchor="middle" class="t-bold" fill="#1e293b">مرز حیاتی میل: «رنجشِ خاطر» یا «مخالفت با سلیقه‌ی اکثریت» معادل «ضررِ قابل مجازات» نیست!</text>
+
+</svg>
