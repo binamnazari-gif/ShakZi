@@ -2728,7 +2728,7 @@
   <!-- Footer -->
   <footer class="border-t mt-10 py-5 text-center text-xs sm:text-sm" style="border-color: var(--border-color); color: var(--text-muted);">
     <div class="max-w-6xl mx-auto px-4">
-      شکزی – آرشیو پژوهشی
+      مجموعه‌ی آموزشی شکزی
     </div>
   </footer>
 
@@ -3644,9 +3644,9 @@
             '</div>' +
             '<div class="pt-3 border-t flex items-center justify-between gap-2" style="border-color: var(--border-color);">' +
               '<span class="text-xs tabular-nums" style="color: var(--text-muted);">' + toFaDigits(cnt) + ' عنوان</span>' +
-              '<button type="button" data-open-collection="' + escapeHtml(t.id) + '" class="btn-primary h-9 px-4 rounded-lg text-sm font-medium inline-flex items-center gap-2">' +
-                '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>' +
+              '<button type="button" data-open-collection="' + escapeHtml(t.id) + '" class="inline-flex items-center gap-1 text-xs font-semibold py-1 hover:opacity-80 transition-opacity" style="color: var(--accent-teal);">' +
                 '<span>' + escapeHtml(t.ctaLabel || 'مشاهده‌ی مطالب') + '</span>' +
+                '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="15 18 9 12 15 6"></polyline></svg>' +
               '</button>' +
             '</div>' +
           '</article>';
@@ -4060,14 +4060,14 @@
 
           const isReadable = Boolean(b.dataFile || (typeof INLINE_BOOK_CONTENTS !== 'undefined' && INLINE_BOOK_CONTENTS[b.id]));
           const actionBtn = isReadable
-            ? '<button type="button" data-open-book="' + escapeHtml(b.id) + '" class="btn-primary h-9 px-4 rounded-lg text-sm font-medium inline-flex items-center gap-2">' +
-                '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>' +
+            ? '<button type="button" data-open-book="' + escapeHtml(b.id) + '" class="inline-flex items-center gap-1 text-xs font-semibold py-1 hover:opacity-80 transition-opacity" style="color: var(--accent-teal);">' +
                 '<span>مطالعه‌ی کتاب</span>' +
+                '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="15 18 9 12 15 6"></polyline></svg>' +
               '</button>'
             : (b.fileUrl
-              ? '<a href="' + escapeHtml(b.fileUrl) + '" download class="btn-primary h-9 px-4 rounded-lg text-sm font-medium inline-flex items-center gap-2">' +
-                  '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>' +
+              ? '<a href="' + escapeHtml(b.fileUrl) + '" download class="inline-flex items-center gap-1 text-xs font-semibold py-1 hover:opacity-80 transition-opacity" style="color: var(--accent-teal);">' +
                   '<span>دانلود کتاب</span>' +
+                  '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="15 18 9 12 15 6"></polyline></svg>' +
                 '</a>'
               : '<span class="pill-btn px-3 py-1.5 rounded-lg text-xs font-medium opacity-75">به‌زودی</span>');
 
@@ -4428,7 +4428,7 @@
             plainBody,
             '',
             '---',
-            'منبع: شکزی – آرشیو پژوهشی'
+            'منبع: مجموعه‌ی آموزشی شکزی'
           ].join('\n');
           const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' });
           const url = URL.createObjectURL(blob);
