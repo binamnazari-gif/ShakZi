@@ -2899,19 +2899,19 @@
             });
           });
           if (!INLINE_ENGLISH_COURSE && !englishLoading) {
-            fetchJsonData('data/english_course.json').then(function (d) { if (d) INLINE_ENGLISH_COURSE = d; }).catch(function () {});
+            fetchJsonData('data/english/course.json').then(function (d) { if (d) INLINE_ENGLISH_COURSE = d; }).catch(function () {});
           }
           if (!INLINE_ENGLISH_STORIES && !englishStoriesLoading) {
-            fetchJsonData('data/english_stories.json').then(function (d) { if (d) INLINE_ENGLISH_STORIES = d; }).catch(function () {});
+            fetchJsonData('data/english/stories.json').then(function (d) { if (d) INLINE_ENGLISH_STORIES = d; }).catch(function () {});
           }
           if (!INLINE_ENGLISH_VIDEOS && !englishVideosLoading) {
-            fetchJsonData('data/english_videos.json').then(function (d) { if (d) INLINE_ENGLISH_VIDEOS = d; }).catch(function () {});
+            fetchJsonData('data/english/videos.json').then(function (d) { if (d) INLINE_ENGLISH_VIDEOS = d; }).catch(function () {});
           }
           if (!INLINE_ENGLISH_GRAMMAR && !englishGrammarLoading) {
-            fetchJsonData('data/english_grammar.json').then(function (d) { if (d) INLINE_ENGLISH_GRAMMAR = d; }).catch(function () {});
+            fetchJsonData('data/english/grammar.json').then(function (d) { if (d) INLINE_ENGLISH_GRAMMAR = d; }).catch(function () {});
           }
           if (!INLINE_ENGLISH_FLASHCARDS && !englishFlashcardsLoading) {
-            fetchJsonData('data/english_flashcards.json').then(function (d) { if (d) INLINE_ENGLISH_FLASHCARDS = d; }).catch(function () {});
+            fetchJsonData('data/english/flashcards.json').then(function (d) { if (d) INLINE_ENGLISH_FLASHCARDS = d; }).catch(function () {});
           }
           INITIAL_BOOKS.forEach(function (b) {
             if (b.dataFile && typeof bookDataCache !== 'undefined' && !bookDataCache[b.id]) {
@@ -4886,7 +4886,7 @@
           if (!englishLoading) {
             englishLoading = true;
             if (enWrap) enWrap.innerHTML = '<div class="p-8 text-center text-sm" style="color: var(--text-muted);">در حال بارگذاری دوره‌ی انگلیسی…</div>';
-            fetchJsonData('data/english_course.json').then(function (data) {
+            fetchJsonData('data/english/course.json').then(function (data) {
               INLINE_ENGLISH_COURSE = data;
               englishLoading = false;
               if (state.view === 'english') renderEnglishView();
@@ -5417,7 +5417,7 @@
           if (!englishFlashcardsLoading) {
             englishFlashcardsLoading = true;
             if (fcWrap) fcWrap.innerHTML = '<div class="p-8 text-center text-sm" style="color: var(--text-muted);">در حال بارگذاری فلش‌کارت‌ها…</div>';
-            fetchJsonData('data/english_flashcards.json').then(function (data) {
+            fetchJsonData('data/english/flashcards.json').then(function (data) {
               INLINE_ENGLISH_FLASHCARDS = data;
               englishFlashcardsLoading = false;
               if (state.view === 'english' && enState.mode === 'srs') renderEnSrsView();
@@ -5610,7 +5610,7 @@
           if (!englishGrammarLoading) {
             englishGrammarLoading = true;
             if (gWrap) gWrap.innerHTML = '<div class="p-8 text-center text-sm" style="color: var(--text-muted);">در حال بارگذاری درس‌های گرامر…</div>';
-            fetchJsonData('data/english_grammar.json').then(function (data) {
+            fetchJsonData('data/english/grammar.json').then(function (data) {
               INLINE_ENGLISH_GRAMMAR = data;
               englishGrammarLoading = false;
               if (state.view === 'english' && enState.mode === 'grammar') renderEnGrammarView();
@@ -6029,7 +6029,7 @@
           if (!englishStoriesLoading) {
             englishStoriesLoading = true;
             if (stList) stList.innerHTML = '<div class="p-8 text-center text-sm" style="color: var(--text-muted);">در حال بارگذاری داستان‌های سطح‌بندی‌شده…</div>';
-            fetchJsonData('data/english_stories.json').then(function (data) {
+            fetchJsonData('data/english/stories.json').then(function (data) {
               INLINE_ENGLISH_STORIES = data;
               englishStoriesLoading = false;
               if (state.view === 'english' && enState.mode === 'stories') renderEnStoriesView();
@@ -6140,7 +6140,7 @@
           if (!englishVideosLoading) {
             englishVideosLoading = true;
             if (stList) stList.innerHTML = '<div class="p-8 text-center text-sm" style="color: var(--text-muted);">در حال بارگذاری ۲۰۰ ویدیوی داستان‌خوانی…</div>';
-            fetchJsonData('data/english_videos.json').then(function (data) {
+            fetchJsonData('data/english/videos.json').then(function (data) {
               INLINE_ENGLISH_VIDEOS = data;
               englishVideosLoading = false;
               if (state.view === 'english' && enState.mode === 'stories') renderEnStoriesView();
