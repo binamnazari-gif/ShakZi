@@ -1,0 +1,3818 @@
+{
+  "meta": {
+    "version": "39.0",
+    "totalUnits": 24,
+    "totalCards": 360,
+    "levels": [
+      {
+        "id": "elementary",
+        "titleFa": "مقدماتی",
+        "badge": "A1–A2"
+      },
+      {
+        "id": "intermediate",
+        "titleFa": "متوسط",
+        "badge": "B1–B2"
+      },
+      {
+        "id": "advanced",
+        "titleFa": "پیشرفته",
+        "badge": "C1–C2"
+      }
+    ]
+  },
+  "units": [
+    {
+      "id": "fc-e-01",
+      "level": "elementary",
+      "titleEn": "People, Family & Daily Routine",
+      "titleFa": "افراد، خانواده و روتین روزانه",
+      "cards": [
+        {
+          "id": "fc-e-01-c01",
+          "word": "relative",
+          "ipa": "/ˈrelətɪv/",
+          "pos": "noun",
+          "fa": "خویشاوند، فامیل",
+          "example": "All my relatives gather for Nowruz.",
+          "exampleFa": "همه‌ی خویشاوندانم برای نوروز دور هم جمع می‌شوند.",
+          "note": "هم‌آیی: close relative (فامیل نزدیک)، distant relative (فامیل دور)."
+        },
+        {
+          "id": "fc-e-01-c02",
+          "word": "sibling",
+          "ipa": "/ˈsɪblɪŋ/",
+          "pos": "noun",
+          "fa": "خواهر یا برادر",
+          "example": "Do you have any siblings?",
+          "exampleFa": "خواهر یا برادری داری؟",
+          "note": "کاربرد طبیعی به‌جای گفتن «brothers or sisters»."
+        },
+        {
+          "id": "fc-e-01-c03",
+          "word": "get dressed",
+          "ipa": "/ɡet drest/",
+          "pos": "verb phrase",
+          "fa": "لباس پوشیدن",
+          "example": "I take a shower and get dressed before 7:30.",
+          "exampleFa": "دوش می‌گیرم و قبل از ۷:۳۰ لباس می‌پوشم.",
+          "note": "تفاوت با wear: get dressed عملِ پوشیدن است، wear حالتِ تن داشتن."
+        },
+        {
+          "id": "fc-e-01-c04",
+          "word": "commute",
+          "ipa": "/kəˈmjuːt/",
+          "pos": "verb / noun",
+          "fa": "رفت‌وآمد روزانه به محل کار",
+          "example": "My daily commute takes about forty minutes.",
+          "exampleFa": "رفت‌وآمد روزانه‌ام حدود چهل دقیقه طول می‌کشد.",
+          "note": "هم‌آیی: commute to work / a long commute."
+        },
+        {
+          "id": "fc-e-01-c05",
+          "word": "chore",
+          "ipa": "/tʃɔːr/",
+          "pos": "noun",
+          "fa": "کارهای روزمره‌ی خانه",
+          "example": "We split the household chores every weekend.",
+          "exampleFa": "آخر هفته‌ها کارهای خانه را بین خودمان تقسیم می‌کنیم.",
+          "note": "هم‌آیی: do the chores (همیشه با do نه make!)."
+        },
+        {
+          "id": "fc-e-01-c06",
+          "word": "oversleep",
+          "ipa": "/ˌoʊvərˈsliːp/",
+          "pos": "verb",
+          "fa": "خواب ماندن",
+          "example": "I overslept this morning and missed the bus.",
+          "exampleFa": "امروز صبح خواب ماندم و اتوبوس را از دست دادم.",
+          "note": "گذشته‌اش بی‌قاعده است: overslept."
+        },
+        {
+          "id": "fc-e-01-c07",
+          "word": "habit",
+          "ipa": "/ˈhæbɪt/",
+          "pos": "noun",
+          "fa": "عادت",
+          "example": "Reading before bed is a great habit.",
+          "exampleFa": "کتاب خواندن قبل از خواب عادت فوق‌العاده‌ای است.",
+          "note": "هم‌آیی: build a habit / break a bad habit."
+        },
+        {
+          "id": "fc-e-01-c08",
+          "word": "appointment",
+          "ipa": "/əˈpɔɪntmənt/",
+          "pos": "noun",
+          "fa": "قرار ملاقات رسمی (پزشک، اداری)",
+          "example": "I have a dental appointment at 3 p.m.",
+          "exampleFa": "ساعت ۳ بعدازظهر وقت دندانپزشکی دارم.",
+          "note": "هم‌آیی: make an appointment / cancel an appointment."
+        },
+        {
+          "id": "fc-e-01-c09",
+          "word": "neighbor",
+          "ipa": "/ˈneɪbər/",
+          "pos": "noun",
+          "fa": "همسایه",
+          "example": "Our next-door neighbor is really friendly.",
+          "exampleFa": "همسایه‌ی دیواربه‌دیوارمان واقعاً خوش‌برخورد است.",
+          "note": "در انگلیسی آمریکایی بدون u نوشته می‌شود (neighbor)."
+        },
+        {
+          "id": "fc-e-01-c10",
+          "word": "generation",
+          "ipa": "/ˌdʒenəˈreɪʃn/",
+          "pos": "noun",
+          "fa": "نسل",
+          "example": "Three generations live in this house.",
+          "exampleFa": "سه نسل در این خانه زندگی می‌کنند.",
+          "note": "هم‌آیی: the younger generation / generation gap."
+        },
+        {
+          "id": "fc-e-01-c11",
+          "word": "schedule",
+          "ipa": "/ˈskedʒuːl/",
+          "pos": "noun",
+          "fa": "برنامه‌ی زمانی",
+          "example": "I have a pretty tight schedule this week.",
+          "exampleFa": "این هفته برنامه‌ی زمانی خیلی فشرده‌ای دارم.",
+          "note": "هم‌آیی: on schedule (سر وقت)، behind schedule (عقب از برنامه)."
+        },
+        {
+          "id": "fc-e-01-c12",
+          "word": "nap",
+          "ipa": "/næp/",
+          "pos": "noun / verb",
+          "fa": "چرت کوتاه روزانه",
+          "example": "A twenty-minute nap refreshes my mind.",
+          "exampleFa": "یک چرت بیست‌دقیقه‌ای ذهنم را تازه می‌کند.",
+          "note": "هم‌آیی: take a nap (آمریکایی) / have a nap."
+        },
+        {
+          "id": "fc-e-01-c13",
+          "word": "errand",
+          "ipa": "/ˈerənd/",
+          "pos": "noun",
+          "fa": "کارهای بیرونی روزمره (خرید، بانک، پست)",
+          "example": "I need to run a few errands after work.",
+          "exampleFa": "بعد از کار باید چند تا کار بیرونی انجام بدهم.",
+          "note": "هم‌آیی ثابت و خیلی نیتیو: run errands."
+        },
+        {
+          "id": "fc-e-01-c14",
+          "word": "relaxed",
+          "ipa": "/rɪˈlækst/",
+          "pos": "adj",
+          "fa": "آرام و آسوده",
+          "example": "I feel much more relaxed on Friday mornings.",
+          "exampleFa": "صبح‌های جمعه خیلی احساس آرامش بیشتری دارم.",
+          "note": "تفاوت: relaxed برای احساس شخص، relaxing برای توصیف محیط یا فعالیت."
+        },
+        {
+          "id": "fc-e-01-c15",
+          "word": "early bird",
+          "ipa": "/ˈɜːrli bɜːrd/",
+          "pos": "noun",
+          "fa": "سحرخیز",
+          "example": "My dad is an early bird, whereas I'm a night owl.",
+          "exampleFa": "پدرم سحرخیز است، در حالی که من شب‌زنده‌دارم.",
+          "note": "متضاد طبیعی: night owl (شب‌زنده‌دار)."
+        }
+      ]
+    },
+    {
+      "id": "fc-e-02",
+      "level": "elementary",
+      "titleEn": "Home, City & Directions",
+      "titleFa": "خانه، شهر و آدرس‌دهی",
+      "cards": [
+        {
+          "id": "fc-e-02-c01",
+          "word": "neighborhood",
+          "ipa": "/ˈneɪbərhʊd/",
+          "pos": "noun",
+          "fa": "محله",
+          "example": "This is a quiet, safe neighborhood.",
+          "exampleFa": "اینجا محله‌ای آرام و امن است.",
+          "note": "هم‌آیی: in the neighborhood / a lively neighborhood."
+        },
+        {
+          "id": "fc-e-02-c02",
+          "word": "furniture",
+          "ipa": "/ˈfɜːrnɪtʃər/",
+          "pos": "noun (U)",
+          "fa": "مبلمان و اثاثیه",
+          "example": "We bought new furniture for the living room.",
+          "exampleFa": "برای اتاق نشیمن مبلمان جدید خریدیم.",
+          "note": "غیرقابل‌شمارش است! هرگز furnitures نگو."
+        },
+        {
+          "id": "fc-e-02-c03",
+          "word": "appliance",
+          "ipa": "/əˈplaɪəns/",
+          "pos": "noun",
+          "fa": "لوازم برقی خانگی",
+          "example": "The apartment comes with modern kitchen appliances.",
+          "exampleFa": "آپارتمان با لوازم برقی مدرن آشپزخانه تحویل داده می‌شود.",
+          "note": "هم‌آیی: household / kitchen appliances."
+        },
+        {
+          "id": "fc-e-02-c04",
+          "word": "rent",
+          "ipa": "/rent/",
+          "pos": "noun / verb",
+          "fa": "اجاره / اجاره کردن",
+          "example": "Rent in the city center has gone up.",
+          "exampleFa": "اجاره در مرکز شهر بالا رفته است.",
+          "note": "هم‌آیی: pay rent / rent an apartment."
+        },
+        {
+          "id": "fc-e-02-c05",
+          "word": "intersection",
+          "ipa": "/ˌɪntərˈsekʃn/",
+          "pos": "noun",
+          "fa": "چهارراه، تقاطع",
+          "example": "Turn left at the next intersection.",
+          "exampleFa": "چهارراه بعدی بپیچ سمت چپ.",
+          "note": "در انگلیسی آمریکایی intersection و در بریتانیایی crossroads."
+        },
+        {
+          "id": "fc-e-02-c06",
+          "word": "sidewalk",
+          "ipa": "/ˈsaɪdwɔːk/",
+          "pos": "noun",
+          "fa": "پیاده‌رو",
+          "example": "Please don't ride your bike on the sidewalk.",
+          "exampleFa": "لطفاً دوچرخه‌ات را در پیاده‌رو نران.",
+          "note": "معادل بریتانیایی: pavement."
+        },
+        {
+          "id": "fc-e-02-c07",
+          "word": "landmark",
+          "ipa": "/ˈlændmɑːrk/",
+          "pos": "noun",
+          "fa": "بنا یا نشانه‌ی شاخص شهر",
+          "example": "Azadi Tower is an iconic landmark in Tehran.",
+          "exampleFa": "برج آزادی یک نشانه‌ی شاخص در تهران است.",
+          "note": "بسیار پرکاربرد در توصیف شهر در مکالمه و نگارش."
+        },
+        {
+          "id": "fc-e-02-c08",
+          "word": "crowded",
+          "ipa": "/ˈkraʊdɪd/",
+          "pos": "adj",
+          "fa": "شلوغ و پرجمعیت",
+          "example": "The subway gets really crowded at 5 p.m.",
+          "exampleFa": "ساعت ۵ بعدازظهر مترو خیلی شلوغ می‌شود.",
+          "note": "هم‌آیی: crowded with people."
+        },
+        {
+          "id": "fc-e-02-c09",
+          "word": "convenient",
+          "ipa": "/kənˈviːniənt/",
+          "pos": "adj",
+          "fa": "راحت، در دسترس، به‌صرفه از نظر زمان/مکان",
+          "example": "Living near a metro station is super convenient.",
+          "exampleFa": "زندگی نزدیک ایستگاه مترو خیلی راحت و در دسترس است.",
+          "note": "برای «مبل راحت» comfortable می‌گوییم، نه convenient!"
+        },
+        {
+          "id": "fc-e-02-c10",
+          "word": "suburb",
+          "ipa": "/ˈsʌbɜːrb/",
+          "pos": "noun",
+          "fa": "حومه‌ی شهر",
+          "example": "Many families prefer living in the suburbs.",
+          "exampleFa": "بسیاری از خانواده‌ها زندگی در حومه‌ی شهر را ترجیح می‌دهند.",
+          "note": "هم‌آیی: in the suburbs / suburban area."
+        },
+        {
+          "id": "fc-e-02-c11",
+          "word": "block",
+          "ipa": "/blɑːk/",
+          "pos": "noun",
+          "fa": "بلوک شهری (فاصله‌ی بین دو خیابان)",
+          "example": "The bakery is just two blocks away.",
+          "exampleFa": "نانوایی فقط دو بلوک جلوتر است.",
+          "note": "کلیدی‌ترین واحد آدرس‌دهی در انگلیسی آمریکایی."
+        },
+        {
+          "id": "fc-e-02-c12",
+          "word": "balcony",
+          "ipa": "/ˈbælkəni/",
+          "pos": "noun",
+          "fa": "بالکن، تراس",
+          "example": "We have breakfast on the balcony in spring.",
+          "exampleFa": "بهارها صبحانه را در بالکن می‌خوریم.",
+          "note": "حرف اضافه ثابت: ON the balcony."
+        },
+        {
+          "id": "fc-e-02-c13",
+          "word": "cozy",
+          "ipa": "/ˈkoʊzi/",
+          "pos": "adj",
+          "fa": "دنج و گرم‌ونرم",
+          "example": "It's a small but cozy coffee shop.",
+          "exampleFa": "کافه‌ای کوچک اما دنج است.",
+          "note": "املای آمریکایی: cozy (بریتانیایی: cosy)."
+        },
+        {
+          "id": "fc-e-02-c14",
+          "word": "facility",
+          "ipa": "/fəˈsɪləti/",
+          "pos": "noun",
+          "fa": "امکانات، تأسیسات",
+          "example": "The building has great sports facilities.",
+          "exampleFa": "این ساختمان امکانات ورزشی عالی دارد.",
+          "note": "معمولاً به شکل جمع (facilities) به‌کار می‌رود."
+        },
+        {
+          "id": "fc-e-02-c15",
+          "word": "shortcut",
+          "ipa": "/ˈʃɔːrtkʌt/",
+          "pos": "noun",
+          "fa": "میان‌بر",
+          "example": "I know a shortcut through the park.",
+          "exampleFa": "یک میان‌بر از داخل پارک بلدم.",
+          "note": "هم‌آیی: take a shortcut."
+        }
+      ]
+    },
+    {
+      "id": "fc-e-03",
+      "level": "elementary",
+      "titleEn": "Food, Cafes & Shopping",
+      "titleFa": "غذا، کافه و خرید",
+      "cards": [
+        {
+          "id": "fc-e-03-c01",
+          "word": "ingredient",
+          "ipa": "/ɪnˈɡriːdiənt/",
+          "pos": "noun",
+          "fa": "ماده‌ی اولیه غذا",
+          "example": "Fresh ingredients make all the difference.",
+          "exampleFa": "مواد اولیه‌ی تازه تمام تفاوت را رقم می‌زنند.",
+          "note": "هم‌آیی: fresh ingredients / key ingredient."
+        },
+        {
+          "id": "fc-e-03-c02",
+          "word": "recipe",
+          "ipa": "/ˈresəpi/",
+          "pos": "noun",
+          "fa": "دستور پخت",
+          "example": "Could you share your recipe for this soup?",
+          "exampleFa": "می‌شود دستور پخت این سوپ را به اشتراک بگذاری؟",
+          "note": "تلفظش را دقت کن: رِسِپی (سه هجا)."
+        },
+        {
+          "id": "fc-e-03-c03",
+          "word": "receipt",
+          "ipa": "/rɪˈsiːt/",
+          "pos": "noun",
+          "fa": "رسید خرید",
+          "example": "Keep the receipt in case you want to return it.",
+          "exampleFa": "رسید را نگه دار شاید بخواهی برش گردانی.",
+          "note": "حرف p در receipt خوانده نمی‌شود!"
+        },
+        {
+          "id": "fc-e-03-c04",
+          "word": "bargain",
+          "ipa": "/ˈbɑːrɡən/",
+          "pos": "noun",
+          "fa": "خرید به‌صرفه و ارزان",
+          "example": "At half price, that jacket was a real bargain.",
+          "exampleFa": "با نصف قیمت، آن ژاکت واقعاً مفت و به‌صرفه بود.",
+          "note": "هم‌آیی: a real bargain / hunt for bargains."
+        },
+        {
+          "id": "fc-e-03-c05",
+          "word": "refund",
+          "ipa": "/ˈriːfʌnd/",
+          "pos": "noun",
+          "fa": "بازگشت وجه",
+          "example": "I asked for a full refund because the item was damaged.",
+          "exampleFa": "چون کالا آسیب دیده بود درخواست بازگشت کامل وجه کردم.",
+          "note": "هم‌آیی: get a full refund."
+        },
+        {
+          "id": "fc-e-03-c06",
+          "word": "appetizer",
+          "ipa": "/ˈæpɪtaɪzər/",
+          "pos": "noun",
+          "fa": "پیش‌غذا",
+          "example": "Would you like to order an appetizer first?",
+          "exampleFa": "مایلید اول پیش‌غذا سفارش دهید؟",
+          "note": "آمریکایی: appetizer / بریتانیایی: starter."
+        },
+        {
+          "id": "fc-e-03-c07",
+          "word": "takeout",
+          "ipa": "/ˈteɪkaʊt/",
+          "pos": "noun",
+          "fa": "غذای بیرون‌بر",
+          "example": "I'm too tired to cook — let's get takeout.",
+          "exampleFa": "خیلی خسته‌ام که آشپزی کنم — بیا غذای بیرون‌بر بگیریم.",
+          "note": "آمریکایی: takeout / بریتانیایی: takeaway."
+        },
+        {
+          "id": "fc-e-03-c08",
+          "word": "grocery",
+          "ipa": "/ˈɡroʊsəri/",
+          "pos": "noun",
+          "fa": "خواربار و مواد غذایی",
+          "example": "I do my grocery shopping on Saturdays.",
+          "exampleFa": "شنبه‌ها خرید مواد غذایی خانه را انجام می‌دهم.",
+          "note": "معمولاً جمع: buy groceries / grocery store."
+        },
+        {
+          "id": "fc-e-03-c09",
+          "word": "bill / check",
+          "ipa": "/tʃek/",
+          "pos": "noun",
+          "fa": "صورت‌حساب رستوران",
+          "example": "Could we have the check, please?",
+          "exampleFa": "می‌شود لطفاً صورت‌حساب را بیاورید؟",
+          "note": "در رستوران‌های آمریکا check رایج‌تر از bill است."
+        },
+        {
+          "id": "fc-e-03-c10",
+          "word": "tip",
+          "ipa": "/tɪp/",
+          "pos": "noun / verb",
+          "fa": "انعام",
+          "example": "Is service included, or should we leave a tip?",
+          "exampleFa": "سرویس روی حساب هست یا باید انعام بگذاریم؟",
+          "note": "هم‌آیی: leave a tip."
+        },
+        {
+          "id": "fc-e-03-c11",
+          "word": "spicy",
+          "ipa": "/ˈspaɪsi/",
+          "pos": "adj",
+          "fa": "تند و پرادویه",
+          "example": "I love spicy food, especially Thai curry.",
+          "exampleFa": "عاشق غذای تندم، به‌خصوص کاری تایلندی.",
+          "note": "متضاد: mild (ملایم و کم‌ادویه)."
+        },
+        {
+          "id": "fc-e-03-c12",
+          "word": "flavor",
+          "ipa": "/ˈfleɪvər/",
+          "pos": "noun",
+          "fa": "طعم و مزه",
+          "example": "Saffron gives the rice an amazing flavor.",
+          "exampleFa": "زعفران طعم شگفت‌انگیزی به برنج می‌دهد.",
+          "note": "هم‌آیی: rich flavor / natural flavor."
+        },
+        {
+          "id": "fc-e-03-c13",
+          "word": "afford",
+          "ipa": "/əˈfɔːrd/",
+          "pos": "verb",
+          "fa": "استطاعت مالی داشتن",
+          "example": "We can't afford to eat out every night.",
+          "exampleFa": "از پس هزینه‌ی هر شب بیرون غذا خوردن برنمی‌آییم.",
+          "note": "ساختار: can/can't afford + to V1 / Noun."
+        },
+        {
+          "id": "fc-e-03-c14",
+          "word": "try on",
+          "ipa": "/traɪ ɑːn/",
+          "pos": "phrasal verb",
+          "fa": "پرو کردن لباس",
+          "example": "Can I try this shirt on in medium?",
+          "exampleFa": "می‌توانم سایز مدیوم این پیراهن را پرو کنم؟",
+          "note": "جداشدنی است: try it on."
+        },
+        {
+          "id": "fc-e-03-c15",
+          "word": "in stock",
+          "ipa": "/ɪn stɑːk/",
+          "pos": "phrase",
+          "fa": "موجود در انبار/فروشگاه",
+          "example": "Sorry, those sneakers are currently out of stock.",
+          "exampleFa": "متأسفانه آن کتانی‌ها فعلاً ناموجود هستند.",
+          "note": "متضاد: out of stock."
+        }
+      ]
+    },
+    {
+      "id": "fc-e-04",
+      "level": "elementary",
+      "titleEn": "Travel, Weather & Transport",
+      "titleFa": "سفر، آب‌وهوا و حمل‌ونقل",
+      "cards": [
+        {
+          "id": "fc-e-04-c01",
+          "word": "boarding pass",
+          "ipa": "/ˈbɔːrdɪŋ pæs/",
+          "pos": "noun",
+          "fa": "کارت پرواز",
+          "example": "Please have your passport and boarding pass ready.",
+          "exampleFa": "لطفاً پاسپورت و کارت پروازتان را آماده نگه دارید.",
+          "note": "هم‌آیی: print / show your boarding pass."
+        },
+        {
+          "id": "fc-e-04-c02",
+          "word": "luggage",
+          "ipa": "/ˈlʌɡɪdʒ/",
+          "pos": "noun (U)",
+          "fa": "چمدان و بار سفر",
+          "example": "Don't leave your luggage unattended.",
+          "exampleFa": "بار و چمدانتان را بدون مراقب رها نکنید.",
+          "note": "غیرقابل‌شمارش است! معادل آمریکایی دیگر: baggage."
+        },
+        {
+          "id": "fc-e-04-c03",
+          "word": "delay",
+          "ipa": "/dɪˈleɪ/",
+          "pos": "noun / verb",
+          "fa": "تأخیر",
+          "example": "Our flight was delayed by two hours due to fog.",
+          "exampleFa": "پروازمان به دلیل مه دو ساعت تأخیر داشت.",
+          "note": "هم‌آیی: a slight delay / be delayed."
+        },
+        {
+          "id": "fc-e-04-c04",
+          "word": "itinerary",
+          "ipa": "/aɪˈtɪnəreri/",
+          "pos": "noun",
+          "fa": "برنامه‌ی روزبه‌روز سفر",
+          "example": "I planned a four-day itinerary for Istanbul.",
+          "exampleFa": "یک برنامه‌ی چهارروزه برای استانبول چیدم.",
+          "note": "واژه‌ای بسیار شیک و دقیق برای سفر."
+        },
+        {
+          "id": "fc-e-04-c05",
+          "word": "accommodation",
+          "ipa": "/əˌkɑːməˈdeɪʃn/",
+          "pos": "noun (U)",
+          "fa": "محل اقامت",
+          "example": "Did you book your accommodation in advance?",
+          "exampleFa": "محل اقامتت را از قبل رزرو کردی؟",
+          "note": "در بریتانیایی غیرقابل‌شمارش است."
+        },
+        {
+          "id": "fc-e-04-c06",
+          "word": "sightseeing",
+          "ipa": "/ˈsaɪtsiːɪŋ/",
+          "pos": "noun (U)",
+          "fa": "گشت‌وگذار و دیدن جاذبه‌ها",
+          "example": "We spent the whole afternoon sightseeing.",
+          "exampleFa": "تمام بعدازظهر را به گشت‌وگذار گذراندیم.",
+          "note": "هم‌آیی: go sightseeing."
+        },
+        {
+          "id": "fc-e-04-c07",
+          "word": "forecast",
+          "ipa": "/ˈfɔːrkæst/",
+          "pos": "noun",
+          "fa": "پیش‌بینی آب‌وهوا",
+          "example": "The weather forecast says it'll snow tomorrow.",
+          "exampleFa": "پیش‌بینی هواشناسی می‌گوید فردا برف می‌بارد.",
+          "note": "هم‌آیی: check the weather forecast."
+        },
+        {
+          "id": "fc-e-04-c08",
+          "word": "humid",
+          "ipa": "/ˈhjuːmɪd/",
+          "pos": "adj",
+          "fa": "شرجی و مرطوب",
+          "example": "Summers by the Caspian Sea are hot and humid.",
+          "exampleFa": "تابستان‌های کنار دریای خزر گرم و شرجی است.",
+          "note": "اسم آن: humidity (رطوبت)."
+        },
+        {
+          "id": "fc-e-04-c09",
+          "word": "freezing",
+          "ipa": "/ˈfriːzɪŋ/",
+          "pos": "adj",
+          "fa": "یخبندان، بسیار سرد",
+          "example": "Put on a scarf — it's freezing outside!",
+          "exampleFa": "شال‌گردن ببند — بیرون هوا یخبندان است!",
+          "note": "صفت قوی (extreme adjective)؛ با very نمی‌آید (بگو absolutely freezing)."
+        },
+        {
+          "id": "fc-e-04-c10",
+          "word": "fare",
+          "ipa": "/fer/",
+          "pos": "noun",
+          "fa": "کرایه‌ی حمل‌ونقل",
+          "example": "The bus fare is very affordable.",
+          "exampleFa": "کرایه‌ی اتوبوس خیلی به‌صرفه است.",
+          "note": "هم‌آیی: train fare / airfare / taxi fare."
+        },
+        {
+          "id": "fc-e-04-c11",
+          "word": "rush hour",
+          "ipa": "/ˈrʌʃ aʊər/",
+          "pos": "noun",
+          "fa": "ساعت اوج ترافیک",
+          "example": "Try to avoid driving during rush hour.",
+          "exampleFa": "سعی کن در ساعت اوج ترافیک رانندگی نکنی.",
+          "note": "هم‌آیی: stuck in rush hour traffic."
+        },
+        {
+          "id": "fc-e-04-c12",
+          "word": "book",
+          "ipa": "/bʊk/",
+          "pos": "verb",
+          "fa": "رزرو کردن",
+          "example": "Let's book our seats online tonight.",
+          "exampleFa": "بیا امشب صندلی‌هایمان را آنلاین رزرو کنیم.",
+          "note": "هم‌آیی: book a flight / book a table / book a hotel."
+        },
+        {
+          "id": "fc-e-04-c13",
+          "word": "customs",
+          "ipa": "/ˈkʌstəmz/",
+          "pos": "noun",
+          "fa": "گمرک فرودگاه",
+          "example": "We got through customs in ten minutes.",
+          "exampleFa": "ظرف ده دقیقه از گمرک رد شدیم.",
+          "note": "هم‌آیی: go through customs."
+        },
+        {
+          "id": "fc-e-04-c14",
+          "word": "destination",
+          "ipa": "/ˌdestɪˈneɪʃn/",
+          "pos": "noun",
+          "fa": "مقصد سفر",
+          "example": "Kyoto is my dream travel destination.",
+          "exampleFa": "کیوتو مقصد سفر رؤیایی من است.",
+          "note": "هم‌آیی: reach your destination / popular destination."
+        },
+        {
+          "id": "fc-e-04-c15",
+          "word": "layover",
+          "ipa": "/ˈleɪoʊvər/",
+          "pos": "noun",
+          "fa": "توقف بین دو پرواز",
+          "example": "We have a three-hour layover in Doha.",
+          "exampleFa": "در دوحه یک توقف سه‌ساعته بین دو پرواز داریم.",
+          "note": "آمریکایی: layover / بریتانیایی: stopover."
+        }
+      ]
+    },
+    {
+      "id": "fc-e-05",
+      "level": "elementary",
+      "titleEn": "Health, Body & Emotions",
+      "titleFa": "سلامت، بدن و احساسات",
+      "cards": [
+        {
+          "id": "fc-e-05-c01",
+          "word": "symptom",
+          "ipa": "/ˈsɪmptəm/",
+          "pos": "noun",
+          "fa": "علامت بیماری",
+          "example": "A sore throat is a common symptom of a cold.",
+          "exampleFa": "گلودرد یکی از علائم رایج سرماخوردگی است.",
+          "note": "هم‌آیی: mild symptoms / relieve symptoms."
+        },
+        {
+          "id": "fc-e-05-c02",
+          "word": "prescription",
+          "ipa": "/prɪˈskrɪpʃn/",
+          "pos": "noun",
+          "fa": "نسخه‌ی پزشک",
+          "example": "You need a prescription for this antibiotic.",
+          "exampleFa": "برای این آنتی‌بیوتیک نسخه‌ی پزشک لازم داری.",
+          "note": "هم‌آیی: write a prescription / fill a prescription."
+        },
+        {
+          "id": "fc-e-05-c03",
+          "word": "allergic",
+          "ipa": "/əˈlɜːrdʒɪk/",
+          "pos": "adj",
+          "fa": "دارای حساسیت (آلرژی)",
+          "example": "I'm allergic to peanuts.",
+          "exampleFa": "به بادام‌زمینی حساسیت دارم.",
+          "note": "حرف اضافه ثابت: allergic TO."
+        },
+        {
+          "id": "fc-e-05-c04",
+          "word": "exhausted",
+          "ipa": "/ɪɡˈzɔːstɪd/",
+          "pos": "adj",
+          "fa": "بسیار خسته و ازپاافتاده",
+          "example": "After the twelve-hour shift, I was exhausted.",
+          "exampleFa": "بعد از شیفت دوازده‌ساعته از پا افتاده بودم.",
+          "note": "قوی‌تر و طبیعی‌تر از «very tired»."
+        },
+        {
+          "id": "fc-e-05-c05",
+          "word": "anxious",
+          "ipa": "/ˈæŋkʃəs/",
+          "pos": "adj",
+          "fa": "مضطرب و نگران",
+          "example": "It's normal to feel anxious before an exam.",
+          "exampleFa": "طبیعی است که قبل از امتحان مضطرب باشی.",
+          "note": "هم‌آیی: feel anxious about."
+        },
+        {
+          "id": "fc-e-05-c06",
+          "word": "relieved",
+          "ipa": "/rɪˈliːvd/",
+          "pos": "adj",
+          "fa": "آسوده‌خاطر",
+          "example": "I was so relieved when I heard the test was negative.",
+          "exampleFa": "وقتی شنیدم آزمایش منفی است خیلی خیالم راحت شد.",
+          "note": "حسِ «آخیش! خیالم راحت شد»."
+        },
+        {
+          "id": "fc-e-05-c07",
+          "word": "recover",
+          "ipa": "/rɪˈkʌvər/",
+          "pos": "verb",
+          "fa": "بهبود یافتن",
+          "example": "It took her two weeks to fully recover from the flu.",
+          "exampleFa": "دو هفته طول کشید تا از آنفولانزا کاملاً بهبود یابد.",
+          "note": "حرف اضافه ثابت: recover FROM."
+        },
+        {
+          "id": "fc-e-05-c08",
+          "word": "stay in shape",
+          "ipa": "/steɪ ɪn ʃeɪp/",
+          "pos": "verb phrase",
+          "fa": "خوش‌اندام و روی فرم ماندن",
+          "example": "Walking daily helps me stay in shape.",
+          "exampleFa": "پیاده‌روی روزانه کمکم می‌کند روی فرم بمانم.",
+          "note": "مترادف رایج: keep fit."
+        },
+        {
+          "id": "fc-e-05-c09",
+          "word": "sore",
+          "ipa": "/sɔːr/",
+          "pos": "adj",
+          "fa": "دردناک، کوفته",
+          "example": "My legs are really sore after yesterday's workout.",
+          "exampleFa": "بعد از تمرین دیروز پاهایم خیلی کوفته و دردناک است.",
+          "note": "هم‌آیی: sore throat (گلودرد)، sore muscles."
+        },
+        {
+          "id": "fc-e-05-c10",
+          "word": "dizzy",
+          "ipa": "/ˈdɪzi/",
+          "pos": "adj",
+          "fa": "سرگیجه‌دار",
+          "example": "I felt dizzy when I stood up too fast.",
+          "exampleFa": "وقتی خیلی سریع بلند شدم سرم گیج رفت.",
+          "note": "هم‌آیی: feel dizzy."
+        },
+        {
+          "id": "fc-e-05-c11",
+          "word": "grateful",
+          "ipa": "/ˈɡreɪtfəl/",
+          "pos": "adj",
+          "fa": "سپاسگزار و قدردان",
+          "example": "I'm truly grateful for your support.",
+          "exampleFa": "واقعاً بابت حمایتت سپاسگزارم.",
+          "note": "حرف اضافه: grateful TO somebody FOR something."
+        },
+        {
+          "id": "fc-e-05-c12",
+          "word": "frustrated",
+          "ipa": "/ˈfrʌstreɪtɪd/",
+          "pos": "adj",
+          "fa": "کلافه و مستأصل",
+          "example": "Don't get frustrated if you forget a word.",
+          "exampleFa": "اگر کلمه‌ای یادت رفت کلافه نشو.",
+          "note": "دقیق‌تر از angry وقتی مانعی جلوی پیشرفتت را می‌گیرد."
+        },
+        {
+          "id": "fc-e-05-c13",
+          "word": "embarrassed",
+          "ipa": "/ɪmˈbærəst/",
+          "pos": "adj",
+          "fa": "خجالت‌زده و معذب",
+          "example": "He felt embarrassed when he forgot her name.",
+          "exampleFa": "وقتی اسم او را فراموش کرد خجالت‌زده شد.",
+          "note": "تفاوت با ashamed: embarrassed برای سوتی و خجالت اجتماعی است."
+        },
+        {
+          "id": "fc-e-05-c14",
+          "word": "cheerful",
+          "ipa": "/ˈtʃɪrfəl/",
+          "pos": "adj",
+          "fa": "خوش‌روحیه و بشاش",
+          "example": "She's always cheerful, even on Monday mornings.",
+          "exampleFa": "او حتی صبح‌های دوشنبه هم همیشه سرحال و خوش‌روحیه است.",
+          "note": "توصیف مثبت عالی برای شخصیت."
+        },
+        {
+          "id": "fc-e-05-c15",
+          "word": "checkup",
+          "ipa": "/ˈtʃekʌp/",
+          "pos": "noun",
+          "fa": "چکاپ و معاینه‌ی دوره‌ای",
+          "example": "You should get a medical checkup once a year.",
+          "exampleFa": "سالی یک بار باید چکاپ پزشکی انجام دهی.",
+          "note": "هم‌آیی: go for a routine checkup."
+        }
+      ]
+    },
+    {
+      "id": "fc-e-06",
+      "level": "elementary",
+      "titleEn": "Work, Study & Core Actions",
+      "titleFa": "کار، تحصیل و افعال پایه",
+      "cards": [
+        {
+          "id": "fc-e-06-c01",
+          "word": "colleague",
+          "ipa": "/ˈkɑːliːɡ/",
+          "pos": "noun",
+          "fa": "همکار",
+          "example": "I'm having lunch with a colleague today.",
+          "exampleFa": "امروز با یکی از همکارانم ناهار می‌خورم.",
+          "note": "معادل محاوره‌ای‌تر آمریکایی: coworker."
+        },
+        {
+          "id": "fc-e-06-c02",
+          "word": "deadline",
+          "ipa": "/ˈdedlaɪn/",
+          "pos": "noun",
+          "fa": "مهلت نهایی (ددلاین)",
+          "example": "We managed to meet the deadline.",
+          "exampleFa": "توانستیم کار را سر موعد تحویل دهیم.",
+          "note": "هم‌آیی طلایی: meet a deadline / miss a deadline."
+        },
+        {
+          "id": "fc-e-06-c03",
+          "word": "assignment",
+          "ipa": "/əˈsaɪnmənt/",
+          "pos": "noun",
+          "fa": "تکلیف یا پروژه‌ی درسی/کاری",
+          "example": "I have to submit this assignment by Friday.",
+          "exampleFa": "باید این تکلیف را تا جمعه تحویل بدهم.",
+          "note": "هم‌آیی: complete / hand in an assignment."
+        },
+        {
+          "id": "fc-e-06-c04",
+          "word": "salary",
+          "ipa": "/ˈsæləri/",
+          "pos": "noun",
+          "fa": "حقوق ثابت ماهانه/سالانه",
+          "example": "The job offers a competitive salary.",
+          "exampleFa": "این شغل حقوق رقابتی ارائه می‌دهد.",
+          "note": "تفاوت با wage: salary ماهانه/سالانه، wage ساعتی/روزانه."
+        },
+        {
+          "id": "fc-e-06-c05",
+          "word": "apply for",
+          "ipa": "/əˈplaɪ fɔːr/",
+          "pos": "verb phrase",
+          "fa": "درخواست دادن (شغل، ویزا، دانشگاه)",
+          "example": "She applied for a scholarship in Germany.",
+          "exampleFa": "او برای بورسیه در آلمان درخواست داد.",
+          "note": "حرف اضافه ثابت: apply FOR."
+        },
+        {
+          "id": "fc-e-06-c06",
+          "word": "improve",
+          "ipa": "/ɪmˈpruːv/",
+          "pos": "verb",
+          "fa": "بهبود بخشیدن / بهتر شدن",
+          "example": "Listening every day will rapidly improve your fluency.",
+          "exampleFa": "گوش دادن روزانه به‌سرعت روانی کلامت را بهتر می‌کند.",
+          "note": "هم‌آیی: dramatically / steadily improve."
+        },
+        {
+          "id": "fc-e-06-c07",
+          "word": "remind",
+          "ipa": "/rɪˈmaɪnd/",
+          "pos": "verb",
+          "fa": "یادآوری کردن به کسی",
+          "example": "Could you remind me to call the bank?",
+          "exampleFa": "می‌شود یادم بیندازی به بانک زنگ بزنم؟",
+          "note": "تفاوت با remember: remember یعنی «خودم یادم می‌آید»؛ remind یعنی «کسی یا چیزی یادم می‌اندازد»."
+        },
+        {
+          "id": "fc-e-06-c08",
+          "word": "borrow",
+          "ipa": "/ˈbɑːroʊ/",
+          "pos": "verb",
+          "fa": "قرض گرفتن",
+          "example": "Can I borrow your charger for a minute?",
+          "exampleFa": "می‌توانم شارژرت را یک دقیقه قرض بگیرم؟",
+          "note": "تفاوت با lend: borrow = گرفتن، lend = قرض دادن."
+        },
+        {
+          "id": "fc-e-06-c09",
+          "word": "lend",
+          "ipa": "/lend/",
+          "pos": "verb",
+          "fa": "قرض دادن",
+          "example": "Could you lend me a pen?",
+          "exampleFa": "می‌شود یک خودکار بهم قرض بدهی؟",
+          "note": "گذشته: lent (Can you lend ME...)."
+        },
+        {
+          "id": "fc-e-06-c10",
+          "word": "achieve",
+          "ipa": "/əˈtʃiːv/",
+          "pos": "verb",
+          "fa": "به دست آوردن، محقق کردن",
+          "example": "Consistency helps you achieve big goals.",
+          "exampleFa": "تداوم کمکت می‌کند به هدف‌های بزرگ برسی.",
+          "note": "هم‌آیی: achieve a goal / achieve success."
+        },
+        {
+          "id": "fc-e-06-c11",
+          "word": "experience",
+          "ipa": "/ɪkˈspɪriəns/",
+          "pos": "noun (U/C)",
+          "fa": "تجربه",
+          "example": "He has five years of experience in design.",
+          "exampleFa": "پنج سال تجربه‌ی طراحی دارد.",
+          "note": "به‌معنای «تجربه‌ی کاری» غیرقابل‌شمارش است (بدون s!)."
+        },
+        {
+          "id": "fc-e-06-c12",
+          "word": "skill",
+          "ipa": "/skɪl/",
+          "pos": "noun",
+          "fa": "مهارت",
+          "example": "Communication is a vital workplace skill.",
+          "exampleFa": "ارتباط‌گیری یک مهارت حیاتی در محیط کار است.",
+          "note": "هم‌آیی: develop a skill / soft skills."
+        },
+        {
+          "id": "fc-e-06-c13",
+          "word": "focus",
+          "ipa": "/ˈfoʊkəs/",
+          "pos": "verb / noun",
+          "fa": "تمرکز کردن",
+          "example": "Turn off notifications so you can focus on reading.",
+          "exampleFa": "اعلان‌ها را خاموش کن تا روی خواندن تمرکز کنی.",
+          "note": "حرف اضافه ثابت: focus ON."
+        },
+        {
+          "id": "fc-e-06-c14",
+          "word": "notice",
+          "ipa": "/ˈnoʊtɪs/",
+          "pos": "verb",
+          "fa": "متوجه شدن، به چشم آمدن",
+          "example": "Did you notice how quiet the street is today?",
+          "exampleFa": "متوجه شدی خیابان امروز چقدر ساکت است؟",
+          "note": "تفاوت با realize: notice با حواس (دیدن/شنیدن)، realize با درک ذهنی."
+        },
+        {
+          "id": "fc-e-06-c15",
+          "word": "manage to",
+          "ipa": "/ˈmænɪdʒ tuː/",
+          "pos": "verb phrase",
+          "fa": "از پس کاری سخت برآمدن",
+          "example": "Despite the rain, we managed to reach the top.",
+          "exampleFa": "با وجود باران، توانستیم به قله برسیم.",
+          "note": "خیلی طبیعی‌تر از «was able to» برای کارهای دشوار."
+        }
+      ]
+    },
+    {
+      "id": "fc-e-07",
+      "level": "elementary",
+      "titleEn": "Free Time, Hobbies & Entertainment",
+      "titleFa": "اوقات فراغت، سرگرمی و هنر",
+      "cards": [
+        {
+          "id": "fc-e-07-c01",
+          "word": "hobby",
+          "ipa": "/ˈhɑːbi/",
+          "pos": "noun",
+          "fa": "سرگرمی و علاقه‌ی شخصی",
+          "example": "Photography has been my favorite hobby for years.",
+          "exampleFa": "عکاسی سال‌هاست سرگرمی موردعلاقه‌ی من است.",
+          "note": "هم‌آیی: take up a hobby (شروع کردن سرگرمی جدید)."
+        },
+        {
+          "id": "fc-e-07-c02",
+          "word": "hang out",
+          "ipa": "/hæŋ aʊt/",
+          "pos": "phrasal verb",
+          "fa": "وقت گذراندن دوستانه",
+          "example": "We usually hang out at a café on Friday afternoons.",
+          "exampleFa": "معمولاً عصرهای جمعه در یک کافه وقت می‌گذرانیم.",
+          "note": "خیلی طبیعی‌تر از «spend time» در مکالمه‌ی دوستانه."
+        },
+        {
+          "id": "fc-e-07-c03",
+          "word": "plot",
+          "ipa": "/plɑːt/",
+          "pos": "noun",
+          "fa": "داستان و پیرنگ فیلم یا کتاب",
+          "example": "The movie had a slow start, but the plot got really gripping.",
+          "exampleFa": "فیلم شروع آرامی داشت، اما داستانش خیلی گیرا شد.",
+          "note": "هم‌آیی: plot twist (پیچش غافلگیرکننده‌ی داستان)."
+        },
+        {
+          "id": "fc-e-07-c04",
+          "word": "soundtrack",
+          "ipa": "/ˈsaʊndtræk/",
+          "pos": "noun",
+          "fa": "موسیقی متن فیلم",
+          "example": "I still listen to that film's soundtrack while working.",
+          "exampleFa": "هنوز هنگام کار به موسیقی متن آن فیلم گوش می‌دهم.",
+          "note": "هم‌آیی: original soundtrack."
+        },
+        {
+          "id": "fc-e-07-c05",
+          "word": "exhibition",
+          "ipa": "/ˌeksɪˈbɪʃn/",
+          "pos": "noun",
+          "fa": "نمایشگاه هنری یا علمی",
+          "example": "There's a modern art exhibition downtown this week.",
+          "exampleFa": "این هفته در مرکز شهر نمایشگاه هنر مدرن برپاست.",
+          "note": "هم‌آیی: visit an exhibition."
+        },
+        {
+          "id": "fc-e-07-c06",
+          "word": "outdoors",
+          "ipa": "/ˌaʊtˈdɔːrz/",
+          "pos": "adv / noun",
+          "fa": "فضای باز و طبیعت",
+          "example": "She loves spending her weekends outdoors.",
+          "exampleFa": "او عاشق گذراندن آخر هفته‌هایش در فضای باز است.",
+          "note": "متضاد: indoors (فضای بسته)."
+        },
+        {
+          "id": "fc-e-07-c07",
+          "word": "hike",
+          "ipa": "/haɪk/",
+          "pos": "verb / noun",
+          "fa": "کوهپیمایی و طبیعت‌گردی",
+          "example": "We went for a morning hike in the hills.",
+          "exampleFa": "صبح برای کوهپیمایی به تپه‌ها رفتیم.",
+          "note": "هم‌آیی: go hiking / go for a hike."
+        },
+        {
+          "id": "fc-e-07-c08",
+          "word": "board game",
+          "ipa": "/ˈbɔːrd ɡeɪm/",
+          "pos": "noun",
+          "fa": "بازی رومیزی",
+          "example": "Chess is still my favorite board game.",
+          "exampleFa": "شطرنج هنوز بازی رومیزی موردعلاقه‌ی من است.",
+          "note": "هم‌آیی: play a board game."
+        },
+        {
+          "id": "fc-e-07-c09",
+          "word": "audience",
+          "ipa": "/ˈɔːdiəns/",
+          "pos": "noun",
+          "fa": "مخاطبان، تماشاگران",
+          "example": "The audience gave the musicians a standing ovation.",
+          "exampleFa": "تماشاگران ایستاده نوازندگان را تشویق کردند.",
+          "note": "هم‌آیی: target audience (مخاطب هدف)."
+        },
+        {
+          "id": "fc-e-07-c10",
+          "word": "rehearse",
+          "ipa": "/rɪˈhɜːrs/",
+          "pos": "verb",
+          "fa": "تمرین کردن پیش از اجرا",
+          "example": "The band rehearses twice a week.",
+          "exampleFa": "گروه موسیقی هفته‌ای دو بار تمرین می‌کند.",
+          "note": "اسم آن: rehearsal (تمرین اجرا)."
+        },
+        {
+          "id": "fc-e-07-c11",
+          "word": "novel",
+          "ipa": "/ˈnɑːvl/",
+          "pos": "noun",
+          "fa": "رمان",
+          "example": "I'm halfway through a fascinating historical novel.",
+          "exampleFa": "نصف یک رمان تاریخی فوق‌العاده را خوانده‌ام.",
+          "note": "برای کتاب‌های غیرداستانی nonfiction می‌گوییم."
+        },
+        {
+          "id": "fc-e-07-c12",
+          "word": "lyrics",
+          "ipa": "/ˈlɪrɪks/",
+          "pos": "noun (plural)",
+          "fa": "متن ترانه",
+          "example": "Reading song lyrics is a fun way to learn slang.",
+          "exampleFa": "خواندن متن ترانه‌ها راه جذابی برای یادگیری محاوره است.",
+          "note": "همیشه جمع به‌کار می‌رود."
+        },
+        {
+          "id": "fc-e-07-c13",
+          "word": "unwind",
+          "ipa": "/ʌnˈwaɪnd/",
+          "pos": "verb",
+          "fa": "رفع خستگی کردن و ریلکس شدن",
+          "example": "A warm cup of tea helps me unwind after a long day.",
+          "exampleFa": "یک فنجان چای گرم کمکم می‌کند بعد از یک روز طولانی ریلکس شوم.",
+          "note": "خیلی طبیعی‌تر از «relax»."
+        },
+        {
+          "id": "fc-e-07-c14",
+          "word": "venue",
+          "ipa": "/ˈvenjuː/",
+          "pos": "noun",
+          "fa": "محل برگزاری رویداد یا کنسرت",
+          "example": "The concert venue was packed.",
+          "exampleFa": "سالن برگزاری کنسرت پر از جمعیت بود.",
+          "note": "کاربردی برای کنسرت، همایش و جشن."
+        },
+        {
+          "id": "fc-e-07-c15",
+          "word": "memorable",
+          "ipa": "/ˈmemərəbl/",
+          "pos": "adj",
+          "fa": "به‌یادماندنی",
+          "example": "Watching the sunrise from the ridge was truly memorable.",
+          "exampleFa": "تماشای طلوع از روی خط‌الرأس واقعاً به‌یادماندنی بود.",
+          "note": "هم‌آیی: a memorable experience."
+        }
+      ]
+    },
+    {
+      "id": "fc-e-08",
+      "level": "elementary",
+      "titleEn": "Everyday Tech, Phone & Internet",
+      "titleFa": "فناوری روزمره، گوشی و اینترنت",
+      "cards": [
+        {
+          "id": "fc-e-08-c01",
+          "word": "charge",
+          "ipa": "/tʃɑːrdʒ/",
+          "pos": "verb / noun",
+          "fa": "شارژ کردن",
+          "example": "My phone is at 5% — I need to charge it.",
+          "exampleFa": "گوشی‌ام روی ۵ درصد است — باید شارژش کنم.",
+          "note": "هم‌آیی: run out of battery (شارژ تمام کردن)."
+        },
+        {
+          "id": "fc-e-08-c02",
+          "word": "backup",
+          "ipa": "/ˈbækʌp/",
+          "pos": "noun",
+          "fa": "نسخه‌ی پشتیبان",
+          "example": "Always keep a cloud backup of your important photos.",
+          "exampleFa": "همیشه از عکس‌های مهمت نسخه‌ی پشتیبان ابری نگه دار.",
+          "note": "فعل عبارتی آن: back up (دو کلمه)."
+        },
+        {
+          "id": "fc-e-08-c03",
+          "word": "download",
+          "ipa": "/ˈdaʊnloʊd/",
+          "pos": "verb",
+          "fa": "بارگیری کردن",
+          "example": "I downloaded the audio files for offline listening.",
+          "exampleFa": "فایل‌های صوتی را برای گوش دادن آفلاین دانلود کردم.",
+          "note": "متضاد: upload (بارگذاری کردن)."
+        },
+        {
+          "id": "fc-e-08-c04",
+          "word": "update",
+          "ipa": "/ʌpˈdeɪt/",
+          "pos": "noun / verb",
+          "fa": "به‌روزرسانی",
+          "example": "Remember to install the latest security update.",
+          "exampleFa": "یادت نرود آخرین به‌روزرسانی امنیتی را نصب کنی.",
+          "note": "هم‌آیی: keep software up to date."
+        },
+        {
+          "id": "fc-e-08-c05",
+          "word": "password",
+          "ipa": "/ˈpæswɜːrd/",
+          "pos": "noun",
+          "fa": "گذرواژه، رمز عبور",
+          "example": "Use a strong, unique password for every account.",
+          "exampleFa": "برای هر حساب یک گذرواژه‌ی قوی و منحصربه‌فرد بگذار.",
+          "note": "هم‌آیی: reset your password."
+        },
+        {
+          "id": "fc-e-08-c06",
+          "word": "attachment",
+          "ipa": "/əˈtætʃmənt/",
+          "pos": "noun",
+          "fa": "فایل پیوست ایمیل",
+          "example": "Please see the report in the attachment.",
+          "exampleFa": "لطفاً گزارش را در پیوست ببینید.",
+          "note": "فعل: attach a file."
+        },
+        {
+          "id": "fc-e-08-c07",
+          "word": "notification",
+          "ipa": "/ˌnoʊtɪfɪˈkeɪʃn/",
+          "pos": "noun",
+          "fa": "اعلان (نوتیفیکیشن)",
+          "example": "I mute notifications when I need deep focus.",
+          "exampleFa": "وقتی تمرکز عمیق می‌خواهم اعلان‌ها را بی‌صدا می‌کنم.",
+          "note": "هم‌آیی: turn off / mute notifications."
+        },
+        {
+          "id": "fc-e-08-c08",
+          "word": "crash",
+          "ipa": "/kræʃ/",
+          "pos": "verb",
+          "fa": "هنگ کردن و بسته شدن ناگهانی برنامه",
+          "example": "The browser crashed right before I hit save.",
+          "exampleFa": "مرورگر درست قبل از اینکه ذخیره را بزنم کرش کرد.",
+          "note": "هم‌آیی: the app keeps crashing."
+        },
+        {
+          "id": "fc-e-08-c09",
+          "word": "glitch",
+          "ipa": "/ɡlɪtʃ/",
+          "pos": "noun",
+          "fa": "ایراد فنی جزئی و موقت",
+          "example": "There was a minor audio glitch on the call.",
+          "exampleFa": "یک ایراد صوتی جزئی در تماس پیش آمد.",
+          "note": "خیلی طبیعی برای باگ‌های کوچک روزمره."
+        },
+        {
+          "id": "fc-e-08-c10",
+          "word": "shortcut",
+          "ipa": "/ˈʃɔːrtkʌt/",
+          "pos": "noun",
+          "fa": "کلید میان‌بر",
+          "example": "Keyboard shortcuts save hours every week.",
+          "exampleFa": "میان‌برهای کیبورد هر هفته ساعت‌ها وقت صرفه‌جویی می‌کنند.",
+          "note": "هم‌آیی: keyboard shortcut."
+        },
+        {
+          "id": "fc-e-08-c11",
+          "word": "bookmark",
+          "ipa": "/ˈbʊkmɑːrk/",
+          "pos": "verb / noun",
+          "fa": "نشانک‌گذاری کردن",
+          "example": "I bookmarked that article to read on the train.",
+          "exampleFa": "آن مقاله را نشانک‌گذاری کردم تا در قطار بخوانم.",
+          "note": "برای کتاب فیزیکی هم به معنای چوب‌الف است."
+        },
+        {
+          "id": "fc-e-08-c12",
+          "word": "browse",
+          "ipa": "/braʊz/",
+          "pos": "verb",
+          "fa": "گشت‌وگذار در وب یا فروشگاه",
+          "example": "I'm just browsing, thanks!",
+          "exampleFa": "فقط دارم نگاه می‌کنم، ممنون!",
+          "note": "در فروشگاه و اینترنت هر دو بسیار پرکاربرد است."
+        },
+        {
+          "id": "fc-e-08-c13",
+          "word": "sync",
+          "ipa": "/sɪŋk/",
+          "pos": "verb",
+          "fa": "همگام‌سازی کردن",
+          "example": "My notes sync automatically across phone and laptop.",
+          "exampleFa": "یادداشت‌هایم خودکار بین گوشی و لپ‌تاپ همگام می‌شوند.",
+          "note": "مخفف synchronize در انگلیسی روزمره."
+        },
+        {
+          "id": "fc-e-08-c14",
+          "word": "lag",
+          "ipa": "/læɡ/",
+          "pos": "noun / verb",
+          "fa": "تأخیر و کندی ارتباط",
+          "example": "There's a slight lag in the video stream.",
+          "exampleFa": "تأخیر کوچکی در پخش ویدیو هست.",
+          "note": "صفت: laggy."
+        },
+        {
+          "id": "fc-e-08-c15",
+          "word": "offline",
+          "ipa": "/ˌɔːfˈlaɪn/",
+          "pos": "adj / adv",
+          "fa": "آفلاین، بدون اینترنت",
+          "example": "This app works smoothly even when you're offline.",
+          "exampleFa": "این برنامه حتی وقتی آفلاین هستی روان کار می‌کند.",
+          "note": "متضاد: online."
+        }
+      ]
+    },
+    {
+      "id": "fc-i-01",
+      "level": "intermediate",
+      "titleEn": "Personality, Relationships & Socializing",
+      "titleFa": "شخصیت، روابط و معاشرت",
+      "cards": [
+        {
+          "id": "fc-i-01-c01",
+          "word": "reliable",
+          "ipa": "/rɪˈlaɪəbl/",
+          "pos": "adj",
+          "fa": "قابل‌اتکا و خوش‌قول",
+          "example": "She's the most reliable teammate I've ever worked with.",
+          "exampleFa": "او قابل‌اتکاترین هم‌تیمی است که تا حالا باهاش کار کرده‌ام.",
+          "note": "متضاد: unreliable."
+        },
+        {
+          "id": "fc-i-01-c02",
+          "word": "stubborn",
+          "ipa": "/ˈstʌbərn/",
+          "pos": "adj",
+          "fa": "لجوج و یک‌دنده",
+          "example": "He's too stubborn to admit when he's wrong.",
+          "exampleFa": "آن‌قدر لجوج است که وقتی اشتباه می‌کند اعتراف نمی‌کند.",
+          "note": "هم‌آیی: stubbornly refuse."
+        },
+        {
+          "id": "fc-i-01-c03",
+          "word": "thoughtful",
+          "ipa": "/ˈθɔːtfəl/",
+          "pos": "adj",
+          "fa": "باشعور، باملاحظه، متفکر",
+          "example": "That was such a thoughtful birthday gift.",
+          "exampleFa": "آن هدیه‌ی تولد واقعاً باملاحظه و بافکر بود.",
+          "note": "متضاد در رفتار اجتماعی: inconsiderate."
+        },
+        {
+          "id": "fc-i-01-c04",
+          "word": "easygoing",
+          "ipa": "/ˌiːziˈɡoʊɪŋ/",
+          "pos": "adj",
+          "fa": "خوش‌اخلاق و راحت‌گیر",
+          "example": "My roommate is super easygoing and never stresses over small things.",
+          "exampleFa": "هم‌اتاقی‌ام خیلی راحت‌گیر است و هیچ‌وقت سر چیزهای کوچک حرص نمی‌خورد.",
+          "note": "بسیار پرکاربرد در اسپیکینگ پارت ۱ و ۲ سطح پیشرفته."
+        },
+        {
+          "id": "fc-i-01-c05",
+          "word": "get along with",
+          "ipa": "/ɡet əˈlɔːŋ wɪð/",
+          "pos": "phrasal verb",
+          "fa": "با کسی ساختن و رابطه‌ی خوب داشتن",
+          "example": "Luckily, I get along really well with my coworkers.",
+          "exampleFa": "خوشبختانه با همکارانم خیلی خوب کنار می‌آیم.",
+          "note": "در بریتانیایی: get on with."
+        },
+        {
+          "id": "fc-i-01-c06",
+          "word": "keep in touch",
+          "ipa": "/kiːp ɪn tʌtʃ/",
+          "pos": "verb phrase",
+          "fa": "در ارتباط ماندن",
+          "example": "Even after moving abroad, we still keep in touch.",
+          "exampleFa": "حتی بعد از مهاجرت، هنوز در ارتباطیم.",
+          "note": "متضاد: lose touch with someone."
+        },
+        {
+          "id": "fc-i-01-c07",
+          "word": "mutual",
+          "ipa": "/ˈmjuːtʃuəl/",
+          "pos": "adj",
+          "fa": "متقابل، مشترک",
+          "example": "We met through a mutual friend in college.",
+          "exampleFa": "از طریق یک دوست مشترک در دانشگاه آشنا شدیم.",
+          "note": "هم‌آیی: mutual respect / mutual friend."
+        },
+        {
+          "id": "fc-i-01-c08",
+          "word": "first impression",
+          "ipa": "/fɜːrst ɪmˈpreʃn/",
+          "pos": "noun phrase",
+          "fa": "برداشت اول",
+          "example": "You never get a second chance to make a good first impression.",
+          "exampleFa": "هیچ‌وقت فرصت دومی برای ساختن برداشت اول خوب نداری.",
+          "note": "هم‌آیی: make a good/bad impression."
+        },
+        {
+          "id": "fc-i-01-c09",
+          "word": "empathy",
+          "ipa": "/ˈempəθi/",
+          "pos": "noun",
+          "fa": "همدلی",
+          "example": "Great leaders listen with genuine empathy.",
+          "exampleFa": "رهبران بزرگ با همدلی واقعی گوش می‌دهند.",
+          "note": "تفاوت با sympathy: empathy درک عمیق احساس دیگری، sympathy دلسوزی."
+        },
+        {
+          "id": "fc-i-01-c10",
+          "word": "generous",
+          "ipa": "/ˈdʒenərəs/",
+          "pos": "adj",
+          "fa": "دست‌ودلباز، سخاوتمند",
+          "example": "They were incredibly generous with their time.",
+          "exampleFa": "در گذاشتن وقتشان فوق‌العاده سخاوتمند بودند.",
+          "note": "متضاد: stingy / mean."
+        },
+        {
+          "id": "fc-i-01-c11",
+          "word": "outspoken",
+          "ipa": "/ˌaʊtˈspoʊkən/",
+          "pos": "adj",
+          "fa": "رک‌گو و صریح",
+          "example": "She's an outspoken critic of unfair policies.",
+          "exampleFa": "او منتقد صریح سیاست‌های ناعادلانه است.",
+          "note": "بسیار دقیق‌تر از «honest» برای کسی که بی‌پرده نظرش را می‌گوید."
+        },
+        {
+          "id": "fc-i-01-c12",
+          "word": "drift apart",
+          "ipa": "/drɪft əˈpɑːrt/",
+          "pos": "phrasal verb",
+          "fa": "کم‌کم از هم فاصله گرفتن",
+          "example": "We were best friends in school, but we slowly drifted apart.",
+          "exampleFa": "در مدرسه صمیمی‌ترین دوست بودیم، اما کم‌کم از هم فاصله گرفتیم.",
+          "note": "اصطلاحی فوق‌العاده طبیعی برای روابط."
+        },
+        {
+          "id": "fc-i-01-c13",
+          "word": "bond",
+          "ipa": "/bɑːnd/",
+          "pos": "noun / verb",
+          "fa": "پیوند عاطفی / صمیمی شدن",
+          "example": "We bonded over our shared love of classic cinema.",
+          "exampleFa": "سر علاقه‌ی مشترکمان به سینمای کلاسیک با هم صمیمی شدیم.",
+          "note": "هم‌آیی: a strong bond / bond over sth."
+        },
+        {
+          "id": "fc-i-01-c14",
+          "word": "awkward",
+          "ipa": "/ˈɔːkwərd/",
+          "pos": "adj",
+          "fa": "معذب‌کننده، ناجور",
+          "example": "There was an awkward silence after his comment.",
+          "exampleFa": "بعد از حرفش سکوت معذب‌کننده‌ای برقرار شد.",
+          "note": "هم‌آیی: awkward silence / feel awkward."
+        },
+        {
+          "id": "fc-i-01-c15",
+          "word": "trustworthy",
+          "ipa": "/ˈtrʌstwɜːrði/",
+          "pos": "adj",
+          "fa": "قابل‌اعتماد و امین",
+          "example": "Only share sensitive data with trustworthy sources.",
+          "exampleFa": "داده‌های حساس را فقط با منابع قابل‌اعتماد به اشتراک بگذار.",
+          "note": "واژه‌ی سطح B2 عالی به‌جای «good person»."
+        }
+      ]
+    },
+    {
+      "id": "fc-i-02",
+      "level": "intermediate",
+      "titleEn": "Career, Workplace & Meetings",
+      "titleFa": "مسیر شغلی، محیط کار و جلسات",
+      "cards": [
+        {
+          "id": "fc-i-02-c01",
+          "word": "promotion",
+          "ipa": "/prəˈmoʊʃn/",
+          "pos": "noun",
+          "fa": "ارتقای شغلی",
+          "example": "She got a well-deserved promotion to senior lead.",
+          "exampleFa": "ارتقای کاملاً شایسته‌ای به رهبر ارشد گرفت.",
+          "note": "هم‌آیی: get a promotion."
+        },
+        {
+          "id": "fc-i-02-c02",
+          "word": "workload",
+          "ipa": "/ˈwɜːrkloʊd/",
+          "pos": "noun",
+          "fa": "حجم کار",
+          "example": "Our workload doubled right before the launch.",
+          "exampleFa": "درست قبل از انتشار، حجم کارمان دو برابر شد.",
+          "note": "هم‌آیی: heavy workload / manage your workload."
+        },
+        {
+          "id": "fc-i-02-c03",
+          "word": "burnout",
+          "ipa": "/ˈbɜːrnaʊt/",
+          "pos": "noun",
+          "fa": "فرسودگی شغلی",
+          "example": "Working seventy hours a week is a fast track to burnout.",
+          "exampleFa": "هفتاد ساعت کار در هفته مسیر سریع فرسودگی شغلی است.",
+          "note": "هم‌آیی: suffer from burnout / prevent burnout."
+        },
+        {
+          "id": "fc-i-02-c04",
+          "word": "negotiate",
+          "ipa": "/nɪˈɡoʊʃieɪt/",
+          "pos": "verb",
+          "fa": "مذاکره کردن",
+          "example": "Always research market rates before you negotiate your salary.",
+          "exampleFa": "قبل از مذاکره‌ی حقوق حتماً نرخ بازار را بررسی کن.",
+          "note": "هم‌آیی: negotiate a contract / negotiate terms."
+        },
+        {
+          "id": "fc-i-02-c05",
+          "word": "collaborate",
+          "ipa": "/kəˈlæbəreɪt/",
+          "pos": "verb",
+          "fa": "همکاری تخصصی کردن",
+          "example": "Engineers and designers collaborate closely on every feature.",
+          "exampleFa": "مهندسان و طراحان روی هر ویژگی همکاری نزدیک دارند.",
+          "note": "حرف اضافه: collaborate WITH sb ON sth."
+        },
+        {
+          "id": "fc-i-02-c06",
+          "word": "feedback",
+          "ipa": "/ˈfiːdbæk/",
+          "pos": "noun (U)",
+          "fa": "بازخورد",
+          "example": "Constructive feedback helps teams grow faster.",
+          "exampleFa": "بازخورد سازنده به رشد سریع‌تر تیم‌ها کمک می‌کند.",
+          "note": "غیرقابل‌شمارش! هرگز feedbacks نگو."
+        },
+        {
+          "id": "fc-i-02-c07",
+          "word": "agenda",
+          "ipa": "/əˈdʒendə/",
+          "pos": "noun",
+          "fa": "دستور جلسه",
+          "example": "Let's stick to the agenda so we finish on time.",
+          "exampleFa": "بیایید به دستور جلسه پایبند بمانیم تا سر وقت تمام کنیم.",
+          "note": "هم‌آیی: on the agenda / set the agenda."
+        },
+        {
+          "id": "fc-i-02-c08",
+          "word": "delegate",
+          "ipa": "/ˈdelɪɡeɪt/",
+          "pos": "verb",
+          "fa": "تفویض اختیار کردن",
+          "example": "Good managers know how to delegate routine tasks.",
+          "exampleFa": "مدیران خوب می‌دانند چطور کارهای تکراری را تفویض کنند.",
+          "note": "تلفظ فعل: دِلِگِیت."
+        },
+        {
+          "id": "fc-i-02-c09",
+          "word": "resign",
+          "ipa": "/rɪˈzaɪn/",
+          "pos": "verb",
+          "fa": "استعفا دادن",
+          "example": "He resigned from his position to start his own studio.",
+          "exampleFa": "از سمتش استعفا داد تا استودیوی خودش را راه بیندازد.",
+          "note": "حرف اضافه: resign FROM a job."
+        },
+        {
+          "id": "fc-i-02-c10",
+          "word": "laid off",
+          "ipa": "/leɪd ɔːf/",
+          "pos": "adj / phrasal",
+          "fa": "تعدیل نیرو شدن",
+          "example": "Hundreds of tech workers were laid off during the downturn.",
+          "exampleFa": "صدها نیروی فناوری در رکود تعدیل شدند.",
+          "note": "تفاوت با fired: laid off به دلیل شرایط شرکت است نه خطای فرد."
+        },
+        {
+          "id": "fc-i-02-c11",
+          "word": "freelance",
+          "ipa": "/ˈfriːlæns/",
+          "pos": "adj / verb",
+          "fa": "آزادکار (فریلنس)",
+          "example": "She works as a freelance translator and editor.",
+          "exampleFa": "او به عنوان مترجم و ویراستار آزادکار فعالیت می‌کند.",
+          "note": "هم‌آیی: freelance work / go freelance."
+        },
+        {
+          "id": "fc-i-02-c12",
+          "word": "productivity",
+          "ipa": "/ˌproʊdʌkˈtɪvəti/",
+          "pos": "noun",
+          "fa": "بهره‌وری",
+          "example": "Short breaks actually boost afternoon productivity.",
+          "exampleFa": "استراحت‌های کوتاه واقعاً بهره‌وری بعدازظهر را بالا می‌برند.",
+          "note": "هم‌آیی: boost / increase productivity."
+        },
+        {
+          "id": "fc-i-02-c13",
+          "word": "in charge of",
+          "ipa": "/ɪn tʃɑːrdʒ ʌv/",
+          "pos": "phrase",
+          "fa": "مسئولِ بخشی بودن",
+          "example": "Who's in charge of reviewing the final draft?",
+          "exampleFa": "چه کسی مسئول بررسی نسخه‌ی نهایی است؟",
+          "note": "حرف اضافه: in charge OF."
+        },
+        {
+          "id": "fc-i-02-c14",
+          "word": "initiative",
+          "ipa": "/ɪˈnɪʃətɪv/",
+          "pos": "noun",
+          "fa": "ابتکار عمل",
+          "example": "Employers love candidates who take the initiative.",
+          "exampleFa": "کارفرماها عاشق داوطلبانی هستند که ابتکار عمل به خرج می‌دهند.",
+          "note": "هم‌آیی طلایی: take the initiative."
+        },
+        {
+          "id": "fc-i-02-c15",
+          "word": "perk",
+          "ipa": "/pɜːrk/",
+          "pos": "noun",
+          "fa": "مزایای جانبی شغل",
+          "example": "Flexible hours are the biggest perk of this role.",
+          "exampleFa": "ساعت کاری منعطف بزرگ‌ترین مزیت این شغل است.",
+          "note": "مثلاً بیمه‌ی تکمیلی، دورکاری، کمک‌هزینه‌ی یادگیری."
+        }
+      ]
+    },
+    {
+      "id": "fc-i-03",
+      "level": "intermediate",
+      "titleEn": "Education, Media & Modern Lifestyle",
+      "titleFa": "آموزش، رسانه و سبک زندگی مدرن",
+      "cards": [
+        {
+          "id": "fc-i-03-c01",
+          "word": "curriculum",
+          "ipa": "/kəˈrɪkjələm/",
+          "pos": "noun",
+          "fa": "برنامه‌ی درسی، سرفصل",
+          "example": "Critical thinking should be part of every school curriculum.",
+          "exampleFa": "تفکر انتقادی باید بخشی از برنامه‌ی درسی هر مدرسه باشد.",
+          "note": "جمع رسمی: curricula (یا curriculums)."
+        },
+        {
+          "id": "fc-i-03-c02",
+          "word": "literacy",
+          "ipa": "/ˈlɪtərəsi/",
+          "pos": "noun",
+          "fa": "سواد (عمومی، رسانه‌ای، دیجیتال)",
+          "example": "Media literacy is essential in the age of misinformation.",
+          "exampleFa": "سواد رسانه‌ای در عصر اطلاعات نادرست حیاتی است.",
+          "note": "هم‌آیی: digital literacy / financial literacy."
+        },
+        {
+          "id": "fc-i-03-c03",
+          "word": "bias",
+          "ipa": "/ˈbaɪəs/",
+          "pos": "noun",
+          "fa": "سوگیری ذهنی",
+          "example": "We all need to watch out for confirmation bias.",
+          "exampleFa": "همه‌ی ما باید مراقب سوگیری تأییدی باشیم.",
+          "note": "صفت: biased (سوگیرانه) / unbiased (بی‌طرف)."
+        },
+        {
+          "id": "fc-i-03-c04",
+          "word": "reliable source",
+          "ipa": "/rɪˈlaɪəbl sɔːrs/",
+          "pos": "noun phrase",
+          "fa": "منبع معتبر",
+          "example": "Always verify viral claims against a reliable source.",
+          "exampleFa": "ادعاهای وایرال را همیشه با یک منبع معتبر راستی‌آزمایی کن.",
+          "note": "کلیدی برای مباحث رسانه و اخبار."
+        },
+        {
+          "id": "fc-i-03-c05",
+          "word": "binge-watch",
+          "ipa": "/ˈbɪndʒ wɑːtʃ/",
+          "pos": "verb",
+          "fa": "تماشای پشت‌سرهم چندین قسمت سریال",
+          "example": "We binge-watched the entire season over the weekend.",
+          "exampleFa": "آخر هفته کل فصل را پشت‌سرهم تماشا کردیم.",
+          "note": "واژه‌ای بسیار طبیعی و روزآمد."
+        },
+        {
+          "id": "fc-i-03-c06",
+          "word": "distraction",
+          "ipa": "/dɪˈstrækʃn/",
+          "pos": "noun",
+          "fa": "عامل حواس‌پرتی",
+          "example": "Phone notifications are my biggest distraction.",
+          "exampleFa": "اعلان‌های گوشی بزرگ‌ترین عامل حواس‌پرتی من هستند.",
+          "note": "فعل: distract / صفت: distracted."
+        },
+        {
+          "id": "fc-i-03-c07",
+          "word": "work-life balance",
+          "ipa": "/ˌwɜːrk laɪf ˈbæləns/",
+          "pos": "noun",
+          "fa": "تعادل کار و زندگی",
+          "example": "Remote work improved my work-life balance significantly.",
+          "exampleFa": "دورکاری تعادل کار و زندگی‌ام را به شکل چشمگیری بهتر کرد.",
+          "note": "اصطلاح ثابت و فوق‌العاده پرکاربرد در مکالمه و نگارش."
+        },
+        {
+          "id": "fc-i-03-c08",
+          "word": "sedentary",
+          "ipa": "/ˈsedənteri/",
+          "pos": "adj",
+          "fa": "کم‌تحرک و پشت‌میزنشین",
+          "example": "A sedentary lifestyle increases long-term health risks.",
+          "exampleFa": "سبک زندگی کم‌تحرک ریسک‌های سلامت بلندمدت را بالا می‌برد.",
+          "note": "هم‌آیی طلایی: sedentary lifestyle."
+        },
+        {
+          "id": "fc-i-03-c09",
+          "word": "mindful",
+          "ipa": "/ˈmaɪndfəl/",
+          "pos": "adj",
+          "fa": "آگاه و باحضور ذهن",
+          "example": "Try to be more mindful of how you spend your attention.",
+          "exampleFa": "سعی کن آگاهانه‌تر حواست باشد توجهت را صرف چه چیزی می‌کنی.",
+          "note": "حرف اضافه: mindful OF."
+        },
+        {
+          "id": "fc-i-03-c10",
+          "word": "enroll",
+          "ipa": "/ɪnˈroʊl/",
+          "pos": "verb",
+          "fa": "ثبت‌نام کردن در دوره/دانشگاه",
+          "example": "I enrolled in an online data-science course.",
+          "exampleFa": "در یک دوره‌ی آنلاین علم داده ثبت‌نام کردم.",
+          "note": "حرف اضافه: enroll IN."
+        },
+        {
+          "id": "fc-i-03-c11",
+          "word": "self-taught",
+          "ipa": "/ˌself ˈtɔːt/",
+          "pos": "adj",
+          "fa": "خودآموز",
+          "example": "Many top programmers are largely self-taught.",
+          "exampleFa": "بسیاری از برنامه‌نویسان برتر تا حد زیادی خودآموزند.",
+          "note": "دقیق برای توصیف یادگیری مستقل."
+        },
+        {
+          "id": "fc-i-03-c12",
+          "word": "headline",
+          "ipa": "/ˈhedlaɪn/",
+          "pos": "noun",
+          "fa": "تیتر خبر",
+          "example": "Don't judge an article just by its headline.",
+          "exampleFa": "مقاله‌ای را فقط از روی تیترش قضاوت نکن.",
+          "note": "هم‌آیی: make headlines (خبرساز شدن)."
+        },
+        {
+          "id": "fc-i-03-c13",
+          "word": "algorithm",
+          "ipa": "/ˈælɡərɪðəm/",
+          "pos": "noun",
+          "fa": "الگوریتم",
+          "example": "Social media algorithms reward outrage over nuance.",
+          "exampleFa": "الگوریتم‌های شبکه‌های اجتماعی به خشم بیشتر از ظرافت پاداش می‌دهند.",
+          "note": "کلیدی برای موضوعات فناوری و جامعه."
+        },
+        {
+          "id": "fc-i-03-c14",
+          "word": "well-being",
+          "ipa": "/ˌwel ˈbiːɪŋ/",
+          "pos": "noun",
+          "fa": "بهزیستی و سلامت جسمی-روانی",
+          "example": "Sleep quality is the foundation of mental well-being.",
+          "exampleFa": "کیفیت خواب پایه‌ی سلامت و بهزیستی روان است.",
+          "note": "هم‌آیی: physical and mental well-being."
+        },
+        {
+          "id": "fc-i-03-c15",
+          "word": "perspective",
+          "ipa": "/pərˈspektɪv/",
+          "pos": "noun",
+          "fa": "دیدگاه، زاویه‌ی نگاه",
+          "example": "Traveling alone really broadens your perspective.",
+          "exampleFa": "تنهایی سفر کردن واقعاً دیدگاهت را وسعت می‌دهد.",
+          "note": "هم‌آیی: broaden your perspective / from my perspective."
+        }
+      ]
+    },
+    {
+      "id": "fc-i-04",
+      "level": "intermediate",
+      "titleEn": "Environment, Cities & Money",
+      "titleFa": "محیط زیست، شهرنشینی و اقتصاد شخصی",
+      "cards": [
+        {
+          "id": "fc-i-04-c01",
+          "word": "sustainable",
+          "ipa": "/səˈsteɪnəbl/",
+          "pos": "adj",
+          "fa": "پایدار و دوستدار آینده",
+          "example": "Cities need sustainable public transit systems.",
+          "exampleFa": "شهرها به سامانه‌های حمل‌ونقل عمومی پایدار نیاز دارند.",
+          "note": "هم‌آیی: sustainable growth / environmentally sustainable."
+        },
+        {
+          "id": "fc-i-04-c02",
+          "word": "renewable energy",
+          "ipa": "/rɪˈnuːəbl ˈenərdʒi/",
+          "pos": "noun phrase",
+          "fa": "انرژی تجدیدپذیر",
+          "example": "Solar and wind are the fastest-growing renewable energies.",
+          "exampleFa": "خورشیدی و بادی سریع‌ترین انرژی‌های تجدیدپذیر در حال رشدند.",
+          "note": "متضاد: fossil fuels (سوخت‌های فسیلی)."
+        },
+        {
+          "id": "fc-i-04-c03",
+          "word": "emissions",
+          "ipa": "/ɪˈmɪʃnz/",
+          "pos": "noun (plural)",
+          "fa": "گازهای آلاینده و گلخانه‌ای",
+          "example": "Electric buses help cut urban carbon emissions.",
+          "exampleFa": "اتوبوس‌های برقی به کاهش انتشار کربن شهری کمک می‌کنند.",
+          "note": "هم‌آیی: carbon emissions / reduce emissions."
+        },
+        {
+          "id": "fc-i-04-c04",
+          "word": "drought",
+          "ipa": "/draʊt/",
+          "pos": "noun",
+          "fa": "خشکسالی",
+          "example": "Several regions are facing severe drought this year.",
+          "exampleFa": "چندین منطقه امسال با خشکسالی شدید روبه‌رو هستند.",
+          "note": "تلفظش را دقت کن: دراوت (/draʊt/)."
+        },
+        {
+          "id": "fc-i-04-c05",
+          "word": "congestion",
+          "ipa": "/kənˈdʒestʃən/",
+          "pos": "noun",
+          "fa": "ترافیک سنگین و تراکم",
+          "example": "Expanding bike lanes can ease traffic congestion.",
+          "exampleFa": "گسترش مسیرهای دوچرخه می‌تواند ترافیک را سبک کند.",
+          "note": "هم‌آیی: traffic congestion."
+        },
+        {
+          "id": "fc-i-04-c06",
+          "word": "infrastructure",
+          "ipa": "/ˈɪnfrəstrʌktʃər/",
+          "pos": "noun (U)",
+          "fa": "زیرساخت",
+          "example": "Aging infrastructure requires massive investment.",
+          "exampleFa": "زیرساخت‌های فرسوده نیازمند سرمایه‌گذاری کلان است.",
+          "note": "هم‌آیی: public infrastructure / digital infrastructure."
+        },
+        {
+          "id": "fc-i-04-c07",
+          "word": "cost of living",
+          "ipa": "/kɔːst ʌv ˈlɪvɪŋ/",
+          "pos": "noun phrase",
+          "fa": "هزینه‌ی زندگی",
+          "example": "The cost of living in major capitals has skyrocketed.",
+          "exampleFa": "هزینه‌ی زندگی در پایتخت‌های بزرگ سر به فلک کشیده است.",
+          "note": "هم‌آیی: rising cost of living."
+        },
+        {
+          "id": "fc-i-04-c08",
+          "word": "budget",
+          "ipa": "/ˈbʌdʒɪt/",
+          "pos": "noun / verb",
+          "fa": "بودجه / بودجه‌بندی کردن",
+          "example": "We're traveling on a tight budget this summer.",
+          "exampleFa": "این تابستان با بودجه‌ی محدود سفر می‌کنیم.",
+          "note": "هم‌آیی: stick to a budget / on a tight budget."
+        },
+        {
+          "id": "fc-i-04-c09",
+          "word": "inflation",
+          "ipa": "/ɪnˈfleɪʃn/",
+          "pos": "noun",
+          "fa": "تورم",
+          "example": "High inflation erodes people's purchasing power.",
+          "exampleFa": "تورم بالا قدرت خرید مردم را فرسایش می‌دهد.",
+          "note": "هم‌آیی: tackle inflation / purchasing power."
+        },
+        {
+          "id": "fc-i-04-c10",
+          "word": "savings",
+          "ipa": "/ˈseɪvɪŋz/",
+          "pos": "noun (plural)",
+          "fa": "پس‌انداز",
+          "example": "Always keep an emergency fund in your savings.",
+          "exampleFa": "همیشه یک صندوق اضطراری در پس‌اندازت نگه دار.",
+          "note": "هم‌آیی: savings account / dip into savings."
+        },
+        {
+          "id": "fc-i-04-c11",
+          "word": "debt",
+          "ipa": "/det/",
+          "pos": "noun",
+          "fa": "بدهی",
+          "example": "They worked hard to pay off their debt in two years.",
+          "exampleFa": "سخت کار کردند تا بدهی‌شان را در دو سال تسویه کنند.",
+          "note": "حرف b در debt خوانده نمی‌شود! هم‌آیی: pay off debt."
+        },
+        {
+          "id": "fc-i-04-c12",
+          "word": "worthwhile",
+          "ipa": "/ˌwɜːrθˈwaɪl/",
+          "pos": "adj",
+          "fa": "ارزشمند و به‌صرفه (ارزش وقت/پول را دارد)",
+          "example": "Learning a second language is always a worthwhile investment.",
+          "exampleFa": "یادگیری زبان دوم همیشه سرمایه‌گذاری ارزشمندی است.",
+          "note": "هم‌آیی: make it worthwhile."
+        },
+        {
+          "id": "fc-i-04-c13",
+          "word": "urbanization",
+          "ipa": "/ˌɜːrbənəˈzeɪʃn/",
+          "pos": "noun",
+          "fa": "شهرنشینی سریع",
+          "example": "Rapid urbanization puts pressure on housing and water.",
+          "exampleFa": "شهرنشینی سریع بر مسکن و آب فشار می‌آورد.",
+          "note": "واژه‌ی کلیدی برای مقالات محیط زیست و جامعه."
+        },
+        {
+          "id": "fc-i-04-c14",
+          "word": "conservation",
+          "ipa": "/ˌkɑːnsərˈveɪʃn/",
+          "pos": "noun",
+          "fa": "حفاظت از محیط زیست و منابع",
+          "example": "Water conservation is everyone's responsibility.",
+          "exampleFa": "حفاظت از آب مسئولیت همه‌ی ماست.",
+          "note": "تفاوت با conversation (مکالمه) را دقت کن!"
+        },
+        {
+          "id": "fc-i-04-c15",
+          "word": "eco-friendly",
+          "ipa": "/ˌiːkoʊ ˈfrendli/",
+          "pos": "adj",
+          "fa": "سازگار با محیط زیست",
+          "example": "More consumers are switching to eco-friendly packaging.",
+          "exampleFa": "مصرف‌کنندگان بیشتری به سمت بسته‌بندی سازگار با محیط زیست می‌روند.",
+          "note": "مترادف رسمی‌تر: environmentally friendly."
+        }
+      ]
+    },
+    {
+      "id": "fc-i-05",
+      "level": "intermediate",
+      "titleEn": "Essential Phrasal Verbs",
+      "titleFa": "افعال عبارتی ضروری مکالمه",
+      "cards": [
+        {
+          "id": "fc-i-05-c01",
+          "word": "figure out",
+          "ipa": "/ˈfɪɡjər aʊt/",
+          "pos": "phrasal verb",
+          "fa": "سر از چیزی درآوردن، حل کردن",
+          "example": "It took me an hour to figure out the bug.",
+          "exampleFa": "یک ساعت طول کشید تا سر از آن باگ درآورم.",
+          "note": "جداشدنی: figure it out."
+        },
+        {
+          "id": "fc-i-05-c02",
+          "word": "come up with",
+          "ipa": "/kʌm ʌp wɪð/",
+          "pos": "phrasal verb",
+          "fa": "ایده یا راه‌حل ارائه دادن",
+          "example": "She came up with a brilliant design for the app.",
+          "exampleFa": "او ایده‌ی طراحی درخشانی برای اپلیکیشن ارائه داد.",
+          "note": "هم‌آیی: come up with an idea / a solution."
+        },
+        {
+          "id": "fc-i-05-c03",
+          "word": "put off",
+          "ipa": "/pʊt ɔːf/",
+          "pos": "phrasal verb",
+          "fa": "به تعویق انداختن",
+          "example": "Stop putting off difficult conversations.",
+          "exampleFa": "گفت‌وگوهای سخت را مدام عقب نینداز.",
+          "note": "بعد از put off فعل با -ing می‌آید (put off doing)."
+        },
+        {
+          "id": "fc-i-05-c04",
+          "word": "run out of",
+          "ipa": "/rʌn aʊt ʌv/",
+          "pos": "phrasal verb",
+          "fa": "تمام کردن چیزی (موجودی)",
+          "example": "We've run out of coffee beans again.",
+          "exampleFa": "باز دانه‌ی قهوه‌مان تمام شده.",
+          "note": "برای زمان هم عالی است: run out of time."
+        },
+        {
+          "id": "fc-i-05-c05",
+          "word": "turn down",
+          "ipa": "/tɜːrn daʊn/",
+          "pos": "phrasal verb",
+          "fa": "رد کردن پیشنهاد / کم کردن صدا",
+          "example": "He turned down the job offer because of the commute.",
+          "exampleFa": "پیشنهاد شغلی را به خاطر مسیر رفت‌وآمد رد کرد.",
+          "note": "هم‌آیی: turn down an offer / an invitation."
+        },
+        {
+          "id": "fc-i-05-c06",
+          "word": "carry on",
+          "ipa": "/ˈkæri ɑːn/",
+          "pos": "phrasal verb",
+          "fa": "ادامه دادن",
+          "example": "Sorry for interrupting — please carry on.",
+          "exampleFa": "ببخشید حرفتان را قطع کردم — لطفاً ادامه دهید.",
+          "note": "معادل طبیعی‌تر continue در مکالمه."
+        },
+        {
+          "id": "fc-i-05-c07",
+          "word": "look forward to",
+          "ipa": "/lʊk ˈfɔːrwərd tuː/",
+          "pos": "phrasal verb",
+          "fa": "بی‌صبرانه منتظر بودن",
+          "example": "I'm really looking forward to seeing you next week.",
+          "exampleFa": "واقعاً بی‌صبرانه منتظرم هفته‌ی بعد ببینمت.",
+          "note": "بعد از to حتماً V-ing یا اسم می‌آید (seeing نه see!)."
+        },
+        {
+          "id": "fc-i-05-c08",
+          "word": "break down",
+          "ipa": "/breɪk daʊn/",
+          "pos": "phrasal verb",
+          "fa": "خراب شدن ماشین / تجزیه کردن موضوع",
+          "example": "Let's break this complex problem down into small steps.",
+          "exampleFa": "بیا این مسئله‌ی پیچیده را به قدم‌های کوچک تقسیم کنیم.",
+          "note": "دو معنای بسیار پرکاربرد دارد."
+        },
+        {
+          "id": "fc-i-05-c09",
+          "word": "catch up",
+          "ipa": "/kætʃ ʌp/",
+          "pos": "phrasal verb",
+          "fa": "رسیدن به بقیه / تجدید دیدار و گپ زدن",
+          "example": "Let's grab coffee and catch up soon!",
+          "exampleFa": "بیا به‌زودی یک قهوه بخوریم و از هم خبر بگیریم!",
+          "note": "هم‌آیی: catch up with someone / catch up on sleep."
+        },
+        {
+          "id": "fc-i-05-c10",
+          "word": "end up",
+          "ipa": "/end ʌp/",
+          "pos": "phrasal verb",
+          "fa": "در نهایت سر از جایی/کاری درآوردن",
+          "example": "We planned to stay an hour, but ended up talking all night.",
+          "exampleFa": "قرار بود یک ساعت بمانیم، ولی آخرش تا صبح حرف زدیم.",
+          "note": "ساختار: end up + V-ing / place."
+        },
+        {
+          "id": "fc-i-05-c11",
+          "word": "give up",
+          "ipa": "/ɡɪv ʌp/",
+          "pos": "phrasal verb",
+          "fa": "تسلیم شدن / ترک کردن عادت",
+          "example": "He gave up smoking five years ago.",
+          "exampleFa": "پنج سال پیش سیگار را ترک کرد.",
+          "note": "بعد از give up فعل با -ing می‌آید."
+        },
+        {
+          "id": "fc-i-05-c12",
+          "word": "look into",
+          "ipa": "/lʊk ˈɪntuː/",
+          "pos": "phrasal verb",
+          "fa": "بررسی و تحقیق کردن درباره موضوعی",
+          "example": "Thanks for reporting this — I'll look into it right away.",
+          "exampleFa": "ممنون که گزارش دادی — همین الان بررسی‌اش می‌کنم.",
+          "note": "بسیار حرفه‌ای در ایمیل‌ها و محیط کار."
+        },
+        {
+          "id": "fc-i-05-c13",
+          "word": "point out",
+          "ipa": "/pɔɪnt aʊt/",
+          "pos": "phrasal verb",
+          "fa": "اشاره کردن، گوشزد کردن",
+          "example": "She pointed out a small error in the spreadsheet.",
+          "exampleFa": "او به یک خطای کوچک در جدول اشاره کرد.",
+          "note": "جایگزین طبیعی‌تر برای say/mention."
+        },
+        {
+          "id": "fc-i-05-c14",
+          "word": "take over",
+          "ipa": "/teɪk ˈoʊvər/",
+          "pos": "phrasal verb",
+          "fa": "مسئولیت یا کنترل چیزی را بر عهده گرفتن",
+          "example": "Who will take over the project while you're away?",
+          "exampleFa": "وقتی نیستی چه کسی پروژه را تحویل می‌گیرد؟",
+          "note": "هم در کار و هم در اخبار اقتصادی پرکاربرد است."
+        },
+        {
+          "id": "fc-i-05-c15",
+          "word": "work out",
+          "ipa": "/wɜːrk aʊt/",
+          "pos": "phrasal verb",
+          "fa": "ورزش کردن / به‌خوبی پیش رفتن",
+          "example": "Don't stress — everything will work out in the end.",
+          "exampleFa": "استرس نگیر — در نهایت همه چیز درست می‌شود.",
+          "note": "دو معنای روزمره‌ی فوق‌العاده پرکاربرد."
+        }
+      ]
+    },
+    {
+      "id": "fc-i-06",
+      "level": "intermediate",
+      "titleEn": "Natural Collocations & Everyday Idioms",
+      "titleFa": "هم‌آیی‌های طبیعی و اصطلاحات مکالمه",
+      "cards": [
+        {
+          "id": "fc-i-06-c01",
+          "word": "make sense",
+          "ipa": "/meɪk sens/",
+          "pos": "collocation",
+          "fa": "منطقی بودن، قابل‌درک بودن",
+          "example": "Now that you explain it like that, it makes total sense.",
+          "exampleFa": "الان که این‌طوری توضیح دادی کاملاً منطقی به نظر می‌رسد.",
+          "note": "هم‌آیی: makes total/perfect sense."
+        },
+        {
+          "id": "fc-i-06-c02",
+          "word": "take it for granted",
+          "ipa": "/teɪk ɪt fɔːr ˈɡræntɪd/",
+          "pos": "idiom",
+          "fa": "قدردان چیزی نبودن و بدیهی فرض کردنش",
+          "example": "We often take good health for granted until we get sick.",
+          "exampleFa": "اغلب تا مریض نشویم قدر سلامتی را نمی‌دانیم.",
+          "note": "اصطلاحی فوق‌العاده برای مکالمه و سطح پیشرفته."
+        },
+        {
+          "id": "fc-i-06-c03",
+          "word": "on the same page",
+          "ipa": "/ɑːn ðə seɪm peɪdʒ/",
+          "pos": "idiom",
+          "fa": "هم‌نظر و هماهنگ بودن",
+          "example": "Let's have a quick call to make sure we're on the same page.",
+          "exampleFa": "بیا یک تماس کوتاه بگیریم تا مطمئن شویم هماهنگیم.",
+          "note": "خیلی رایج در جلسات کاری آمریکایی."
+        },
+        {
+          "id": "fc-i-06-c04",
+          "word": "a piece of cake",
+          "ipa": "/ə piːs ʌv keɪk/",
+          "pos": "idiom",
+          "fa": "خیلی آسان (مثل آب خوردن)",
+          "example": "After all that practice, the interview was a piece of cake.",
+          "exampleFa": "بعد از آن همه تمرین، مصاحبه مثل آب خوردن بود.",
+          "note": "معادل رسمی‌تر: effortless / straightforward."
+        },
+        {
+          "id": "fc-i-06-c05",
+          "word": "break the ice",
+          "ipa": "/breɪk ði aɪs/",
+          "pos": "idiom",
+          "fa": "یخ جمع را شکستن",
+          "example": "He told a light joke to break the ice.",
+          "exampleFa": "یک شوخی سبک کرد تا یخ جمع بشکند.",
+          "note": "هم‌آیی: icebreaker (یخ‌شکن)."
+        },
+        {
+          "id": "fc-i-06-c06",
+          "word": "keep an eye on",
+          "ipa": "/kiːp ən aɪ ɑːn/",
+          "pos": "idiom",
+          "fa": "حواس به چیزی بودن، زیر نظر داشتن",
+          "example": "Could you keep an eye on my bag for a second?",
+          "exampleFa": "می‌شود یک لحظه حواست به کیفم باشد؟",
+          "note": "خیلی طبیعی‌تر از «watch my bag»."
+        },
+        {
+          "id": "fc-i-06-c07",
+          "word": "make up your mind",
+          "ipa": "/meɪk ʌp jʊr maɪnd/",
+          "pos": "idiom",
+          "fa": "تصمیم نهایی را گرفتن",
+          "example": "Take your time — you don't have to make up your mind today.",
+          "exampleFa": "عجله نکن — لازم نیست امروز تصمیم نهایی را بگیری.",
+          "note": "مترادف طبیعی decide."
+        },
+        {
+          "id": "fc-i-06-c08",
+          "word": "in the long run",
+          "ipa": "/ɪn ðə lɔːŋ rʌn/",
+          "pos": "idiom",
+          "fa": "در بلندمدت",
+          "example": "Buying quality tools saves money in the long run.",
+          "exampleFa": "خرید ابزار باکیفیت در بلندمدت پولت را حفظ می‌کند.",
+          "note": "هم در مکالمه و هم در رایتینگ سطح پیشرفته عالی است."
+        },
+        {
+          "id": "fc-i-06-c09",
+          "word": "out of the blue",
+          "ipa": "/aʊt ʌv ðə bluː/",
+          "pos": "idiom",
+          "fa": "یهویی و غیرمنتظره",
+          "example": "An old friend texted me completely out of the blue.",
+          "exampleFa": "یک دوست قدیمی کاملاً یهویی بهم پیام داد.",
+          "note": "بسیار پرکاربرد در خاطره‌گویی."
+        },
+        {
+          "id": "fc-i-06-c10",
+          "word": "pros and cons",
+          "ipa": "/proʊz ænd kɑːnz/",
+          "pos": "idiom",
+          "fa": "مزایا و معایب",
+          "example": "Let's weigh the pros and cons before deciding.",
+          "exampleFa": "بیا قبل از تصمیم‌گیری مزایا و معایب را بسنجیم.",
+          "note": "هم‌آیی: weigh the pros and cons."
+        },
+        {
+          "id": "fc-i-06-c11",
+          "word": "call it a day",
+          "ipa": "/kɔːl ɪt ə deɪ/",
+          "pos": "idiom",
+          "fa": "کار امروز را تمام کردن و تعطیل کردن",
+          "example": "We've been coding for nine hours — let's call it a day.",
+          "exampleFa": "نه ساعت است داریم کد می‌زنیم — بیا برای امروز تمامش کنیم.",
+          "note": "عبارت خیلی نیتیو برای پایان کار."
+        },
+        {
+          "id": "fc-i-06-c12",
+          "word": "get the hang of",
+          "ipa": "/ɡet ðə hæŋ ʌv/",
+          "pos": "idiom",
+          "fa": "قلق کاری را یاد گرفتن",
+          "example": "It felt tricky at first, but I'm finally getting the hang of it.",
+          "exampleFa": "اولش سخت بود، ولی بالاخره دارم قلقش را یاد می‌گیرم.",
+          "note": "عالی برای صحبت درباره یادگیری مهارت جدید."
+        },
+        {
+          "id": "fc-i-06-c13",
+          "word": "once in a blue moon",
+          "ipa": "/wʌns ɪn ə bluː muːn/",
+          "pos": "idiom",
+          "fa": "سالی یک‌بار، خیلی به‌ندرت",
+          "example": "I only eat fast food once in a blue moon.",
+          "exampleFa": "خیلی به‌ندرت فست‌فود می‌خورم.",
+          "note": "به‌جای «very rarely» در اسپیکینگ."
+        },
+        {
+          "id": "fc-i-06-c14",
+          "word": "the bottom line",
+          "ipa": "/ðə ˈbɑːtəm laɪn/",
+          "pos": "idiom",
+          "fa": "حرف آخر، نکته‌ی اصلی",
+          "example": "The bottom line is that consistency beats intensity.",
+          "exampleFa": "حرف آخر این است که تداوم بر شدت پیروز می‌شود.",
+          "note": "خیلی رایج در بیزینس و پادکست‌های آمریکایی."
+        },
+        {
+          "id": "fc-i-06-c15",
+          "word": "pull it off",
+          "ipa": "/pʊl ɪt ɔːf/",
+          "pos": "phrasal/idiom",
+          "fa": "از پس کاری سخت با موفقیت برآمدن",
+          "example": "Nobody thought we'd finish by Friday, yet we pulled it off!",
+          "exampleFa": "هیچ‌کس فکر نمی‌کرد تا جمعه تمام کنیم، ولی از پسش برآمدیم!",
+          "note": "حسِ موفقیت در یک چالش واقعی."
+        }
+      ]
+    },
+    {
+      "id": "fc-i-07",
+      "level": "intermediate",
+      "titleEn": "Debate, Opinions & Problem-Solving",
+      "titleFa": "بیان نظر، گفت‌وگو و حل مسئله",
+      "cards": [
+        {
+          "id": "fc-i-07-c01",
+          "word": "compromise",
+          "ipa": "/ˈkɑːmprəmaɪz/",
+          "pos": "noun / verb",
+          "fa": "سازش و نقطه‌ی مشترک",
+          "example": "Both sides had to compromise to reach an agreement.",
+          "exampleFa": "هر دو طرف مجبور شدند برای توافق کمی کوتاه بیایند.",
+          "note": "هم‌آیی: reach a compromise."
+        },
+        {
+          "id": "fc-i-07-c02",
+          "word": "drawback",
+          "ipa": "/ˈdrɔːbæk/",
+          "pos": "noun",
+          "fa": "عیب و نقطه‌ضعف",
+          "example": "The only drawback of this neighborhood is parking.",
+          "exampleFa": "تنها نقطه‌ضعف این محله جای پارک است.",
+          "note": "مترادف دقیق‌تر و شیک‌تر برای disadvantage."
+        },
+        {
+          "id": "fc-i-07-c03",
+          "word": "alternative",
+          "ipa": "/ɔːlˈtɜːrnətɪv/",
+          "pos": "noun / adj",
+          "fa": "گزینه‌ی جایگزین",
+          "example": "Taking the train is a greener alternative to flying.",
+          "exampleFa": "سوار شدن به قطار جایگزین سبزتری برای پرواز است.",
+          "note": "حرف اضافه ثابت: alternative TO."
+        },
+        {
+          "id": "fc-i-07-c04",
+          "word": "priority",
+          "ipa": "/praɪˈɔːrəti/",
+          "pos": "noun",
+          "fa": "اولویت",
+          "example": "Fixing the audio bugs is our top priority this week.",
+          "exampleFa": "رفع ایرادهای صوتی اولویت اول ما در این هفته است.",
+          "note": "هم‌آیی: top priority / set priorities."
+        },
+        {
+          "id": "fc-i-07-c05",
+          "word": "obstacle",
+          "ipa": "/ˈɑːbstəkl/",
+          "pos": "noun",
+          "fa": "مانع",
+          "example": "Fear of making mistakes is the biggest obstacle to fluency.",
+          "exampleFa": "ترس از اشتباه کردن بزرگ‌ترین مانع روانی گفتار است.",
+          "note": "هم‌آیی: overcome an obstacle."
+        },
+        {
+          "id": "fc-i-07-c06",
+          "word": "root cause",
+          "ipa": "/ruːt kɔːz/",
+          "pos": "noun phrase",
+          "fa": "ریشه‌ی اصلی مشکل",
+          "example": "We need to address the root cause, not just the symptoms.",
+          "exampleFa": "باید ریشه‌ی اصلی مشکل را حل کنیم، نه فقط علائم را.",
+          "note": "بسیار حرفه‌ای در تحلیل و مدیریت."
+        },
+        {
+          "id": "fc-i-07-c07",
+          "word": "consensus",
+          "ipa": "/kənˈsensəs/",
+          "pos": "noun",
+          "fa": "اجماع و توافق جمعی",
+          "example": "The team quickly reached a consensus on the design.",
+          "exampleFa": "تیم به‌سرعت روی طراحی به اجماع رسید.",
+          "note": "هم‌آیی: reach a consensus / growing consensus."
+        },
+        {
+          "id": "fc-i-07-c08",
+          "word": "controversial",
+          "ipa": "/ˌkɑːntrəˈvɜːrʃl/",
+          "pos": "adj",
+          "fa": "جنجالی و محل اختلاف‌نظر",
+          "example": "That policy turned out to be highly controversial.",
+          "exampleFa": "آن سیاست به‌شدت جنجالی از آب درآمد.",
+          "note": "هم‌آیی: a controversial topic/decision."
+        },
+        {
+          "id": "fc-i-07-c09",
+          "word": "convince",
+          "ipa": "/kənˈvɪns/",
+          "pos": "verb",
+          "fa": "متقاعد کردن",
+          "example": "Her clear data convinced everyone in the room.",
+          "exampleFa": "داده‌های شفاف او همه را در اتاق متقاعد کرد.",
+          "note": "ساختار: convince sb to do / convince sb that..."
+        },
+        {
+          "id": "fc-i-07-c10",
+          "word": "relevant",
+          "ipa": "/ˈreləvənt/",
+          "pos": "adj",
+          "fa": "مرتبط و به‌جا",
+          "example": "Please keep your examples relevant to the main question.",
+          "exampleFa": "لطفاً مثال‌هایت را مرتبط با پرسش اصلی نگه دار.",
+          "note": "متضاد: irrelevant (بی‌ربط)."
+        },
+        {
+          "id": "fc-i-07-c11",
+          "word": "criteria",
+          "ipa": "/kraɪˈtɪriə/",
+          "pos": "noun (plural)",
+          "fa": "معیارها",
+          "example": "What criteria did you use to pick the finalists?",
+          "exampleFa": "از چه معیارهایی برای انتخاب فینالیست‌ها استفاده کردید؟",
+          "note": "مفرد آن criterion است (با فعل مفرد)، جمع criteria (با فعل جمع)."
+        },
+        {
+          "id": "fc-i-07-c12",
+          "word": "assumption",
+          "ipa": "/əˈsʌmpʃn/",
+          "pos": "noun",
+          "fa": "پیش‌فرض",
+          "example": "Never act on an untested assumption.",
+          "exampleFa": "هرگز بر پایه‌ی یک پیش‌فرض آزموده‌نشده اقدام نکن.",
+          "note": "هم‌آیی: make an assumption / challenge an assumption."
+        },
+        {
+          "id": "fc-i-07-c13",
+          "word": "feasible",
+          "ipa": "/ˈfiːzəbl/",
+          "pos": "adj",
+          "fa": "شدنی و عملی",
+          "example": "Finishing the redesign in three days isn't feasible.",
+          "exampleFa": "تمام کردن بازطراحی در سه روز عملی نیست.",
+          "note": "مترادف: practical / realistic."
+        },
+        {
+          "id": "fc-i-07-c14",
+          "word": "trade-off",
+          "ipa": "/ˈtreɪd ɔːf/",
+          "pos": "noun",
+          "fa": "بده‌بستان و مصالحه بین دو ویژگی",
+          "example": "There's always a trade-off between speed and thoroughness.",
+          "exampleFa": "همیشه میان سرعت و دقت یک بده‌بستان وجود دارد.",
+          "note": "واژه‌ای فوق‌العاده دقیق در تصمیم‌گیری."
+        },
+        {
+          "id": "fc-i-07-c15",
+          "word": "take into account",
+          "ipa": "/teɪk ˈɪntuː əˈkaʊnt/",
+          "pos": "verb phrase",
+          "fa": "در نظر گرفتن",
+          "example": "We should take local weather into account when planning.",
+          "exampleFa": "هنگام برنامه‌ریزی باید آب‌وهوای محلی را در نظر بگیریم.",
+          "note": "مترادف رسمی‌تر: consider / factor in."
+        }
+      ]
+    },
+    {
+      "id": "fc-i-08",
+      "level": "intermediate",
+      "titleEn": "Storytelling, Memory & Time Expressions",
+      "titleFa": "روایتگری، خاطره و عبارات زمانی دقیق",
+      "cards": [
+        {
+          "id": "fc-i-08-c01",
+          "word": "vivid",
+          "ipa": "/ˈvɪvɪd/",
+          "pos": "adj",
+          "fa": "زنده، شفاف و پرجزئیات",
+          "example": "I still have vivid memories of my grandfather's garden.",
+          "exampleFa": "هنوز خاطرات زنده‌ای از باغ پدربزرگم دارم.",
+          "note": "هم‌آیی طلایی: vivid memory / vivid imagination."
+        },
+        {
+          "id": "fc-i-08-c02",
+          "word": "coincidence",
+          "ipa": "/koʊˈɪnsɪdəns/",
+          "pos": "noun",
+          "fa": "تصادف و هم‌زمانی عجیب",
+          "example": "Running into you at this airport is such a coincidence!",
+          "exampleFa": "برخوردن به تو در این فرودگاه عجب تصادف عجیبی است!",
+          "note": "هم‌آیی: by pure coincidence."
+        },
+        {
+          "id": "fc-i-08-c03",
+          "word": "meanwhile",
+          "ipa": "/ˈmiːnwaɪl/",
+          "pos": "adv",
+          "fa": "در همین حین، هم‌زمان",
+          "example": "I was preparing slides; meanwhile, Sara tested the audio.",
+          "exampleFa": "من اسلایدها را آماده می‌کردم؛ در همین حین سارا صدا را تست کرد.",
+          "note": "عالی برای روایت دو اتفاق هم‌زمان."
+        },
+        {
+          "id": "fc-i-08-c04",
+          "word": "eventually",
+          "ipa": "/ɪˈventʃuəli/",
+          "pos": "adv",
+          "fa": "در نهایت، سرانجام (پس از صبر یا تلاش)",
+          "example": "After months of practice, everything eventually clicked.",
+          "exampleFa": "پس از ماه‌ها تمرین، سرانجام همه‌چیز جا افتاد.",
+          "note": "تفاوت با finally: eventually حسِ نتیجه پس از فرایند طولانی دارد."
+        },
+        {
+          "id": "fc-i-08-c05",
+          "word": "out of nowhere",
+          "ipa": "/aʊt ʌv ˈnoʊwer/",
+          "pos": "phrase",
+          "fa": "از ناکجاآباد، یک‌دفعه",
+          "example": "A heavy hailstorm hit us completely out of nowhere.",
+          "exampleFa": "یک تگرگ شدید کاملاً یک‌دفعه غافلگیرمان کرد.",
+          "note": "خیلی طبیعی در روایت داستان."
+        },
+        {
+          "id": "fc-i-08-c06",
+          "word": "reminisce",
+          "ipa": "/ˌremɪˈnɪs/",
+          "pos": "verb",
+          "fa": "خاطره‌بازی کردن با لبخند",
+          "example": "We spent hours reminiscing about our university days.",
+          "exampleFa": "ساعت‌ها مشغول خاطره‌بازی درباره دوران دانشگاه بودیم.",
+          "note": "حرف اضافه ثابت: reminisce ABOUT."
+        },
+        {
+          "id": "fc-i-08-c07",
+          "word": "turning point",
+          "ipa": "/ˈtɜːrnɪŋ pɔɪnt/",
+          "pos": "noun phrase",
+          "fa": "نقطه‌ی عطف در زندگی یا داستان",
+          "example": "Moving to a new city was a major turning point for me.",
+          "exampleFa": "مهاجرت به شهر جدید نقطه‌ی عطف بزرگی برایم بود.",
+          "note": "هم‌آیی: a decisive turning point."
+        },
+        {
+          "id": "fc-i-08-c08",
+          "word": "suspense",
+          "ipa": "/səˈspens/",
+          "pos": "noun",
+          "fa": "تعلیق و هیجان انتظار",
+          "example": "The ending kept the whole theater in suspense.",
+          "exampleFa": "پایان‌بندی کل سالن سینما را در تعلیق نگه داشت.",
+          "note": "هم‌آیی: keep someone in suspense."
+        },
+        {
+          "id": "fc-i-08-c09",
+          "word": "unfold",
+          "ipa": "/ʌnˈfoʊld/",
+          "pos": "verb",
+          "fa": "به‌تدریج آشکار شدن و رقم خوردن",
+          "example": "We watched the whole story unfold in real time.",
+          "exampleFa": "دیدیم که کل ماجرا لحظه‌به‌لحظه رقم خورد.",
+          "note": "فعل بسیار شیک برای روایت."
+        },
+        {
+          "id": "fc-i-08-c10",
+          "word": "all of a sudden",
+          "ipa": "/ɔːl ʌv ə ˈsʌdn/",
+          "pos": "phrase",
+          "fa": "ناگهان، یک‌مرتبه",
+          "example": "All of a sudden, the power came back on.",
+          "exampleFa": "یک‌مرتبه برق دوباره وصل شد.",
+          "note": "طبیعی‌تر از «suddenly» در مکالمه."
+        },
+        {
+          "id": "fc-i-08-c11",
+          "word": "slip my mind",
+          "ipa": "/slɪp maɪ maɪnd/",
+          "pos": "idiom",
+          "fa": "از یادم رفت، از ذهنم پرید",
+          "example": "I meant to call you back, but it completely slipped my mind.",
+          "exampleFa": "می‌خواستم بهت زنگ بزنم ولی کاملاً از یادم رفت.",
+          "note": "بسیار رایج‌تر و مودبانه‌تر از «I forgot»."
+        },
+        {
+          "id": "fc-i-08-c12",
+          "word": "rings a bell",
+          "ipa": "/rɪŋz ə bel/",
+          "pos": "idiom",
+          "fa": "آشنا به نظر می‌رسد (انگار قبلاً شنیده‌ام)",
+          "example": "Her name definitely rings a bell, though I can't place her.",
+          "exampleFa": "اسمش قطعاً آشنا به نظر می‌رسد، هرچند یادم نمی‌آید کجا دیدمش.",
+          "note": "اصطلاحی فوق‌العاده نیتیو برای حافظه."
+        },
+        {
+          "id": "fc-i-08-c13",
+          "word": "in the nick of time",
+          "ipa": "/ɪn ðə nɪk ʌv taɪm/",
+          "pos": "idiom",
+          "fa": "درست در لحظه‌ی آخر (ثانیه‌ی نود)",
+          "example": "We reached the boarding gate in the nick of time.",
+          "exampleFa": "درست در لحظه‌ی آخر به گیت پرواز رسیدیم.",
+          "note": "هم‌معنی: just in time."
+        },
+        {
+          "id": "fc-i-08-c14",
+          "word": "at first glance",
+          "ipa": "/æt fɜːrst ɡlæns/",
+          "pos": "phrase",
+          "fa": "در نگاه اول",
+          "example": "At first glance, the puzzle looks deceptively simple.",
+          "exampleFa": "در نگاه اول، معما به‌طرز فریبنده‌ای ساده به نظر می‌رسد.",
+          "note": "عالی برای شروع تحلیل و مقایسه."
+        },
+        {
+          "id": "fc-i-08-c15",
+          "word": "long story short",
+          "ipa": "/lɔːŋ ˈstɔːri ʃɔːrt/",
+          "pos": "phrase",
+          "fa": "خلاصه‌اش اینکه (کوتاه بگم)",
+          "example": "Long story short, we missed the ferry and took a scenic bus.",
+          "exampleFa": "خلاصه‌اش اینکه کشتی را از دست دادیم و سوار یک اتوبوس خوش‌منظره شدیم.",
+          "note": "عبارت خیلی طبیعی برای جمع‌بندی خاطره."
+        }
+      ]
+    },
+    {
+      "id": "fc-a-01",
+      "level": "advanced",
+      "titleEn": "Academic Evidence, Hedging & Argument",
+      "titleFa": "استدلال علمی، شواهد و تلطیف",
+      "cards": [
+        {
+          "id": "fc-a-01-c01",
+          "word": "plausible",
+          "ipa": "/ˈplɔːzəbl/",
+          "pos": "adj",
+          "fa": "پذیرفتنی و محتمل از نظر منطقی",
+          "example": "That is a plausible explanation, though it lacks hard data.",
+          "exampleFa": "این توضیح منطقی و محتمل است، هرچند داده‌ی قطعی ندارد.",
+          "note": "a plausible hypothesis / highly plausible."
+        },
+        {
+          "id": "fc-a-01-c02",
+          "word": "corroborate",
+          "ipa": "/kəˈrɑːbəreɪt/",
+          "pos": "verb",
+          "fa": "تأیید و تقویت کردن با شاهد مستقل",
+          "example": "Three independent studies corroborate these findings.",
+          "exampleFa": "سه پژوهش مستقل این یافته‌ها را تأیید می‌کنند.",
+          "note": "خیلی دقیق‌تر از «prove» یا «support» در متون علمی."
+        },
+        {
+          "id": "fc-a-01-c03",
+          "word": "nuanced",
+          "ipa": "/ˈnuːɑːnst/",
+          "pos": "adj",
+          "fa": "ظریف، چندلایه و غیرسیاه‌وسفید",
+          "example": "The debate requires a far more nuanced perspective.",
+          "exampleFa": "این بحث نیازمند دیدگاهی بسیار ظریف‌تر و چندلایه‌تر است.",
+          "note": "a nuanced understanding / nuanced view."
+        },
+        {
+          "id": "fc-a-01-c04",
+          "word": "tentative",
+          "ipa": "/ˈtentətɪv/",
+          "pos": "adj",
+          "fa": "موقتی، محتاطانه و غیرقطعی",
+          "example": "The researchers drew only tentative conclusions from the pilot.",
+          "exampleFa": "پژوهشگران از آزمایش اولیه فقط نتایج محتاطانه‌ای گرفتند.",
+          "note": "هم‌آیی: tentative conclusion / tentative agreement."
+        },
+        {
+          "id": "fc-a-01-c05",
+          "word": "empirical",
+          "ipa": "/ɪmˈpɪrɪkl/",
+          "pos": "adj",
+          "fa": "تجربی و مبتنی بر مشاهده و داده",
+          "example": "Policy decisions should be grounded in empirical evidence.",
+          "exampleFa": "تصمیم‌های سیاستی باید بر شواهد تجربی استوار باشند.",
+          "note": "هم‌آیی طلایی: empirical evidence / empirical data."
+        },
+        {
+          "id": "fc-a-01-c06",
+          "word": "compelling",
+          "ipa": "/kəmˈpelɪŋ/",
+          "pos": "adj",
+          "fa": "قانع‌کننده و غیرقابل‌چشم‌پوشی",
+          "example": "She made a compelling case for redesigning the curriculum.",
+          "exampleFa": "او استدلال بسیار قانع‌کننده‌ای برای بازطراحی برنامه‌ی درسی ارائه کرد.",
+          "note": "هم‌آیی: a compelling argument / compelling reason."
+        },
+        {
+          "id": "fc-a-01-c07",
+          "word": "undermine",
+          "ipa": "/ˌʌndərˈmaɪn/",
+          "pos": "verb",
+          "fa": "تضعیف کردن، زیر سؤال بردن بنیان چیزی",
+          "example": "Misinformation can steadily undermine public trust.",
+          "exampleFa": "اطلاعات نادرست می‌تواند اعتماد عمومی را به‌تدریج تضعیف کند.",
+          "note": "undermine credibility / undermine trust."
+        },
+        {
+          "id": "fc-a-01-c08",
+          "word": "scrutinize",
+          "ipa": "/ˈskruːtənaɪz/",
+          "pos": "verb",
+          "fa": "به‌دقت موشکافی و بازبینی کردن",
+          "example": "Every statistical claim must be closely scrutinized.",
+          "exampleFa": "هر ادعای آماری باید به‌دقت موشکافی شود.",
+          "note": "جایگزین C2 برای «check carefully»."
+        },
+        {
+          "id": "fc-a-01-c09",
+          "word": "substantiate",
+          "ipa": "/səbˈstænʃieɪt/",
+          "pos": "verb",
+          "fa": "با سند و مدرک اثبات کردن",
+          "example": "He failed to substantiate his allegations with data.",
+          "exampleFa": "او نتوانست ادعاهایش را با داده مستند کند.",
+          "note": "هم‌آیی: substantiate a claim."
+        },
+        {
+          "id": "fc-a-01-c10",
+          "word": "fallacy",
+          "ipa": "/ˈfæləsi/",
+          "pos": "noun",
+          "fa": "مغالطه و خطای منطقی",
+          "example": "Assuming correlation implies causation is a classic fallacy.",
+          "exampleFa": "این فرض که همبستگی به معنای علیت است یک مغالطه‌ی کلاسیک است.",
+          "note": "هم‌آیی: logical fallacy."
+        },
+        {
+          "id": "fc-a-01-c11",
+          "word": "discrepancy",
+          "ipa": "/dɪˈskrepənsi/",
+          "pos": "noun",
+          "fa": "تناقض و ناهماهنگی بین دو داده/گزارش",
+          "example": "The audit uncovered a sharp discrepancy in the figures.",
+          "exampleFa": "حسابرسی یک ناهماهنگی شدید در ارقام آشکار کرد.",
+          "note": "هم‌آیی: a glaring discrepancy."
+        },
+        {
+          "id": "fc-a-01-c12",
+          "word": "mitigate",
+          "ipa": "/ˈmɪtɪɡeɪt/",
+          "pos": "verb",
+          "fa": "کاهش دادن شدت آسیب یا ریسک",
+          "example": "Early warning systems help mitigate the impact of floods.",
+          "exampleFa": "سامانه‌های هشدار زودهنگام شدت آسیب سیل را کاهش می‌دهند.",
+          "note": "mitigate risks / mitigate climate impacts."
+        },
+        {
+          "id": "fc-a-01-c13",
+          "word": "unequivocal",
+          "ipa": "/ˌʌnɪˈkwɪvəkl/",
+          "pos": "adj",
+          "fa": "صریح، قاطع و بدون ابهام",
+          "example": "The scientific consensus on the issue is unequivocal.",
+          "exampleFa": "اجماع علمی درباره‌ی این موضوع صریح و بی‌ابهام است.",
+          "note": "قید آن: unequivocally."
+        },
+        {
+          "id": "fc-a-01-c14",
+          "word": "premise",
+          "ipa": "/ˈpremɪs/",
+          "pos": "noun",
+          "fa": "پیش‌فرض و مقدمه‌ی استدلال",
+          "example": "The entire argument rests on a flawed premise.",
+          "exampleFa": "کل استدلال بر یک پیش‌فرض معیوب استوار است.",
+          "note": "هم‌آیی: flawed premise / basic premise."
+        },
+        {
+          "id": "fc-a-01-c15",
+          "word": "exacerbate",
+          "ipa": "/ɪɡˈzæsərbeɪt/",
+          "pos": "verb",
+          "fa": "بدتر و حادتر کردن یک مشکل",
+          "example": "Rising rents have exacerbated urban inequality.",
+          "exampleFa": "افزایش اجاره‌ها نابرابری شهری را حادتر کرده است.",
+          "note": "فقط برای مشکلات منفی به‌کار می‌رود! جایگزین C2 برای make worse."
+        }
+      ]
+    },
+    {
+      "id": "fc-a-02",
+      "level": "advanced",
+      "titleEn": "Economy, Policy & Global Affairs",
+      "titleFa": "اقتصاد، سیاست‌گذاری و مسائل جهانی",
+      "cards": [
+        {
+          "id": "fc-a-02-c01",
+          "word": "allocate",
+          "ipa": "/ˈæləkeɪt/",
+          "pos": "verb",
+          "fa": "تخصیص دادن (بودجه، منابع)",
+          "example": "Governments must allocate more funds to preventive healthcare.",
+          "exampleFa": "دولت‌ها باید بودجه‌ی بیشتری به بهداشت پیشگیرانه تخصیص دهند.",
+          "note": "هم‌آیی: allocate resources / allocate funding."
+        },
+        {
+          "id": "fc-a-02-c02",
+          "word": "incentive",
+          "ipa": "/ɪnˈsentɪv/",
+          "pos": "noun",
+          "fa": "مشوق (مالی یا رفتاری)",
+          "example": "Tax breaks provide a strong incentive for clean energy.",
+          "exampleFa": "معافیت‌های مالیاتی مشوق قدرتمندی برای انرژی پاک ایجاد می‌کنند.",
+          "note": "هم‌آیی: financial incentive / create an incentive."
+        },
+        {
+          "id": "fc-a-02-c03",
+          "word": "disparity",
+          "ipa": "/dɪˈspærəti/",
+          "pos": "noun",
+          "fa": "شکاف و نابرابری چشمگیر",
+          "example": "The income disparity between regions continues to widen.",
+          "exampleFa": "شکاف درآمدی بین مناطق همچنان در حال گسترش است.",
+          "note": "هم‌آیی: growing disparity / wealth disparity."
+        },
+        {
+          "id": "fc-a-02-c04",
+          "word": "viable",
+          "ipa": "/ˈvaɪəbl/",
+          "pos": "adj",
+          "fa": "عملی، شدنی و پایدار از نظر اقتصادی",
+          "example": "Hydrogen planes are not yet a commercially viable option.",
+          "exampleFa": "هواپیماهای هیدروژنی هنوز گزینه‌ی تجاری عملی نیستند.",
+          "note": "هم‌آیی: a viable alternative / economically viable."
+        },
+        {
+          "id": "fc-a-02-c05",
+          "word": "stringent",
+          "ipa": "/ˈstrɪndʒənt/",
+          "pos": "adj",
+          "fa": "سخت‌گیرانه و دقیق (قوانین، استانداردها)",
+          "example": "Airlines must comply with stringent safety regulations.",
+          "exampleFa": "خطوط هوایی باید از مقررات ایمنی سخت‌گیرانه پیروی کنند.",
+          "note": "stringent regulations / stringent criteria."
+        },
+        {
+          "id": "fc-a-02-c06",
+          "word": "subsidize",
+          "ipa": "/ˈsʌbsɪdaɪz/",
+          "pos": "verb",
+          "fa": "یارانه دادن",
+          "example": "Many cities subsidize public transit to reduce car use.",
+          "exampleFa": "بسیاری از شهرها برای کاهش مصرف خودرو به حمل‌ونقل عمومی یارانه می‌دهند.",
+          "note": "اسم: subsidy / subsidies."
+        },
+        {
+          "id": "fc-a-02-c07",
+          "word": "volatile",
+          "ipa": "/ˈvɑːlətl/",
+          "pos": "adj",
+          "fa": "پرنوسان و بی‌ثبات",
+          "example": "Cryptocurrency markets remain notoriously volatile.",
+          "exampleFa": "بازارهای رمزارز همچنان به‌شدت پرنوسان باقی مانده‌اند.",
+          "note": "هم‌آیی: volatile market / volatile prices."
+        },
+        {
+          "id": "fc-a-02-c08",
+          "word": "accountability",
+          "ipa": "/əˌkaʊntəˈbɪləti/",
+          "pos": "noun",
+          "fa": "پاسخ‌گویی و مسئولیت‌پذیری",
+          "example": "Transparency is the cornerstone of institutional accountability.",
+          "exampleFa": "شفافیت سنگ‌بنای پاسخ‌گویی نهادی است.",
+          "note": "هم‌آیی: hold someone accountable."
+        },
+        {
+          "id": "fc-a-02-c09",
+          "word": "pragmatic",
+          "ipa": "/præɡˈmætɪk/",
+          "pos": "adj",
+          "fa": "عمل‌گرا و واقع‌بین",
+          "example": "We need a pragmatic approach rather than ideological slogans.",
+          "exampleFa": "به‌جای شعارهای ایدئولوژیک به رویکردی عمل‌گرا نیاز داریم.",
+          "note": "متضاد: idealistic / dogmatic."
+        },
+        {
+          "id": "fc-a-02-c10",
+          "word": "stagnation",
+          "ipa": "/stæɡˈneɪʃn/",
+          "pos": "noun",
+          "fa": "رکود و درجا زدن",
+          "example": "Low investment can trap an economy in prolonged stagnation.",
+          "exampleFa": "سرمایه‌گذاری پایین می‌تواند اقتصاد را در رکود طولانی گرفتار کند.",
+          "note": "صفت: stagnant."
+        },
+        {
+          "id": "fc-a-02-c11",
+          "word": "deterrent",
+          "ipa": "/dɪˈtɜːrənt/",
+          "pos": "noun",
+          "fa": "عامل بازدارنده",
+          "example": "Heavy fines act as an effective deterrent against littering.",
+          "exampleFa": "جریمه‌های سنگین به عنوان عامل بازدارنده‌ی مؤثری عمل می‌کنند.",
+          "note": "هم‌آیی: act as a deterrent."
+        },
+        {
+          "id": "fc-a-02-c12",
+          "word": "grassroots",
+          "ipa": "/ˈɡræsruts/",
+          "pos": "adj",
+          "fa": "مردم‌نهاد و از پایین به بالا",
+          "example": "The recycling drive began as a grassroots community effort.",
+          "exampleFa": "پویش بازیافت به عنوان یک حرکت مردم‌نهاد محلی آغاز شد.",
+          "note": "هم‌آیی: grassroots movement."
+        },
+        {
+          "id": "fc-a-02-c13",
+          "word": "unprecedented",
+          "ipa": "/ʌnˈpresɪdentɪd/",
+          "pos": "adj",
+          "fa": "بی‌سابقه",
+          "example": "The region experienced unprecedented heatwaves last summer.",
+          "exampleFa": "منطقه تابستان گذشته موج‌های گرمای بی‌سابقه‌ای تجربه کرد.",
+          "note": "به‌اندازه استفاده کن؛ در سطح پیشرفته دقیق و سنجیده است."
+        },
+        {
+          "id": "fc-a-02-c14",
+          "word": "lucrative",
+          "ipa": "/ˈluːkrətɪv/",
+          "pos": "adj",
+          "fa": "پرسود و پردرآمد",
+          "example": "Cybersecurity has become an increasingly lucrative field.",
+          "exampleFa": "امنیت سایبری به حوزه‌ای روزبه‌روز پردرآمدتر تبدیل شده است.",
+          "note": "هم‌آیی: a lucrative market / career."
+        },
+        {
+          "id": "fc-a-02-c15",
+          "word": "repercussion",
+          "ipa": "/ˌriːpərˈkʌʃn/",
+          "pos": "noun",
+          "fa": "پیامد ناخواسته و بلندمدت",
+          "example": "Short-sighted policies often have far-reaching repercussions.",
+          "exampleFa": "سیاست‌های کوته‏‌نگرانه اغلب پیامدهای گسترده‌ای دارند.",
+          "note": "هم‌آیی طلایی: far-reaching repercussions."
+        }
+      ]
+    },
+    {
+      "id": "fc-a-03",
+      "level": "advanced",
+      "titleEn": "Science, AI & Innovation",
+      "titleFa": "علم، هوش مصنوعی و نوآوری",
+      "cards": [
+        {
+          "id": "fc-a-03-c01",
+          "word": "breakthrough",
+          "ipa": "/ˈbreɪkθruː/",
+          "pos": "noun",
+          "fa": "دستاورد و جهش علمی بزرگ",
+          "example": "mRNA vaccines marked a historic medical breakthrough.",
+          "exampleFa": "واکسن‌های mRNA یک جهش تاریخی در پزشکی رقم زدند.",
+          "note": "هم‌آیی: a major breakthrough."
+        },
+        {
+          "id": "fc-a-03-c02",
+          "word": "ubiquitous",
+          "ipa": "/juːˈbɪkwɪtəs/",
+          "pos": "adj",
+          "fa": "همه‌جاحاضر و همه‌گیر",
+          "example": "Smartphones have become ubiquitous in modern daily life.",
+          "exampleFa": "گوشی‌های هوشمند در زندگی روزمره‌ی مدرن همه‌گیر شده‌اند.",
+          "note": "جایگزین C2 بسیار شیک برای «everywhere»."
+        },
+        {
+          "id": "fc-a-03-c03",
+          "word": "obsolete",
+          "ipa": "/ˌɑːbsəˈliːt/",
+          "pos": "adj",
+          "fa": "منسوخ و ازرده‌خارج",
+          "example": "Streaming platforms rendered DVD players largely obsolete.",
+          "exampleFa": "پلتفرم‌های استریم دستگاه‌های دی‌وی‌دی را عملاً منسوخ کردند.",
+          "note": "هم‌آیی: render something obsolete."
+        },
+        {
+          "id": "fc-a-03-c04",
+          "word": "disruptive",
+          "ipa": "/dɪsˈrʌptɪv/",
+          "pos": "adj",
+          "fa": "تحول‌آفرین و برهم‌زننده‌ی نظم قدیم",
+          "example": "Generative AI is a deeply disruptive technology.",
+          "exampleFa": "هوش مصنوعی مولد یک فناوری عمیقاً تحول‌آفرین است.",
+          "note": "در اقتصاد فناوری معنای خلاقانه‌ی تحول دارد."
+        },
+        {
+          "id": "fc-a-03-c05",
+          "word": "ethical dilemma",
+          "ipa": "/ˈeθɪkl dɪˈlemə/",
+          "pos": "noun phrase",
+          "fa": "دوراهی اخلاقی",
+          "example": "Autonomous cars raise complex ethical dilemmas.",
+          "exampleFa": "خودروهای خودران دوراهی‌های اخلاقی پیچیده‌ای مطرح می‌کنند.",
+          "note": "هم‌آیی: pose / raise an ethical dilemma."
+        },
+        {
+          "id": "fc-a-03-c06",
+          "word": "autonomous",
+          "ipa": "/ɔːˈtɑːnəməs/",
+          "pos": "adj",
+          "fa": "خودکار و مستقل",
+          "example": "Autonomous drones are now used to deliver medical supplies.",
+          "exampleFa": "پهپادهای خودران اکنون برای ارسال اقلام پزشکی استفاده می‌شوند.",
+          "note": "اسم: autonomy (استقلال عمل)."
+        },
+        {
+          "id": "fc-a-03-c07",
+          "word": "cutting-edge",
+          "ipa": "/ˌkʌtɪŋ ˈedʒ/",
+          "pos": "adj",
+          "fa": "فوق‌پیشرفته و لبه‏‌ی فناوری",
+          "example": "The lab specializes in cutting-edge battery research.",
+          "exampleFa": "این آزمایشگاه در پژوهش‌های لبه‌ی دانش باتری تخصص دارد.",
+          "note": "مترادف: state-of-the-art."
+        },
+        {
+          "id": "fc-a-03-c08",
+          "word": "replicable",
+          "ipa": "/ˈreplɪkəbl/",
+          "pos": "adj",
+          "fa": "تکرارپذیر (در آزمایش علمی)",
+          "example": "A solid scientific result must be independently replicable.",
+          "exampleFa": "یک نتیجه‌ی علمی معتبر باید به‌طور مستقل تکرارپذیر باشد.",
+          "note": "فعل: replicate."
+        },
+        {
+          "id": "fc-a-03-c09",
+          "word": "catalyst",
+          "ipa": "/ˈkætəlɪst/",
+          "pos": "noun",
+          "fa": "کاتالیزور، شتاب‌دهنده‌ی تغییر",
+          "example": "The pandemic acted as a catalyst for remote work.",
+          "exampleFa": "همه‌گیری به عنوان شتاب‌دهنده‌ی دورکاری عمل کرد.",
+          "note": "هم‌آیی طلایی: act as a catalyst for."
+        },
+        {
+          "id": "fc-a-03-c10",
+          "word": "bottleneck",
+          "ipa": "/ˈbɑːtlnek/",
+          "pos": "noun",
+          "fa": "گلوگاه و مانع اصلی سرعت",
+          "example": "Chip manufacturing remains the main bottleneck for AI growth.",
+          "exampleFa": "تولید تراشه همچنان گلوگاه اصلی رشد هوش مصنوعی است.",
+          "note": "خیلی دقیق در تحلیل‌های فنی و مدیریتی."
+        },
+        {
+          "id": "fc-a-03-c11",
+          "word": "streamline",
+          "ipa": "/ˈstriːmlaɪn/",
+          "pos": "verb",
+          "fa": "ساده‌سازی و روان‌سازی فرایند",
+          "example": "Automation can streamline tedious administrative work.",
+          "exampleFa": "خودکارسازی می‌تواند کارهای اداری خسته‌کننده را روان‌سازی کند.",
+          "note": "هم‌آیی: streamline operations / workflows."
+        },
+        {
+          "id": "fc-a-03-c12",
+          "word": "paradigm shift",
+          "ipa": "/ˈpærədaɪm ʃɪft/",
+          "pos": "noun phrase",
+          "fa": "تغییر پارادایم و تحول بنیادین فکری",
+          "example": "The internet triggered a paradigm shift in how we access knowledge.",
+          "exampleFa": "اینترنت یک تغییر پارادایم در دسترسی ما به دانش ایجاد کرد.",
+          "note": "واژه‌ی کلاسیک تاریخ علم (توماس کوهن)."
+        },
+        {
+          "id": "fc-a-03-c13",
+          "word": "double-edged sword",
+          "ipa": "/ˌdʌbl edʒd ˈsɔːrd/",
+          "pos": "idiom",
+          "fa": "شمشیر دولبه (هم سود هم زیان)",
+          "example": "Social media is a double-edged sword for public discourse.",
+          "exampleFa": "شبکه‌های اجتماعی برای گفت‌وگوی عمومی شمشیر دولبه است.",
+          "note": "عالی برای نوشتن مقدمه‌ی مقالات سطح پیشرفته."
+        },
+        {
+          "id": "fc-a-03-c14",
+          "word": "calibrate",
+          "ipa": "/ˈkælɪbreɪt/",
+          "pos": "verb",
+          "fa": "تنظیم دقیق کردن",
+          "example": "Models must be carefully calibrated against real-world data.",
+          "exampleFa": "مدل‌ها باید با داده‌های دنیای واقعی به‌دقت کالیبره شوند.",
+          "note": "در گفتار فکری هم می‌آید: calibrated confidence."
+        },
+        {
+          "id": "fc-a-03-c15",
+          "word": "resilient",
+          "ipa": "/rɪˈzɪliənt/",
+          "pos": "adj",
+          "fa": "تاب‌آور و مقاوم در برابر بحران",
+          "example": "Resilient systems recover quickly from unexpected shocks.",
+          "exampleFa": "سیستم‌های تاب‌آور پس از شوک‌های غیرمنتظره سریع بازیابی می‌شوند.",
+          "note": "اسم: resilience (تاب‌آوری)."
+        }
+      ]
+    },
+    {
+      "id": "fc-a-04",
+      "level": "advanced",
+      "titleEn": "Society, Culture & Human Behavior",
+      "titleFa": "جامعه، فرهنگ و رفتار انسانی",
+      "cards": [
+        {
+          "id": "fc-a-04-c01",
+          "word": "cohesion",
+          "ipa": "/koʊˈhiːʒn/",
+          "pos": "noun",
+          "fa": "انسجام (اجتماعی یا متنی)",
+          "example": "Public parks foster social cohesion across generations.",
+          "exampleFa": "پارک‌های عمومی انسجام اجتماعی میان نسل‌ها را تقویت می‌کنند.",
+          "note": "هم‌آیی: social cohesion."
+        },
+        {
+          "id": "fc-a-04-c02",
+          "word": "alienation",
+          "ipa": "/ˌeɪliəˈneɪʃn/",
+          "pos": "noun",
+          "fa": "بیگانگی و انزوای اجتماعی",
+          "example": "Hyper-connected screens can paradoxically deepen alienation.",
+          "exampleFa": "صفحه‌نمایش‌های همیشه‌متصل به‌طور متناقضی می‌توانند انزوا را عمیق‌تر کنند.",
+          "note": "فعل: alienate."
+        },
+        {
+          "id": "fc-a-04-c03",
+          "word": "cognitive",
+          "ipa": "/ˈkɑːɡnətɪv/",
+          "pos": "adj",
+          "fa": "شناختی و ذهنی",
+          "example": "Multitasking places a heavy cognitive load on the brain.",
+          "exampleFa": "انجام هم‌زمان چند کار بار شناختی سنگینی روی مغز می‌گذارد.",
+          "note": "هم‌آیی: cognitive bias / cognitive load."
+        },
+        {
+          "id": "fc-a-04-c04",
+          "word": "intrinsic",
+          "ipa": "/ɪnˈtrɪnzɪk/",
+          "pos": "adj",
+          "fa": "درونی و ذاتی",
+          "example": "Intrinsic motivation lasts much longer than external rewards.",
+          "exampleFa": "انگیزه‌ی درونی بسیار ماندگارتر از پاداش‌های بیرونی است.",
+          "note": "متضاد: extrinsic."
+        },
+        {
+          "id": "fc-a-04-c05",
+          "word": "conformity",
+          "ipa": "/kənˈfɔːrməti/",
+          "pos": "noun",
+          "fa": "همنوایی با جمع",
+          "example": "Excessive pressure for conformity stifles creativity.",
+          "exampleFa": "فشار بیش‌ازحد برای همنوایی، خلاقیت را خفه می‌کند.",
+          "note": "فعل: conform to norms."
+        },
+        {
+          "id": "fc-a-04-c06",
+          "word": "altruism",
+          "ipa": "/ˈæltruɪzəm/",
+          "pos": "noun",
+          "fa": "نوع‌دوستی و ایثار",
+          "example": "Evolutionary biologists have long studied human altruism.",
+          "exampleFa": "زیست‌شناسان تکاملی سال‌هاست نوع‌دوستی انسانی را مطالعه می‌کنند.",
+          "note": "صفت: altruistic."
+        },
+        {
+          "id": "fc-a-04-c07",
+          "word": "demographic",
+          "ipa": "/ˌdeməˈɡræfɪk/",
+          "pos": "adj / noun",
+          "fa": "جمعیت‌شناختی",
+          "example": "Aging populations represent a major demographic shift.",
+          "exampleFa": "پیر شدن جمعیت یک تحول بزرگ جمعیت‌شناختی است.",
+          "note": "هم‌آیی: demographic shift / target demographic."
+        },
+        {
+          "id": "fc-a-04-c08",
+          "word": "assimilation",
+          "ipa": "/əˌsɪməˈleɪʃn/",
+          "pos": "noun",
+          "fa": "همگون‌سازی فرهنگی",
+          "example": "Language fluency speeds up cultural assimilation for immigrants.",
+          "exampleFa": "تسلط به زبان، ادغام فرهنگی مهاجران را تسریع می‌کند.",
+          "note": "تفاوت با integration (ادغام با حفظ هویت)."
+        },
+        {
+          "id": "fc-a-04-c09",
+          "word": "pervasive",
+          "ipa": "/pərˈveɪsɪv/",
+          "pos": "adj",
+          "fa": "فراگیر و نفوذکننده در همه‌جا",
+          "example": "There is a pervasive sense of urgency around climate action.",
+          "exampleFa": "احساس فوریت فراگیری پیرامون اقدام اقلیمی وجود دارد.",
+          "note": "هم‌آیی: pervasive influence."
+        },
+        {
+          "id": "fc-a-04-c10",
+          "word": "detrimental",
+          "ipa": "/ˌdetrɪˈmentl/",
+          "pos": "adj",
+          "fa": "زیان‌بار و مخرب",
+          "example": "Chronic sleep deprivation is detrimental to memory.",
+          "exampleFa": "کم‌خوابی مزمن برای حافظه به‌شدت زیان‌بار است.",
+          "note": "حرف اضافه ثابت: detrimental TO."
+        },
+        {
+          "id": "fc-a-04-c11",
+          "word": "conducive",
+          "ipa": "/kənˈduːsɪv/",
+          "pos": "adj",
+          "fa": "مساعد و فراهم‌کننده‌ی شرایط خوب",
+          "example": "A clutter-free desk is conducive to deep concentration.",
+          "exampleFa": "میز خلوت برای تمرکز عمیق بسیار مساعد است.",
+          "note": "حرف اضافه ثابت: conducive TO."
+        },
+        {
+          "id": "fc-a-04-c12",
+          "word": "polarize",
+          "ipa": "/ˈpoʊləraɪz/",
+          "pos": "verb",
+          "fa": "دوقطبی کردن",
+          "example": "Echo chambers tend to polarize public opinion.",
+          "exampleFa": "اتاق‌های پژواک معمولاً افکار عمومی را دوقطبی می‌کنند.",
+          "note": "اسم: polarization."
+        },
+        {
+          "id": "fc-a-04-c13",
+          "word": "nostalgia",
+          "ipa": "/nɑːˈstældʒə/",
+          "pos": "noun",
+          "fa": "دلتنگی شیرین برای گذشته (نوستالژی)",
+          "example": "Old songs can trigger an unexpected wave of nostalgia.",
+          "exampleFa": "آهنگ‌های قدیمی می‌توانند موج غیرمنتظره‌ای از نوستالژی برانگیزند.",
+          "note": "صفت: nostalgic."
+        },
+        {
+          "id": "fc-a-04-c14",
+          "word": "ephemeral",
+          "ipa": "/ɪˈfemərəl/",
+          "pos": "adj",
+          "fa": "زودگذر و کوتاه‌عمر",
+          "example": "Internet fame is notoriously ephemeral.",
+          "exampleFa": "شهرت اینترنتی به‌طور بدنامی زودگذر است.",
+          "note": "واژه‌ی C2 فوق‌العاده زیبا."
+        },
+        {
+          "id": "fc-a-04-c15",
+          "word": "ingrained",
+          "ipa": "/ɪnˈɡreɪnd/",
+          "pos": "adj",
+          "fa": "ریشه‌دار و نهادینه‌شده",
+          "example": "Deeply ingrained habits require patience to reshape.",
+          "exampleFa": "عادت‌های عمیقاً ریشه‌دار برای تغییر به صبر نیاز دارند.",
+          "note": "هم‌آیی: deeply ingrained."
+        }
+      ]
+    },
+    {
+      "id": "fc-a-05",
+      "level": "advanced",
+      "titleEn": "Band 9 Precision Collocations",
+      "titleFa": "هم‌آیی‌های دقیق سطح پیشرفته",
+      "cards": [
+        {
+          "id": "fc-a-05-c01",
+          "word": "pose a threat",
+          "ipa": "/poʊz ə θret/",
+          "pos": "collocation",
+          "fa": "تهدید ایجاد کردن",
+          "example": "Antibiotic resistance poses a serious threat to global health.",
+          "exampleFa": "مقاومت آنتی‌بیوتیکی تهدید جدی برای سلامت جهانی ایجاد می‌کند.",
+          "note": "هرگز «make a threat» برای پدیده‌ها نگو؛ فقط pose!"
+        },
+        {
+          "id": "fc-a-05-c02",
+          "word": "bridge the gap",
+          "ipa": "/brɪdʒ ðə ɡæp/",
+          "pos": "collocation",
+          "fa": "پر کردن شکاف بین دو گروه/حوزه",
+          "example": "Mentorship programs help bridge the gap between school and work.",
+          "exampleFa": "برنامه‌های منتورشیپ شکاف میان دانشگاه و بازار کار را پر می‌کنند.",
+          "note": "بسیار طبیعی و حرفه‌ای."
+        },
+        {
+          "id": "fc-a-05-c03",
+          "word": "strike a balance",
+          "ipa": "/straɪk ə ˈbæləns/",
+          "pos": "collocation",
+          "fa": "تعادل ظریف برقرار کردن",
+          "example": "Regulators must strike a balance between safety and innovation.",
+          "exampleFa": "قانون‌گذاران باید میان ایمنی و نوآوری تعادل برقرار کنند.",
+          "note": "هم‌آیی دقیق‌تر از «make a balance»."
+        },
+        {
+          "id": "fc-a-05-c04",
+          "word": "exert influence",
+          "ipa": "/ɪɡˈzɜːrt ˈɪnfluəns/",
+          "pos": "collocation",
+          "fa": "اعمال نفوذ و تأثیرگذاری کردن",
+          "example": "Peer groups exert a powerful influence on teenagers.",
+          "exampleFa": "گروه‌های همسالان تأثیر قدرتمندی بر نوجوانان می‌گذارند.",
+          "note": "هم‌آیی نمره ۹: exert influence OVER/ON."
+        },
+        {
+          "id": "fc-a-05-c05",
+          "word": "reap the benefits",
+          "ipa": "/riːp ðə ˈbenɪfɪts/",
+          "pos": "collocation",
+          "fa": "بهره‌برداری و درو کردن ثمره‌ی کار",
+          "example": "Read daily now, and you'll reap the benefits for decades.",
+          "exampleFa": "الان روزانه بخوان تا دهه‌ها ثمره‌اش را درو کنی.",
+          "note": "جایگزین فوق‌العاده برای «get benefits»."
+        },
+        {
+          "id": "fc-a-05-c06",
+          "word": "shed light on",
+          "ipa": "/ʃed laɪt ɑːn/",
+          "pos": "collocation",
+          "fa": "روشن کردن و شفاف‌سازی موضوعی",
+          "example": "New excavations have shed light on ancient trade routes.",
+          "exampleFa": "کاوش‌های جدید مسیرهای تجاری باستان را روشن کرده‌اند.",
+          "note": "بسیار پرکاربرد در متون علمی و پژوهشی."
+        },
+        {
+          "id": "fc-a-05-c07",
+          "word": "stem from",
+          "ipa": "/stem frʌm/",
+          "pos": "collocation",
+          "fa": "ریشه داشتن در، ناشی شدن از",
+          "example": "Many communication conflicts stem from unspoken assumptions.",
+          "exampleFa": "بسیاری از تعارض‌های ارتباطی از پیش‌فرض‌های ناگفته ناشی می‌شوند.",
+          "note": "جایگزین C1 برای «come from»."
+        },
+        {
+          "id": "fc-a-05-c08",
+          "word": "curb",
+          "ipa": "/kɜːrb/",
+          "pos": "verb",
+          "fa": "مهار کردن و کنترل کردن",
+          "example": "Congestion pricing helped curb downtown air pollution.",
+          "exampleFa": "عوارض ترافیک به مهار آلودگی هوای مرکز شهر کمک کرد.",
+          "note": "هم‌آیی: curb inflation / curb emissions."
+        },
+        {
+          "id": "fc-a-05-c09",
+          "word": "foster",
+          "ipa": "/ˈfɑːstər/",
+          "pos": "verb",
+          "fa": "پرورش دادن و ترویج کردن",
+          "example": "Open dialogue fosters trust inside remote teams.",
+          "exampleFa": "گفت‌وگوی باز اعتماد را در تیم‌های دورکار پرورش می‌دهد.",
+          "note": "هم‌آیی: foster innovation / foster trust."
+        },
+        {
+          "id": "fc-a-05-c10",
+          "word": "stark contrast",
+          "ipa": "/stɑːrk ˈkɑːntræst/",
+          "pos": "collocation",
+          "fa": "تضاد آشکار و چشمگیر",
+          "example": "There is a stark contrast between the policy's promise and reality.",
+          "exampleFa": "تضاد آشکاری میان وعده‌ی این سیاست و واقعیت وجود دارد.",
+          "note": "هم‌آیی بسیار قوی برای مقایسه."
+        },
+        {
+          "id": "fc-a-05-c11",
+          "word": "mounting pressure",
+          "ipa": "/ˈmaʊntɪŋ ˈpreʃər/",
+          "pos": "collocation",
+          "fa": "فشار فزاینده",
+          "example": "Companies face mounting pressure to disclose carbon data.",
+          "exampleFa": "شرکت‌ها با فشار فزاینده برای افشای داده‌های کربن روبه‌رو هستند.",
+          "note": "جایگزین C2 برای «more and more pressure»."
+        },
+        {
+          "id": "fc-a-05-c12",
+          "word": "pivotal role",
+          "ipa": "/ˈpɪvətl roʊl/",
+          "pos": "collocation",
+          "fa": "نقش محوری و تعیین‌کننده",
+          "example": "Teachers play a pivotal role in sparking curiosity.",
+          "exampleFa": "معلمان نقش محوری در برانگیختن کنجکاوی دارند.",
+          "note": "جایگزین شیک‌تر از «very important role»."
+        },
+        {
+          "id": "fc-a-05-c13",
+          "word": "bear in mind",
+          "ipa": "/ber ɪn maɪnd/",
+          "pos": "collocation",
+          "fa": "مدنظر قرار دادن، از یاد نبردن",
+          "example": "We must bear in mind that budgets are finite.",
+          "exampleFa": "باید مدنظر داشته باشیم که بودجه‌ها محدودند.",
+          "note": "عالی برای اضافه کردن قید و شرط در استدلال."
+        },
+        {
+          "id": "fc-a-05-c14",
+          "word": "draw a distinction",
+          "ipa": "/drɔː ə dɪˈstɪŋkʃn/",
+          "pos": "collocation",
+          "fa": "تمایز قائل شدن",
+          "example": "It is crucial to draw a clear distinction between fact and opinion.",
+          "exampleFa": "حیاتی است که میان واقعیت و نظر تمایز روشنی قائل شویم.",
+          "note": "ساختار: draw a distinction BETWEEN A and B."
+        },
+        {
+          "id": "fc-a-05-c15",
+          "word": "pave the way for",
+          "ipa": "/peɪv ðə weɪ fɔːr/",
+          "pos": "collocation",
+          "fa": "زمینه را برای چیزی هموار کردن",
+          "example": "Open-source tools paved the way for modern web apps.",
+          "exampleFa": "ابزارهای متن‌باز زمینه را برای وب‌اپ‌های مدرن هموار کردند.",
+          "note": "فوق‌العاده در تاریخ علم و فناوری."
+        }
+      ]
+    },
+    {
+      "id": "fc-a-06",
+      "level": "advanced",
+      "titleEn": "C1–C2 Idioms, Phrasal Verbs & Register",
+      "titleFa": "اصطلاحات، افعال عبارتی و لحن پیشرفته",
+      "cards": [
+        {
+          "id": "fc-a-06-c01",
+          "word": "food for thought",
+          "ipa": "/fuːd fɔːr θɔːt/",
+          "pos": "idiom",
+          "fa": "مایه‌ی تأمل و تفکر",
+          "example": "Her lecture gave everyone plenty of food for thought.",
+          "exampleFa": "سخنرانی او مایه‌ی تأمل فراوانی برای همه فراهم کرد.",
+          "note": "هم در مکالمه‌ی فرهیخته و هم در ارائه عالی است."
+        },
+        {
+          "id": "fc-a-06-c02",
+          "word": "tip of the iceberg",
+          "ipa": "/tɪp ʌv ði ˈaɪsbɜːrɡ/",
+          "pos": "idiom",
+          "fa": "مشت نمونه‌ی خروار، بخش کوچکی از مشکل بزرگ",
+          "example": "The reported cases are likely just the tip of the iceberg.",
+          "exampleFa": "موارد گزارش‌شده احتمالاً فقط بخش کوچکی از ماجرا هستند.",
+          "note": "اصطلاحی بسیار طبیعی در اخبار و تحلیل."
+        },
+        {
+          "id": "fc-a-06-c03",
+          "word": "play devil's advocate",
+          "ipa": "/pleɪ ˈdevlz ˈædvəkət/",
+          "pos": "idiom",
+          "fa": "نقش مخالف را بازی کردن برای سنجش استدلال",
+          "example": "Let me play devil's advocate for a second: what if costs double?",
+          "exampleFa": "بگذار یک لحظه نقش مخالف را بازی کنم: اگر هزینه‌ها دو برابر شود چه؟",
+          "note": "فوق‌العاده در جلسات تصمیم‌گیری و بحث‌های علمی."
+        },
+        {
+          "id": "fc-a-06-c04",
+          "word": "boil down to",
+          "ipa": "/bɔɪl daʊn tuː/",
+          "pos": "phrasal verb",
+          "fa": "در نهایت خلاصه شدن به یک نکته‌ی اصلی",
+          "example": "Most productivity advice boils down to protecting your focus.",
+          "exampleFa": "بیشتر توصیه‌های بهره‌وری در نهایت به محافظت از تمرکز خلاصه می‌شود.",
+          "note": "بسیار نیتیو و دقیق."
+        },
+        {
+          "id": "fc-a-06-c05",
+          "word": "phase out",
+          "ipa": "/feɪz aʊt/",
+          "pos": "phrasal verb",
+          "fa": "به‌تدریج از رده خارج کردن",
+          "example": "Several countries plan to phase out coal plants by 2035.",
+          "exampleFa": "چند کشور قصد دارند نیروگاه‌های زغال‌سنگ را تا ۲۰۳۵ به‌تدریج برچینند.",
+          "note": "سطح پیشرفته برای موضوعات سیاست‌گذاری و انرژی."
+        },
+        {
+          "id": "fc-a-06-c06",
+          "word": "iron out",
+          "ipa": "/ˈaɪərn aʊt/",
+          "pos": "phrasal verb",
+          "fa": "رفع کردن ایرادهای جزئی و نهایی",
+          "example": "We just need one more call to iron out the remaining details.",
+          "exampleFa": "فقط به یک تماس دیگر نیاز داریم تا جزئیات باقی‌مانده را برطرف کنیم.",
+          "note": "هم‌آیی: iron out the kinks / details."
+        },
+        {
+          "id": "fc-a-06-c07",
+          "word": "do away with",
+          "ipa": "/duː əˈweɪ wɪð/",
+          "pos": "phrasal verb",
+          "fa": "به‌کلی حذف و ملغی کردن",
+          "example": "Digital ticketing did away with long lines at the station.",
+          "exampleFa": "بلیط دیجیتال صف‌های طولانی ایستگاه را به‌کلی حذف کرد.",
+          "note": "جایگزین سطح C1 برای eliminate."
+        },
+        {
+          "id": "fc-a-06-c08",
+          "word": "silver lining",
+          "ipa": "/ˈsɪlvər ˈlaɪnɪŋ/",
+          "pos": "idiom",
+          "fa": "جنبه‌ی مثبت و امیدبخش در یک اتفاق بد",
+          "example": "The silver lining of the delay was having time to polish the deck.",
+          "exampleFa": "جنبه‌ی مثبت آن تأخیر این بود که وقت کردیم اسلایدها را صیقل بدهیم.",
+          "note": "از ضرب‌المثل: Every cloud has a silver lining."
+        },
+        {
+          "id": "fc-a-06-c09",
+          "word": "take with a grain of salt",
+          "ipa": "/teɪk wɪð ə ɡreɪn ʌv sɔːlt/",
+          "pos": "idiom",
+          "fa": "با تردید و احتیاط پذیرفتن",
+          "example": "Take anonymous online reviews with a grain of salt.",
+          "exampleFa": "نقدهای ناشناس آنلاین را با قدری تردید بپذیر.",
+          "note": "در بریتانیایی: a pinch of salt."
+        },
+        {
+          "id": "fc-a-06-c10",
+          "word": "a watershed moment",
+          "ipa": "/ə ˈwɔːtərʃed ˈmoʊmənt/",
+          "pos": "idiom",
+          "fa": "نقطه‌ی عطف تاریخی",
+          "example": "The invention of the printing press was a watershed moment.",
+          "exampleFa": "اختراع صنعت چاپ یک نقطه‌ی عطف تاریخی بود.",
+          "note": "بسیار شیک در اسپیکینگ و رایتینگ نمره ۹."
+        },
+        {
+          "id": "fc-a-06-c11",
+          "word": "read between the lines",
+          "ipa": "/riːd bɪˈtwiːn ðə laɪnz/",
+          "pos": "idiom",
+          "fa": "درک معنای پنهان و ناگفته",
+          "example": "If you read between the lines, his email sounded hesitant.",
+          "exampleFa": "اگر معنای پنهانش را بخوانی، ایمیلش تردیدآمیز بود.",
+          "note": "اصطلاحی ضروری برای درک لحن."
+        },
+        {
+          "id": "fc-a-06-c12",
+          "word": "at the expense of",
+          "ipa": "/æt ði ɪkˈspens ʌv/",
+          "pos": "phrase",
+          "fa": "به بهای از دست دادنِ چیزی",
+          "example": "Short-term profit should not come at the expense of quality.",
+          "exampleFa": "سود کوتاه‌مدت نباید به بهای کیفیت تمام شود.",
+          "note": "عالی برای نوشتن استدلال‌های متوازن."
+        },
+        {
+          "id": "fc-a-06-c13",
+          "word": "by and large",
+          "ipa": "/baɪ ænd lɑːrdʒ/",
+          "pos": "phrase",
+          "fa": "روی‌هم‌رفته و به‌طور کلی",
+          "example": "By and large, the transition went far smoother than expected.",
+          "exampleFa": "روی‌هم‌رفته، گذار بسیار روان‌تر از انتظار پیش رفت.",
+          "note": "جایگزین طبیعی و C1 برای «in general»."
+        },
+        {
+          "id": "fc-a-06-c14",
+          "word": "in hindsight",
+          "ipa": "/ɪn ˈhaɪndsaɪt/",
+          "pos": "phrase",
+          "fa": "با نگاه به گذشته (الان که برمی‌گردم و نگاه می‌کنم)",
+          "example": "In hindsight, moving to a modular architecture saved us months.",
+          "exampleFa": "الان که برمی‌گردم و نگاه می‌کنم، رفتن به معماری ماژولار ماه‌ها جلو انداختمان.",
+          "note": "بسیار طبیعی در تحلیل تجربه‌ها."
+        },
+        {
+          "id": "fc-a-06-c15",
+          "word": "status quo",
+          "ipa": "/ˌsteɪtəs ˈkwoʊ/",
+          "pos": "noun",
+          "fa": "وضع موجود",
+          "example": "True innovation always challenges the status quo.",
+          "exampleFa": "نوآوری واقعی همیشه وضع موجود را به چالش می‌کشد.",
+          "note": "هم‌آیی: maintain / challenge the status quo."
+        }
+      ]
+    },
+    {
+      "id": "fc-a-07",
+      "level": "advanced",
+      "titleEn": "Law, Ethics & Human Rights",
+      "titleFa": "حقوق، اخلاق و مسئولیت اجتماعی",
+      "cards": [
+        {
+          "id": "fc-a-07-c01",
+          "word": "precedent",
+          "ipa": "/ˈpresɪdənt/",
+          "pos": "noun",
+          "fa": "سابقه‌ی حقوقی یا الگوی پیشین",
+          "example": "The court ruling set an important legal precedent.",
+          "exampleFa": "حکم دادگاه یک سابقه‌ی حقوقی مهم ایجاد کرد.",
+          "note": "هم‌آیی: set a precedent (تلفظ: پْرِسِدِنت)."
+        },
+        {
+          "id": "fc-a-07-c02",
+          "word": "legislation",
+          "ipa": "/ˌledʒɪsˈleɪʃn/",
+          "pos": "noun (U)",
+          "fa": "قانون‌گذاری و مجموعه‌ی قوانین",
+          "example": "Stricter privacy legislation was enacted last autumn.",
+          "exampleFa": "قوانین سخت‌گیرانه‌تر حریم خصوصی پاییز گذشته تصویب شد.",
+          "note": "غیرقابل‌شمارش! هم‌آیی: enact / pass legislation."
+        },
+        {
+          "id": "fc-a-07-c03",
+          "word": "consent",
+          "ipa": "/kənˈsent/",
+          "pos": "noun / verb",
+          "fa": "رضایت آگاهانه",
+          "example": "Personal data must never be collected without explicit consent.",
+          "exampleFa": "داده‌های شخصی هرگز نباید بدون رضایت صریح جمع‌آوری شود.",
+          "note": "هم‌آیی: informed consent / explicit consent."
+        },
+        {
+          "id": "fc-a-07-c04",
+          "word": "jurisdiction",
+          "ipa": "/ˌdʒʊrɪsˈdɪkʃn/",
+          "pos": "noun",
+          "fa": "حوزه‌ی قضایی و صلاحیت قانونی",
+          "example": "Cross-border cybercrimes often span multiple jurisdictions.",
+          "exampleFa": "جرایم سایبری فرامرزی اغلب چندین حوزه‌ی قضایی را در بر می‌گیرند.",
+          "note": "واژه‌ای کلیدی در مباحث حقوق بین‌الملل و اینترنت."
+        },
+        {
+          "id": "fc-a-07-c05",
+          "word": "infringe",
+          "ipa": "/ɪnˈfrɪndʒ/",
+          "pos": "verb",
+          "fa": "نقض کردن (حقوق، کپی‌رایت)",
+          "example": "Excessive surveillance can infringe on civil liberties.",
+          "exampleFa": "نظارت بیش‌ازحد می‌تواند آزادی‌های مدنی را نقض کند.",
+          "note": "حرف اضافه: infringe ON / UPON."
+        },
+        {
+          "id": "fc-a-07-c06",
+          "word": "impartial",
+          "ipa": "/ɪmˈpɑːrʃl/",
+          "pos": "adj",
+          "fa": "بی‌طرف و منصف",
+          "example": "Journalists are expected to remain impartial when reporting.",
+          "exampleFa": "از روزنامه‌نگاران انتظار می‌رود هنگام گزارش‌دهی بی‌طرف بمانند.",
+          "note": "مترادف: unbiased / neutral."
+        },
+        {
+          "id": "fc-a-07-c07",
+          "word": "integrity",
+          "ipa": "/ɪnˈteɡrəti/",
+          "pos": "noun",
+          "fa": "درستکاری، صداقت و یکپارچگی",
+          "example": "Scientific integrity depends on transparent peer review.",
+          "exampleFa": "صداقت علمی به داوری همتای شفاف وابسته است.",
+          "note": "هم‌آیی: academic integrity / personal integrity."
+        },
+        {
+          "id": "fc-a-07-c08",
+          "word": "redress",
+          "ipa": "/rɪˈdres/",
+          "pos": "verb / noun",
+          "fa": "جبران خسارت یا رفع بی‌عدالتی",
+          "example": "Consumers need accessible mechanisms to redress unfair billing.",
+          "exampleFa": "مصرف‌کنندگان به سازوکارهای در دسترس برای جبران صورت‌حساب ناعادلانه نیاز دارند.",
+          "note": "هم‌آیی: redress the balance / seek redress."
+        },
+        {
+          "id": "fc-a-07-c09",
+          "word": "loophole",
+          "ipa": "/ˈluːphoʊl/",
+          "pos": "noun",
+          "fa": "خلأ قانونی و راه فرار از قانون",
+          "example": "Lawmakers moved quickly to close the tax loophole.",
+          "exampleFa": "قانون‌گذاران سریع اقدام کردند تا خلأ مالیاتی را ببندند.",
+          "note": "هم‌آیی: exploit / close a loophole."
+        },
+        {
+          "id": "fc-a-07-c10",
+          "word": "mandatory",
+          "ipa": "/ˈmændətɔːri/",
+          "pos": "adj",
+          "fa": "اجباری و الزامی",
+          "example": "Safety briefings are mandatory for all lab visitors.",
+          "exampleFa": "جلسات توجیهی ایمنی برای همه‌ی بازدیدکنندگان آزمایشگاه اجباری است.",
+          "note": "متضاد: optional / voluntary."
+        },
+        {
+          "id": "fc-a-07-c11",
+          "word": "accountable",
+          "ipa": "/əˈkaʊntəbl/",
+          "pos": "adj",
+          "fa": "پاسخ‌گو در برابر پیامدها",
+          "example": "Public institutions must be held accountable for how they spend funds.",
+          "exampleFa": "نهادهای عمومی باید در قبال نحوه‌ی هزینه‌کرد بودجه پاسخ‌گو باشند.",
+          "note": "هم‌آیی: hold somebody accountable FOR."
+        },
+        {
+          "id": "fc-a-07-c12",
+          "word": "dilemma",
+          "ipa": "/dɪˈlemə/",
+          "pos": "noun",
+          "fa": "دوراهی دشوار",
+          "example": "Clinicians sometimes face an agonizing ethical dilemma.",
+          "exampleFa": "پزشکان گاهی با دوراهی‌های اخلاقی دشواری روبه‌رو می‌شوند.",
+          "note": "هم‌آیی: face / resolve a dilemma."
+        },
+        {
+          "id": "fc-a-07-c13",
+          "word": "stipulate",
+          "ipa": "/ˈstɪpjuleɪt/",
+          "pos": "verb",
+          "fa": "به‌صراحت در قرارداد یا قانون شرط کردن",
+          "example": "The contract stipulates that payments are due within thirty days.",
+          "exampleFa": "قرارداد صراحتاً شرط می‌کند که پرداخت‌ها ظرف سی روز سررسید شوند.",
+          "note": "جایگزین C2 برای «clearly state as a rule»."
+        },
+        {
+          "id": "fc-a-07-c14",
+          "word": "safeguard",
+          "ipa": "/ˈseɪfɡɑːrd/",
+          "pos": "verb / noun",
+          "fa": "محافظت کردن / ضمانت اجرایی",
+          "example": "Encryption serves as a vital safeguard for user privacy.",
+          "exampleFa": "رمزگذاری به عنوان یک سپر حیاتی برای حریم خصوصی کاربر عمل می‌کند.",
+          "note": "هم‌آیی: safeguard rights / built-in safeguards."
+        },
+        {
+          "id": "fc-a-07-c15",
+          "word": "arbitration",
+          "ipa": "/ˌɑːrbɪˈtreɪʃn/",
+          "pos": "noun",
+          "fa": "داوری خارج از دادگاه",
+          "example": "Both companies agreed to settle the dispute through arbitration.",
+          "exampleFa": "هر دو شرکت توافق کردند اختلاف را از طریق داوری حل کنند.",
+          "note": "هم‌آیی: binding arbitration."
+        }
+      ]
+    },
+    {
+      "id": "fc-a-08",
+      "level": "advanced",
+      "titleEn": "Precision Verbs & Nuanced Academic Writing",
+      "titleFa": "افعال دقیق و ظرایف نگارش حرفه‌ای",
+      "cards": [
+        {
+          "id": "fc-a-08-c01",
+          "word": "elucidate",
+          "ipa": "/ɪˈluːsɪdeɪt/",
+          "pos": "verb",
+          "fa": "روشن و شفاف‌سازی کردن (مفهوم پیچیده)",
+          "example": "The diagram helps elucidate the relationship between the two variables.",
+          "exampleFa": "نمودار به روشن شدن رابطه‌ی میان دو متغیر کمک می‌کند.",
+          "note": "جایگزین C2 برای explain clearly."
+        },
+        {
+          "id": "fc-a-08-c02",
+          "word": "underscore",
+          "ipa": "/ˌʌndərˈskɔːr/",
+          "pos": "verb",
+          "fa": "تأکید ویژه کردن و برجسته ساختن",
+          "example": "Recent floods underscore the urgency of urban drainage upgrades.",
+          "exampleFa": "سیل‌های اخیر فوریت نوسازی زهکشی شهری را برجسته می‌کنند.",
+          "note": "بسیار شیک در نوشتار تحلیلی و گزارش‌ها."
+        },
+        {
+          "id": "fc-a-08-c03",
+          "word": "bolster",
+          "ipa": "/ˈboʊlstər/",
+          "pos": "verb",
+          "fa": "تقویت و پشتیبانی کردن",
+          "example": "Fresh evidence helped bolster the team's hypothesis.",
+          "exampleFa": "شواهد تازه به تقویت فرضیه‌ی تیم کمک کرد.",
+          "note": "هم‌آیی: bolster confidence / bolster an argument."
+        },
+        {
+          "id": "fc-a-08-c04",
+          "word": "curtail",
+          "ipa": "/kɜːrˈteɪl/",
+          "pos": "verb",
+          "fa": "محدود کردن و کوتاه کردن دامنه",
+          "example": "Budget cuts forced the lab to curtail several field studies.",
+          "exampleFa": "کاهش بودجه آزمایشگاه را مجبور کرد چند مطالعه‌ی میدانی را محدود کند.",
+          "note": "جایگزین سطح C2 برای cut back / restrict."
+        },
+        {
+          "id": "fc-a-08-c05",
+          "word": "ameliorate",
+          "ipa": "/əˈmiːliəreɪt/",
+          "pos": "verb",
+          "fa": "بهبود بخشیدن به شرایط نامطلوب",
+          "example": "Targeted grants can ameliorate disparities in rural schooling.",
+          "exampleFa": "کمک‌هزینه‌های هدفمند می‌تواند نابرابری مدارس روستایی را کاهش دهد.",
+          "note": "فقط برای بهبود یک وضعیت بد یا مشکل به‌کار می‌رود."
+        },
+        {
+          "id": "fc-a-08-c06",
+          "word": "epitomize",
+          "ipa": "/ɪˈpɪtəmaɪz/",
+          "pos": "verb",
+          "fa": "نمونه‌ی کامل و تجسم چیزی بودن",
+          "example": "Her calm response epitomizes professional leadership.",
+          "exampleFa": "واکنش آرام او تجسم کامل رهبری حرفه‌ای است.",
+          "note": "جایگزین بسیار شیک برای «be a perfect example of»."
+        },
+        {
+          "id": "fc-a-08-c07",
+          "word": "juxtapose",
+          "ipa": "/ˌdʒʌkstəˈpoʊz/",
+          "pos": "verb",
+          "fa": "کنار هم قرار دادن برای نمایش تضاد",
+          "example": "The essay juxtaposes classical philosophy with modern neuroscience.",
+          "exampleFa": "این مقاله فلسفه‌ی کلاسیک را کنار عصب‌شناسی مدرن می‌گذارد.",
+          "note": "اسم: juxtaposition."
+        },
+        {
+          "id": "fc-a-08-c08",
+          "word": "extrapolate",
+          "ipa": "/ɪkˈstræpəleɪt/",
+          "pos": "verb",
+          "fa": "تعمیم دادن و برون‌یابی از داده‌ی محدود",
+          "example": "Be cautious when extrapolating global trends from a single city.",
+          "exampleFa": "در تعمیم دادن روندهای جهانی از روی یک شهر محتاط باش.",
+          "note": "کلیدی در تفکر انتقادی و آمار."
+        },
+        {
+          "id": "fc-a-08-c09",
+          "word": "perpetuate",
+          "ipa": "/pərˈpetʃueɪt/",
+          "pos": "verb",
+          "fa": "تداوم بخشیدن به یک وضعیت (معمولاً منفی)",
+          "example": "Biased datasets can inadvertently perpetuate old stereotypes.",
+          "exampleFa": "مجموعه‌داده‌های سوگیرانه می‌توانند ناخواسته کلیشه‌های قدیمی را تداوم ببخشند.",
+          "note": "هم‌آیی: perpetuate a myth / perpetuate inequality."
+        },
+        {
+          "id": "fc-a-08-c10",
+          "word": "reconcile",
+          "ipa": "/ˈrekənsaɪl/",
+          "pos": "verb",
+          "fa": "آشتی دادن دو دیدگاه یا نیاز متضاد",
+          "example": "It is hard to reconcile rapid urban growth with historic preservation.",
+          "exampleFa": "آشتی دادن رشد سریع شهری با حفظ بافت تاریخی دشوار است.",
+          "note": "حرف اضافه: reconcile A WITH B."
+        },
+        {
+          "id": "fc-a-08-c11",
+          "word": "circumvent",
+          "ipa": "/ˌsɜːrkəmˈvent/",
+          "pos": "verb",
+          "fa": "دور زدن هوشمندانه (قانون، مانع)",
+          "example": "Engineers found a clean way to circumvent the memory limit.",
+          "exampleFa": "مهندسان راه تمیزی برای دور زدن محدودیت حافظه پیدا کردند.",
+          "note": "خیلی دقیق‌تر از «get around»."
+        },
+        {
+          "id": "fc-a-08-c12",
+          "word": "proliferate",
+          "ipa": "/prəˈlɪfəreɪt/",
+          "pos": "verb",
+          "fa": "به‌سرعت تکثیر و فراوان شدن",
+          "example": "AI writing tools have proliferated across nearly every industry.",
+          "exampleFa": "ابزارهای نوشتاری هوش مصنوعی تقریباً در همه‌ی صنایع به‌سرعت فراگیر شده‌اند.",
+          "note": "اسم: proliferation."
+        },
+        {
+          "id": "fc-a-08-c13",
+          "word": "distill",
+          "ipa": "/dɪˈstɪl/",
+          "pos": "verb",
+          "fa": "چکیده و عصاره‌ی مطلب را استخراج کردن",
+          "example": "A great editor can distill a ten-page brief into three sharp paragraphs.",
+          "exampleFa": "یک ویراستار عالی می‌تواند گزارشی ده‌صفحه‌ای را در سه پاراگراف دقیق خلاصه کند.",
+          "note": "هم‌آیی شیک: distill complex ideas into simple terms."
+        },
+        {
+          "id": "fc-a-08-c14",
+          "word": "culminate",
+          "ipa": "/ˈkʌlmɪneɪt/",
+          "pos": "verb",
+          "fa": "به اوج و نتیجه‌ی نهایی رسیدن",
+          "example": "Years of collaboration culminated in a landmark publication.",
+          "exampleFa": "سال‌ها همکاری به انتشار یک اثر شاخص انجامید.",
+          "note": "حرف اضافه ثابت: culminate IN."
+        },
+        {
+          "id": "fc-a-08-c15",
+          "word": "ramification",
+          "ipa": "/ˌræmɪfɪˈkeɪʃn/",
+          "pos": "noun",
+          "fa": "پیامد پیچیده و غیرمستقیم",
+          "example": "We must consider the long-term ramifications of every design choice.",
+          "exampleFa": "باید پیامدهای بلندمدت هر انتخاب طراحی را بسنجیم.",
+          "note": "معمولاً جمع: far-reaching ramifications."
+        }
+      ]
+    }
+  ]
+}
