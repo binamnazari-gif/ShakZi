@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" width="820" height="460" direction="rtl">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#162033"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f87171"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2dd4bf"/>
+    </marker>
+  </defs>
+  <rect width="820" height="460" rx="18" fill="url(#bgGrad)" stroke="#334155" stroke-width="1.5"/>
+
+  <text x="410" y="40" text-anchor="middle" fill="#f8fafc" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="20" font-weight="700">هشت کلیدِ خاموش‌کردنِ وجدان (جداییِ اخلاقیِ آلبرت بندورا)</text>
+  <text x="410" y="64" text-anchor="middle" fill="#94a3b8" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13">چگونه افرادِ معمولی خشونت علیه جوانان و معترضانِ بی‌سلاح را در ذهنِ خود توجیه می‌کنند؟</text>
+
+  <rect x="430" y="88" width="350" height="72" rx="10" fill="#1e293b" stroke="#f87171"/>
+  <text x="605" y="114" text-anchor="middle" fill="#fca5a5" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700">۱. توجیهِ اخلاقی (Moral Justification)</text>
+  <text x="605" y="138" text-anchor="middle" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">«این خشونت برای حفظِ امنیت، دین یا کشور ضروری است»</text>
+
+  <rect x="40" y="88" width="350" height="72" rx="10" fill="#1e293b" stroke="#f87171"/>
+  <text x="215" y="114" text-anchor="middle" fill="#fca5a5" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700">۲. برچسبِ تلطیف‌شده (Euphemistic Labeling)</text>
+  <text x="215" y="138" text-anchor="middle" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">کشتار = «پاک‌سازی»، شکنجه = «تخلیه‌ی اطلاعاتی»، سانسور = «صیانت»</text>
+
+  <rect x="430" y="174" width="350" height="72" rx="10" fill="#1e293b" stroke="#fbbf24"/>
+  <text x="605" y="200" text-anchor="middle" fill="#fde68a" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700">۳. مقایسه‌ی سودجویانه (Advantageous Comparison)</text>
+  <text x="605" y="224" text-anchor="middle" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">«اگر ما سرکوب نمی‌کردیم، کشور مثل سوریه ویران می‌شد!»</text>
+
+  <rect x="40" y="174" width="350" height="72" rx="10" fill="#1e293b" stroke="#fbbf24"/>
+  <text x="215" y="200" text-anchor="middle" fill="#fde68a" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700">۴. انتقالِ مسئولیت (Displacement)</text>
+  <text x="215" y="224" text-anchor="middle" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">«من فقط مأمور و معذور بودم؛ دستور از بالا آمد»</text>
+
+  <rect x="430" y="260" width="350" height="72" rx="10" fill="#1e293b" stroke="#38bdf8"/>
+  <text x="605" y="286" text-anchor="middle" fill="#7dd3fc" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700">۵. پخشِ مسئولیت (Diffusion)</text>
+  <text x="605" y="310" text-anchor="middle" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">«وقتی همه شلیک می‌کنند یا ساکت‌اند، تقصیرِ یک نفر نیست»</text>
+
+  <rect x="40" y="260" width="350" height="72" rx="10" fill="#1e293b" stroke="#38bdf8"/>
+  <text x="215" y="286" text-anchor="middle" fill="#7dd3fc" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700">۶. انکار یا کوچک‌نماییِ پیامدها</text>
+  <text x="215" y="310" text-anchor="middle" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">«آمارها ساختگی است؛ بیماریِ زمینه‌ای داشت یا خودش افتاد!»</text>
+
+  <rect x="430" y="346" width="350" height="72" rx="10" fill="#450a0a" stroke="#ef4444"/>
+  <text x="605" y="372" text-anchor="middle" fill="#fca5a5" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700">۷. انسان‌زدایی (Dehumanization)</text>
+  <text x="605" y="396" text-anchor="middle" fill="#fecaca" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">تبدیلِ شهروندِ معترض به «اراذل، ویروس، مزدور، دشمن»</text>
+
+  <rect x="40" y="346" width="350" height="72" rx="10" fill="#450a0a" stroke="#ef4444"/>
+  <text x="215" y="372" text-anchor="middle" fill="#fca5a5" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700">۸. سرزنشِ قربانی (Attribution of Blame)</text>
+  <text x="215" y="396" text-anchor="middle" fill="#fecaca" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">«خودش آمد خیابان و تحریک کرد؛ تقصیرِ خودش بود!»</text>
+</svg>

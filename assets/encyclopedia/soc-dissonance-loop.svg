@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 450" width="820" height="450" direction="rtl">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#162033"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f87171"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2dd4bf"/>
+    </marker>
+  </defs>
+  <rect width="820" height="450" rx="18" fill="url(#bgGrad)" stroke="#334155" stroke-width="1.5"/>
+
+  <text x="410" y="40" text-anchor="middle" fill="#f8fafc" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="20" font-weight="700">چرخه‌ی ناهماهنگیِ شناختی و هزینه‌ی غرق‌شده‌ی هویتی</text>
+  <text x="410" y="64" text-anchor="middle" fill="#94a3b8" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13">چرا هرچه شکستِ سیستم و هزینه‌های داده‌شده بزرگ‌تر می‌شود، مؤمنِ متعصب سرسخت‌تر دفاع می‌کند؟</text>
+
+  <rect x="275" y="92" width="270" height="64" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.8"/>
+  <text x="410" y="120" text-anchor="middle" fill="#38bdf8" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="15" font-weight="700">۱. سرمایه‌گذاریِ سنگینِ هویتی</text>
+  <text x="410" y="142" text-anchor="middle" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">سال‌ها عمر، آبرو، ایمان و خانواده پای سیستم</text>
+
+  <line x1="275" y1="124" x2="185" y2="178" stroke="#f87171" stroke-width="2.2" marker-end="url(#arrowRed)"/>
+
+  <rect x="40" y="182" width="250" height="74" rx="12" fill="#1e293b" stroke="#f87171" stroke-width="1.8"/>
+  <text x="165" y="210" text-anchor="middle" fill="#f87171" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="15" font-weight="700">۲. برخورد با واقعیتِ تلخ</text>
+  <text x="165" y="232" text-anchor="middle" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">فسادِ آشکار، سقوطِ اقتصاد، کشتارِ جوانان</text>
+
+  <line x1="165" y1="256" x2="265" y2="306" stroke="#f87171" stroke-width="2.2" marker-end="url(#arrowRed)"/>
+
+  <rect x="245" y="308" width="330" height="72" rx="12" fill="#450a0a" stroke="#ef4444" stroke-width="2"/>
+  <text x="410" y="336" text-anchor="middle" fill="#fca5a5" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="15" font-weight="700">۳. دردِ غیرقابلِ تحملِ «ناهماهنگیِ شناختی»</text>
+  <text x="410" y="360" text-anchor="middle" fill="#fecaca" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">«اگر سیستم فاسد است، پس همه‌ی زندگیِ من یک دروغ بوده؟»</text>
+
+  <line x1="575" y1="344" x2="655" y2="262" stroke="#fbbf24" stroke-width="2.2" marker-end="url(#arrow)"/>
+
+  <rect x="530" y="182" width="250" height="74" rx="12" fill="#1e293b" stroke="#fbbf24" stroke-width="1.8"/>
+  <text x="655" y="210" text-anchor="middle" fill="#fbbf24" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="15" font-weight="700">۴. انکار، توطئه‌باوری و تشدیدِ تعصب</text>
+  <text x="655" y="232" text-anchor="middle" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">«توطئه‌ی دشمن است! باید وفادارتر بمانم!»</text>
+
+  <line x1="635" y1="182" x2="550" y2="128" stroke="#fbbf24" stroke-width="2.2" marker-end="url(#arrow)"/>
+
+  <rect x="175" y="400" width="470" height="34" rx="8" fill="#0f172a" stroke="#475569"/>
+  <text x="410" y="422" text-anchor="middle" fill="#e2e8f0" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">قانونِ فستینگر (۱۹۵۶): مغز برای حفظِ عزتِ نفس، واقعیت را تحریف می‌کند تا باور را نجات دهد</text>
+</svg>

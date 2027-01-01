@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" direction="rtl">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#162033"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f87171"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2dd4bf"/>
+    </marker>
+  </defs>
+  <rect width="820" height="470" rx="18" fill="url(#bgGrad)" stroke="#334155" stroke-width="1.5"/>
+
+  <text x="410" y="40" text-anchor="middle" fill="#f8fafc" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="20" font-weight="700">کالبدشکافیِ معمای ایران: پنج تیپِ متفاوتِ مدافعانِ سیستم</text>
+  <text x="410" y="64" text-anchor="middle" fill="#94a3b8" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13">«حامیانِ نظام» یک گروهِ یکدست نیستند؛ پنج موتورِ روانی و مادیِ کاملاً جداگانه آن‌ها را نگه می‌دارد</text>
+
+  <rect x="40" y="88" width="740" height="62" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="760" y="114" text-anchor="end" fill="#fca5a5" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="15" font-weight="700">۱. ذی‌نفعانِ رانتی و شبکه‌ی معیشتی</text>
+  <text x="760" y="136" text-anchor="end" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">موتورِ اصلی: منافعِ مستقیمِ مالی، شغل، رانت، امتیاز و ترس از پاسخگویی در فردای دموکراسی</text>
+
+  <rect x="40" y="160" width="740" height="62" rx="10" fill="#1e293b" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="760" y="186" text-anchor="end" fill="#c4b5fd" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="15" font-weight="700">۲. زندانیانِ هزینه‌ی غرق‌شده‌ی هویتی و مؤمنانِ متعصب</text>
+  <text x="760" y="208" text-anchor="end" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">موتورِ اصلی: ناهماهنگیِ شناختیِ فستینگر؛ پذیرشِ شکستِ نظام = بی‌معنا شدنِ دهه‌ها عمر و فداکاری</text>
+
+  <rect x="40" y="232" width="740" height="62" rx="10" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="760" y="258" text-anchor="end" fill="#fde68a" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="15" font-weight="700">۳. اقتدارگرایانِ ترس‌محور و توجیهِ نظام (سندرمِ «سوریه‌ای شدن»)</text>
+  <text x="760" y="280" text-anchor="end" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">موتورِ اصلی: وحشتِ وجودی از بی‌ثباتی و تجزیه؛ «بد است اما جایگزینش هرج‌ومرج است»</text>
+
+  <rect x="40" y="304" width="740" height="62" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="760" y="330" text-anchor="end" fill="#7dd3fc" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="15" font-weight="700">۴. اسیرانِ حبابِ اطلاعاتی (کنترلِ محیطی)</text>
+  <text x="760" y="352" text-anchor="end" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">موتورِ اصلی: تغذیه‌ی انحصاری از صداوسیما و شبکه‌های بسته؛ بی‌خبری یا بی‌اعتمادی به واقعیتِ کفِ خیابان</text>
+
+  <rect x="40" y="376" width="740" height="62" rx="10" fill="#1e293b" stroke="#2dd4bf" stroke-width="1.5"/>
+  <text x="760" y="402" text-anchor="end" fill="#5eead4" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="15" font-weight="700">۵. تظاهرکنندگانِ مصلحتی (جعلِ ترجیحات و کتمان)</text>
+  <text x="760" y="424" text-anchor="end" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">موتورِ اصلی: بقای شغلی و امنیتِ خانواده؛ در ظاهر همرنگ‌اند اما در بزنگاهِ تغییر نخستین کسانی‌اند که کنار می‌کشند</text>
+</svg>

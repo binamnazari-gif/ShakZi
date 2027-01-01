@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" direction="rtl">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#162033"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f87171"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2dd4bf"/>
+    </marker>
+  </defs>
+  <rect width="820" height="440" rx="18" fill="url(#bgGrad)" stroke="#334155" stroke-width="1.5"/>
+
+  <text x="410" y="42" text-anchor="middle" fill="#f8fafc" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="20" font-weight="700">نردبانِ تسلیم: از همرنگیِ ساده تا اطاعتِ ویرانگر</text>
+  <text x="410" y="66" text-anchor="middle" fill="#94a3b8" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13">چگونه فشارِ گروه، نادانیِ جمعی و «پیرویِ متعهدانه» وجدانِ فردی را خاموش می‌کنند</text>
+
+  <rect x="570" y="100" width="210" height="250" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1.8"/>
+  <text x="675" y="132" text-anchor="middle" fill="#38bdf8" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="700">۱. همرنگی (آزمایشِ اَش)</text>
+  <text x="675" y="162" text-anchor="middle" fill="#e2e8f0" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13">ترس از طرد شدن از جمع</text>
+  <text x="675" y="190" text-anchor="middle" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">۳۷٪ خطای آگاهانه در پاسخ</text>
+  <text x="675" y="214" text-anchor="middle" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">۷۵٪ دست‌کم یک بار تسلیم</text>
+  <rect x="592" y="242" width="166" height="84" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="675" y="270" text-anchor="middle" fill="#7dd3fc" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700">نقطه‌ی شکست:</text>
+  <text x="675" y="294" text-anchor="middle" fill="#e2e8f0" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">تنها «یک» هم‌پیمانِ مخالف</text>
+  <text x="675" y="314" text-anchor="middle" fill="#e2e8f0" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">همرنگی را به ۵٪ می‌رساند!</text>
+
+  <line x1="565" y1="225" x2="525" y2="225" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="305" y="100" width="210" height="250" rx="14" fill="#1e293b" stroke="#fbbf24" stroke-width="1.8"/>
+  <text x="410" y="132" text-anchor="middle" fill="#fbbf24" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="700">۲. نادانیِ جمعی</text>
+  <text x="410" y="162" text-anchor="middle" fill="#e2e8f0" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13">سکوتِ همگانیِ معترضان</text>
+  <text x="410" y="190" text-anchor="middle" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">همه مخالف‌اند اما ساکت‌اند</text>
+  <text x="410" y="214" text-anchor="middle" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">هرکس فکر می‌کند تنهاست</text>
+  <rect x="327" y="242" width="166" height="84" rx="10" fill="#0f172a" stroke="#fbbf24" stroke-opacity="0.5"/>
+  <text x="410" y="270" text-anchor="middle" fill="#fde68a" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700">نتیجه‌ی مرگبار:</text>
+  <text x="410" y="294" text-anchor="middle" fill="#e2e8f0" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">پخشِ مسئولیت در جمعیت</text>
+  <text x="410" y="314" text-anchor="middle" fill="#e2e8f0" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">و عادی‌سازیِ ظلمِ آشکار</text>
+
+  <line x1="300" y1="225" x2="260" y2="225" stroke="#f87171" stroke-width="2.5" marker-end="url(#arrowRed)"/>
+
+  <rect x="40" y="100" width="210" height="250" rx="14" fill="#1e293b" stroke="#f87171" stroke-width="1.8"/>
+  <text x="145" y="132" text-anchor="middle" fill="#f87171" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="700">۳. اطاعتِ متعهدانه</text>
+  <text x="145" y="162" text-anchor="middle" fill="#e2e8f0" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13">آزمایشِ میلگرام و بازخوانی نو</text>
+  <text x="145" y="190" text-anchor="middle" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">۶۵٪ تا حداکثر شوک (۴۵۰ ولت)</text>
+  <text x="145" y="214" text-anchor="middle" fill="#cbd5e1" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">همذات‌پنداری با «آرمانِ مرجع»</text>
+  <rect x="62" y="242" width="166" height="84" rx="10" fill="#0f172a" stroke="#f87171" stroke-opacity="0.5"/>
+  <text x="145" y="270" text-anchor="middle" fill="#fca5a5" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700">بازخوانیِ رایچر و هاسلم:</text>
+  <text x="145" y="294" text-anchor="middle" fill="#e2e8f0" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">مأمور «ربات» نیست؛ باور دارد</text>
+  <text x="145" y="314" text-anchor="middle" fill="#e2e8f0" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="12">کارِ شر را برای «هدفِ والا» می‌کند!</text>
+
+  <rect x="40" y="374" width="740" height="44" rx="10" fill="#172554" stroke="#3b82f6" stroke-width="1"/>
+  <text x="410" y="401" text-anchor="middle" fill="#dbeafe" font-family="IRANSansX, Vazirmatn, Tahoma, sans-serif" font-size="13">پادزهرِ علمی: شکستنِ انزوا، ایجادِ یک صدای مخالفِ علنی و پذیرشِ مسئولیتِ اخلاقیِ فردی در برابرِ «فقط دستور بود»</text>
+</svg>
