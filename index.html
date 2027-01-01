@@ -1930,6 +1930,75 @@
       letter-spacing: 0;
     }
 
+
+    /* 18 & 19 Dey Memorial Emblem & Modal */
+    .dey-memorial-btn {
+      padding: 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .dey-memorial-btn:hover {
+      border-color: rgba(200, 30, 30, 0.38);
+    }
+    .dey-memorial-img {
+      width: 26px;
+      height: 26px;
+      object-fit: contain;
+      display: block;
+      pointer-events: none;
+      filter: drop-shadow(0 0.8px 1.3px rgba(24, 21, 18, 0.52)) contrast(1.12) brightness(0.93);
+      transition: transform 180ms var(--ease-out), filter 180ms var(--ease-out);
+    }
+    [data-theme="dark"] .dey-memorial-img {
+      filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.55));
+    }
+    .dey-memorial-btn:hover .dey-memorial-img {
+      transform: scale(1.06);
+    }
+    .dey-memorial-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      background: rgba(11, 13, 20, 0.62);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+    }
+    .dey-memorial-modal.hidden {
+      display: none;
+    }
+    .dey-memorial-card {
+      width: 100%;
+      max-width: 390px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 1rem;
+      padding: 1.75rem 1.5rem 1.5rem;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+      position: relative;
+    }
+    .dey-memorial-hero {
+      width: 96px;
+      height: 96px;
+      object-fit: contain;
+      margin: 0 auto 0.9rem;
+      display: block;
+      filter: drop-shadow(0 2px 4px rgba(24, 21, 18, 0.32)) contrast(1.06) brightness(0.96);
+    }
+    [data-theme="dark"] .dey-memorial-hero {
+      filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.55));
+    }
+    .dey-memorial-rule {
+      width: 48px;
+      height: 2px;
+      margin: 0.75rem auto 1rem;
+      border-radius: 999px;
+      background: linear-gradient(90deg, transparent, #c81e1e, transparent);
+    }
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
@@ -1957,6 +2026,9 @@
             <line x1="12" y1="15" x2="12" y2="3"></line>
           </svg>
           <span>نصب اپ</span>
+        </button>
+        <button id="deyMemorialBtn" type="button" class="pill-btn dey-memorial-btn w-9 h-9 rounded-lg flex items-center justify-center" aria-label="به یاد شکوه ۱۸ و ۱۹ دی" title="به یاد شکوه ۱۸ و ۱۹ دی">
+          <img src="assets/icons/dey-1819.png" alt="۱۸ و ۱۹ دی" class="dey-memorial-img" width="26" height="26" decoding="async">
         </button>
         <button id="themeToggleBtn" type="button" class="pill-btn w-9 h-9 rounded-lg flex items-center justify-center" aria-label="تغییر تم روشن و تاریک" title="تغییر تم">
           <svg id="iconSun" class="w-4 h-4 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -2637,6 +2709,17 @@
     </section>
 
   </main>
+
+  <!-- 18 & 19 Dey Memorial Modal -->
+  <div id="deyMemorialModal" class="dey-memorial-modal hidden" role="dialog" aria-modal="true" aria-labelledby="deyMemorialTitle">
+    <div class="dey-memorial-card">
+      <img src="assets/icons/dey-1819.png" alt="نشان یادبود ۱۸ و ۱۹ دی" class="dey-memorial-hero" width="96" height="96" decoding="async">
+      <h2 id="deyMemorialTitle" class="text-[17px] font-bold" style="color: var(--text-primary);">به یادِ شکوهِ ۱۸ و ۱۹ دی</h2>
+      <div class="dey-memorial-rule" aria-hidden="true"></div>
+      <p class="text-[14.5px] leading-8 mb-5" style="color: var(--text-secondary);">به یادِ هم‌وطنانِ آزادی‌خواهی که در روزهای ۱۸ و ۱۹ دی به خیابان آمدند و دیگر به خانه بازنگشتند. نام و راهشان جاودان.</p>
+      <button id="deyMemorialCloseBtn" type="button" class="pill-btn px-5 py-2 rounded-lg text-[13.5px] font-medium">بستن</button>
+    </div>
+  </div>
 
   <!-- Toast Notification -->
   <div id="toastBox" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl text-sm font-semibold shadow-lg toast-enter" style="background-color: var(--text-primary); color: var(--bg-surface);">
@@ -7790,6 +7873,30 @@
         }
         bindExpander('topicsSearchToggle', 'topicsSearchPanel', 'topicsSearchChevron', 'topicsGlobalSearchInput');
         bindExpander('catalogSearchToggle', 'catalogSearchPanel', 'catalogSearchChevron', 'searchInput');
+      })();
+
+      // 18 & 19 Dey Memorial Modal
+      (function initDeyMemorialModal() {
+        var btn = document.getElementById('deyMemorialBtn');
+        var modal = document.getElementById('deyMemorialModal');
+        var closeBtn = document.getElementById('deyMemorialCloseBtn');
+        if (!btn || !modal) return;
+        function openModal() {
+          modal.classList.remove('hidden');
+          if (closeBtn) closeBtn.focus();
+        }
+        function closeModal() {
+          modal.classList.add('hidden');
+          btn.focus();
+        }
+        btn.addEventListener('click', openModal);
+        if (closeBtn) closeBtn.addEventListener('click', closeModal);
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) closeModal();
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+        });
       })();
 </script>
 </body>

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'shakzi-pwa-v83';
+const CACHE_NAME = 'shakzi-pwa-v84';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -6,6 +6,7 @@ const STATIC_ASSETS = [
   './assets/shakzi_logo.png',
   './assets/icon-192.png',
   './assets/icon-512.png',
+  './assets/icons/dey-1819.png',
   './assets/fonts/Falsafeh-Bold.woff',
   './assets/fonts/IRANSansX-Regular.woff2',
   './assets/fonts/IRANSansX-Medium.woff2',
