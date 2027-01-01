@@ -1,4 +1,4 @@
-const CACHE_NAME = 'shakzi-pwa-v87';
+const CACHE_NAME = 'shakzi-pwa-v88';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -15,10 +15,20 @@ const STATIC_ASSETS = [
   './assets/fonts/IRANSansX-ExtraBold.woff2'
 ];
 
+const CACHED_CDN_HOSTS = [
+  'cdn.tailwindcss.com',
+  'fonts.googleapis.com',
+  'fonts.gstatic.com'
+];
+
 self.addEventListener('install', function (event) {
   event.waitUntil(
     caches.open(CACHE_NAME).then(function (cache) {
-      return cache.addAll(STATIC_ASSETS);
+      return Promise.all(
+        STATIC_ASSETS.map(function (assetUrl) {
+          return cache.add(assetUrl).catch(function () {});
+        })
+      );
     }).then(function () {
       return self.skipWaiting();
     })
@@ -42,7 +52,28 @@ self.addEventListener('fetch', function (event) {
   if (req.method !== 'GET') return;
 
   const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return;
+
+  // Cache-first with background refresh for trusted UI CDNs (Tailwind & Fonts) so slow/stalled VPN never freezes splash screen
+  if (url.origin !== self.location.origin) {
+    if (CACHED_CDN_HOSTS.indexOf(url.hostname) !== -1) {
+      event.respondWith(
+        caches.open(CACHE_NAME).then(function (cache) {
+          return cache.match(req).then(function (cached) {
+            const netFetch = fetch(req).then(function (res) {
+              if (res && (res.ok || res.type === 'opaque')) {
+                cache.put(req, res.clone());
+              }
+              return res;
+            }).catch(function () {
+              return cached;
+            });
+            return cached || netFetch;
+          });
+        })
+      );
+    }
+    return;
+  }
 
   // Stale-While-Revalidate for JSON data: instant 0ms return from cache + silent background refresh
   if (url.pathname.endsWith('.json')) {
@@ -64,18 +95,30 @@ self.addEventListener('fetch', function (event) {
     return;
   }
 
-  // Network-first for HTML navigation so app shell updates appear right away, with offline cache fallback
+  // Fast network-with-timeout (1.8s) for HTML navigation: fresh updates when fast, instant cache fallback when VPN/network stalls
   if (req.mode === 'navigate' || url.pathname.endsWith('.html')) {
     event.respondWith(
-      fetch(req).then(function (res) {
-        if (res && res.ok) {
-          const clone = res.clone();
-          caches.open(CACHE_NAME).then(function (cache) { cache.put(req, clone); });
-        }
-        return res;
-      }).catch(function () {
-        return caches.match(req).then(function (cached) {
-          return cached || caches.match('./index.html');
+      caches.open(CACHE_NAME).then(function (cache) {
+        return cache.match(req).then(function (exactCached) {
+          return exactCached || cache.match('./index.html');
+        }).then(function (cached) {
+          const networkPromise = fetch(req).then(function (res) {
+            if (res && res.ok) {
+              cache.put(req, res.clone());
+              cache.put('./index.html', res.clone());
+            }
+            return res;
+          }).catch(function () {
+            return cached;
+          });
+
+          if (!cached) return networkPromise;
+
+          const timeoutPromise = new Promise(function (resolve) {
+            setTimeout(function () { resolve(cached); }, 1800);
+          });
+
+          return Promise.race([networkPromise, timeoutPromise]);
         });
       })
     );
